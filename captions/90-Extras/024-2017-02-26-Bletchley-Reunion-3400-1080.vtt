@@ -1,0 +1,773 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.580
+ (upbeat music)
+
+00:00:30.000 --> 00:00:33.000
+ (upbeat music)
+
+00:00:33.000 --> 00:00:34.800
+ - Hello everybody, it's our second,
+
+00:00:34.800 --> 00:00:37.380
+ almost annual class reunion at Bletchley Park,
+
+00:00:37.380 --> 00:00:39.960
+ and we have a wonderful group of people,
+
+00:00:39.960 --> 00:00:41.740
+ and we'll just go around and do the standard thing,
+
+00:00:41.740 --> 00:00:44.200
+ and let everyone say hi, and say their name,
+
+00:00:44.200 --> 00:00:45.620
+ or whatever they wanna say, okay?
+
+00:00:45.620 --> 00:00:46.460
+ So here we go.
+
+00:00:46.460 --> 00:00:49.340
+ - Hi. - Hi.
+
+00:00:49.340 --> 00:00:52.120
+ Hi, this is Özgür from London.
+
+00:00:52.120 --> 00:00:57.120
+ I took Dr. Chuck's pie to courses all the way to Capstone.
+
+00:00:57.120 --> 00:00:59.200
+ - Congratulations, thank you.
+
+00:00:59.200 --> 00:01:00.360
+ - Thank you.
+
+00:01:00.360 --> 00:01:02.960
+ - Hi, my name is Lotte, I'm from Sweden,
+
+00:01:02.960 --> 00:01:06.440
+ and I've been doing Python for everybody.
+
+00:01:06.440 --> 00:01:08.100
+ - Did you come from Sweden?
+
+00:01:08.100 --> 00:01:09.640
+ - No, today I came from London, I live in London.
+
+00:01:09.640 --> 00:01:11.120
+ - Oh, okay, okay.
+
+00:01:11.120 --> 00:01:12.640
+ We had a person come from Paris last year.
+
+00:01:12.640 --> 00:01:14.080
+ - Okay. - Hi, I'm Steve.
+
+00:01:14.080 --> 00:01:16.480
+ I'm doing the Python course several times,
+
+00:01:16.480 --> 00:01:18.080
+ and I'm one of your mentors.
+
+00:01:18.080 --> 00:01:19.600
+ - Right.
+
+00:01:19.600 --> 00:01:23.240
+ So we sent Steven a sweet shirt.
+
+00:01:23.240 --> 00:01:24.960
+ Congratulations, you're a volunteer,
+
+00:01:24.960 --> 00:01:26.840
+ and you've been working for me for how long?
+
+00:01:26.840 --> 00:01:27.920
+ - Couple years now.
+
+00:01:27.920 --> 00:01:29.300
+ - And you got a shirt.
+
+00:01:29.300 --> 00:01:33.600
+ - Uh-huh, woo, and a nice trip out here.
+
+00:01:33.600 --> 00:01:34.480
+ - Oh yeah, of course.
+
+00:01:34.480 --> 00:01:37.860
+ So let's give a round of applause to Steven.
+
+00:01:37.860 --> 00:01:41.020
+ (audience applauding)
+
+00:01:41.020 --> 00:01:49.640
+ Steven is famous, yeah, sure, yeah.
+
+00:01:49.640 --> 00:01:52.820
+ So Steven is famous for telling everybody
+
+00:01:52.820 --> 00:01:55.560
+ to quit putting code in the forums.
+
+00:01:55.560 --> 00:01:56.400
+ (audience laughing)
+
+00:01:56.400 --> 00:01:58.200
+ He probably does that 20 times a day
+
+00:01:58.200 --> 00:02:02.520
+ to say quit putting code in the forums, so thanks.
+
+00:02:02.520 --> 00:02:04.680
+ Okay, continue on.
+
+00:02:04.680 --> 00:02:05.720
+ Hello, what's your name?
+
+00:02:05.720 --> 00:02:07.840
+ - Hi, I'm Caroline, and I'm from London,
+
+00:02:07.840 --> 00:02:12.120
+ and I've really enjoyed doing your courses, all of them.
+
+00:02:12.120 --> 00:02:13.840
+ I haven't done the capstone project yet,
+
+00:02:13.840 --> 00:02:16.200
+ but I'm hoping to go back and do that.
+
+00:02:16.200 --> 00:02:17.360
+ - But you took the history course.
+
+00:02:17.360 --> 00:02:18.880
+ Is this your first time at Leslie Park?
+
+00:02:18.880 --> 00:02:19.800
+ - It is, yes. - Okay.
+
+00:02:19.800 --> 00:02:21.120
+ So we got you to come to Leslie Park.
+
+00:02:21.120 --> 00:02:22.600
+ - Yes, and I've really enjoyed it.
+
+00:02:22.600 --> 00:02:23.720
+ - Cool, hi.
+
+00:02:23.720 --> 00:02:25.960
+ - Hi, I'm Lena, I'm from Ukraine.
+
+00:02:25.960 --> 00:02:27.600
+ It's my first steps in studying programming.
+
+00:02:27.600 --> 00:02:28.440
+ - Did you come from Ukraine?
+
+00:02:28.440 --> 00:02:29.280
+ - No, I live in London.
+
+00:02:29.280 --> 00:02:30.440
+ - Okay.
+
+00:02:30.440 --> 00:02:32.680
+ - And I want to thank you, Dr. Chuck,
+
+00:02:32.680 --> 00:02:35.360
+ for interesting lectures, for inspiration you give.
+
+00:02:35.360 --> 00:02:36.200
+ You're awesome, thank you.
+
+00:02:36.200 --> 00:02:38.720
+ - Oh, thank you, I really enjoy doing it.
+
+00:02:38.720 --> 00:02:40.080
+ It's really an honor.
+
+00:02:40.080 --> 00:02:41.600
+ I mean, the pleasure is all mine.
+
+00:02:41.600 --> 00:02:43.960
+ - Hi, my name is Dima, Ukrainian as well.
+
+00:02:43.960 --> 00:02:47.360
+ I'm here to support my beloved wife, Lena.
+
+00:02:47.360 --> 00:02:49.560
+ Originally, I'm just a software developer,
+
+00:02:49.560 --> 00:02:50.760
+ professional one, so.
+
+00:02:50.760 --> 00:02:52.560
+ - Ah, okay. - Yeah, it's starting.
+
+00:02:52.560 --> 00:02:53.680
+ - You know Python already?
+
+00:02:53.680 --> 00:02:54.520
+ - Yeah. - Okay.
+
+00:02:54.520 --> 00:02:56.320
+ - And see if you can find your course
+
+00:02:56.320 --> 00:02:58.960
+ and just advise me to study.
+
+00:02:58.960 --> 00:03:00.440
+ - I'm sure dinner's different now.
+
+00:03:00.440 --> 00:03:01.280
+ (laughing)
+
+00:03:01.280 --> 00:03:02.760
+ So you can talk Python at dinner.
+
+00:03:02.760 --> 00:03:04.360
+ - A bit colder, yeah, that's true.
+
+00:03:04.360 --> 00:03:06.560
+ (laughing)
+
+00:03:06.560 --> 00:03:08.480
+ - Hi, I'm Brian from Richmond, Virginia,
+
+00:03:08.480 --> 00:03:09.840
+ here following your course,
+
+00:03:09.840 --> 00:03:12.320
+ and thought I'd check out the meal.
+
+00:03:12.320 --> 00:03:13.440
+ - Are you on vacation?
+
+00:03:13.440 --> 00:03:15.040
+ - Yes, basically.
+
+00:03:15.040 --> 00:03:16.920
+ - When I went to Las Vegas,
+
+00:03:16.920 --> 00:03:18.320
+ I had officers with four people,
+
+00:03:18.320 --> 00:03:19.800
+ none of them were from Vegas.
+
+00:03:19.800 --> 00:03:20.920
+ Everyone is--
+
+00:03:20.920 --> 00:03:23.200
+ - Hi, I'm Jason from Wallingford in Oxfordshire.
+
+00:03:23.200 --> 00:03:24.760
+ I've done the internet history course.
+
+00:03:24.760 --> 00:03:25.600
+ - Great.
+
+00:03:25.600 --> 00:03:27.040
+ - And I'm now doing a chemistry course,
+
+00:03:27.040 --> 00:03:28.920
+ and I realize how much better your courses are.
+
+00:03:28.920 --> 00:03:31.680
+ (laughing)
+
+00:03:31.680 --> 00:03:33.120
+ - Oh, I might have to take that one out.
+
+00:03:33.120 --> 00:03:35.000
+ No, I won't take that out.
+
+00:03:35.000 --> 00:03:38.840
+ No, it's really fun.
+
+00:03:38.840 --> 00:03:40.600
+ It's really an honor to teach you all
+
+00:03:40.600 --> 00:03:43.400
+ and to be in your homes
+
+00:03:43.400 --> 00:03:44.960
+ and be on your phones and all that stuff.
+
+00:03:44.960 --> 00:03:46.200
+ It just is an honor.
+
+00:03:46.200 --> 00:03:47.600
+ Hi. - Hi, my name is Yu.
+
+00:03:47.600 --> 00:03:51.240
+ I'm a Japanese, and I live in London now,
+
+00:03:51.240 --> 00:03:54.520
+ and I'm taking Python specialization now,
+
+00:03:54.520 --> 00:03:56.880
+ and it's always fun, yeah.
+
+00:03:56.880 --> 00:03:59.240
+ - Hi. - Hi, I'm Irena.
+
+00:03:59.240 --> 00:04:01.360
+ I'm from Poland, but I live in London,
+
+00:04:01.360 --> 00:04:05.520
+ and I graduated from linguistics, basically,
+
+00:04:05.520 --> 00:04:08.360
+ but I really fell in love in Python, thanks to you.
+
+00:04:08.360 --> 00:04:10.720
+ - So did you find out about the Polish connection
+
+00:04:10.720 --> 00:04:12.320
+ here at Bletchley Park?
+
+00:04:12.320 --> 00:04:14.440
+ - Yes, I actually watched the last year, yeah.
+
+00:04:14.440 --> 00:04:15.720
+ - You watched the video about the Polish folks?
+
+00:04:15.720 --> 00:04:17.440
+ - Yeah, yeah, yeah. - Cool.
+
+00:04:17.440 --> 00:04:19.440
+ Is anyone here for the second time?
+
+00:04:19.440 --> 00:04:20.680
+ From like a year and a half ago?
+
+00:04:20.680 --> 00:04:21.520
+ - Yeah.
+
+00:04:21.520 --> 00:04:22.640
+ - Oh, so you were here a year and a half ago?
+
+00:04:22.640 --> 00:04:25.680
+ - No, no, I came three years ago.
+
+00:04:25.680 --> 00:04:27.920
+ - No, I'm talking about like the office hours.
+
+00:04:27.920 --> 00:04:29.480
+ - No, no, no. - Okay, okay.
+
+00:04:29.480 --> 00:04:31.960
+ Hi. - Hi, I'm Jeff.
+
+00:04:31.960 --> 00:04:34.320
+ I teach computer science, but I didn't study it,
+
+00:04:34.320 --> 00:04:38.440
+ so I had to study your courses,
+
+00:04:38.440 --> 00:04:41.320
+ and what you taught me about internet history three years ago
+
+00:04:41.320 --> 00:04:42.720
+ still forms the basis.
+
+00:04:42.720 --> 00:04:45.480
+ I still steal some of your slides from my lessons,
+
+00:04:45.480 --> 00:04:49.800
+ and I often get my students to sign up for your courses.
+
+00:04:49.800 --> 00:04:50.640
+ - Good.
+
+00:04:50.640 --> 00:04:51.880
+ - They usually do, you know.
+
+00:04:51.880 --> 00:04:53.520
+ - What level of school do you teach?
+
+00:04:53.520 --> 00:04:56.480
+ - Oh, I teach middle school, upper school,
+
+00:04:56.480 --> 00:04:59.040
+ what we call here GCSE and A level, so.
+
+00:04:59.040 --> 00:05:00.840
+ - Cool, we gotta get more of that.
+
+00:05:00.840 --> 00:05:02.320
+ We just gotta get that right.
+
+00:05:02.320 --> 00:05:05.560
+ - Get them thinking the way computers work.
+
+00:05:05.560 --> 00:05:06.400
+ - Yep.
+
+00:05:06.400 --> 00:05:07.400
+ Mike, you wanna talk?
+
+00:05:07.400 --> 00:05:12.080
+ - I'm Mike, I did the original version of the Python.
+
+00:05:12.080 --> 00:05:14.480
+ - The first one, the 10 week, the long one, yeah.
+
+00:05:14.480 --> 00:05:15.480
+ - Yeah. - Well, cool.
+
+00:05:15.480 --> 00:05:16.720
+ Welcome.
+
+00:05:16.720 --> 00:05:18.200
+ - Yeah, they do very much.
+
+00:05:18.200 --> 00:05:20.720
+ - Yeah, you're normal, hi.
+
+00:05:20.720 --> 00:05:23.440
+ - Hi, I'm Sarah, I'm here from Oxford.
+
+00:05:23.440 --> 00:05:26.600
+ I took the original Python forever on course a while ago,
+
+00:05:26.600 --> 00:05:28.400
+ and programming finally clicked,
+
+00:05:28.400 --> 00:05:32.400
+ so now I teach kids to code at workshops and stuff, so.
+
+00:05:32.400 --> 00:05:33.240
+ - I don't know if you noticed,
+
+00:05:33.240 --> 00:05:36.280
+ but I use the word Sarah in a lot of my examples.
+
+00:05:36.280 --> 00:05:39.000
+ So now I have a Sarah that's the real person.
+
+00:05:39.000 --> 00:05:41.400
+ So there's Sally and Glenn and all these people,
+
+00:05:41.400 --> 00:05:42.960
+ but there's always Sarah for some reason,
+
+00:05:42.960 --> 00:05:45.320
+ but you're apparently the Sarah.
+
+00:05:45.320 --> 00:05:46.160
+ So welcome.
+
+00:05:47.400 --> 00:05:49.680
+ - Hi, I'm Robin, I'm from Hamel, Hempstead,
+
+00:05:49.680 --> 00:05:52.760
+ and I really enjoy your courses, I love in Python.
+
+00:05:52.760 --> 00:05:54.280
+ - Well, welcome, welcome.
+
+00:05:54.280 --> 00:05:56.320
+ - Hi, I'm Karolina, I'm originally from Poland,
+
+00:05:56.320 --> 00:05:58.760
+ but living in London, so I found one Polish friend here
+
+00:05:58.760 --> 00:05:59.960
+ already, so it's nice.
+
+00:05:59.960 --> 00:06:04.040
+ I've been doing Python course currently on level three,
+
+00:06:04.040 --> 00:06:05.440
+ so I hope to make it to the Capsule.
+
+00:06:05.440 --> 00:06:06.640
+ - Level three gets harder.
+
+00:06:06.640 --> 00:06:08.640
+ - Oh yes, it's getting harder, but exciting.
+
+00:06:08.640 --> 00:06:10.520
+ - Yep, good, hi.
+
+00:06:10.520 --> 00:06:12.400
+ - Hi, I'm Richard, I'm doing programming for everyone.
+
+00:06:12.400 --> 00:06:14.400
+ I'm learning Python, it's nice to learn something
+
+00:06:14.400 --> 00:06:16.000
+ other than Hello World in our language,
+
+00:06:16.000 --> 00:06:16.840
+ just doing it for interesting.
+
+00:06:16.840 --> 00:06:18.520
+ - Yeah, exactly.
+
+00:06:18.520 --> 00:06:19.360
+ Hi.
+
+00:06:19.360 --> 00:06:21.360
+ - Hi, I'm Claire from Devon.
+
+00:06:21.360 --> 00:06:23.680
+ I've only done the first Python course,
+
+00:06:23.680 --> 00:06:24.520
+ but it's really fun,
+
+00:06:24.520 --> 00:06:26.120
+ and I think you're a really good lecturer.
+
+00:06:26.120 --> 00:06:27.320
+ - Well, thank you, thank you.
+
+00:06:27.320 --> 00:06:30.000
+ Part of the whole idea is to get you in.
+
+00:06:30.000 --> 00:06:30.840
+ - Yeah.
+
+00:06:30.840 --> 00:06:32.380
+ - And get you curious, and so that your curiosity
+
+00:06:32.380 --> 00:06:34.960
+ drives you where you're gonna go, rather than scaring you.
+
+00:06:34.960 --> 00:06:36.320
+ - I wanna do the rest if I can.
+
+00:06:36.320 --> 00:06:38.040
+ - Yeah, thanks.
+
+00:06:38.040 --> 00:06:41.080
+ - Hi, I'm Bim, I'm from Essex, Thorough, Essex,
+
+00:06:41.080 --> 00:06:43.320
+ and I do the history of the internet.
+
+00:06:43.320 --> 00:06:45.320
+ - Okay, do you wanna talk?
+
+00:06:45.320 --> 00:06:48.920
+ - That's my son, just accompanied me today, thank you.
+
+00:06:48.920 --> 00:06:51.720
+ - I'm Auntie, I'm...
+
+00:06:51.720 --> 00:06:54.720
+ - Okay, that's it.
+
+00:06:54.720 --> 00:06:56.080
+ - Okay, okay, we're fine.
+
+00:06:56.080 --> 00:06:58.120
+ - Hi, I'm Anne, I've just finished your Python
+
+00:06:58.120 --> 00:07:00.680
+ for everybody's specialization, it's fantastic.
+
+00:07:00.680 --> 00:07:01.520
+ - Cool.
+
+00:07:01.520 --> 00:07:02.360
+ - Yeah.
+
+00:07:02.360 --> 00:07:05.160
+ - You said that the Capstone was a little too easy.
+
+00:07:05.160 --> 00:07:08.320
+ - Yeah, but it's, the concepts behind it are good,
+
+00:07:08.320 --> 00:07:09.720
+ and we'll be good to work at.
+
+00:07:09.720 --> 00:07:11.920
+ - See, I consider that a success.
+
+00:07:11.920 --> 00:07:12.760
+ - Yep.
+
+00:07:12.760 --> 00:07:13.580
+ - If all the rest of the course made
+
+00:07:13.580 --> 00:07:16.840
+ that part seem easy, then ha-ha, I win.
+
+00:07:16.840 --> 00:07:17.680
+ - Fantastic.
+
+00:07:17.680 --> 00:07:19.080
+ (laughing)
+
+00:07:19.080 --> 00:07:21.360
+ - Hello, I'm Peter, I'm on the second course
+
+00:07:21.360 --> 00:07:24.160
+ of the learning to Python, and it's very good,
+
+00:07:24.160 --> 00:07:27.000
+ I'm enjoying it, so yeah, I like it.
+
+00:07:27.000 --> 00:07:29.200
+ - Well, cool, the third one gets a little harder.
+
+00:07:29.200 --> 00:07:30.480
+ The third one gets a little harder.
+
+00:07:30.480 --> 00:07:31.320
+ - Hi, Matt.
+
+00:07:31.320 --> 00:07:32.540
+ - Hi there, I'm Matt, I'm an archivist
+
+00:07:32.540 --> 00:07:33.960
+ working for a museum in London,
+
+00:07:33.960 --> 00:07:36.000
+ and I've reached a Capstone of the Python
+
+00:07:36.000 --> 00:07:36.960
+ for everyone course.
+
+00:07:36.960 --> 00:07:40.800
+ It's the most useful thing I've done in quite a few years.
+
+00:07:40.800 --> 00:07:42.920
+ I work a lot with museum collection data
+
+00:07:42.920 --> 00:07:44.640
+ and archive collection data, and I'm now,
+
+00:07:44.640 --> 00:07:47.000
+ after knowing nothing about coding two months ago,
+
+00:07:47.000 --> 00:07:49.480
+ writing programs that can tear apart
+
+00:07:49.480 --> 00:07:51.700
+ my museum's entire catalog database
+
+00:07:51.700 --> 00:07:54.220
+ and do really useful things that we've wanted to do
+
+00:07:54.220 --> 00:07:56.640
+ for a long time, and do them in seconds.
+
+00:07:56.640 --> 00:07:58.980
+ So, looking forward to building on what I've learned.
+
+00:07:58.980 --> 00:08:00.000
+ Thanks ever so much.
+
+00:08:00.000 --> 00:08:02.160
+ - You do know that I work at a place
+
+00:08:02.160 --> 00:08:03.980
+ that has a master's degree in archiving
+
+00:08:03.980 --> 00:08:05.320
+ that does technology, you know.
+
+00:08:05.320 --> 00:08:06.580
+ - I did not know that.
+
+00:08:06.580 --> 00:08:07.420
+ - You didn't know that?
+
+00:08:07.420 --> 00:08:08.240
+ - No.
+
+00:08:08.240 --> 00:08:09.240
+ - No, I work at a school of information.
+
+00:08:09.240 --> 00:08:10.080
+ - Ah.
+
+00:08:10.080 --> 00:08:13.020
+ - Library science, archiving, nerdy stuff.
+
+00:08:13.020 --> 00:08:15.080
+ - Well, I'd better get myself a US visa then, haven't I?
+
+00:08:15.080 --> 00:08:15.920
+ - Yeah.
+
+00:08:15.920 --> 00:08:16.740
+ (laughing)
+
+00:08:16.740 --> 00:08:17.580
+ Better hurry.
+
+00:08:17.580 --> 00:08:18.720
+ (laughing)
+
+00:08:18.720 --> 00:08:19.640
+ - Yeah.
+
+00:08:19.640 --> 00:08:20.480
+ - Hi.
+
+00:08:20.480 --> 00:08:21.300
+ - Hi, my name's Pete.
+
+00:08:21.300 --> 00:08:22.480
+ So, I work in the local government in IT,
+
+00:08:22.480 --> 00:08:24.880
+ and I help out in a coded dojo at weekends,
+
+00:08:24.880 --> 00:08:27.240
+ but I don't know Python, so I need to do the course.
+
+00:08:27.240 --> 00:08:28.720
+ - Cool, welcome.
+
+00:08:28.720 --> 00:08:29.840
+ - Hi, my name's Luke.
+
+00:08:29.840 --> 00:08:32.000
+ I'm doing the third Python course,
+
+00:08:32.000 --> 00:08:33.080
+ and I'm enjoying it very much.
+
+00:08:33.080 --> 00:08:34.660
+ - Great.
+
+00:08:34.660 --> 00:08:35.600
+ - Hi, my name is Roger.
+
+00:08:35.600 --> 00:08:37.920
+ I'm doing the history of the internet.
+
+00:08:37.920 --> 00:08:40.120
+ We are Bedsley Park, so that's where everything starts,
+
+00:08:40.120 --> 00:08:42.360
+ from there to what we do with these ones now.
+
+00:08:42.360 --> 00:08:43.200
+ Thank you so much.
+
+00:08:43.200 --> 00:08:44.320
+ - Thank you.
+
+00:08:44.320 --> 00:08:46.360
+ Okay, well, there we go.
+
+00:08:46.360 --> 00:08:49.200
+ That's our office hours.
+
+00:08:49.200 --> 00:08:51.360
+ We'll do a big scan of everybody,
+
+00:08:51.360 --> 00:08:54.560
+ and let's have one more round of applause for Stephen,
+
+00:08:54.560 --> 00:08:56.240
+ and how awesome Stephen is.
+
+00:08:56.240 --> 00:08:58.500
+ (applause)
+

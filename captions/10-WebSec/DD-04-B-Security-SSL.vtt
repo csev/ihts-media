@@ -1,0 +1,470 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.920
+ so one of the things about this public private key encryption is now that we know about it it's like
+
+00:00:05.920 --> 00:00:10.880
+ whoa it's pretty obvious and frankly caesar and the germans and everybody could have used this idea
+
+00:00:10.880 --> 00:00:15.040
+ they just hadn't thought of it yet and the other thing that's kind of interesting if you look into
+
+00:00:15.040 --> 00:00:21.280
+ the story of this is that the first reaction people got when they start thinking about this is like it
+
+00:00:21.280 --> 00:00:27.520
+ can't be this easy no it's sort of both easy and hard but but the concept is real elegant and really
+
+00:00:27.520 --> 00:00:32.720
+ beautiful and that is that we have this public key so the public key is part of a public private pair
+
+00:00:32.720 --> 00:00:38.560
+ and it's used to do the encryption the beautiful beauty is it's computationally difficult to recover
+
+00:00:38.560 --> 00:00:45.120
+ that private key from the public key and the encrypted text the key thing is it's not impossible
+
+00:00:45.120 --> 00:00:50.960
+ and that's kind of one of the interesting philosophies of security that that we started
+
+00:00:50.960 --> 00:00:55.280
+ at the very beginning and talking about security the perfect security is kind of impossible to
+
+00:00:55.280 --> 00:01:03.680
+ achieve unless you simply don't send anything and so public private key asymmetric keys is
+
+00:01:03.680 --> 00:01:08.240
+ well understood as to how you would break it everyone knows how to break it the problem is
+
+00:01:08.240 --> 00:01:13.120
+ is that computers aren't fast enough to break it and when computers get faster it will just make
+
+00:01:13.120 --> 00:01:19.200
+ the keys bigger so the mathematics of this makes it impractical to break i mean literally impractical
+
+00:01:19.200 --> 00:01:25.600
+ break now i think we can safely assume that governments probably have enough computation
+
+00:01:25.600 --> 00:01:30.640
+ to crack these once in a great while i mean if they're not cracking every transaction between
+
+00:01:30.640 --> 00:01:36.080
+ you and target when you want to buy something but if they really have to they can record the
+
+00:01:36.080 --> 00:01:40.960
+ encrypted transmissions and if they really had to and took a long time i have no idea how long it
+
+00:01:40.960 --> 00:01:47.360
+ would be they can break it so that's actually kind of a neat way to think about this by revealing it
+
+00:01:47.360 --> 00:01:54.240
+ all frankly any computer scientist could make a name for them their whole life if they proved
+
+00:01:54.240 --> 00:01:58.320
+ that there was something wrong with this by revealing the algorithm revealing the cracking
+
+00:01:58.320 --> 00:02:03.200
+ technique if someone can come up with a better cracking technique it is like fame and glory
+
+00:02:03.200 --> 00:02:08.800
+ forever which means that we're pretty sure that there's no good way to crack this other than the
+
+00:02:08.800 --> 00:02:18.240
+ brute force mechanism that requires a large amount of computation so if you're going to use public
+
+00:02:18.240 --> 00:02:25.120
+ private key encryption you have to generate a pair and it starts by charging choosing two really
+
+00:02:25.120 --> 00:02:33.120
+ large random numbers with hundreds if not thousands of digits that are prime so you kind of choose a
+
+00:02:33.120 --> 00:02:37.680
+ choose a random number really big and then you kind of look around for a nearby prime number
+
+00:02:37.680 --> 00:02:45.040
+ and you choose two of those and then you multiply them okay getting an even larger number and then
+
+00:02:45.040 --> 00:02:49.840
+ through some steps through some calculations you compute the public and the private keys from that
+
+00:02:49.840 --> 00:02:54.720
+ large number the essence of this are those two prime numbers prime numbers of course are numbers
+
+00:02:54.720 --> 00:02:59.200
+ that you only divide by themselves in one which means they have no factors which means they're
+
+00:02:59.200 --> 00:03:04.640
+ kind of like looking for a needle in a haystack and so the public and private key is really based on
+
+00:03:04.640 --> 00:03:10.640
+ these two prime numbers if you could figure out what the prime numbers were you'd be okay but the
+
+00:03:10.640 --> 00:03:14.960
+ computational difficulties finding the prime numbers that are extremely large and finding the
+
+00:03:14.960 --> 00:03:20.000
+ right prime numbers that are extremely large so it's easy to do some calculations in one
+
+00:03:20.000 --> 00:03:27.280
+ direction but not another so for example what are the factors of 55 million 124 thousand 159
+
+00:03:28.480 --> 00:03:36.880
+ quick but if i simply ask you what do you multiply 70 919 to get that 55 million number
+
+00:03:36.880 --> 00:03:46.080
+ that's easy you do a division and it turns out that you can find out 69 61 really easy right so
+
+00:03:46.080 --> 00:03:54.320
+ if i just say what are these two numbers that's hard if i say given this number what's the other
+
+00:03:54.320 --> 00:04:01.600
+ number that's trivial so you can think of this as the decryption is where the receiver of the message
+
+00:04:01.600 --> 00:04:06.800
+ knows kind of half of the calculation whereas the world doesn't know either half of it doesn't know
+
+00:04:06.800 --> 00:04:11.440
+ the calculation so it has to figure out both halves whereas the receiver only has to figure out one
+
+00:04:11.440 --> 00:04:18.560
+ hand and so that's how asking the question of what are the the factors versus given one what's the
+
+00:04:18.560 --> 00:04:24.320
+ other so it takes a problem that's easy makes it computationally nearly impossible but again not
+
+00:04:24.320 --> 00:04:31.920
+ impossible just nearly impossible okay so here's the notion so you're about to type your visa card
+
+00:04:31.920 --> 00:04:39.520
+ into a credit card into like amazon's webpage and so what happens is is that amazon will
+
+00:04:39.520 --> 00:04:44.960
+ has a public key and a private key that they retain and they will send you the public key
+
+00:04:44.960 --> 00:04:52.880
+ across a medium the internet they're going to send this to you somehow but the bad guys eve
+
+00:04:52.880 --> 00:05:02.400
+ or charlie or whoever they are the bad guys this is alice and bob right eve and charlie are always
+
+00:05:02.400 --> 00:05:07.760
+ looking so even charlie kid is intercepted and you assume that they can this is the key don't don't
+
+00:05:07.760 --> 00:05:11.600
+ try to pretend they can't even though it's very difficult for them to do it but you assume they
+
+00:05:11.600 --> 00:05:18.800
+ can so the public key comes across it is simply sent to you as part of the beginning of establishing
+
+00:05:18.800 --> 00:05:25.920
+ a search secure connection and the bad guys see it too or gals they see it too so the public key
+
+00:05:25.920 --> 00:05:34.320
+ comes to you and then what you do is you encrypt using that public key and create some encrypted
+
+00:05:34.320 --> 00:05:41.680
+ text cipher text which you then send back across the danger where eve and charlie are watching
+
+00:05:41.680 --> 00:05:47.360
+ and it comes across they intercept the encrypted text they've intercepted the public key and they
+
+00:05:47.360 --> 00:05:54.480
+ can try as hard as they like with supercomputers to derive this and frankly like i said if they
+
+00:05:54.480 --> 00:06:01.280
+ had months and months and months and really fast computers they could okay but because amazon is
+
+00:06:01.280 --> 00:06:07.120
+ in sole possession of the private key and it never left amazon servers it is a very simple matter for
+
+00:06:07.120 --> 00:06:12.400
+ amazon to decrypt and get your plain text that happens very quickly just like if you kind of
+
+00:06:12.400 --> 00:06:17.680
+ know half of the prime number calculation figuring out the other prime number is really really easy
+
+00:06:17.680 --> 00:06:25.040
+ okay so so again these people see all this information and yet is computationally virtually
+
+00:06:25.040 --> 00:06:30.800
+ impossible for all practical purposes to do it and so it's beautiful because there was no need to
+
+00:06:30.800 --> 00:06:36.480
+ protect the public key we never had to get in the same room and away it goes so you just amazon just
+
+00:06:36.480 --> 00:06:42.480
+ blasts out its public key and we encrypt using amazon's public key we can't decrypt it but we
+
+00:06:42.480 --> 00:06:49.040
+ don't need to decrypt it all we need to do is send it to amazon and voila it works so the beautiful
+
+00:06:49.040 --> 00:06:54.960
+ thing is is the public keys can be distributed they can be intercepted and it does not matter
+
+00:06:55.760 --> 00:07:04.480
+ so with this notion of public private key encryption in general we made a change to
+
+00:07:04.480 --> 00:07:12.560
+ http a layer a mini layer is in the data model if you remember way back perhaps you've forgotten
+
+00:07:12.560 --> 00:07:18.320
+ about the layered model remember that layered model application transport internet
+
+00:07:18.320 --> 00:07:24.880
+ remember this is sort of one computer and this is the other computer these are the routers
+
+00:07:25.440 --> 00:07:29.760
+ routers these are the hops there's like 15 of these remember remember all this
+
+00:07:29.760 --> 00:07:38.480
+ so it comes back not on us okay so if you recall just sort of to briefly remember that
+
+00:07:38.480 --> 00:07:43.120
+ the transport layer is responsible for the retransmission it gives us the appearance
+
+00:07:43.120 --> 00:07:48.720
+ of a reliable ordered connection between the our application and the bar application
+
+00:07:50.080 --> 00:07:56.880
+ http is one of the application protocols and so there is a little mini layer that that is
+
+00:07:56.880 --> 00:08:04.560
+ layered in sort of seamlessly on top of the transport layer that basically takes plain text
+
+00:08:04.560 --> 00:08:10.320
+ and encrypts it and turns it into cipher text and then cipher text on the way out and turns it back
+
+00:08:10.320 --> 00:08:16.960
+ into plain text okay and so what happens is is these applications just send plain text and out
+
+00:08:16.960 --> 00:08:22.240
+ comes plain text and there's a little bit of extra glue in the middle here that's sort of a secure
+
+00:08:22.240 --> 00:08:28.480
+ transport secure sockets layer this is this thing here is often called a socket so ck
+
+00:08:28.480 --> 00:08:35.600
+ you know it'd be good if i could spell socket so this is a socket and then the red part is a secure
+
+00:08:35.600 --> 00:08:41.680
+ socket so the applications kind of don't encrypt the data at all there is a library that encrypts
+
+00:08:41.680 --> 00:08:45.920
+ it and the other thing is is that all the rest of the internet the internet the link layer the
+
+00:08:45.920 --> 00:08:53.360
+ routers nothing the ethernet the fiber they don't even know the difference between cryptids text and
+
+00:08:53.360 --> 00:09:00.160
+ non-cryptic text because the encrypted text wanders around fully encrypted addresses are not encrypted
+
+00:09:00.160 --> 00:09:06.800
+ and so it stays encrypted all the way through the entire network it actually if you then think about
+
+00:09:06.800 --> 00:09:13.360
+ the fact that this is the moment that it leaves your computer the only thing so the plain text
+
+00:09:13.360 --> 00:09:18.480
+ comes in here gets encrypted here encrypted comes down the only thing that leaves your computer is
+
+00:09:18.480 --> 00:09:23.600
+ encrypted text and it makes it all the way across the encrypted text goes into amazon so this is
+
+00:09:23.600 --> 00:09:32.480
+ amazon this is you the encrypted text finds its way through all these things and it comes in
+
+00:09:32.480 --> 00:09:38.560
+ encrypted and it actually doesn't get encrypted until it's sort of right at the point where amazon's
+
+00:09:38.560 --> 00:09:43.520
+ web server that's going to actually charge a credit card so this is actually beautifully elegant
+
+00:09:43.520 --> 00:09:49.200
+ in that the rest of the network is blissfully unaware
+
+00:09:49.200 --> 00:09:56.560
+ that any encryption is happening it's just moving the data so this did not require any change again
+
+00:09:56.560 --> 00:10:00.880
+ the beauty of a layered architecture did not require any change sort of below the transport
+
+00:10:00.880 --> 00:10:06.320
+ layer and as a matter of fact all of the sequencing and retransmission that happens in the tcp layer
+
+00:10:06.320 --> 00:10:12.000
+ that happens with the encrypted stuff too because it's just encrypted it's just text it's gibberish
+
+00:10:12.000 --> 00:10:17.040
+ text it's not the original visa card number that you're sending you're sending one two three and
+
+00:10:17.040 --> 00:10:23.200
+ out comes you know wxy the wxy just goes it retransmitted all this crap just works it's like
+
+00:10:23.200 --> 00:10:27.920
+ beautiful it's a beautiful thing it's absolutely beautiful thing
+
+00:10:27.920 --> 00:10:32.640
+ and it's just like this mini layer kind of between the app it's like the top
+
+00:10:33.360 --> 00:10:37.360
+ slice of the app transport layer that's how i'm drawing it right here it's like this little kind
+
+00:10:37.360 --> 00:10:41.760
+ of top extra little thing says you know what we're going to transport but actually help me out and
+
+00:10:41.760 --> 00:10:45.680
+ give me some encryption while we're at it and there's all kinds of cool stuff that goes back
+
+00:10:45.680 --> 00:10:50.720
+ and forth the public and private keys get exchanged that's all kind of stuff we don't worry about we
+
+00:10:50.720 --> 00:10:59.760
+ just send data and get data back pretty cool huh so this really solves the problem of the fact that
+
+00:10:59.760 --> 00:11:06.720
+ we basically should assume that everything between our computer and the destination computer this is
+
+00:11:06.720 --> 00:11:15.680
+ you this is amazon right everything here this is all dangerous there's some like terrifyingly
+
+00:11:15.680 --> 00:11:22.240
+ scary individual that's watching everything doing packet sniffing this might be eve the eavesdropper
+
+00:11:22.240 --> 00:11:28.400
+ this looks like a little he he looked pretty tough right and and so that even the wireless
+
+00:11:28.400 --> 00:11:33.440
+ right this is the wi-fi connection the wi-fi is dangerous now the reality is is these things
+
+00:11:33.440 --> 00:11:38.560
+ aren't all that dangerous the wi-fi is probably the weakest link of these whole thing but we have to
+
+00:11:38.560 --> 00:11:43.040
+ assume that it's dangerous right we we want to assume that the only thing that's safe and
+
+00:11:43.040 --> 00:11:48.560
+ unfortunately if you put viruses in your computer then they can get at the plain text if amazon
+
+00:11:48.560 --> 00:11:55.600
+ loses its data somehow then they get the plain text right but but basically you know we want to
+
+00:11:55.600 --> 00:12:04.640
+ distrust all of this okay so this concept is called transport layer security also called
+
+00:12:04.640 --> 00:12:14.720
+ ssl also known as https https for secure and it's kind of like between the tcp layer and the
+
+00:12:14.720 --> 00:12:18.480
+ application layer or the top half the tcp layer is the way i like to think about it
+
+00:12:18.480 --> 00:12:24.880
+ it's because it's based on public private key encryption it's difficult but not impossible
+
+00:12:25.440 --> 00:12:31.920
+ normal people don't have the kind of equipment to break it and even governments if they can break
+
+00:12:31.920 --> 00:12:36.080
+ it i don't even know i'm not an expert i don't hang out with the government so i don't really know
+
+00:12:36.080 --> 00:12:43.440
+ but assume that if they really put their mind to it in a very narrow situation if you become really
+
+00:12:43.440 --> 00:12:47.280
+ interesting they will find your credit cards probably there's easier ways to get your credit
+
+00:12:47.280 --> 00:12:56.080
+ cards than by decrypting your text so it's hard to decrypt and as i mentioned because of the
+
+00:12:56.080 --> 00:13:00.880
+ layered architecture the tcp layer ip and link layers are completely unaware
+
+00:13:00.880 --> 00:13:12.080
+ so you'll you you see this in the form of urls that start with https right they start with https
+
+00:13:14.240 --> 00:13:21.920
+ www.facebook.com versus http and there was a time a few years back where um you know they were it
+
+00:13:21.920 --> 00:13:29.040
+ used to be a little more expensive inside of the servers to do https that still is and so some sites
+
+00:13:29.040 --> 00:13:35.200
+ would try to do some of their activity without using secure protocols and others would use uh
+
+00:13:35.200 --> 00:13:40.720
+ use non-secure and secure and then flip you back and forth like if you're typing your password
+
+00:13:40.720 --> 00:13:45.680
+ the problem was is that there was actually still sensitive data being sent even across the insecure
+
+00:13:45.680 --> 00:13:52.480
+ and there was a quite a famous uh thing where people could install a firefox plugin and watch
+
+00:13:52.480 --> 00:13:59.040
+ facebook non-secure facebook things go back and forth across like a starbucks and it would just
+
+00:13:59.040 --> 00:14:03.440
+ show you all the people's facebook accounts and you could log in as them and post as them
+
+00:14:03.440 --> 00:14:09.280
+ and so you've seen a situation where companies are just starting to use https for everything
+
+00:14:09.280 --> 00:14:15.520
+ you as a user have to be aware to see if you're typing anything sensitive never type it into a
+
+00:14:15.520 --> 00:14:23.040
+ url that doesn't say https okay never do that you're typing password uh credit card number any kind
+
+00:14:23.040 --> 00:14:30.080
+ of personal information make sure you're doing https and make sure that that you know what it is
+
+00:14:30.080 --> 00:14:34.880
+ we'll talk about that uh in a bit we'll talk a little bit more about that in a bit so so if we
+
+00:14:34.880 --> 00:14:39.520
+ take a look and we think about where the bad guys are at the bad guys are kind of everything
+
+00:14:39.520 --> 00:14:47.440
+ and this secure tcp runs is the one part of the layer of architecture that runs
+
+00:14:47.440 --> 00:14:54.160
+ from within your laptop to within the server and so then if we kind of assume the worst the the
+
+00:14:54.160 --> 00:15:01.600
+ backbone is pretty safe the wi-fi is probably the most dangerous right but when we do secure system
+
+00:15:01.600 --> 00:15:09.680
+ tcp secure system to system tcp we are doing the encryption right here inside your computer before
+
+00:15:09.680 --> 00:15:13.920
+ it leaves and we're only doing the decryption right when it comes back into computer so the
+
+00:15:13.920 --> 00:15:19.280
+ decryption and encryption are happening inside of amazon's computer and inside of your computer
+
+00:15:19.280 --> 00:15:25.280
+ and nothing else so secure sockets is pretty good now the place where you're still danger
+
+00:15:25.280 --> 00:15:30.400
+ is there might be a virus that's watching your keystrokes right this is why virus
+
+00:15:30.400 --> 00:15:35.120
+ checking is so important because at some point you're typing it into your computer and the
+
+00:15:35.120 --> 00:15:42.640
+ greatest danger you have to losing your data is really two things one that you've got a virus or
+
+00:15:42.640 --> 00:15:50.240
+ b somebody has redirected you not to talk to evil amazon instead of amazon and that's what we'll
+
+00:15:50.240 --> 00:15:56.160
+ talk about in the next lecture how to know how does these browsers really know they're talking
+
+00:15:56.160 --> 00:16:02.880
+ to the real amazon and that is not confidentiality confidentiality is stopping the bad guy from seeing
+
+00:16:02.880 --> 00:16:11.040
+ what you're sending as they're eavesdropping eve is eavesdropping okay now the next thing is the
+
+00:16:11.040 --> 00:16:18.400
+ question of is this the real amazon or is this a fake amazon so we'll talk about that next
+

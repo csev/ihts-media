@@ -1,0 +1,865 @@
+# IHTS collection catalog. Titles and YouTube ids come from lessons-items.json when a media path matches.
+
+course_hint: Internet History, Technology, and Security, IHTS, Dr. Chuck, Chuck Severance
+whisper_vocabulary: ihts-whisper-vocabulary.txt
+collection: IHTS
+course_root: /Users/csev/htdocs/ihts
+media_root: /Users/csev/Desktop/teach/ihts-media
+whisper_root: /Users/csev/Desktop/teach/ihts-media/whisper
+youtube_playlist: 'https://www.youtube.com/playlist?list=PLlRFEj9H3Oj6-srSAgLb-ZGVNGlo3v14X'
+title_prefix: IHTS
+extra_tags: ihts, ihts-lecture
+extra_description: For more materials, auto graders, and more courses, please see www.masterprogrammer.com.
+entries:
+  00-Intro/005-2026-05-02-Promo-Udemy.m4v:
+    logical_key: 00_Intro_005_2026_05_02_Promo_Udemy
+    title: '005-2026-05-02-Promo-Udemy (2:18)'
+    tags: ihts, ihts-lecture
+    size: 174282631
+    sha256: fb286721157bb9c18b81b24b62130d0683a325154f3b0b2022b0eee8b954fb30
+    duration: 138
+    duration_text: '02:18'
+    caption_media_size: 174282631
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/010-2026-05-02-Udemy-Intro.m4v:
+    logical_key: 00_Intro_010_2026_05_02_Udemy_Intro
+    title: '010-2026-05-02-Udemy-Intro (6:36)'
+    tags: ihts, ihts-lecture
+    size: 498200347
+    sha256: 7ebb28b60a5bd270ca2b728feed5f9589c44456e9b7e583747ea27c318482599
+    duration: 396
+    duration_text: '06:36'
+    caption_media_size: 498200347
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/2026-05-07-Udemy-TecSec-Book.m4v:
+    logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Book
+    title: '2026-05-07-Udemy-TecSec-Book (1:05)'
+    tags: ihts, ihts-lecture
+    size: 81731318
+    sha256: 698e319309361d4516843c29204899c565ad56bdd8c215e2a6e702fd6f8c21de
+    duration: 65
+    duration_text: '01:05'
+    caption_media_size: 81731318
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/2026-05-07-Udemy-TecSec-Promo-NoBook.m4v:
+    logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Promo_NoBook
+    title: '2026-05-07-Udemy-TecSec-Promo-NoBook (2:41)'
+    tags: ihts, ihts-lecture
+    size: 200256506
+    sha256: 7b22bda7caf7b3850fcbe39a25f2003154330317bdd4852cc3f45bdfc1374ee8
+    duration: 161
+    duration_text: '02:41'
+    caption_media_size: 200256506
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/2026-05-07-Udemy-TecSec-Wrap.m4v:
+    logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Wrap
+    title: '2026-05-07-Udemy-TecSec-Wrap (1:58)'
+    tags: ihts, ihts-lecture
+    size: 140605693
+    sha256: 21e90a36374a10d45cfa6a93927610ee249dd0aea3f3b101a4cebf14efcd9ea6
+    duration: 118
+    duration_text: '01:58'
+    caption_media_size: 140605693
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/2026-05-08-Udemy-PKI-Intro.m4v:
+    logical_key: 00_Intro_2026_05_08_Udemy_PKI_Intro
+    title: '2026-05-08-Udemy-PKI-Intro (1:05)'
+    tags: ihts, ihts-lecture
+    size: 81768614
+    sha256: f4304c809a0fcb10f3f598fdca4c5e0d6e3a349a6b79b09fff8fd670983b78b2
+    duration: 65
+    duration_text: '01:05'
+    caption_media_size: 81768614
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: null
+  00-Intro/900-2026-05-02-Wrap.m4v:
+    logical_key: 00_Intro_900_2026_05_02_Wrap
+    title: '900-2026-05-02-Wrap (1:47)'
+    tags: ihts, ihts-lecture
+    size: 97442459
+    sha256: 91231d0db7017b5554b64531f43d69cb5fa0dc680e8b5a1a91e7b858aef98c95
+    duration: 107
+    duration_text: '01:47'
+    caption_media_size: 97442459
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  01-Dawn/020-BB-01-01-Bletchley-TTY33.mp4:
+    logical_key: 01_Dawn_020_BB_01_01_Bletchley_TTY33
+    title: 'High Stakes Research in Computing and Communication (7:15)'
+    tags: ihts, ihts-lecture
+    size: 995028462
+    sha256: ff64d0c02a3a774af0e2b8bc8977ec24b250ee893d068a44fb2d601d1f4555de
+    duration: 435
+    duration_text: '07:15'
+    caption_media_size: 995028462
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: Kkcx8u8ggxU
+  01-Dawn/022-2012-06-Bletchley-csev.m4v:
+    logical_key: 01_Dawn_022_2012_06_Bletchley_csev
+    title: 'IEEE: Alan Turing at Bletchley Park (24:03)'
+    tags: ihts, ihts-lecture
+    size: 1828909854
+    sha256: 62cac882b3967bdb4ba27593b06c38cd28a9e45b35ec4427f326319e42c9642e
+    duration: 1443
+    duration_text: '24:03'
+    caption_media_size: 1828909854
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 5nK_ft0Lf1s
+  01-Dawn/030-BB-01-02-Bletchley-TTY33.mp4:
+    logical_key: 01_Dawn_030_BB_01_02_Bletchley_TTY33
+    title: 'The ''First'' Electronic Computers Around the World (2:45)'
+    tags: ihts, ihts-lecture
+    size: 400129316
+    sha256: aa38e4e421d6c9e3a4c81d8d0863c23046241bf11ce141b517a942d26e1944bf
+    duration: 165
+    duration_text: '02:45'
+    caption_media_size: 400129316
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: h0-yRBB-Xrs
+  01-Dawn/035-2011-12-03-Monash-csev.m4v:
+    logical_key: 01_Dawn_035_2011_12_03_Monash_csev
+    title: 'IEEE: Monash Museum of Computing History (6:36)'
+    tags: ihts, ihts-lecture
+    size: 522070992
+    sha256: 1c397f95b54e1fe2c36abe3c6f51cc4d1bc6f86b2c820b861fa0d6ebeac0eece
+    duration: 396
+    duration_text: '06:36'
+    caption_media_size: 522070992
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: o7_dQbKPG_Q
+  01-Dawn/040-BB-01-03-Bletchley-TTY33.mp4:
+    logical_key: 01_Dawn_040_BB_01_03_Bletchley_TTY33
+    title: 'Post-War Computing and Communication (11:51)'
+    tags: ihts, ihts-lecture
+    size: 1352033025
+    sha256: 98ecdff04c05717b2fc4f9ebe747444ffcaeb788aaf3bb86ff336485f530ce08
+    duration: 711
+    duration_text: '11:51'
+    caption_media_size: 1352033025
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: d2oNNonKn8U
+  01-Dawn/2012-03-Monash-IEEE.mov:
+    logical_key: 01_Dawn_2012_03_Monash_IEEE
+    title: '2012-03-Monash-IEEE (7:03)'
+    tags: ihts, ihts-lecture
+    size: 79052588
+    sha256: da162daa836917d6ffad90ce90592715a653fcfc88cfd801f33fee2bf95b0e00
+    duration: 423
+    duration_text: '07:03'
+    youtube_id: null
+  01-Dawn/2012-06-Bletchley-IEEE.mov:
+    logical_key: 01_Dawn_2012_06_Bletchley_IEEE
+    title: '2012-06-Bletchley-IEEE (24:50)'
+    tags: ihts, ihts-lecture
+    size: 276854286
+    sha256: ea38ba3d07232791ee32c174c73f238ddad7e6e7be0555e69afeb6af3fd90f24
+    duration: 1490
+    duration_text: '24:50'
+    youtube_id: null
+  02-Networking/110-BB-02-01-TTY-Bitnet.mp4:
+    logical_key: 02_Networking_110_BB_02_01_TTY_Bitnet
+    title: 'Early Academic Networking Research (10:00)'
+    tags: ihts, ihts-lecture
+    size: 3079299861
+    sha256: 15aae2321632c0f4fbd8b5796c76a8e23a091eb1b8d26365cbe6b99ee2178caa
+    duration: 600
+    duration_text: '10:00'
+    caption_media_size: 3079299861
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: hoza7jv2Efc
+  02-Networking/120-BB-02-02-Packets.mp4:
+    logical_key: 02_Networking_120_BB_02_02_Packets
+    title: 'Packet Switched Networks (11:18)'
+    tags: ihts, ihts-lecture
+    size: 3372811656
+    sha256: 8412735cf39dfce845f2fff7b6a1155161d4a345bd223735a645389a917bd834
+    duration: 678
+    duration_text: '11:18'
+    caption_media_size: 3372811656
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: AH_N9-30Ju0
+  02-Networking/125-2013-05-Klienrock-csev.m4v:
+    logical_key: 02_Networking_125_2013_05_Klienrock_csev
+    title: 'IEEE: Len Kleinrock: The Theory of Packets (10:03)'
+    tags: ihts, ihts-lecture
+    size: 765519357
+    sha256: cf895229582f2756cee6e68b29140284223626386b5442a65b19a39dd54ccc16
+    duration: 603
+    duration_text: '10:03'
+    caption_media_size: 765519357
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: qsgrtrwydjw
+  02-Networking/130-BB-02-03-TTY33-Smarr.mp4:
+    logical_key: 02_Networking_130_BB_02_03_TTY33_Smarr
+    title: 'Packet Switching and the ARPANET (1:11)'
+    tags: ihts, ihts-lecture
+    size: 346378880
+    sha256: 8f10371621f05c18d7d9b8ec153c93a3e150c6d3efac23ac2e9add5a61091e72
+    duration: 71
+    duration_text: '01:11'
+    caption_media_size: 346378880
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 4XXUzABvBcM
+  02-Networking/132-2014-03-Lo-And-Behold-IHTS.m4v:
+    logical_key: 02_Networking_132_2014_03_Lo_And_Behold_IHTS
+    title: 'IEEE: Len Kleinrock: The First Two Packets on the Internet (12:38)'
+    tags: ihts, ihts-lecture
+    size: 959531583
+    sha256: 54173e0f1084b9f1abae79d5f1120918a8f35d05250b5ccc021bc45a512db524
+    duration: 758
+    duration_text: '12:38'
+    caption_media_size: 959531583
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: uY7dUJT7OsU
+  02-Networking/135-2013-05-Hafner-csev.m4v:
+    logical_key: 02_Networking_135_2013_05_Hafner_csev
+    title: 'IEEE: Katie Hafner - The History of the APANET (11:32)'
+    tags: ihts, ihts-lecture
+    size: 878686945
+    sha256: 33808da891bae9664da3bf2d871762aa448fbeddfdc036997c6868b3642359fe
+    duration: 692
+    duration_text: '11:32'
+    caption_media_size: 878686945
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: pJ51RMAjLGI
+  02-Networking/140-BB-02-04-TTY33-Smarr.mp4:
+    logical_key: 02_Networking_140_BB_02_04_TTY33_Smarr
+    title: 'Supercomputers as Technology Drivers (3:36)'
+    tags: ihts, ihts-lecture
+    size: 1096464068
+    sha256: 0154e4588c962ba22403707a4dddfa3f044cc25931b087520db0d313f3b385f0
+    duration: 216
+    duration_text: '03:36'
+    caption_media_size: 1096464068
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 8v92r7BU0_4
+  02-Networking/150-BB-02-05-TTY33-Smarr.mp4:
+    logical_key: 02_Networking_150_BB_02_05_TTY33_Smarr
+    title: '150-BB-02-05-TTY33-Smarr (10:57)'
+    tags: ihts, ihts-lecture
+    size: 3615480681
+    sha256: 88d2bd41c628bc7a37c56d4d9e8ca2b905c4bef9da6188c191237d512c8ec3c8
+    duration: 657
+    duration_text: '10:57'
+    caption_media_size: 3615480681
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  03-Internet/2013-04-Smarr-IEEE.mov:
+    logical_key: 03_Internet_2013_04_Smarr_IEEE
+    title: 'Larry Smarr: A Network ''Just for Supercomputers'' (13:40)'
+    tags: ihts, ihts-lecture
+    size: 154181277
+    sha256: 359c8d05001d05b69bf3c4dc4eb18cd03b296d49961ba01c27d3a6a64e53bbbe
+    duration: 820
+    duration_text: '13:40'
+    youtube_id: IvSppInW8uA
+  03-Internet/210-BB-03-01-Smarr-99.mp4:
+    logical_key: 03_Internet_210_BB_03_01_Smarr_99
+    title: 'From Super Computers to NSFNet (3:13)'
+    tags: ihts, ihts-lecture
+    size: 537239331
+    sha256: c7973bafad7abeff347aadeee96d4af7b3e9a845c8b71612f54ef62620b3a722
+    duration: 193
+    duration_text: '03:13'
+    caption_media_size: 537239331
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: _ZoblDYCcyM
+  03-Internet/215-2014-04-DVH-NSFNet-csev.m4v:
+    logical_key: 03_Internet_215_2014_04_DVH_NSFNet_csev
+    title: 'IEEE: Doug Van Houweling - Building the NSFNet (11:44)'
+    tags: ihts, ihts-lecture
+    size: 889298849
+    sha256: 9ed81a2eebb843774517456384964756d48f439a7976089ddd9841f79dcb4bf9
+    duration: 704
+    duration_text: '11:44'
+    caption_media_size: 889298849
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: eThPe_obLIc
+  03-Internet/220-BB-03-02-Smarr-99.mp4:
+    logical_key: 03_Internet_220_BB_03_02_Smarr_99
+    title: 'Expanding NSFNet Around the World (2:21)'
+    tags: ihts, ihts-lecture
+    size: 418080857
+    sha256: 7ef5dae25f6ca9842d51a0866937c1ee0d2f74252a92f970216476e304b28109
+    duration: 141
+    duration_text: '02:21'
+    caption_media_size: 418080857
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: qVHztKqRtCU
+  03-Internet/225-2014-Nii-Quaynor-csev.m4v:
+    logical_key: 03_Internet_225_2014_Nii_Quaynor_csev
+    title: 'IEEE: Nii Quaynor: Bringing the Internet to Africa (12:25)'
+    tags: ihts, ihts-lecture
+    size: 924210268
+    sha256: 94e819bf7b4dcf4e3e570df108ed41b07ebd0b05e6556783a4b9c02c0d49469e
+    duration: 745
+    duration_text: '12:25'
+    caption_media_size: 924210268
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 5LXvSs_zugk
+  04-Web/230-BB-03-03-Smarr-99.mp4:
+    logical_key: 04_Web_230_BB_03_03_Smarr_99
+    title: '230-BB-03-03-Smarr-99 (3:38)'
+    tags: ihts, ihts-lecture
+    size: 609381073
+    sha256: 2510dbd458b2e9ea21ac86f8c61468f5bd1f6841a3b33cd724b1878eff96593f
+    duration: 218
+    duration_text: '03:38'
+    caption_media_size: 609381073
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  04-Web/240-BB-03-04-Smarr-99.mp4:
+    logical_key: 04_Web_240_BB_03_04_Smarr_99
+    title: 'The World-Wide-Web Emerges at CERN (4:06)'
+    tags: ihts, ihts-lecture
+    size: 1242719886
+    sha256: 3687840515bab570cfa26304bf2751cf0be69953524eff359c101d9adec274f2
+    duration: 246
+    duration_text: '04:06'
+    caption_media_size: 1242719886
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 1GOEhGBCn24
+  04-Web/250-BB-03-05-Smarr-99.mp4:
+    logical_key: 04_Web_250_BB_03_05_Smarr_99
+    title: '250-BB-03-05-Smarr-99 (8:05)'
+    tags: ihts, ihts-lecture
+    size: 2531797611
+    sha256: 079c2d32570ba4f45910e7257717ac3da22a5813e812c0ab7e69c6e28ff09135
+    duration: 485
+    duration_text: '08:05'
+    caption_media_size: 2531797611
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  04-Web/260-BB-03-06-Smarr-99.mp4:
+    logical_key: 04_Web_260_BB_03_06_Smarr_99
+    title: '260-BB-03-06-Smarr-99 (10:34)'
+    tags: ihts, ihts-lecture
+    size: 3569899735
+    sha256: f37393d7c693ef448c4074766414ed81c5a5c62e8bb2907a6cea1ee67efd1b34
+    duration: 634
+    duration_text: '10:34'
+    caption_media_size: 3569899735
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  04-Web/270-BB-03-07-Smarr-99.mp4:
+    logical_key: 04_Web_270_BB_03_07_Smarr_99
+    title: '270-BB-03-07-Smarr-99 (8:40)'
+    tags: ihts, ihts-lecture
+    size: 2032146854
+    sha256: b629b72667d9b7ef8e14ab2970d9f80456334f59de04cd8d7c1a30e99ee259de
+    duration: 520
+    duration_text: '08:40'
+    caption_media_size: 2032146854
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  04-Web/280-BB-03-08-Smarr-99.mp4:
+    logical_key: 04_Web_280_BB_03_08_Smarr_99
+    title: '280-BB-03-08-Smarr-99 (7:41)'
+    tags: ihts, ihts-lecture
+    size: 1991310042
+    sha256: 80af5c395258c08de09319aa27eb7b95042abf3e51bc18434fe5db87d1530186
+    duration: 461
+    duration_text: '07:41'
+    caption_media_size: 1991310042
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  04-Web/285-2011-11-Insight-Steve-csev.m4v:
+    logical_key: 04_Web_285_2011_11_Insight_Steve_csev
+    title: 'IEEE: The Second Order Effects of Steve Jobs (11:50)'
+    tags: ihts, ihts-lecture
+    size: 934632135
+    sha256: 84da2b4a9cf90023130e68da38a6213b0547a368657527e00aaf4d3e51b7a27c
+    duration: 710
+    duration_text: '11:50'
+    caption_media_size: 934632135
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: ia1bi1T4FY0
+  05-Growth/310-BB-04-01-Mosiac-99.mp4:
+    logical_key: 05_Growth_310_BB_04_01_Mosiac_99
+    title: 'Mosaic at NCSA - The Browser for Everybody (3:53)'
+    tags: ihts, ihts-lecture
+    size: 452824238
+    sha256: 5dbf7c07b287e2df8c6a8825f4814a91f47e15d0938e2ccdf6e0ac43f06e7bb2
+    duration: 233
+    duration_text: '03:53'
+    caption_media_size: 452824238
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: nha6lj1obHA
+  05-Growth/315-2014-02-Hardin-IHTS.m4v:
+    logical_key: 05_Growth_315_2014_02_Hardin_IHTS
+    title: 'IEEE: Joseph Hardin: NCSA Mosaic (13:33)'
+    tags: ihts, ihts-lecture
+    size: 1026613593
+    sha256: f7dbc6ef89af0fe93b7141077a9d25f01a9a1dccd2b4a9bc5794be744679f374
+    duration: 813
+    duration_text: '13:33'
+    caption_media_size: 1026613593
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: -c8iWUh3Sv4
+  05-Growth/320-BB-04-02-Mosiac-99.mp4:
+    logical_key: 05_Growth_320_BB_04_02_Mosiac_99
+    title: 'The Year of the web (1994) (4:03)'
+    tags: ihts, ihts-lecture
+    size: 859932565
+    sha256: 20962f90e4657804c876e4332d9a74eb84c01edf0d4af229fbeccbe545fff2cd
+    duration: 243
+    duration_text: '04:03'
+    caption_media_size: 859932565
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: M76fsYsp4u0
+  05-Growth/323-2011-12-16-Mozilla-Brendan-csev.m4v:
+    logical_key: 05_Growth_323_2011_12_16_Mozilla_Brendan_csev
+    title: 'IEEE: Brendan Eich - Creating JavaScript (11:27)'
+    tags: ihts, ihts-lecture
+    size: 903138485
+    sha256: 33f2f271a9608b103b20626357ff99f2bb83a3f1e11960bd92c0fc53a5946954
+    duration: 687
+    duration_text: '11:27'
+    caption_media_size: 903138485
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: IPxQ9kEaF8c
+  05-Growth/326-2012-11-09-Mitchell-csev.m4v:
+    logical_key: 05_Growth_326_2012_11_09_Mitchell_csev
+    title: 'IEEE: Mitchell Baker - Mozilla Foundation (18:32)'
+    tags: ihts, ihts-lecture
+    size: 1410146110
+    sha256: 5b84a502d247804dccac410ca9986c599c66cce462d4ec9357075d6925cb5370
+    duration: 1112
+    duration_text: '18:32'
+    caption_media_size: 1410146110
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: M-CYRO0PwQs
+  05-Growth/330-BB-04-03-Mosaic-99.mp4:
+    logical_key: 05_Growth_330_BB_04_03_Mosaic_99
+    title: '330-BB-04-03-Mosaic-99 (1:22)'
+    tags: ihts, ihts-lecture
+    size: 333311207
+    sha256: d684e284736f482e8ce450fdcf9552d8c833b48d905d2bd24c46466a0777947a
+    duration: 82
+    duration_text: '01:22'
+    caption_media_size: 333311207
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  05-Growth/340-BB-04-04-Mosaic-99.mp4:
+    logical_key: 05_Growth_340_BB_04_04_Mosaic_99
+    title: '340-BB-04-04-Mosaic-99 (12:57)'
+    tags: ihts, ihts-lecture
+    size: 3276338282
+    sha256: c3a1849f4ebd82caa68b12591cfb8a4fe44715778bd5ad9b100d49f2489d753d
+    duration: 777
+    duration_text: '12:57'
+    caption_media_size: 3276338282
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  05-Growth/342-1999-Stallman-IHTS.m4v:
+    logical_key: 05_Growth_342_1999_Stallman_IHTS
+    title: '342-1999-Stallman-IHTS (2:39)'
+    tags: ihts, ihts-lecture
+    size: 198690624
+    sha256: a2434923df75915c25c9ce55a5e3b8635f4aa8793a08312da31c1f63fdd81bd6
+    duration: 159
+    duration_text: '02:39'
+    caption_media_size: 198690624
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  05-Growth/344-2012-10-Behlendorf-csev.m4v:
+    logical_key: 05_Growth_344_2012_10_Behlendorf_csev
+    title: 'IEEE: Brian Behlendorf on the Apache Software Foundation (10:36)'
+    tags: ihts, ihts-lecture
+    size: 805638803
+    sha256: 3ad882f46e6299be1ef43520c3b5b003269cf85d72eccfff18c7672859f68e88
+    duration: 636
+    duration_text: '10:36'
+    caption_media_size: 805638803
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: 6kRMlfIBMCY
+  05-Growth/346-2012-11-Rasmus-csev.m4v:
+    logical_key: 05_Growth_346_2012_11_Rasmus_csev
+    title: '346-2012-11-Rasmus-csev (7:12)'
+    tags: ihts, ihts-lecture
+    size: 546722967
+    sha256: 27ca249ea465d33694b9814075fe09c3b1e818078ed92586653e387eff27fd85
+    duration: 432
+    duration_text: '07:12'
+    caption_media_size: 546722967
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  05-Growth/350-BB-04-05-Mosaic-99.mp4:
+    logical_key: 05_Growth_350_BB_04_05_Mosaic_99
+    title: '350-BB-04-05-Mosaic-99 (0:16)'
+    tags: ihts, ihts-lecture
+    size: 182930376
+    sha256: 258df014d884511b1f81bab95010ba4ed977bc30087fe3b479a1a08f4f0b89df
+    duration: 16
+    duration_text: '00:16'
+    caption_media_size: 182930376
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  06-Link/2012-10-08-Vint-csev.m4v:
+    logical_key: 06_Link_2012_10_08_Vint_csev
+    title: 'IEEE: Vint Cerf on the History of Packets (15:29)'
+    tags: ihts, ihts-lecture
+    size: 1177076497
+    sha256: eca9212e7dd4ece407d4259dd3f4e38598f35a0918ce246625ea7b006c2d67e9
+    duration: 929
+    duration_text: '15:29'
+    caption_media_size: 1177076497
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: jZJzNWOY0QI
+  06-Link/2013-03-Metcalfe-csev.m4v:
+    logical_key: 06_Link_2013_03_Metcalfe_csev
+    title: 'IEEE: Bob Metcalfe: Ethernet at Forty (years old) (16:25)'
+    tags: ihts, ihts-lecture
+    size: 1249163910
+    sha256: 4ff16b750c1a0214fa490aaa965242e25bad9fa552c960bad73bf35816270df8
+    duration: 985
+    duration_text: '16:25'
+    caption_media_size: 1249163910
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: m_agCPNGOzU
+  06-Link/CC-01-Link.mp4:
+    logical_key: 06_Link_CC_01_Link
+    title: 'Introduction: Link Layer (25:58)'
+    tags: ihts, ihts-lecture
+    size: 2763350531
+    sha256: 8c0c5554dbcf33dade58014c585d1696ccd68811eb13bf01f2cffa61e787b8fb
+    duration: 1558
+    duration_text: '25:58'
+    caption_media_size: 2763350531
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: LBigxrdgKtY
+  06-Link/CC-02-IP.mp4:
+    logical_key: 06_Link_CC_02_IP
+    title: 'The InterNetwork Protocol (IP) (35:25)'
+    tags: ihts, ihts-lecture
+    size: 3771708411
+    sha256: 61f65890757ca425320af438d733fb04bd723c9973f06ad9a7df7b99893498e5
+    duration: 2125
+    duration_text: '35:25'
+    caption_media_size: 3771708411
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: k1yggqTgw6Q
+  06-Link/CC-03-DNS.mp4:
+    logical_key: 06_Link_CC_03_DNS
+    title: 'DNS - The Domain Name System (7:33)'
+    tags: ihts, ihts-lecture
+    size: 801622206
+    sha256: 5acf075ede3e5bb1be083cdc5f4238b73b24ecc94393b9d1aed987e74cc0804e
+    duration: 453
+    duration_text: '07:33'
+    caption_media_size: 801622206
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: 4wCtinJrBLw
+  07-TCP/2011-12-10-Van-csev.m4v:
+    logical_key: 07_TCP_2011_12_10_Van_csev
+    title: 'IEEE: Van Jacobson - The Slow Start Algorithm (11:25)'
+    tags: ihts, ihts-lecture
+    size: 900825999
+    sha256: 11dbcc2479a847bfc7b0ca44f8ae52d14e01e33e1be4e50cb6c12fd98e6319fb
+    duration: 685
+    duration_text: '11:25'
+    caption_media_size: 900825999
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: QP4A6L7CEqA
+  07-TCP/CC-04-TCP.mp4:
+    logical_key: 07_TCP_CC_04_TCP
+    title: 'Transport Layer (9:20)'
+    tags: ihts, ihts-lecture
+    size: 991648056
+    sha256: ca78f7e1ecbd0441d7c2c531e5030d6115f6b482748e842d11ea4a222a72e037
+    duration: 560
+    duration_text: '09:20'
+    caption_media_size: 991648056
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: 23qXaHxkqL4
+  07-TCP/CC-05-TCP.mp4:
+    logical_key: 07_TCP_CC_05_TCP
+    title: 'TCP Wrap Up (2:06)'
+    tags: ihts, ihts-lecture
+    size: 210351149
+    sha256: 7785ed47959272a6cd6a8f339d86cbbe2c986ea98b672d84d77307d31fd09572
+    duration: 126
+    duration_text: '02:06'
+    caption_media_size: 210351149
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: fC6UTSi5Eck
+  08-App/2013-01-Van-CCN-csev.m4v:
+    logical_key: 08_App_2013_01_Van_CCN_csev
+    title: 'IEEE: Van Jacobson - Content Centric Networking (9:37)'
+    tags: ihts, ihts-lecture
+    size: 731417685
+    sha256: 200c80e502b9dadd1b235c50a88482378711a20ee65ff2a052e5b36d4ef69d58
+    duration: 577
+    duration_text: '09:37'
+    caption_media_size: 731417685
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: Bc-4PJPxfVQ
+  08-App/CC-06-App.mp4:
+    logical_key: 08_App_CC_06_App
+    title: 'Application Layer (25:53)'
+    tags: ihts, ihts-lecture
+    size: 2756755068
+    sha256: c4a95a57ed1b483ed5ba5985ed80d2d97dc21e5f9e9e25213d77d422da9090d4
+    duration: 1553
+    duration_text: '25:53'
+    caption_media_size: 2756755068
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: sPOiY5MtQqs
+  09-Security/2015-12-Schneier-Learning-csev.m4v:
+    logical_key: 09_Security_2015_12_Schneier_Learning_csev
+    title: 'IEEE: Bruce Schneier - The Security Mindset (7:05)'
+    tags: ihts, ihts-lecture
+    size: 540261911
+    sha256: 6dcccdc322bb7fefc8a74c09fb74d1fdd3c19cfbd7dc7d147abdccae4d9570ec
+    duration: 425
+    duration_text: '07:05'
+    caption_media_size: 540261911
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: eZNzMKS7zjo
+  09-Security/2016-03-Schneier-NIST-csev.m4v:
+    logical_key: 09_Security_2016_03_Schneier_NIST_csev
+    title: 'IEEE: Bruce Schneier - Building Cryptographic Systems (10:56)'
+    tags: ihts, ihts-lecture
+    size: 832748917
+    sha256: ae9df7d4d47c453a70c1c32b2107bbf488b2dbfc7166e3ade671421fd45b4dca
+    duration: 656
+    duration_text: '10:56'
+    caption_media_size: 832748917
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: opT6pIfyGUs
+  09-Security/DD-01-Security-Intro-A.mp4:
+    logical_key: 09_Security_DD_01_Security_Intro_A
+    title: 'Security Introduction (2:17)'
+    tags: ihts, ihts-lecture
+    size: 227110721
+    sha256: 652b3cadc6fdbcd9ac8d6a3fc48ce94d0f3204dac5ae43d07873b01075171710
+    duration: 137
+    duration_text: '02:17'
+    caption_media_size: 227110721
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: YcX2r5MWkx0
+  09-Security/DD-01-Security-Intro-B.mp4:
+    logical_key: 09_Security_DD_01_Security_Intro_B
+    title: 'Understanding Security (9:04)'
+    tags: ihts, ihts-lecture
+    size: 893267463
+    sha256: 56280ab63cbbd0adf41c13ba5ab7f502f67a3a1b4aab1c499529a3b55b33cd4b
+    duration: 544
+    duration_text: '09:04'
+    caption_media_size: 893267463
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: hWv8X4lQK30
+  09-Security/DD-02-Security-Caesar.mp4:
+    logical_key: 09_Security_DD_02_Security_Caesar
+    title: 'Encryption and Confidentiality (20:49)'
+    tags: ihts, ihts-lecture
+    size: 1954473718
+    sha256: 38038e98ff6a1ae10bba48e596079ab59c3cea8c5d5341465a0d4a9c54402b3b
+    duration: 1249
+    duration_text: '20:49'
+    caption_media_size: 1954473718
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: fO4mvWnri-g
+  09-Security/DD-03-A-Security-Digest.mp4:
+    logical_key: 09_Security_DD_03_A_Security_Digest
+    title: 'Cryptographic Hashes and Integrity (8:46)'
+    tags: ihts, ihts-lecture
+    size: 892960181
+    sha256: e5379603fa0358f4ace15b3470664d3e593d8f48586b1fb4611c34a16cb681b0
+    duration: 526
+    duration_text: '08:46'
+    caption_media_size: 892960181
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: _mlmuArWXH8
+  09-Security/DD-03-B-Security-Digest.mp4:
+    logical_key: 09_Security_DD_03_B_Security_Digest
+    title: 'Hashing and Digital Signatures (21:48)'
+    tags: ihts, ihts-lecture
+    size: 2218950389
+    sha256: cd219b50c35e78f9df5befdb9c959444bad19b567b11494b5ce370ed95d22709
+    duration: 1308
+    duration_text: '21:48'
+    caption_media_size: 2218950389
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: -dglSvgyCF8
+  10-WebSec/DD-04-A-Security-SSL.mp4:
+    logical_key: 10_WebSec_DD_04_A_Security_SSL
+    title: 'DD-04-A-Security-SSL (2:56)'
+    tags: ihts, ihts-lecture
+    size: 291299112
+    sha256: b63ccf7ee97245159f334fd6d889cecf877d1cd6e3348778dbbae68b1f5351c1
+    duration: 176
+    duration_text: '02:56'
+    caption_media_size: 291299112
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: null
+  10-WebSec/DD-04-B-Security-SSL.mp4:
+    logical_key: 10_WebSec_DD_04_B_Security_SSL
+    title: 'Security Public/Private Key - Secure Sockets (16:18)'
+    tags: ihts, ihts-lecture
+    size: 1607539566
+    sha256: 3fd5baa11827961500270130607f41988bb5c1fd4db7475ccc73fd7e1ace3e22
+    duration: 978
+    duration_text: '16:18'
+    caption_media_size: 1607539566
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: D4U2D3xaOwI
+  10-WebSec/DD-05-Security-CA.mp4:
+    logical_key: 10_WebSec_DD_05_Security_CA
+    title: 'Security - Integrity and Certificate Authorities (19:07)'
+    tags: ihts, ihts-lecture
+    size: 1857062599
+    sha256: db8cf1007202c31dfec23da6b576baca0a663e7ca8a100703bacdbf56d8425fa
+    duration: 1147
+    duration_text: '19:07'
+    caption_media_size: 1857062599
+    caption_at: 2026-05-08
+    caption_by: whisper
+    youtube_id: Dv_WjzBLrzU
+  11-Final/2013-07-Graduation.mov:
+    logical_key: 11_Final_2013_07_Graduation
+    title: 'Graduation Ceremony with Curt Bonk (7:25)'
+    tags: ihts, ihts-lecture
+    size: 138866710
+    sha256: 787fe2234e947ef1cd407c696389ad8eeeec19c3ab8ef50cd56c63d70c3cd4a7
+    duration: 445
+    duration_text: '07:25'
+    youtube_id: SfQYA0JQWkA
+  90-Extras/024-2017-02-26-Bletchley-Reunion-3400-1080.mp4:
+    logical_key: 90_Extras_024_2017_02_26_Bletchley_Reunion_3400_1080
+    title: '024-2017-02-26-Bletchley-Reunion-3400-1080 (9:00)'
+    tags: ihts, ihts-lecture
+    size: 303494461
+    sha256: c608180dc858a047d35c261ee5ee53917b1ef588fe00f219ff3045cce31f4895
+    duration: 540
+    duration_text: '09:00'
+    caption_media_size: 303494461
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  90-Extras/045-2012-07-Office-NY-1400.mov:
+    logical_key: 90_Extras_045_2012_07_Office_NY_1400
+    title: '045-2012-07-Office-NY-1400 (1:20)'
+    tags: ihts, ihts-lecture
+    size: 37199556
+    sha256: c0b1d94cfce53f504f78fc5f2d37265cbf0c352b6ec68276a73eb202c288f67e
+    duration: 80
+    duration_text: '01:20'
+    caption_media_size: 37199556
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  90-Extras/117-2012-10-27-Barcelona-01-1080.mp4:
+    logical_key: 90_Extras_117_2012_10_27_Barcelona_01_1080
+    title: '117-2012-10-27-Barcelona-01-1080 (1:17)'
+    tags: ihts, ihts-lecture
+    size: 53658166
+    sha256: 8786fddcbd3ca9318f5e902659647d3d9da1e400292e08d2c9846a88546e7be8
+    duration: 77
+    duration_text: '01:17'
+    caption_media_size: 53658166
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  90-Extras/145-2012-11-12-Amsterdam-IHTS-1080.mp4:
+    logical_key: 90_Extras_145_2012_11_12_Amsterdam_IHTS_1080
+    title: '145-2012-11-12-Amsterdam-IHTS-1080 (3:10)'
+    tags: ihts, ihts-lecture
+    size: 119314556
+    sha256: 7609fc210831aae7dcbe4095b39486a4d6a63b07100fe651922d469d8c3471c4
+    duration: 190
+    duration_text: '03:10'
+    caption_media_size: 119314556
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  90-Extras/227-2017-05-11-Capetown-3400-1080.mp4:
+    logical_key: 90_Extras_227_2017_05_11_Capetown_3400_1080
+    title: '227-2017-05-11-Capetown-3400-1080 (2:32)'
+    tags: ihts, ihts-lecture
+    size: 84048229
+    sha256: 85ebfa2d496986351c6c17a4c8d23d58072edcdefcb689860c5d4d4234838ce8
+    duration: 152
+    duration_text: '02:32'
+    caption_media_size: 84048229
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null
+  90-Extras/288-2014-05-office-NYC-1080.mp4:
+    logical_key: 90_Extras_288_2014_05_office_NYC_1080
+    title: '288-2014-05-office-NYC-1080 (2:26)'
+    tags: ihts, ihts-lecture
+    size: 91732903
+    sha256: 5dcd10889fd8663a3090b44b7a3b72cca38e7f0be2744678d81ba9e8134d2d90
+    duration: 146
+    duration_text: '02:26'
+    caption_media_size: 91732903
+    caption_at: 2026-05-10
+    caption_by: whisper
+    youtube_id: null

@@ -1,0 +1,852 @@
+1
+00:00:00,000 --> 00:00:02,420
+ (jazz music)
+
+2
+00:00:30,000 --> 00:00:32,420
+ (jazz music)
+
+3
+00:01:00,000 --> 00:01:02,420
+ (jazz music)
+
+4
+00:01:02,420 --> 00:01:07,540
+ - Product line, proprietary closed source product line
+
+5
+00:01:07,540 --> 00:01:11,160
+ can't do it because the vendor is down, it's locked down.
+
+6
+00:01:11,160 --> 00:01:14,000
+ And so the SIS vendor doesn't want this.
+
+7
+00:01:14,000 --> 00:01:17,620
+ So there's like, SIS one and a half years.
+
+8
+00:01:17,620 --> 00:01:21,540
+ But the day of work vendor might want this in there.
+
+9
+00:01:21,540 --> 00:01:25,380
+ That's what I'm asking, is it lower than lower?
+
+10
+00:01:25,380 --> 00:01:27,800
+ (jazz music)
+
+11
+00:01:30,000 --> 00:01:32,420
+ (jazz music)
+
+12
+00:02:00,000 --> 00:02:02,420
+ (jazz music)
+
+13
+00:02:02,420 --> 00:02:08,300
+ - We got our start in the early days of the web
+
+14
+00:02:08,300 --> 00:02:10,300
+ as a group of disaffected webmasters
+
+15
+00:02:10,300 --> 00:02:13,580
+ who were using a piece of freely available web software,
+
+16
+00:02:13,580 --> 00:02:15,880
+ but had difficulty with it.
+
+17
+00:02:15,880 --> 00:02:18,220
+ We were fixing bugs, we were sharing these bug fixes
+
+18
+00:02:18,220 --> 00:02:21,540
+ with each other, like baseball trading cards, if you will,
+
+19
+00:02:21,540 --> 00:02:23,540
+ these patches, as it's called.
+
+20
+00:02:23,540 --> 00:02:26,260
+ And one day we discovered the group that put out
+
+21
+00:02:26,260 --> 00:02:29,260
+ the web server that we were using basically folded
+
+22
+00:02:29,260 --> 00:02:30,780
+ when all their developers left to go join
+
+23
+00:02:30,780 --> 00:02:32,540
+ a brand new company called Netscape.
+
+24
+00:02:32,540 --> 00:02:34,820
+ So a bunch of us decided that, hey,
+
+25
+00:02:34,820 --> 00:02:36,360
+ we're dependent upon this software,
+
+26
+00:02:36,360 --> 00:02:39,120
+ we don't want to become full-time web server developers,
+
+27
+00:02:39,120 --> 00:02:42,120
+ but we want to be able to use this thing
+
+28
+00:02:42,120 --> 00:02:43,980
+ that we've had for free and be able to improve it
+
+29
+00:02:43,980 --> 00:02:45,580
+ and all that kind of stuff.
+
+30
+00:02:45,580 --> 00:02:48,860
+ We looked at the license of the code and the license said,
+
+31
+00:02:48,860 --> 00:02:51,020
+ here's the software, do whatever you want with it,
+
+32
+00:02:51,020 --> 00:02:53,260
+ don't blame us when it breaks, right?
+
+33
+00:02:53,260 --> 00:02:55,220
+ And we said, hey, that's a pretty good bargain,
+
+34
+00:02:55,220 --> 00:02:56,680
+ why don't we pass the same bargain
+
+35
+00:02:56,680 --> 00:02:58,940
+ on to the next group of people, right?
+
+36
+00:02:58,940 --> 00:03:01,820
+ So we formed a mailing list, right?
+
+37
+00:03:01,820 --> 00:03:04,140
+ And this was mostly, again, webmasters
+
+38
+00:03:04,140 --> 00:03:07,700
+ and people working at some early internet service providers
+
+39
+00:03:07,700 --> 00:03:11,700
+ or website design companies or places like Amazon
+
+40
+00:03:11,700 --> 00:03:13,980
+ or the internet movie database.
+
+41
+00:03:13,980 --> 00:03:16,620
+ And we combined our patches together
+
+42
+00:03:16,620 --> 00:03:20,140
+ and decided to call it a patchy server for that reason
+
+43
+00:03:20,140 --> 00:03:21,820
+ and went forward.
+
+44
+00:03:21,820 --> 00:03:24,820
+ And really the model of how we worked was based upon
+
+45
+00:03:25,700 --> 00:03:29,380
+ kind of us as a group, as peers, proposing ideas,
+
+46
+00:03:29,380 --> 00:03:32,060
+ vetting each other's ideas and patches
+
+47
+00:03:32,060 --> 00:03:35,380
+ and fixing bugs as a group, as a team.
+
+48
+00:03:35,380 --> 00:03:37,660
+ None of us had met in person, well, some of us had met,
+
+49
+00:03:37,660 --> 00:03:41,260
+ but as a group, we didn't meet in person until 1998,
+
+50
+00:03:41,260 --> 00:03:43,460
+ really three years after we got our start.
+
+51
+00:03:43,460 --> 00:03:44,820
+ And long after, by the way,
+
+52
+00:03:44,820 --> 00:03:47,860
+ we'd become the most predominant web server product
+
+53
+00:03:47,860 --> 00:03:49,220
+ on the planet.
+
+54
+00:03:49,220 --> 00:03:51,580
+ And yet at this time still, no money, no dime,
+
+55
+00:03:51,580 --> 00:03:54,380
+ not direct to us from this piece of open source software,
+
+56
+00:03:54,380 --> 00:03:58,260
+ but plenty of us made our living off of building things
+
+57
+00:03:58,260 --> 00:03:59,780
+ on top of this piece.
+
+58
+00:03:59,780 --> 00:04:01,220
+ And that's really the story, I think,
+
+59
+00:04:01,220 --> 00:04:04,420
+ of kind of successful open source projects writ large,
+
+60
+00:04:04,420 --> 00:04:07,980
+ which is people working together on common technologies
+
+61
+00:04:07,980 --> 00:04:09,500
+ to solve common problems
+
+62
+00:04:09,500 --> 00:04:11,540
+ so they can go off and make money on other places
+
+63
+00:04:11,540 --> 00:04:13,900
+ or so they can have fun, they can try new ideas,
+
+64
+00:04:13,900 --> 00:04:17,180
+ they can be experimental, right?
+
+65
+00:04:17,180 --> 00:04:21,100
+ And that's really the same story of Apache and of Linux
+
+66
+00:04:21,100 --> 00:04:23,180
+ and all these other open source projects.
+
+67
+00:04:23,180 --> 00:04:26,740
+ - So one of the core things about Apache
+
+68
+00:04:26,740 --> 00:04:28,740
+ is the concept of meritocracy.
+
+69
+00:04:28,740 --> 00:04:32,660
+ Was that a difficult thing to make happen?
+
+70
+00:04:32,660 --> 00:04:35,940
+ I mean, I look at your bylaws and I say,
+
+71
+00:04:35,940 --> 00:04:38,740
+ somebody crafted those bylaws carefully,
+
+72
+00:04:38,740 --> 00:04:40,820
+ or was this just kind of like dumb luck?
+
+73
+00:04:40,820 --> 00:04:42,340
+ Is this just kind of how it worked out?
+
+74
+00:04:42,340 --> 00:04:45,100
+ Were there any like fights over the bylaws
+
+75
+00:04:45,100 --> 00:04:47,500
+ or did the bylaws just kind of come naturally?
+
+76
+00:04:47,500 --> 00:04:50,780
+ - So let's say you've got a group of your neighbors,
+
+77
+00:04:50,780 --> 00:04:52,820
+ say a four or five block radius, right?
+
+78
+00:04:52,820 --> 00:04:55,500
+ Group of your neighbors, you're on a mailing list, right?
+
+79
+00:04:55,500 --> 00:04:57,500
+ And you kind of want to be social with each other
+
+80
+00:04:57,500 --> 00:04:59,420
+ because you have to see each other every day.
+
+81
+00:04:59,420 --> 00:05:02,220
+ You don't want to pick fights necessarily,
+
+82
+00:05:02,220 --> 00:05:04,180
+ but you want to get something done and you decide that,
+
+83
+00:05:04,180 --> 00:05:06,780
+ hey, let's throw a picnic on some Sunday, right?
+
+84
+00:05:06,780 --> 00:05:09,300
+ So as a group of neighbors, how are you going to decide
+
+85
+00:05:09,300 --> 00:05:12,060
+ how to throw a big group picnic, right?
+
+86
+00:05:12,060 --> 00:05:14,340
+ Well, somebody is going to say, hey, I have a big grill.
+
+87
+00:05:14,340 --> 00:05:17,420
+ Somebody else will say, I have this great meat place
+
+88
+00:05:17,420 --> 00:05:19,500
+ that I go and buy my meat from, I'll get it there.
+
+89
+00:05:19,500 --> 00:05:21,980
+ Somebody else says, I make a wicked potato salad
+
+90
+00:05:21,980 --> 00:05:23,100
+ or something like that.
+
+91
+00:05:23,100 --> 00:05:26,020
+ And by people showing up and volunteering things
+
+92
+00:05:26,020 --> 00:05:27,180
+ and saying what they can do
+
+93
+00:05:27,180 --> 00:05:29,700
+ and building upon each other's ideas,
+
+94
+00:05:29,700 --> 00:05:32,340
+ you generally find a way to do it.
+
+95
+00:05:32,340 --> 00:05:36,740
+ It carries a tone of respect for other people's ideas
+
+96
+00:05:36,740 --> 00:05:40,700
+ that recognizes that passion and motivation
+
+97
+00:05:40,700 --> 00:05:43,420
+ are some of the most finite resources in the world, right?
+
+98
+00:05:43,420 --> 00:05:45,420
+ And you have to cherish that.
+
+99
+00:05:45,420 --> 00:05:47,780
+ You don't want to naysay somebody's idea
+
+100
+00:05:47,780 --> 00:05:49,780
+ just out of hand, right?
+
+101
+00:05:49,780 --> 00:05:52,540
+ And so I think it just kind of fell out naturally
+
+102
+00:05:52,540 --> 00:05:55,620
+ from kind of the golden rule of do unto others
+
+103
+00:05:55,620 --> 00:05:56,860
+ and that kind of thing.
+
+104
+00:05:56,860 --> 00:05:58,420
+ Didn't seem like magic to us, I guess,
+
+105
+00:05:58,420 --> 00:05:59,900
+ when we were doing it.
+
+106
+00:05:59,900 --> 00:06:03,060
+ But yeah, it turns out to be not that hard
+
+107
+00:06:03,060 --> 00:06:03,980
+ to be able to work together
+
+108
+00:06:03,980 --> 00:06:05,740
+ when people have the same common goal,
+
+109
+00:06:05,740 --> 00:06:07,660
+ which is let's build a product
+
+110
+00:06:07,660 --> 00:06:09,580
+ that does all this great stuff.
+
+111
+00:06:09,580 --> 00:06:13,140
+ One thing that we did do that made it easy
+
+112
+00:06:13,140 --> 00:06:14,260
+ to make some of these decisions
+
+113
+00:06:14,260 --> 00:06:17,460
+ was to have a very modular API,
+
+114
+00:06:17,460 --> 00:06:19,620
+ which made it easy for us to be able to say,
+
+115
+00:06:19,620 --> 00:06:22,020
+ hey, if you want that special cool feature,
+
+116
+00:06:22,020 --> 00:06:25,260
+ do it as a separate thing and make it successful
+
+117
+00:06:25,260 --> 00:06:27,580
+ and we'll decide whether to bring this into the product
+
+118
+00:06:27,580 --> 00:06:30,260
+ once it's become successful or not, right?
+
+119
+00:06:30,260 --> 00:06:32,660
+ Another key thing that plays into this
+
+120
+00:06:32,660 --> 00:06:34,860
+ that is true of all open source projects
+
+121
+00:06:34,860 --> 00:06:38,500
+ is that an open source license, like we had on ours,
+
+122
+00:06:38,500 --> 00:06:40,260
+ that Linux has, et cetera,
+
+123
+00:06:40,260 --> 00:06:42,780
+ carries with it something called the right to fork,
+
+124
+00:06:42,780 --> 00:06:45,300
+ which means that if I were to go all, you know,
+
+125
+00:06:45,300 --> 00:06:47,980
+ Colonel Kurtz on the project and start saying,
+
+126
+00:06:47,980 --> 00:06:50,700
+ we're gonna go here and no one else wanted to follow,
+
+127
+00:06:50,700 --> 00:06:53,100
+ well, all of those other people could decide
+
+128
+00:06:53,100 --> 00:06:55,580
+ to pick up the code and go start a different project
+
+129
+00:06:55,580 --> 00:06:57,540
+ somewhere else, you know, if they couldn't kick me out,
+
+130
+00:06:57,540 --> 00:07:00,620
+ which is probably what they would have tried to do first.
+
+131
+00:07:00,620 --> 00:07:03,700
+ This right to fork means that you don't have
+
+132
+00:07:03,700 --> 00:07:05,540
+ to have any tolerance for dictators.
+
+133
+00:07:05,540 --> 00:07:07,260
+ You don't have to deal with people
+
+134
+00:07:07,260 --> 00:07:09,080
+ who make bad technical decisions.
+
+135
+00:07:09,080 --> 00:07:12,540
+ You can take that future into your hands
+
+136
+00:07:12,540 --> 00:07:15,140
+ and if you find a group of other people who agree with you,
+
+137
+00:07:15,140 --> 00:07:17,820
+ you can go on and create a new project around it.
+
+138
+00:07:17,820 --> 00:07:20,340
+ So I think that rule, that right to fork,
+
+139
+00:07:20,340 --> 00:07:22,860
+ limits the kind of excesses that we see
+
+140
+00:07:22,860 --> 00:07:24,260
+ whenever we start to talk about
+
+141
+00:07:24,260 --> 00:07:27,720
+ how do groups make decisions and conflict arises,
+
+142
+00:07:27,720 --> 00:07:29,220
+ how do you deal with that conflict?
+
+143
+00:07:29,220 --> 00:07:32,260
+ And it means that your style of leadership
+
+144
+00:07:32,260 --> 00:07:33,900
+ isn't so much one of control
+
+145
+00:07:33,900 --> 00:07:36,060
+ and plotting moves ahead of time,
+
+146
+00:07:36,060 --> 00:07:40,100
+ but instead one of being able to get people on your side,
+
+147
+00:07:40,100 --> 00:07:43,080
+ convince them that you're gonna value their efforts,
+
+148
+00:07:43,080 --> 00:07:45,700
+ value the contributions that they make.
+
+149
+00:07:45,700 --> 00:07:47,460
+ - Tell me a little bit about what you're doing now
+
+150
+00:07:47,460 --> 00:07:50,380
+ and how sort of the Apache work
+
+151
+00:07:50,380 --> 00:07:52,460
+ has flowed into what your current work is.
+
+152
+00:07:52,460 --> 00:07:54,200
+ - Well, I think what we realized
+
+153
+00:07:54,200 --> 00:07:56,260
+ kind of early on with Apache is that
+
+154
+00:07:56,260 --> 00:07:58,500
+ even though we were really carrying forward
+
+155
+00:07:58,500 --> 00:08:01,040
+ the traditions from the internet engineering task force,
+
+156
+00:08:01,040 --> 00:08:03,860
+ from the BSD community and the Linux communities
+
+157
+00:08:03,860 --> 00:08:05,600
+ in terms of how to write software,
+
+158
+00:08:05,600 --> 00:08:07,500
+ and even though we were using tools
+
+159
+00:08:07,500 --> 00:08:08,860
+ available to the open source world,
+
+160
+00:08:08,860 --> 00:08:12,500
+ like CVS and web-based issue trackers and such,
+
+161
+00:08:12,500 --> 00:08:16,380
+ I came to realize that there was a certain kind of,
+
+162
+00:08:16,380 --> 00:08:18,260
+ that if you could define how it was
+
+163
+00:08:18,260 --> 00:08:20,020
+ that Apache built software,
+
+164
+00:08:20,020 --> 00:08:21,940
+ define it from the perspective of process
+
+165
+00:08:21,940 --> 00:08:23,620
+ and the perspective of tools,
+
+166
+00:08:23,620 --> 00:08:25,820
+ that was something that if you could
+
+167
+00:08:25,820 --> 00:08:28,000
+ distill it down to a science and make it repeatable,
+
+168
+00:08:28,000 --> 00:08:30,260
+ you could take it to the rest of the software industry.
+
+169
+00:08:30,260 --> 00:08:32,620
+ And you could do that for more open source projects,
+
+170
+00:08:32,620 --> 00:08:36,980
+ brand new ones, or you could even do it inside of companies.
+
+171
+00:08:36,980 --> 00:08:40,740
+ We on the outside of big companies like an IBM or an HP,
+
+172
+00:08:40,740 --> 00:08:42,500
+ we tend to think that all those companies
+
+173
+00:08:42,500 --> 00:08:44,660
+ must have that innovation problem licked, right?
+
+174
+00:08:44,660 --> 00:08:46,540
+ They must know how to write software,
+
+175
+00:08:46,540 --> 00:08:50,560
+ great software that maximizes the intellectual capital
+
+176
+00:08:50,560 --> 00:08:52,280
+ that they're paying for every day, right?
+
+177
+00:08:52,280 --> 00:08:55,180
+ Turns out a lot of companies are actually really bad
+
+178
+00:08:55,180 --> 00:08:58,620
+ at getting their engineers, getting their employees
+
+179
+00:08:58,620 --> 00:09:00,580
+ to produce the smartest things,
+
+180
+00:09:00,580 --> 00:09:03,720
+ to reuse each other's work as well as they could,
+
+181
+00:09:03,720 --> 00:09:06,000
+ and as well as the open source community does.
+
+182
+00:09:06,000 --> 00:09:08,600
+ And so I started a company in 1999
+
+183
+00:09:08,600 --> 00:09:11,020
+ on the premise of let's figure this out,
+
+184
+00:09:11,020 --> 00:09:13,540
+ let's put this in a bottle if we can or define it,
+
+185
+00:09:13,540 --> 00:09:15,660
+ and let's take it to the rest of the industry
+
+186
+00:09:15,660 --> 00:09:18,700
+ in the form of a collaboration platform
+
+187
+00:09:18,700 --> 00:09:23,020
+ targeted at version control, issue tracking,
+
+188
+00:09:23,020 --> 00:09:28,020
+ and also capturing the ad hoc free form conversation
+
+189
+00:09:28,020 --> 00:09:30,220
+ that takes place in open source projects.
+
+190
+00:09:30,220 --> 00:09:32,640
+ And so part of it is that, part of it as well
+
+191
+00:09:32,640 --> 00:09:36,780
+ is educating communities on best practices
+
+192
+00:09:36,780 --> 00:09:38,060
+ around open source engineering.
+
+193
+00:09:38,060 --> 00:09:40,380
+ How do you have a development process
+
+194
+00:09:40,380 --> 00:09:42,500
+ that is transparent and accessible
+
+195
+00:09:42,500 --> 00:09:44,620
+ to everyone in an organization
+
+196
+00:09:44,620 --> 00:09:47,260
+ rather than something that is three people in a cubicle
+
+197
+00:09:47,260 --> 00:09:49,940
+ making a decision about the right kind of decision,
+
+198
+00:09:49,940 --> 00:09:55,500
+ a way to implement a particular technical solution, right?
+
+199
+00:09:55,500 --> 00:09:57,780
+ - So finish this sentence, CollabNet is?
+
+200
+00:09:57,780 --> 00:09:59,740
+ - CollabNet is a products and services company
+
+201
+00:09:59,740 --> 00:10:03,240
+ focused on replicating open source collaboration
+
+202
+00:10:03,240 --> 00:10:06,040
+ practices and tools to the rest of the software industry.
+
+203
+00:10:06,040 --> 00:10:08,820
+ - Perfect.
+
+204
+00:10:08,820 --> 00:10:10,380
+ - Now we're on.
+
+205
+00:10:10,380 --> 00:10:14,420
+ - Hi there, I'm here at North Carolina State University
+
+206
+00:10:14,420 --> 00:10:15,820
+ at a meeting hosted by IBM
+
+207
+00:10:15,820 --> 00:10:19,800
+ talking about potential for open source in K-12.
+
+208
+00:10:19,800 --> 00:10:22,260
+ I was very, very fortunate to be on a wonderful panel
+
+209
+00:10:22,260 --> 00:10:24,660
+ with Brian Bellendorf of Apache Foundation.
+
+210
+00:10:24,660 --> 00:10:28,780
+ Brian spoke with the Sakai community last June in Baltimore
+
+211
+00:10:28,780 --> 00:10:31,820
+ as our keynote and I was able to talk to Brian
+
+212
+00:10:31,820 --> 00:10:33,860
+ and ask him a few things about the beginning of Apache
+
+213
+00:10:33,860 --> 00:10:35,060
+ and what he's up to now.
+

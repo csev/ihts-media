@@ -1,0 +1,216 @@
+1
+00:00:00,000 --> 00:00:27,760
+ [Music]
+
+2
+00:00:27,760 --> 00:00:32,000
+ That students get a better understanding of something if they know the history of it,
+
+3
+00:00:32,000 --> 00:00:39,080
+ know where it's come from. That's my view. So when I go to class, when I go to the interface
+
+4
+00:00:39,080 --> 00:00:46,440
+ design class, for instance, I can take them down to the museum and show them what an early
+
+5
+00:00:46,440 --> 00:00:53,280
+ interface was. We talk about interface design and they think of their handheld computer,
+
+6
+00:00:53,280 --> 00:00:58,320
+ their laptop, their desktop, and they look at the screen and they think that's an interface.
+
+7
+00:00:58,320 --> 00:01:03,600
+ Sure, it is, but how did we get there? What was the early interface of computers? I take
+
+8
+00:01:03,600 --> 00:01:07,760
+ them down to the Franti-Series and they say, "Well, what's the interface here with a computer?"
+
+9
+00:01:07,760 --> 00:01:15,320
+ So it's giving them the idea of what an interface is by taking them back to something that looks
+
+10
+00:01:15,320 --> 00:01:20,680
+ very primitive. Then we look at the evolution of interfaces over time. We look at the different
+
+11
+00:01:20,680 --> 00:01:27,960
+ applications. We go back and look at PhysiCalc and WordStar and things like that and we progress
+
+12
+00:01:27,960 --> 00:01:34,320
+ through the different versions of these different products. You actually have running PhysiCalc?
+
+13
+00:01:34,320 --> 00:01:42,280
+ No, no, we don't. No, no, I've sourced it from the web. I think it just broadens their
+
+14
+00:01:42,280 --> 00:01:49,720
+ outlook on IT. I think it's a danger with computing students that they can become very
+
+15
+00:01:49,720 --> 00:01:55,600
+ focused on the latest and quickly discard the technology they're using when the next
+
+16
+00:01:55,600 --> 00:02:00,800
+ one comes along and forget about it. Even before we had the museum, we were lucky.
+
+17
+00:02:00,800 --> 00:02:06,920
+ We had here SIRAC. I've mentioned SIRAC to the world's number four digital stored program
+
+18
+00:02:06,920 --> 00:02:14,480
+ computer. It's left over, used until about '65, so about '72 or so. It arrived on campus
+
+19
+00:02:14,480 --> 00:02:20,920
+ just for storage purposes. We put it in a display area. When I first arrived with my
+
+20
+00:02:20,920 --> 00:02:28,600
+ teaching here in about '88, I would always take my introduction to computer architecture
+
+21
+00:02:28,600 --> 00:02:34,800
+ students past. It had so much to tell students about the origin of operating systems, the
+
+22
+00:02:34,800 --> 00:02:40,920
+ primary function of operating systems to allocate resources and the efficiency of use of resources.
+
+23
+00:02:40,920 --> 00:02:45,640
+ With the programming students, I can show them things like punch cards and things like
+
+24
+00:02:45,640 --> 00:02:52,840
+ this, how do we get information into the computers, and show them things like that. It might be
+
+25
+00:02:52,840 --> 00:03:01,880
+ part of one class in a semester that I use the museum in particular for for my classes,
+
+26
+00:03:01,880 --> 00:03:07,720
+ and others use it too in similar ways. But we do have school children coming on visits,
+
+27
+00:03:07,720 --> 00:03:14,840
+ and then we have about an hour tour and we take them through the museum, starting with
+
+28
+00:03:14,840 --> 00:03:19,800
+ the calculating machines. We talk about what did people do before computers, and I've got
+
+29
+00:03:19,800 --> 00:03:25,480
+ things like this. What is a computer? Where did we get the name of computing from? I've
+
+30
+00:03:25,480 --> 00:03:33,000
+ got this picture of women using slide rules in 1948, I think it was. This is in America,
+
+31
+00:03:33,000 --> 00:03:39,840
+ doing their calculations, and the idea that the first computers were people, and often
+
+32
+00:03:39,840 --> 00:03:45,000
+ they were women, so that's kind of an interesting bit of social history there. So trying to
+
+33
+00:03:45,000 --> 00:03:51,320
+ connect the computers and state of the technology to what was happening in society at the time.
+
+34
+00:03:51,320 --> 00:03:55,400
+ The physical artefacts are very important to that. That idea of the physical, we still
+
+35
+00:03:55,400 --> 00:04:00,080
+ carry forward even today as we're looking to see what we can do with the full museum
+
+36
+00:04:00,080 --> 00:04:08,240
+ that we've created now. We're toyed with ideas of a web based series of exhibitions,
+
+37
+00:04:08,240 --> 00:04:11,680
+ photographing all of the artefacts and making sure that people can sort of browse through
+
+38
+00:04:11,680 --> 00:04:20,840
+ and move through halls. We feel that even with that web based teaching methods, we would
+
+39
+00:04:20,840 --> 00:04:26,360
+ still like to have physical artefacts. We're toyed with a box of artefacts that we would
+
+40
+00:04:26,360 --> 00:04:30,880
+ send out to schools that are working on our program and they do an educational program.
+
+41
+00:04:30,880 --> 00:04:36,400
+ So the physical hands on is a very important thing. Museum curators understand it. People
+
+42
+00:04:36,400 --> 00:04:47,320
+ who aren't museum curators tend not to. We had a staff member in our school, and when
+
+43
+00:04:47,320 --> 00:04:52,880
+ we started the museum, I was talking to her and said we will have slide rules in there.
+
+44
+00:04:52,880 --> 00:05:01,440
+ She had done an honours degree in maths and she had not heard, not that she hadn't seen
+
+45
+00:05:01,440 --> 00:05:07,880
+ a slide rule, she didn't even know what one was, and that to me was amazing because when
+
+46
+00:05:07,880 --> 00:05:13,940
+ I went to uni, everyone carried a slide rule. This is my slide rule from my university days.
+
+47
+00:05:13,940 --> 00:05:20,400
+ We all had these as science students, engineering students. We all had these tools. She was
+
+48
+00:05:20,400 --> 00:05:27,680
+ probably ten years younger than me and suddenly had no idea what I was even talking about,
+
+49
+00:05:27,680 --> 00:05:34,640
+ hadn't heard the word. So I think that really made me realise that history is so quickly
+
+50
+00:05:34,640 --> 00:05:47,960
+ forgotten and there's a danger that we forget about these things and if we don't have them
+
+51
+00:05:47,960 --> 00:05:54,200
+ around for people to see, they forget about the history of the technology that they're
+
+52
+00:05:54,200 --> 00:06:22,880
+ using. I think that's a real danger.
+
+53
+00:06:24,200 --> 00:06:54,120
+ a slide rule.
+
+54
+00:06:54,200 --> 00:07:03,840
+ [Music]
+

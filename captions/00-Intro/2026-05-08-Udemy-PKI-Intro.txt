@@ -1,0 +1,12 @@
+ So I'd love to have this Diffie-Hellman-Merkel video on Udemy for you, but I can't. I didn't do the interview.
+ I don't have copyright, so I have to give you a little link in the resources to go to the YouTube video,
+ which I'll try to keep up to date in case it changes, but this one hasn't changed in a long time.
+ The thing to look for as you're watching this is the fact that this was a crazy idea, and
+ the reason we have three names is
+ they all were thinking about the problem, and they all were told that it's kind of a crazy idea.
+ Partly because the math is complex,
+ but the key exchange idea is simple, and so it was hard for people to just kind of
+ grab on to the idea, and so they wandered around until they found each other, and
+ with three people, they kind of could vote amongst themselves and say, "This is a good idea,"
+ and so that gave them something to work with, working together, to kind of really define it precisely and understand it,
+ write journal articles, and implement software. So, cheers. Enjoy.

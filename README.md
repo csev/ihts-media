@@ -32,6 +32,8 @@ ihts-media/
   90-Extras/
   captions/           # srt/vtt/txt next to the same relative path
   whisper/ihts-whisper-vocabulary.txt
+  media.yaml
+  media.env
   README.md
 ```
 

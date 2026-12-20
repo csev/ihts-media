@@ -1,0 +1,564 @@
+1
+00:00:00,000 --> 00:00:24,720
+ I was hired at Netscape in April 1995. Netscape had already launched its 1.0 Mosaiq killer.
+
+2
+00:00:24,720 --> 00:00:29,600
+ If you remember, NTSA Mosaiq was the big browser until Netscape took over. So when I came to
+
+3
+00:00:29,600 --> 00:00:34,420
+ Netscape, they'd been going for about a year. I actually had an option to go in at the beginning
+
+4
+00:00:34,420 --> 00:00:38,600
+ and I passed it up. But I went in in time to do what I was tempted to do, which is a
+
+5
+00:00:38,600 --> 00:00:44,400
+ programming language for HTML for web designers and programmers to use embedded directly in
+
+6
+00:00:44,400 --> 00:00:50,440
+ the webpage, not something that was like coming along at the time called Java, which was more
+
+7
+00:00:50,440 --> 00:00:54,760
+ of a professional's language where you would write real code with type declarations and
+
+8
+00:00:54,760 --> 00:01:00,280
+ you'd have to write that code in a way that compiled. I was writing something JavaScript
+
+9
+00:01:00,280 --> 00:01:03,480
+ that could be used by people who didn't know what a compiler was. They were just going
+
+10
+00:01:03,480 --> 00:01:08,320
+ to load it. It was like basic. And that was really the pitch, that we would make two languages,
+
+11
+00:01:08,320 --> 00:01:15,100
+ not one, analogous to Microsoft's Visual Basic for C++. So JavaScript for Java. Bill Joy
+
+12
+00:01:15,100 --> 00:01:18,700
+ of Sun actually liked that idea and agreed with it. And he was the guy that signed the
+
+13
+00:01:18,700 --> 00:01:23,900
+ trademark license by which what I had created became JavaScript. The name is a total lie.
+
+14
+00:01:23,900 --> 00:01:30,880
+ It's not really related to Java so much as to a common ancestor C in syntax. And to the
+
+15
+00:01:30,880 --> 00:01:37,120
+ extent that we made it easy to use and something you could copy paste program or start small
+
+16
+00:01:37,120 --> 00:01:42,280
+ from scripts and grow to programs, JavaScript has succeeded massively. It was also an incredible
+
+17
+00:01:42,280 --> 00:01:49,120
+ rush job. So there were mistakes in it. And something that I think is important about
+
+18
+00:01:49,120 --> 00:01:53,240
+ it is that I knew there would be mistakes and there would be gaps. So I made it very
+
+19
+00:01:53,240 --> 00:01:58,880
+ malleable as a language. And that has enabled web developers to make it be what they want
+
+20
+00:01:58,880 --> 00:02:05,560
+ it to be, to project their own style of not just API, but almost language pattern on it.
+
+21
+00:02:05,560 --> 00:02:09,960
+ And create their own innovation networks, to use Eric Von Hippel's phrase, or innovation
+
+22
+00:02:09,960 --> 00:02:14,320
+ toolkits on top of it. So it's not a language that tries to restrict you to one paradigm.
+
+23
+00:02:14,320 --> 00:02:18,380
+ It's a multi-paradigm language. I mean, there's all these things where a language comes out
+
+24
+00:02:18,380 --> 00:02:23,540
+ and immediately trips and falls and you have to sort of, it's okay at the second time,
+
+25
+00:02:23,540 --> 00:02:26,720
+ but there wasn't really a trip and fall in JavaScript. Why?
+
+26
+00:02:26,720 --> 00:02:29,840
+ So you could say that it hasn't been a version two, and that's true because I've tried to
+
+27
+00:02:29,840 --> 00:02:35,400
+ work on what might be a big version two that was called the fourth edition and that failed.
+
+28
+00:02:35,400 --> 00:02:39,160
+ There has been evolution. The web is all about evolution. People don't quite see this while
+
+29
+00:02:39,160 --> 00:02:43,320
+ you're in the midst of it because it's micro evolution, but web pages from the nineties
+
+30
+00:02:43,320 --> 00:02:46,960
+ don't all render properly these days. They don't all work right. And a lot of them are
+
+31
+00:02:46,960 --> 00:02:54,080
+ lost and only available through thewebarchive.org. JavaScript had enough at the beginning, enough
+
+32
+00:02:54,080 --> 00:02:59,800
+ good parts to use Crockford's phrase, or enough genetic material from other languages, first
+
+33
+00:02:59,800 --> 00:03:06,280
+ class functions, prototypal inheritance from self. The inheritance of first class functions
+
+34
+00:03:06,280 --> 00:03:12,000
+ from scheme is really kind of a fraud because scheme is different in many ways and I couldn't
+
+35
+00:03:12,000 --> 00:03:17,440
+ make those differences manifest. I couldn't do the scheme thing in JavaScript. I was under
+
+36
+00:03:17,440 --> 00:03:22,960
+ these marching orders to make it look like Java. I had 10 days to prototype it. So scheme
+
+37
+00:03:22,960 --> 00:03:29,080
+ was more of a spiritual than an actual influence, but first class functions are very powerful
+
+38
+00:03:29,080 --> 00:03:34,320
+ and they fit with an event handling sort of programming model. I was inspired by Atkinson's
+
+39
+00:03:34,320 --> 00:03:38,880
+ hypercard. So that's why you see on click in JavaScript. Hypercard had this pattern
+
+40
+00:03:38,880 --> 00:03:46,960
+ for event handlers called on, you know, on page down or whatever. So JavaScript had enough
+
+41
+00:03:46,960 --> 00:03:52,440
+ good at the beginning to survive. Now if you think back though to the mid nineties, JavaScript
+
+42
+00:03:52,440 --> 00:03:56,040
+ was cursed because it was mainly used for annoyances like little scrolling messages
+
+43
+00:03:56,040 --> 00:04:01,000
+ in the status bar at the bottom of your browser or flashing images or things that popped up
+
+44
+00:04:01,000 --> 00:04:04,960
+ windows massively. We could have put in controls for those and we should have. Eventually browsers,
+
+45
+00:04:04,960 --> 00:04:10,120
+ Firefox kind of championed this, led this automatic suppression of annoyances that made
+
+46
+00:04:10,120 --> 00:04:15,520
+ it all much better. And with Moore's law compounding and with JavaScript getting some evolutionary
+
+47
+00:04:15,520 --> 00:04:20,040
+ improvements in the standards process, it became really quite fast enough and good enough
+
+48
+00:04:20,040 --> 00:04:27,880
+ in 2004 and five to beget the web 2.0 revolution that was I think tied in with Firefox's retaking
+
+49
+00:04:27,880 --> 00:04:33,360
+ market share from IE and developers realizing there was a client side to the programming
+
+50
+00:04:33,360 --> 00:04:37,200
+ stack that could be expressive and powerful and could be fast enough thanks to faster
+
+51
+00:04:37,200 --> 00:04:43,200
+ computers mainly. You must have had some training, some kind of set of experiences that kind
+
+52
+00:04:43,200 --> 00:04:49,160
+ of got to the point where you could pull from Scheme and. I had implemented, I was sort
+
+53
+00:04:49,160 --> 00:04:54,640
+ of a language buff when I first entered computer science. I was a math physics major originally
+
+54
+00:04:54,640 --> 00:04:58,480
+ and ended up math computer science when I finally got my undergraduate degree. So I
+
+55
+00:04:58,480 --> 00:05:06,760
+ was programming formal language theory applied to recognizing languages, lexical analysis,
+
+56
+00:05:06,760 --> 00:05:11,760
+ parsers, automatically constructed parsers from grammars. I love that stuff because it
+
+57
+00:05:11,760 --> 00:05:17,720
+ was all very pretty and clean theoretically and it still is. It hasn't changed a lot.
+
+58
+00:05:17,720 --> 00:05:24,280
+ There's been only one or two innovations since my time in university in the early 80s. So
+
+59
+00:05:24,280 --> 00:05:30,480
+ what that gave me was the ability to quickly knock out a language interpreter. I could
+
+60
+00:05:30,480 --> 00:05:35,680
+ do the parser and the scanner. I could generate bytecode because Netscape wanted to do a server
+
+61
+00:05:35,680 --> 00:05:39,680
+ side embedding in JavaScript even though it could have been a tree walker or something
+
+62
+00:05:39,680 --> 00:05:44,920
+ that interpreted parse trees. I made a bytecode for it and it was an internal bytecode, not
+
+63
+00:05:44,920 --> 00:05:50,920
+ the Java bytecode that's become a handicap for Java I think. I knocked all that out really
+
+64
+00:05:50,920 --> 00:05:54,240
+ quickly because I'd done it before. I'd done it at Silicon Graphics to build sort of network
+
+65
+00:05:54,240 --> 00:05:58,320
+ monitoring tools to capture packets based on expressions over fields at the various
+
+66
+00:05:58,320 --> 00:06:03,000
+ protocol headers. I'd done it for fun just to make my own languages and finally I got
+
+67
+00:06:03,000 --> 00:06:10,240
+ to do it really quickly. The speed was an issue for me. It was partly we were all feeling
+
+68
+00:06:10,240 --> 00:06:14,200
+ like Microsoft was going to come after Netscape because they had tried to buy Netscape in
+
+69
+00:06:14,200 --> 00:06:18,580
+ late '94 for too little money. I'd heard about this before my time at Netscape. But we also
+
+70
+00:06:18,580 --> 00:06:23,360
+ were in a weird game theory with respect to Java because even at Netscape some people
+
+71
+00:06:23,360 --> 00:06:27,120
+ thought, "Well, if we have Java, do we really need a second language?" They didn't see
+
+72
+00:06:27,120 --> 00:06:33,900
+ the benefit of the visual basic companion language for a much larger cohort of programmers
+
+73
+00:06:33,900 --> 00:06:40,440
+ or amateurs, designers, beginners. To write Java as to write C++ for the Microsoft platform
+
+74
+00:06:40,440 --> 00:06:44,920
+ today took a lot of education and greater pay. It was a higher price proposition to
+
+75
+00:06:44,920 --> 00:06:49,760
+ get people gluing components together and designing pages and filling gaps using JavaScript
+
+76
+00:06:49,760 --> 00:06:57,520
+ as they did with Visual Basic and Microsoft's Windows was cheaper and wider spread. It also
+
+77
+00:06:57,520 --> 00:07:03,080
+ enabled this user innovation toolkit approach to use Von Hebel's phrase again. Because JavaScript
+
+78
+00:07:03,080 --> 00:07:07,720
+ was malleable, because there were so many web designers, you would see different schools
+
+79
+00:07:07,720 --> 00:07:11,560
+ of thought on how to use it emerge. This has become quite clear over the last 10 years
+
+80
+00:07:11,560 --> 00:07:15,160
+ with the various JavaScript libraries. I think that's actually an advantage as I said earlier
+
+81
+00:07:15,160 --> 00:07:18,880
+ to JavaScript that we're not telling you, "Here's the one way to write it. Here's the
+
+82
+00:07:18,880 --> 00:07:23,400
+ one true object-oriented paradigm. Here's the only way you should ever make a reusable
+
+83
+00:07:23,400 --> 00:07:27,240
+ abstraction." It's not unmixed, right? It's hard for beginners. People reinvent certain
+
+84
+00:07:27,240 --> 00:07:31,160
+ wheels and make mistakes doing it or don't like having to acquire a library. But you
+
+85
+00:07:31,160 --> 00:07:36,400
+ see jQuery, a very popular library, because it gives people this very sweet query and
+
+86
+00:07:36,400 --> 00:07:41,380
+ do paradigm. Again, it's not mandatory with JavaScript, but a lot of people learn that
+
+87
+00:07:41,380 --> 00:07:45,760
+ and they think that is JavaScript. They think jQuery is a language, or they think jQuery
+
+88
+00:07:45,760 --> 00:07:50,540
+ is the tail that wagged a dog. jQuery is great, and John Resig used to work with us at Mozilla,
+
+89
+00:07:50,540 --> 00:07:54,020
+ but there are so many good libraries out there now. They're actually shrinking and becoming
+
+90
+00:07:54,020 --> 00:07:59,760
+ more compositional, which is a good trend. So JavaScript, by being malleable and fostering
+
+91
+00:07:59,760 --> 00:08:04,600
+ user innovation, I think has played a unique role. If I had done something more rigid,
+
+92
+00:08:04,600 --> 00:08:07,520
+ I think the odds are pretty it would have failed.
+
+93
+00:08:07,520 --> 00:08:13,600
+ I just can't imagine how you would have escaped from the object-oriented pattern of C++.
+
+94
+00:08:13,600 --> 00:08:19,560
+ Partly I had to, because if I had done classes in JavaScript back in those 10 days in May
+
+95
+00:08:19,560 --> 00:08:23,600
+ in 1995, I think I would have been told, "This is too much like Java. You're competing with
+
+96
+00:08:23,600 --> 00:08:28,360
+ Java. Somebody at Sun would have yelled at Bill Joy more than they did, and it might
+
+97
+00:08:28,360 --> 00:08:32,640
+ have killed the deal." So I was definitely not only under time constraint, but under
+
+98
+00:08:32,640 --> 00:08:36,600
+ marketing orders, make it look like Java, but don't make it too big for its bridges.
+
+99
+00:08:36,600 --> 00:08:42,000
+ It's just this sort of silly little brother language, the sidekick to Java.
+
+100
+00:08:42,000 --> 00:08:43,840
+ But then you put in primitives.
+
+101
+00:08:43,840 --> 00:08:45,200
+ I stuck some stuff in, yeah.
+
+102
+00:08:45,200 --> 00:08:50,000
+ You put some primitives, like closures and all those other things, that it's like you
+
+103
+00:08:50,000 --> 00:08:51,400
+ can build what you want.
+
+104
+00:08:51,400 --> 00:08:55,600
+ Yes, and that kind of went under the radar for a lot of people. It wasn't all even there
+
+105
+00:08:55,600 --> 00:09:00,120
+ in a good working order in the first release. But over the next few years, it became not
+
+106
+00:09:00,120 --> 00:09:05,640
+ only well-known, I would say more standardized and well-known. Over the next 10 years, it
+
+107
+00:09:05,640 --> 00:09:09,720
+ became evangelized, like Crockford's a big exponent of the closure pattern and the good
+
+108
+00:09:09,720 --> 00:09:11,240
+ uses you can make of closures.
+
+109
+00:09:11,240 --> 00:09:16,080
+ So people find the malleability and the expressiveness and the power compelling enough that some
+
+110
+00:09:16,080 --> 00:09:21,800
+ people actually resist any version two. They say, "I don't want you to add cliches or
+
+111
+00:09:21,800 --> 00:09:28,920
+ common special forms for patterns that I'm more happy writing myself or acquiring as
+
+112
+00:09:28,920 --> 00:09:30,000
+ a library myself."
+
+113
+00:09:30,000 --> 00:09:34,760
+ You've created an abstraction that implementers can do crazy things with, right? People can
+
+114
+00:09:34,760 --> 00:09:37,360
+ rethink what the interpreter is really supposed to do.
+
+115
+00:09:37,360 --> 00:09:38,360
+ They can.
+
+116
+00:09:38,360 --> 00:09:42,080
+ And they can just say, "Okay, here comes V8," and thought about a lot of things differently,
+
+117
+00:09:42,080 --> 00:09:43,080
+ right?
+
+118
+00:09:43,080 --> 00:09:46,520
+ And that's right. Optimizations that haven't been tried. I knew about these optimizations
+
+119
+00:09:46,520 --> 00:09:51,240
+ because I'd studied Smalltalk itself, but nobody had gotten the time and the money.
+
+120
+00:09:51,240 --> 00:09:56,280
+ Google was maybe first. There were other efforts going on in parallel, and Apple and Mozilla
+
+121
+00:09:56,280 --> 00:10:00,440
+ have kept up as best they can, but V8 deserves a lot of credit for pushing this forward.
+
+122
+00:10:00,440 --> 00:10:05,640
+ It wasn't quite as first on the scene as they like to claim because it was all coming together
+
+123
+00:10:05,640 --> 00:10:09,200
+ in 2008, but it has been very helpful, and it has shown people what can be done.
+
+124
+00:10:09,200 --> 00:10:12,840
+ What's interesting to me is that you then go and put different, more intensive workloads
+
+125
+00:10:12,840 --> 00:10:17,840
+ on the language, and you see there's a new V8 that should come out of somewhere. It may
+
+126
+00:10:17,840 --> 00:10:21,920
+ not come out of Google because they may have tired of optimizing JavaScript. In fact, I
+
+127
+00:10:21,920 --> 00:10:25,200
+ believe Dart is a response to that by the principals who did V8.
+
+128
+00:10:25,200 --> 00:10:30,080
+ They want to do a language where they don't have to worry about all this crazy compatibility.
+
+129
+00:10:30,080 --> 00:10:34,880
+ It may not succeed, and it also doesn't give JavaScript the next level of performance,
+
+130
+00:10:34,880 --> 00:10:39,760
+ but I believe that level is there, and it's still improving in performance much more dramatically
+
+131
+00:10:39,760 --> 00:10:44,040
+ than a language like Java where the gains are a percent or a fraction of a percent on
+
+132
+00:10:44,040 --> 00:10:45,600
+ the standard benchmarks.
+
+133
+00:10:45,600 --> 00:10:51,160
+ But a lot of HTML5 development now, quote unquote HTML5, JavaScript, CSS, web APIs,
+
+134
+00:10:51,160 --> 00:10:56,960
+ beyond what's in HTML5, is taking off. You're seeing like Zynga doing HTML5-only games.
+
+135
+00:10:56,960 --> 00:11:01,120
+ It's really coming faster than some thought. I talked to a venture capitalist, Fred Wilson
+
+136
+00:11:01,120 --> 00:11:04,720
+ of Union Square in New York, said, "Yeah, it's here." He thought it would take years.
+
+137
+00:11:04,720 --> 00:11:09,360
+ We've turned that corner. You call it HTML5. What it really means is it's the web stack.
+
+138
+00:11:09,360 --> 00:11:14,140
+ It's the same stack you use to write web pages and host web apps. You can write apps that
+
+139
+00:11:14,140 --> 00:11:19,120
+ run in your device, apps that are maybe hosted maybe offline. Maybe the line is blurred so
+
+140
+00:11:19,120 --> 00:11:22,800
+ that you can associate them with a URL, but you can also take them on the plane without
+
+141
+00:11:22,800 --> 00:11:26,600
+ any fear that you're going to lose anything by disconnecting from the internet.
+

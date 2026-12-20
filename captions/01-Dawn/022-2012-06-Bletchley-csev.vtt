@@ -1,0 +1,911 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+ Today, we're at Bletchley Park in honor of Alan Turing's 100th birthday.
+
+00:00:05.000 --> 00:00:09.900
+ Bletchley Park, just north of London, in between Cambridge and Oxford, was considered by many
+
+00:00:09.900 --> 00:00:12.720
+ as the birthplace of modern computer science.
+
+00:00:12.720 --> 00:00:20.720
+ In 1938, again, anticipation of war, the government code and cipher scroll, and in the main, their
+
+00:00:20.720 --> 00:00:25.320
+ operational director, a gentleman called Alastair Dennison, had drawn up a list.
+
+00:00:25.320 --> 00:00:31.120
+ He had sent two people out to troll through the people at Oxford, and primarily Cambridge,
+
+00:00:31.120 --> 00:00:35.180
+ and to some extent Oxford, and drew up a list of people who they approached, who agreed
+
+00:00:35.180 --> 00:00:39.760
+ in the event of war, would report immediately to Bletchley Park.
+
+00:00:39.760 --> 00:00:44.800
+ Britain declared war on September 3rd, 1939, the following day, September 4th, Turing and
+
+00:00:44.800 --> 00:00:47.600
+ several others reported to Bletchley Park.
+
+00:00:47.600 --> 00:00:53.480
+ As the requirement for more people was needed, some, predominantly a gentleman called Gordon
+
+00:00:53.480 --> 00:00:58.120
+ Welchman, who had been on the initial list, he'd arrived the same day as Turing.
+
+00:00:58.120 --> 00:01:03.200
+ He went back to Cambridge, and he started recruiting all his best students, and in effect,
+
+00:01:03.200 --> 00:01:07.560
+ what they created here was the World's First Skunk Works, a secret innovative organization
+
+00:01:07.560 --> 00:01:09.640
+ where there were no rules.
+
+00:01:09.640 --> 00:01:14.000
+ Eventually, their main benefactor became the Prime Minister, Winston Churchill, and they
+
+00:01:14.000 --> 00:01:19.000
+ persuaded Churchill that this place needed more resources.
+
+00:01:19.000 --> 00:01:25.240
+ Churchill agreed, and he wrote a famous ... A letter was written by Welchman, Turing, and
+
+00:01:25.240 --> 00:01:29.280
+ the two deputies to Churchill, and one other number, a gentleman called Stuart Millner-Berry
+
+00:01:29.280 --> 00:01:31.840
+ actually delivered it in person to Downing Street.
+
+00:01:31.840 --> 00:01:35.500
+ Churchill, amazingly, read the letter the same day it was delivered.
+
+00:01:35.500 --> 00:01:39.520
+ He put a famous "Action This Day" stamp on it, with a handwritten note to his Chief of
+
+00:01:39.520 --> 00:01:44.600
+ Staff, a chap called General Lismay, which said, "Expedite with extreme priority and
+
+00:01:44.600 --> 00:01:46.040
+ report to me when it is done."
+
+00:01:46.040 --> 00:01:50.720
+ And really from that point, September 1941, Bletchley Park got all the resources they
+
+00:01:50.720 --> 00:01:51.720
+ needed.
+
+00:01:51.720 --> 00:01:55.960
+ They threw, in effect, the smartest people together in Britain, and said, "Here's the
+
+00:01:55.960 --> 00:01:56.960
+ budget.
+
+00:01:56.960 --> 00:02:01.480
+ This is the end game," and that's why they invented some of these technologies that probably
+
+00:02:01.480 --> 00:02:03.400
+ wouldn't have been invented for years.
+
+00:02:03.400 --> 00:02:07.720
+ In many ways, Bletchley Park was an early version of a multidisciplinary science center
+
+00:02:07.720 --> 00:02:11.560
+ much like CERN or NCSA is today.
+
+00:02:11.560 --> 00:02:15.600
+ Many brilliant people with different skills and backgrounds were brought together to solve
+
+00:02:15.600 --> 00:02:17.720
+ difficult problems.
+
+00:02:17.720 --> 00:02:22.360
+ The combination of the skills and collaborative environment resulted not in just solving the
+
+00:02:22.360 --> 00:02:27.160
+ problems of cryptography that they were facing, but in addition, solved broader problems for
+
+00:02:27.160 --> 00:02:29.400
+ all of computing and all of society.
+
+00:02:29.400 --> 00:02:35.280
+ When the people arrived here, they knew when they arrived that the Germans had taken a
+
+00:02:35.280 --> 00:02:39.840
+ machine, a machine which we tend to call Enigma.
+
+00:02:39.840 --> 00:02:43.120
+ Enigma was a particular variant of an encryption machine.
+
+00:02:43.120 --> 00:02:48.680
+ That machine was modified from the commercial version, and it allowed them to encrypt messages.
+
+00:02:48.680 --> 00:02:52.720
+ This was going to become a machine to be used for operational communications, very short
+
+00:02:52.720 --> 00:02:55.680
+ 200, 250-character messages.
+
+00:02:55.680 --> 00:03:00.640
+ Hitler had conceived, and as generals, a type of warfare never seen before which became
+
+00:03:00.640 --> 00:03:02.000
+ known as Blitzkrieg.
+
+00:03:02.000 --> 00:03:07.220
+ Very fast movement, 50 miles a day, particularly when they invaded France and the latter stages
+
+00:03:07.220 --> 00:03:08.780
+ of their invasion of Poland.
+
+00:03:08.780 --> 00:03:10.640
+ You couldn't use fixed-line communications.
+
+00:03:10.640 --> 00:03:12.740
+ You needed to use wireless communications.
+
+00:03:12.740 --> 00:03:17.240
+ Here was a device which was portable, weighed 25 pounds, ran off a battery.
+
+00:03:17.240 --> 00:03:21.080
+ You could encrypt messages, and then as a separate process, they could be sent using
+
+00:03:21.080 --> 00:03:23.880
+ the fairly new technology of wireless radio.
+
+00:03:23.880 --> 00:03:28.360
+ It was the Poles who were the first to recognize that the age of machine cryptography had arrived,
+
+00:03:28.360 --> 00:03:31.680
+ and the sort of people who would be good at dealing with it were mathematicians.
+
+00:03:31.680 --> 00:03:36.920
+ In fact, they even went so far as to put on a course in cryptography at the University
+
+00:03:36.920 --> 00:03:42.320
+ of Poznan, invited 20 or 30 young German-speaking mathematicians to enroll.
+
+00:03:42.320 --> 00:03:45.680
+ It was a very difficult course, and by the time the course was finished, there were really
+
+00:03:45.680 --> 00:03:47.920
+ only three graduates who they recruited.
+
+00:03:47.920 --> 00:03:53.360
+ Their names were Maryan Riefsky, Hendrik Zagalsky, and Yezi Orozhitsky, and these three were
+
+00:03:53.360 --> 00:03:58.240
+ the core of this team, and they are the ones who really made the early breakthroughs.
+
+00:03:58.240 --> 00:04:00.840
+ They convened a conference at their secret headquarters.
+
+00:04:00.840 --> 00:04:05.360
+ This was actually July '39, and at that conference, they gave the British everything.
+
+00:04:05.360 --> 00:04:07.300
+ They revealed what they had done.
+
+00:04:07.300 --> 00:04:11.360
+ They gave them a replica Enigma machine and all of their work.
+
+00:04:11.360 --> 00:04:15.240
+ That information came back to Bletchley Park, and once they were established in Bletchley
+
+00:04:15.240 --> 00:04:20.160
+ Park, they then used the Polish method to break the Enigma machine.
+
+00:04:20.160 --> 00:04:25.120
+ The Poles had actually built some machines themselves, one of which was called a Bomba.
+
+00:04:25.120 --> 00:04:30.160
+ That machine, the name apparently comes from a Polish ice cream dessert of the same name.
+
+00:04:30.160 --> 00:04:34.200
+ It's in effect vanilla ice cream with chocolate sauce around it.
+
+00:04:34.200 --> 00:04:40.120
+ This machine was called Bom in honor of what the Poles did, but the Poles' technique was
+
+00:04:40.120 --> 00:04:44.680
+ based on the particular way that, at that time, the Germans enciphered their message
+
+00:04:44.680 --> 00:04:45.680
+ headers.
+
+00:04:45.680 --> 00:04:51.520
+ They, at that point, were repeating the message header, and that was the attack which the
+
+00:04:51.520 --> 00:04:53.000
+ Poles developed on it.
+
+00:04:53.000 --> 00:04:58.520
+ They believed, correctly, that when the war would start, that the Germans would change
+
+00:04:58.520 --> 00:05:01.680
+ the way they were doing that, and they called for help.
+
+00:05:01.680 --> 00:05:07.200
+ They told Turing and the people here everything they'd done, which we are and should be very
+
+00:05:07.200 --> 00:05:12.480
+ grateful, but they also proved that it was possible, and that, I think, was the spur
+
+00:05:12.480 --> 00:05:16.720
+ that kicked the Brits into actually doing something about it.
+
+00:05:16.720 --> 00:05:22.600
+ Now, Turing understood the weaknesses of the way they'd done it, and developed a crib-based
+
+00:05:22.600 --> 00:05:28.680
+ mechanism based on the fact that every military organization in the world cannot stop itself
+
+00:05:28.680 --> 00:05:30.880
+ sending stereotyped messages.
+
+00:05:30.880 --> 00:05:37.960
+ He then talked to a brilliant team of engineers led by Doc Keene, who told him roughly the
+
+00:05:37.960 --> 00:05:44.440
+ speed that it would be possible to examine potential stops for.
+
+00:05:44.440 --> 00:05:49.040
+ Between them, they then designed the machine called Bom, which would look for that and
+
+00:05:49.040 --> 00:05:51.400
+ do so in a sensible time.
+
+00:05:51.400 --> 00:05:56.320
+ Here is an example where we have intercepted this message SNMKG.
+
+00:05:56.320 --> 00:06:01.880
+ We're pretty sure that that is, because this particular operator always did this, this
+
+00:06:01.880 --> 00:06:03.680
+ is his morning weather forecast.
+
+00:06:03.680 --> 00:06:09.880
+ So here we have the guest German plain text "Wetter für Herr Zarger" weather forecast,
+
+00:06:09.880 --> 00:06:10.880
+ and the two are lined up.
+
+00:06:10.880 --> 00:06:17.200
+ At that point, the enigmas' ability or inability to encode a letter as itself is useful, because
+
+00:06:17.200 --> 00:06:20.220
+ you can make sure you've got no clashes here.
+
+00:06:20.220 --> 00:06:28.480
+ And from these guest letters, the crib makers would derive a picture like this called a
+
+00:06:28.480 --> 00:06:35.800
+ menu where you'll notice that at position ZZE here, G is encoded as E, so we have G
+
+00:06:35.800 --> 00:06:42.440
+ going to E. At ZZP at the end here, E goes to V. This is reversible, of course, we can
+
+00:06:42.440 --> 00:06:43.920
+ describe this the other way up.
+
+00:06:43.920 --> 00:06:54.040
+ So here's E to V, that's ZZG here, S is going to A, sorry, S is going to V, excuse me.
+
+00:06:54.040 --> 00:06:59.000
+ So here's another link, and eventually we can go all the way around and we can close
+
+00:06:59.000 --> 00:07:00.840
+ this loop like that.
+
+00:07:00.840 --> 00:07:03.080
+ It was the closed loops that they were looking for.
+
+00:07:03.080 --> 00:07:09.200
+ The operation of the Bom was simply that if there is a letter which you can feed in at
+
+00:07:09.200 --> 00:07:15.400
+ this point, and which comes round through a string of 1, 2, 3, 4, 5, 6 enigmas and comes
+
+00:07:15.400 --> 00:07:21.240
+ back as that same letter, then it's possible the position of these wheels match the position
+
+00:07:21.240 --> 00:07:25.360
+ of the wheels when Gunther started encoding his message on his enigma.
+
+00:07:25.360 --> 00:07:33.280
+ It turned out to be a bit more picky about loops and menus than perhaps they had hoped,
+
+00:07:33.280 --> 00:07:39.880
+ although it worked, and at that point Welchmann added a completely left field master stroke
+
+00:07:39.880 --> 00:07:44.920
+ called the diagonal board, which I think, it is fair to say, made the difference between
+
+00:07:44.920 --> 00:07:47.760
+ success and failure to Turing's original idea.
+
+00:07:47.760 --> 00:07:49.880
+ And here are my three diagonal boards.
+
+00:07:49.880 --> 00:07:54.080
+ That's one, that's the other, this is the third one, kind of any place where you can't
+
+00:07:54.080 --> 00:07:58.440
+ see it, but can you see Z down to A, okay?
+
+00:07:58.440 --> 00:08:02.560
+ There's nothing connecting that to the machine, it's just bolted there for convenience.
+
+00:08:02.560 --> 00:08:09.320
+ The only connections to the machine are when you connect X into one of the enigmas.
+
+00:08:09.320 --> 00:08:15.560
+ What will happen is when we turn the machine on, you'll see it will run up to speed, okay?
+
+00:08:15.560 --> 00:08:19.760
+ The motor will be running and the clutch will drop in, then you'll see the various carry
+
+00:08:19.760 --> 00:08:26.680
+ mechanisms happening, and then when we stop the machine, you'll see it slow down, and
+
+00:08:26.680 --> 00:08:27.680
+ then the clutch drops out.
+
+00:08:27.680 --> 00:08:35.720
+ So, Tony, if you'd run it up for us, please.
+
+00:08:35.720 --> 00:08:59.160
+ Would you turn on carry home, please?
+
+00:08:59.160 --> 00:09:07.000
+ Okay.
+
+00:09:07.000 --> 00:09:13.400
+ So what you saw there was the middle carry, then we switch on carry home to make the slow
+
+00:09:13.400 --> 00:09:18.640
+ carry work all the time, so these bars are just pushing around all the drums, and you
+
+00:09:18.640 --> 00:09:23.920
+ can see that all the 36 enigmas are just in step, they're all just turning and they are
+
+00:09:23.920 --> 00:09:25.600
+ a resource.
+
+00:09:25.600 --> 00:09:31.000
+ These are the very fast relays, the three banks, actually four for the chains that do
+
+00:09:31.000 --> 00:09:33.800
+ the detection here.
+
+00:09:33.800 --> 00:09:41.680
+ This is the control logic, okay, and then this is the 26 bit register that notes a stop
+
+00:09:41.680 --> 00:09:45.360
+ and then allows the machine to slow down before it stops.
+
+00:09:45.360 --> 00:09:50.240
+ Our favorite statistic is the sheer amount of wire in the thing.
+
+00:09:50.240 --> 00:09:57.120
+ We've lost count, but it's somewhere between 10 and 12 miles of wire in each one of these.
+
+00:09:57.120 --> 00:10:00.560
+ Germans, really, there was two main systems they were using.
+
+00:10:00.560 --> 00:10:02.160
+ Enigma was their operational system.
+
+00:10:02.160 --> 00:10:06.680
+ That was being used for specific operational communications, again, very short, maximum
+
+00:10:06.680 --> 00:10:12.560
+ of 250 characters, instructions, orders for a Panzer Division to move from one location
+
+00:10:12.560 --> 00:10:18.040
+ to another, orders for a submarine to attack a convoy, for aircraft during the Battle of
+
+00:10:18.040 --> 00:10:21.560
+ Britain to attack specific targets.
+
+00:10:21.560 --> 00:10:27.880
+ The Germans started to introduce, through probably 1941, a different system.
+
+00:10:27.880 --> 00:10:32.600
+ The intercept service which Britain had put into place to intercept these messages started
+
+00:10:32.600 --> 00:10:35.920
+ hearing traffic, which was clearly not enigma traffic.
+
+00:10:35.920 --> 00:10:39.920
+ Enigma traffic was Morse code, easily identifiable.
+
+00:10:39.920 --> 00:10:45.000
+ People can be trained fairly simply to transcribe, to listen to Morse code and transcribe the
+
+00:10:45.000 --> 00:10:46.000
+ letters.
+
+00:10:46.000 --> 00:10:47.000
+ This was a totally different signal.
+
+00:10:47.000 --> 00:10:48.000
+ It was not discernible.
+
+00:10:48.000 --> 00:10:49.760
+ It was not transcribable.
+
+00:10:49.760 --> 00:10:56.000
+ This was Hitler's communication channel to his army general, so very long-winded communications,
+
+00:10:56.000 --> 00:10:57.600
+ top secret.
+
+00:10:57.600 --> 00:11:04.080
+ This was an even more daunting task, arguably, than enigma because this encryption machine
+
+00:11:04.080 --> 00:11:08.200
+ that was used with this system, there were various ones of them.
+
+00:11:08.200 --> 00:11:13.440
+ Hitler referred to these as his Geheimschreiber, his secret writers, several companies, Siemens
+
+00:11:13.440 --> 00:11:18.960
+ that exist today, were making a machine Haglund, but there was also the Lorenz Company, and
+
+00:11:18.960 --> 00:11:23.600
+ that was the primary machine, particularly Lorenz at SZ 42.
+
+00:11:23.600 --> 00:11:28.920
+ That machine, unlike enigma that had three encryption wheels, had 12 encryption wheels.
+
+00:11:28.920 --> 00:11:32.840
+ They approached the post office research lab at Dollis Hill in London.
+
+00:11:32.840 --> 00:11:36.820
+ A young engineer called Tommy Flowers run into the project.
+
+00:11:36.820 --> 00:11:39.520
+ He was in effect told, "Well, go ahead if you can get approval."
+
+00:11:39.520 --> 00:11:43.400
+ Flowers went back to the post office, got approval, put a small core team together.
+
+00:11:43.400 --> 00:11:49.480
+ In less than a year, had a working prototype, quite a remarkable achievement.
+
+00:11:49.480 --> 00:11:55.800
+ The first colossus, as this machine became known, the Mark I, had 1,500 valves or vacuum
+
+00:11:55.800 --> 00:11:56.800
+ tubes in it.
+
+00:11:56.800 --> 00:11:59.560
+ They brought it to Bletchley Park, it worked almost right away.
+
+00:11:59.560 --> 00:12:01.060
+ The people here were convinced.
+
+00:12:01.060 --> 00:12:04.120
+ They asked for a more powerful computer.
+
+00:12:04.120 --> 00:12:05.800
+ Flowers already had anticipated this.
+
+00:12:05.800 --> 00:12:12.000
+ He already had it in production, 2,500 valves in an era when no machine that used valves
+
+00:12:12.000 --> 00:12:13.720
+ had more than about 15.
+
+00:12:13.720 --> 00:12:16.040
+ Here was a machine with 2,500.
+
+00:12:16.040 --> 00:12:20.560
+ Flowers was told that they needed the Mark II by June 1st, 1944 because there was a certain
+
+00:12:20.560 --> 00:12:21.560
+ date in the diary.
+
+00:12:21.560 --> 00:12:25.960
+ June 5th, 1944 was a scheduled day for Operation Overlord D-Day.
+
+00:12:25.960 --> 00:12:30.200
+ It actually ended up in June 6th because of bad weather.
+
+00:12:30.200 --> 00:12:33.600
+ Flowers delivered the first Mark II to Bletchley Park on June 1st.
+
+00:12:33.600 --> 00:12:34.600
+ They switched it on.
+
+00:12:34.600 --> 00:12:35.600
+ It worked straight away.
+
+00:12:35.600 --> 00:12:39.480
+ They immediately started decrypting messages between the German High Command, and much
+
+00:12:39.480 --> 00:12:43.860
+ to their delight, they discovered that all of the subterfuge about the D-Day landings
+
+00:12:43.860 --> 00:12:44.860
+ had worked.
+
+00:12:44.860 --> 00:12:48.760
+ Hitler had believed that the main invasion was going to be at the Port of Calais, not
+
+00:12:48.760 --> 00:12:49.840
+ at Normandy.
+
+00:12:49.840 --> 00:12:55.360
+ That intelligence was fed back to General Eisenhower at Allied Supreme Command headquarters,
+
+00:12:55.360 --> 00:12:59.720
+ and there is reasonable evidence to conclude that D-Day might well not have gone ahead
+
+00:12:59.720 --> 00:13:04.400
+ on June 6th, 1944 without the intelligence from Bletchley Park.
+
+00:13:04.400 --> 00:13:09.600
+ This is the Colossus computer at Bletchley Park.
+
+00:13:09.600 --> 00:13:15.000
+ We're in Hut 4 at Bletchley Park, which was one of the first purpose-built computer centers,
+
+00:13:15.000 --> 00:13:22.640
+ and some 10 of these machines were installed here starting in January 1944.
+
+00:13:22.640 --> 00:13:27.840
+ In the years previously, a new way of decrypting messages was discovered that was being used
+
+00:13:27.840 --> 00:13:28.840
+ in Germany.
+
+00:13:28.840 --> 00:13:33.200
+ It was those high-level messages between Hitler and his generals, and they were encrypted
+
+00:13:33.200 --> 00:13:39.160
+ on a machine called an RNS machine, and it used teleprinter codes to actually transmit
+
+00:13:39.160 --> 00:13:40.640
+ those messages.
+
+00:13:40.640 --> 00:13:49.320
+ Now, by '43, it was taking some six weeks to actually decode those messages, and decode
+
+00:13:49.320 --> 00:13:52.280
+ those messages laboriously by hand.
+
+00:13:52.280 --> 00:13:57.920
+ The problem with that is, within six weeks, the usefulness of the intelligence that you
+
+00:13:57.920 --> 00:14:02.560
+ gain from those messages is obviously gone, so that process needed to be speeded up.
+
+00:14:02.560 --> 00:14:04.920
+ Now, some techniques have been tried.
+
+00:14:04.920 --> 00:14:11.440
+ Some of the electronic techniques have been tried here at Bletchley Park, but this machine,
+
+00:14:11.440 --> 00:14:18.000
+ when it was put into use in early '44, reduced that six-week period to decode the message
+
+00:14:18.000 --> 00:14:23.600
+ down to six hours, and that's really just a phenomenal jump.
+
+00:14:23.600 --> 00:14:28.920
+ The messages themselves were received at various intercept stations around the country and
+
+00:14:28.920 --> 00:14:30.720
+ were punched onto paper tape.
+
+00:14:30.720 --> 00:14:35.240
+ Now, there were two paper tapes on the machine here at the moment, one that we're running
+
+00:14:35.240 --> 00:14:38.640
+ and one which is ready for the next run.
+
+00:14:38.640 --> 00:14:45.520
+ Now, this tape, there are two here, if I take one, each row across the tape are punched
+
+00:14:45.520 --> 00:14:51.640
+ via poles, and each of those is an alphanumeric character, and that's the encrypted message
+
+00:14:51.640 --> 00:14:54.720
+ that was received as being punched onto tape.
+
+00:14:54.720 --> 00:15:02.760
+ Now, although Colossus has really all the elements of a modern electronic computer,
+
+00:15:02.760 --> 00:15:09.520
+ it doesn't have the memory that we expect in a stored program computer, so what happens
+
+00:15:09.520 --> 00:15:15.640
+ is that tape of that message, some 5,000 characters of that message, is actually formed in a loop
+
+00:15:15.640 --> 00:15:22.440
+ and is read over here with a series of photoelectric sensors and lights, and each character is
+
+00:15:22.440 --> 00:15:28.520
+ read, and the 5,000 characters a second are read.
+
+00:15:28.520 --> 00:15:34.920
+ Now, each trunk of the machine we can hear there is another 5,000 characters being read
+
+00:15:34.920 --> 00:15:41.320
+ into the machine, so we're reading that same 5,000 characters each time.
+
+00:15:41.320 --> 00:15:46.520
+ This is the control panel of the Colossus computer, so it's this side of the machine
+
+00:15:46.520 --> 00:15:50.680
+ that we would actually be, the Wrens and the Wartime would actually be using, and I can
+
+00:15:50.680 --> 00:15:56.560
+ set up the particular algorithm I want to test, and routines I want to test using these
+
+00:15:56.560 --> 00:16:01.360
+ control panels, and each clunk of the machine at the moment is another state where we're
+
+00:16:01.360 --> 00:16:08.480
+ actually trying a new algorithm and repeating that algorithm on that repeating 5,000 characters.
+
+00:16:08.480 --> 00:16:18.080
+ The results that the machine detects are presented here, now we're doing a statistical analysis
+
+00:16:18.080 --> 00:16:21.000
+ of that encrypted tape.
+
+00:16:21.000 --> 00:16:31.800
+ Now, the machine would run for some 6 hours, there are 2,500 valves in this machine, you
+
+00:16:31.800 --> 00:16:37.240
+ can't see that many from the front, but once we go between the act of the machines we get
+
+00:16:37.240 --> 00:16:44.960
+ an idea of the scale, 2,500 valves, each valve has a heater, a hot wire heater in the centre
+
+00:16:44.960 --> 00:16:56.240
+ of the valve, and operates at about 200-300 volts DC, now 2,500 valves plus the power
+
+00:16:56.240 --> 00:17:03.400
+ supplies generates over 8 kilowatts of, uses over 8 kilowatts of electricity, and by this
+
+00:17:03.400 --> 00:17:07.320
+ point when we're standing in between the racks you can feel the heat coming off of these
+
+00:17:07.320 --> 00:17:15.080
+ racks.
+
+00:17:15.080 --> 00:17:21.920
+ Colossus is a combination of electronics, and we can see the electronics here in these
+
+00:17:21.920 --> 00:17:31.360
+ valve chassis members, and also electromechanical switchgear, so there are backs of relay panels
+
+00:17:31.360 --> 00:17:38.220
+ here, these big single motion detectors are a sort of motorised switch that will actually
+
+00:17:38.220 --> 00:17:41.280
+ spin around, there's banks of those in the machine.
+
+00:17:41.280 --> 00:17:48.240
+ The technology is equipment that was well known for the British Post Office, this machine
+
+00:17:48.240 --> 00:17:54.360
+ was designed by a chap called Tommy Flowers, and Tommy Flowers was an engineer at the research
+
+00:17:54.360 --> 00:17:57.800
+ centre in London for the British Post Office.
+
+00:17:57.800 --> 00:18:06.660
+ Tommy was asked to look at the problem of how to automate this task, this manual task,
+
+00:18:06.660 --> 00:18:10.840
+ and Tommy came up with the idea of using electronics to do this.
+
+00:18:10.840 --> 00:18:17.680
+ At the time, the idea of using more than half a dozen valves in any circuit was just simply
+
+00:18:17.680 --> 00:18:23.240
+ poo poo, valves had a bad reputation, people had valves in their radios at home, they failed
+
+00:18:23.240 --> 00:18:28.840
+ when they switched the radios on, so the idea of using 2.5 thousand was just simply phenomenal,
+
+00:18:28.840 --> 00:18:35.180
+ but Tommy understood that it's probably, it's almost certainly the thermal shock that kills
+
+00:18:35.180 --> 00:18:39.440
+ valves in the first place, so if you leave the machine on and don't subject it to that
+
+00:18:39.440 --> 00:18:41.400
+ shock you won't have a problem.
+
+00:18:41.400 --> 00:18:46.200
+ Now all the 10 Colossus machines here at Bletchley Park were left on permanently, the machines
+
+00:18:46.200 --> 00:18:56.160
+ were operated by RENS in three shifts throughout the day, we have to be equally careful, this
+
+00:18:56.160 --> 00:19:05.400
+ is obviously a replica of the machine itself, but the same problems apply, we need to be
+
+00:19:05.400 --> 00:19:09.880
+ careful in bringing the supply voltages up gradually so we don't suffer from thermal
+
+00:19:09.880 --> 00:19:15.160
+ shock, and in the same way shutting the machine down.
+
+00:19:15.160 --> 00:19:21.380
+ Tommy had the idea of generating the key, because it's the key that we're comparing
+
+00:19:21.380 --> 00:19:26.560
+ with that encrypted tape, generating that key electronically, and these counters here,
+
+00:19:26.560 --> 00:19:33.860
+ they're called the thyrotron rings, they're thyrotron valves, actually hold that count.
+
+00:19:33.860 --> 00:19:39.640
+ Now we describe Colossus as not having a memory, we say not having a memory in the sense that
+
+00:19:39.640 --> 00:19:46.600
+ modern computers have a memory that's common for data and for programs.
+
+00:19:46.600 --> 00:19:53.200
+ Well the program here is set on those control panels at the front, and that's switch and
+
+00:19:53.200 --> 00:19:59.480
+ plug programmed, much like say its contemporary ENIAC machine, but these machines, these valves
+
+00:19:59.480 --> 00:20:03.760
+ at the back do act as a store in the sense of counters, and they're actually counting
+
+00:20:03.760 --> 00:20:11.200
+ the score that we're actually getting, each pass through the algorithm.
+
+00:20:11.200 --> 00:20:18.760
+ We can see at the back here, well certainly some of the modern technology, I suspect the
+
+00:20:18.760 --> 00:20:23.640
+ wartime guys that were building and debugging these machines would have given anything for
+
+00:20:23.640 --> 00:20:30.520
+ a reliable oscilloscope and let alone a logic analyzer, but if I look into the machine down
+
+00:20:30.520 --> 00:20:37.080
+ here back, you can see the projected image that's coming off the tape, and that's shining
+
+00:20:37.080 --> 00:20:43.600
+ onto five photosensitive valves, and it's those valves that are actually reading the
+
+00:20:43.600 --> 00:20:45.400
+ 5,000 characters every second.
+
+00:20:45.400 --> 00:20:51.840
+ And paper tape was used well into the 1960s and 70s, at this speed it was simply phenomenal,
+
+00:20:51.840 --> 00:20:53.840
+ and hadn't really been thought of before.
+
+00:20:53.840 --> 00:20:59.520
+ And our original museum director, Ted Maseo, wanted to rebuild the Colossus, and build
+
+00:20:59.520 --> 00:21:02.960
+ a replica of the Colossus machine, and this was some 20 years ago.
+
+00:21:02.960 --> 00:21:05.320
+ There's very little information out there.
+
+00:21:05.320 --> 00:21:12.480
+ There are a few pictures that were kept, possibly illegally, a few scraps of circuit diagrams,
+
+00:21:12.480 --> 00:21:16.880
+ and just the memories of some of the original pioneers who worked on the machine.
+
+00:21:16.880 --> 00:21:21.800
+ And when Tony started the plant, Tommy Flowers was still alive and remembered and was able
+
+00:21:21.800 --> 00:21:25.680
+ to draw circuits, because finally the parts as well.
+
+00:21:25.680 --> 00:21:30.320
+ The important thing is the machine was designed by a post office engineer at the time.
+
+00:21:30.320 --> 00:21:33.800
+ An engineer that was used to designing systems for telephone switching.
+
+00:21:33.800 --> 00:21:40.320
+ So a lot of the components here, everything from the relay banks to the switches to the
+
+00:21:40.320 --> 00:21:47.800
+ power supplies, were common to British post offices in the pre-war period.
+
+00:21:47.800 --> 00:21:54.440
+ So when Tony then wants to find the components to rebuild the replica, he's lucky in the
+
+00:21:54.440 --> 00:21:59.920
+ sense that the last of those exchanges are being decommissioned from post offices around
+
+00:21:59.920 --> 00:22:00.920
+ the country.
+
+00:22:00.920 --> 00:22:05.840
+ Tony was therefore able to really sort of back up a pickup truck at the back of the
+
+00:22:05.840 --> 00:22:11.400
+ exchange and take away all of those components and dismantle all of those components.
+
+00:22:11.400 --> 00:22:16.200
+ And they are, they were absolutely perfect, and it was just that time he really couldn't
+
+00:22:16.200 --> 00:22:17.760
+ have been better.
+
+00:22:17.760 --> 00:22:22.600
+ So Alan Turing actually left Bletchley Park after about three and a half years, his involvement
+
+00:22:22.600 --> 00:22:26.960
+ really finished, he went to the United States.
+
+00:22:26.960 --> 00:22:30.760
+ Turing was not actually involved in the development of Colossus.
+
+00:22:30.760 --> 00:22:36.360
+ Some of the statistical work that he did was used by the people, predominantly Bill Tut,
+
+00:22:36.360 --> 00:22:41.280
+ who's the guy that actually reconstructed the Lorenz machine, quite remarkably, a remarkable
+
+00:22:41.280 --> 00:22:44.740
+ feat indeed.
+
+00:22:44.740 --> 00:22:47.880
+ Turing got involved in things like speech scrambling systems and went to the United
+
+00:22:47.880 --> 00:22:52.360
+ States and was involved in other projects, so he wasn't really involved in Colossus.
+
+00:22:52.360 --> 00:22:56.160
+ At the end of the war, Turing went to work for the National Physics Laboratory, again
+
+00:22:56.160 --> 00:23:00.440
+ pursuing these sort of ideas, and then of course he ended up at the University of Manchester
+
+00:23:00.440 --> 00:23:06.040
+ where Max Newman, who had run the department where the Colossus computers had been located
+
+00:23:06.040 --> 00:23:10.640
+ at Bletchley Park, also ended up as the head of mathematics, and obviously then at that
+
+00:23:10.640 --> 00:23:16.200
+ point Turing became involved in the very early computer developments in Britain.
+
+00:23:16.200 --> 00:23:20.800
+ Gordon Welchman immigrated to the United States at the end of the war, in 1948 he immigrated
+
+00:23:20.800 --> 00:23:25.680
+ to the United States and became involved in many of the early American computing developments.
+
+00:23:25.680 --> 00:23:26.680
+ Project World Wind.
+
+00:23:26.680 --> 00:23:32.960
+ Welchman worked at MIT, taught the first course in computing science at MIT.
+
+00:23:32.960 --> 00:23:37.720
+ So Turing then was involved in things like Manchester Baby and the Franti Mark 1 and
+
+00:23:37.720 --> 00:23:39.880
+ the early computing developments.
+
+00:23:39.880 --> 00:23:46.320
+ I guess this is well known, of course, Turing tragically committed suicide in 1954.
+
+00:23:50.800 --> 00:23:58.560
+ [Music]
+

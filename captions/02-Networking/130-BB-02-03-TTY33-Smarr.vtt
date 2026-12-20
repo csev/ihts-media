@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.400
+ So here is an example problem to solve. Now, none of the mailbox, none of the routers,
+
+00:00:06.400 --> 00:00:11.240
+ none of the post offices know exactly where the thing is going and they don't transport
+
+00:00:11.240 --> 00:00:15.900
+ it to the final destination. All they do is they transport it to the future, to a further
+
+00:00:15.900 --> 00:00:22.360
+ down destination. But what if they get it wrong? What if one, this is like Michigan,
+
+00:00:22.360 --> 00:00:25.800
+ this is Chicago, this is Dallas, and what if Michigan thinks sending to Chicago is a
+
+00:00:25.800 --> 00:00:30.240
+ good idea, Chicago thinks sending to Dallas is a good idea, and then Dallas thinks sending
+
+00:00:30.240 --> 00:00:34.200
+ to Michigan is a good idea? Well, then Michigan is going to get it again and send it back
+
+00:00:34.200 --> 00:00:39.080
+ to Chicago. And so then what you end up with is this situation where your packet, your
+
+00:00:39.080 --> 00:00:44.440
+ data is in a loop, right? This wouldn't be good for the post office and it's not good
+
+00:00:44.440 --> 00:00:49.120
+ for the Internet. So you have to say, how do we solve this problem when something's
+
+00:00:49.120 --> 00:00:55.960
+ wrong, right? You wish it were perfect, but it's not. And so this is the kind of research
+
+00:00:55.960 --> 00:01:01.040
+ question as to how to solve this kind of problem. And we'll talk more about this in a bit when
+
+00:01:01.040 --> 00:01:04.480
+ we get into a little more technical detail. But I just wanted to sort of say that's the
+
+00:01:04.480 --> 00:01:09.800
+ kind of research and engineering that took literally 20 years and four different versions
+
+00:01:09.800 --> 00:01:11.480
+ of the ARPANET to get right.
+

@@ -1,0 +1,66 @@
+ - So welcome to our lecture on public key encryption,
+ where we're going to go back to confidentiality.
+ And so here we go.
+ If you recall, we've been having these two topics
+ that have been our theme throughout.
+ Just some grizzly, oh sorry, I'm starting to talk in ROT13.
+ Let's translate this back to non-ROT13.
+ The terminology, the two kind of themes we've been following
+ over the last couple of lectures in this lecture
+ are confidentiality and integrity.
+ And confidentiality is hiding, right?
+ Shielding information, not leaking information to people
+ that you don't want to show it to.
+ And integrity is making sure
+ that you know who you're dealing with.
+ And then the previous lecture, we really talked about
+ kind of real light, approachable ways
+ of ensuring confidentiality with things like Caesar Cipher,
+ and then integrity using a simple message digest
+ that based on a shared secret.
+ So the problem with all of those things
+ that we just saw is that they require a shared secret.
+ And the problem in the world of the internet
+ is it's just really difficult
+ for every one of us before we establish,
+ before we can make any purchases or whatever at Amazon
+ that we somehow have to drive to Amazon headquarters
+ and get a shared secret from Amazon.
+ They'll open up a book and say, okay, hi Chuck,
+ I see who you are and here's our shared secret.
+ And you walk away and as long as you carry
+ that shared secret, away you go.
+ And if the shared secret is lost,
+ it's difficult to review both.
+ So as the internet and frankly, in general,
+ as security needed to be able to work at arm's length,
+ meaning that you couldn't always bring everybody together
+ and hand out shared secrets
+ and then have them go to the far reaches of the world
+ and communicate, public key encryption was identified
+ as a extremely elegant solution to this problem.
+ And so it was proposed by Diffie and Hellman in 1976.
+ And it relies on two keys.
+ It's asymmetric, meaning that we're not using
+ the same key to encrypt as decrypt
+ the way we were in the previous lectures.
+ These are asymmetric.
+ There is a public key,
+ which is actually does not need any protection whatsoever
+ and a private key.
+ And the idea is they're generated inside of a computer.
+ You generate the public key and the private key,
+ you send out the public key,
+ the public key is used to do the encryption
+ and then private key is used to do the decryption.
+ And they're related mathematically
+ in a way that's well understood,
+ but difficult to compute for a key length that's large enough.
+ So there's a public key and a private key.
+ So I'd like you to take a look at this little video
+ up on YouTube of Diffie, Hellman and Merkel,
+ the inventors of this.
+ And I think it's a great video.
+ I would love it if this were my video,
+ but I didn't produce this video.
+ So, uh, so take a quick look.

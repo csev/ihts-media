@@ -1,0 +1,700 @@
+1
+00:00:00,000 --> 00:00:06,580
+ From the 1960s to the 1980s, the U.S. Department of Defense was investing in a research network
+
+2
+00:00:06,580 --> 00:00:12,840
+ called ARPANET, and ARPANET was funded by the military ARPA Defense Advanced Research
+
+3
+00:00:12,840 --> 00:00:20,120
+ Projects Agency, and later in the lecture, we'll meet, Vint Cerf will tell the story
+
+4
+00:00:20,120 --> 00:00:24,560
+ much better than I can tell, but I'll just tell you a short version right now.
+
+5
+00:00:24,560 --> 00:00:29,800
+ A lot of people wonder why the Department of Defense started this project, and a lot
+
+6
+00:00:29,800 --> 00:00:35,520
+ of people say, "Oh, it's because of fear of nuclear war," and the project was very
+
+7
+00:00:35,520 --> 00:00:41,760
+ long and there were various motivations throughout the various phases of the effort, but based
+
+8
+00:00:41,760 --> 00:00:46,880
+ on what I've been told and what I've read, I think it's safe to say that the primary
+
+9
+00:00:46,880 --> 00:00:52,420
+ motivation was to improve the use of their computing equipment that they were used for
+
+10
+00:00:52,420 --> 00:00:56,920
+ military purposes, make it easier to access them, make it so people didn't have to travel
+
+11
+00:00:56,920 --> 00:01:02,720
+ as much, make it so that people could work from their office on many different computers,
+
+12
+00:01:02,720 --> 00:01:06,880
+ and also so that people could actually talk more effectively, so they could send email
+
+13
+00:01:06,880 --> 00:01:10,640
+ real fast, so that the email would move faster for military people.
+
+14
+00:01:10,640 --> 00:01:16,040
+ So the first thing is really kind of an end-user focus to make them more useful to people and
+
+15
+00:01:16,040 --> 00:01:18,200
+ get people working together more effectively.
+
+16
+00:01:18,200 --> 00:01:21,640
+ That was the first kind of heavy motivation.
+
+17
+00:01:21,640 --> 00:01:29,720
+ The second motivation actually had to do with reliability and redundancy and resistance
+
+18
+00:01:29,720 --> 00:01:35,200
+ to partial failure, and that really wasn't so much about nuclear attack.
+
+19
+00:01:35,200 --> 00:01:38,760
+ That was more about battlefield attack, so the notion that once you start having all
+
+20
+00:01:38,760 --> 00:01:43,840
+ these links and you make them wireless, and you put them in trailers on a battlefield,
+
+21
+00:01:43,840 --> 00:01:49,160
+ and you got a few hundred miles and the data's moving back and forth, then we have to worry
+
+22
+00:01:49,160 --> 00:01:52,980
+ about in a battlefield situation, one of those trailers might get hit, and how would you
+
+23
+00:01:52,980 --> 00:01:55,400
+ keep the network running if one of those trailers got hit.
+
+24
+00:01:55,400 --> 00:02:02,320
+ So the notion that we have sort of a whole nation and we are worried about communications,
+
+25
+00:02:02,320 --> 00:02:06,200
+ I'm sure there was some worry about that, but it wasn't really the main reason.
+
+26
+00:02:06,200 --> 00:02:11,800
+ I mean, the exciting thing to me is the main reason was a very people-centered reason of
+
+27
+00:02:11,800 --> 00:02:15,320
+ people working more effectively.
+
+28
+00:02:15,320 --> 00:02:22,040
+ But this was a rather exclusive club, rather exclusive network, because it was only for
+
+29
+00:02:22,040 --> 00:02:26,200
+ the people who were either military or funded to build it.
+
+30
+00:02:26,200 --> 00:02:30,280
+ So in 1969, there were four hosts on it.
+
+31
+00:02:30,280 --> 00:02:31,820
+ Again, that's research.
+
+32
+00:02:31,820 --> 00:02:35,840
+ And these were lease lines, the same ones we were all using to do our email, and they
+
+33
+00:02:35,840 --> 00:02:38,400
+ were expensive, very expensive.
+
+34
+00:02:38,400 --> 00:02:42,760
+ But because it was a large grant, they just paid it, because the research was not about
+
+35
+00:02:42,760 --> 00:02:43,760
+ the money.
+
+36
+00:02:43,760 --> 00:02:47,280
+ The research was, if you had these connections, what would be the best way to use them, and
+
+37
+00:02:47,280 --> 00:02:51,880
+ how to deal with redundancies, and how to deal with multiple paths to the same place.
+
+38
+00:02:51,880 --> 00:02:58,680
+ All that stuff is interesting research questions that computer scientists spent many years
+
+39
+00:02:58,680 --> 00:02:59,680
+ conceiving of.
+
+40
+00:02:59,680 --> 00:03:02,920
+ And so by 1972, looks like we got about 20.
+
+41
+00:03:02,920 --> 00:03:07,800
+ We got a couple of cross-country links and multiple connections, and this looks like
+
+42
+00:03:07,800 --> 00:03:12,320
+ a great test bed to see, you know, so all of a sudden this part goes down, how quickly
+
+43
+00:03:12,320 --> 00:03:14,240
+ can we reroute around the outage.
+
+44
+00:03:14,240 --> 00:03:20,200
+ And literally these things these days reroute around outages in far less than a second.
+
+45
+00:03:20,200 --> 00:03:22,560
+ And so that's really impressive.
+
+46
+00:03:22,560 --> 00:03:29,240
+ Our current internet owes its history to the research that was done in the 1960s and the
+
+47
+00:03:29,240 --> 00:03:30,240
+ 1970s.
+
+48
+00:03:30,240 --> 00:03:35,960
+ But what was fundamentally different between the store and forward networks of Bitnet and
+
+49
+00:03:35,960 --> 00:03:42,440
+ this ARPANET research network was the notion of packet switching.
+
+50
+00:03:42,440 --> 00:03:44,860
+ So it's a real simple concept.
+
+51
+00:03:44,860 --> 00:03:49,040
+ It just takes a little more complex software to solve.
+
+52
+00:03:49,040 --> 00:03:53,800
+ The store and forward network would start sending data across the link, and then keep
+
+53
+00:03:53,800 --> 00:03:55,000
+ sending it until it was done.
+
+54
+00:03:55,000 --> 00:03:56,280
+ That seemed to be very efficient.
+
+55
+00:03:56,280 --> 00:04:00,440
+ You didn't want to like, you wanted to use it as fast as you can, and then put the next
+
+56
+00:04:00,440 --> 00:04:02,280
+ one out, put the next one out, put the next one out.
+
+57
+00:04:02,280 --> 00:04:06,740
+ It was really simple, and it dealt with outages in a simple manner by storing them all locally
+
+58
+00:04:06,740 --> 00:04:07,880
+ on the disk.
+
+59
+00:04:07,880 --> 00:04:13,360
+ But what if instead you made it so you broke every message -- let me see if I can even
+
+60
+00:04:13,360 --> 00:04:14,360
+ draw this.
+
+61
+00:04:14,360 --> 00:04:15,960
+ I should probably make a slide about this.
+
+62
+00:04:15,960 --> 00:04:21,400
+ So if there's a network here, and here's my computer, and it's got a network connection,
+
+63
+00:04:21,400 --> 00:04:28,640
+ it's got one really big message broken into pieces, many pieces, and it sends the pieces
+
+64
+00:04:28,640 --> 00:04:30,800
+ one at a time.
+
+65
+00:04:30,800 --> 00:04:37,240
+ If you show up with a really short message with only three pieces, all you have to do
+
+66
+00:04:37,240 --> 00:04:40,440
+ is wait for one piece to go, and then your piece goes in.
+
+67
+00:04:40,440 --> 00:04:43,400
+ And then you share for a while, right?
+
+68
+00:04:43,400 --> 00:04:48,500
+ You share for a while, and then you have made it through because you only have three packets.
+
+69
+00:04:48,500 --> 00:04:51,140
+ This has like 1,000 packets.
+
+70
+00:04:51,140 --> 00:04:57,160
+ And then once your message is through, they resume sending this data in order.
+
+71
+00:04:57,160 --> 00:05:02,760
+ And so you were able to sneak and bypass the traffic jam that was this large amount of
+
+72
+00:05:02,760 --> 00:05:03,760
+ data.
+
+73
+00:05:03,760 --> 00:05:04,760
+ And so that's the idea of packets.
+
+74
+00:05:04,760 --> 00:05:10,360
+ And packets are these chunks to say what we're going to send is a piece, and then at the
+
+75
+00:05:10,360 --> 00:05:13,400
+ end of that we're going to maybe send a piece of a different message.
+
+76
+00:05:13,400 --> 00:05:18,600
+ It was allowing simultaneously multiple messages to be in flight at the same time.
+
+77
+00:05:18,600 --> 00:05:20,800
+ That's packet switching.
+
+78
+00:05:20,800 --> 00:05:25,160
+ And what happened then is we also ended up with these special purpose computers called
+
+79
+00:05:25,160 --> 00:05:26,160
+ routers.
+
+80
+00:05:26,160 --> 00:05:30,600
+ And they're still computers, but they weren't doing storing in the same way.
+
+81
+00:05:30,600 --> 00:05:31,600
+ They were just forwarding.
+
+82
+00:05:31,600 --> 00:05:32,920
+ They weren't storing forward.
+
+83
+00:05:32,920 --> 00:05:34,180
+ They were merely forwarding.
+
+84
+00:05:34,180 --> 00:05:44,040
+ So we'll get back to that in a second.
+
+85
+00:05:44,040 --> 00:05:48,920
+ So my favorite analogy to talk about how packets work is postcards.
+
+86
+00:05:48,920 --> 00:05:54,200
+ So let's say that I want to send a 30-character message to my friend Daphne at Stanford.
+
+87
+00:05:54,200 --> 00:05:57,160
+ But all I have is 10-character postcards.
+
+88
+00:05:57,160 --> 00:05:59,000
+ So off I go.
+
+89
+00:05:59,000 --> 00:06:03,960
+ I break my message into three bits of 10 characters.
+
+90
+00:06:03,960 --> 00:06:07,120
+ I write each piece on a different postcard.
+
+91
+00:06:07,120 --> 00:06:12,600
+ I address with a from and a to address from Chuck to Daphne.
+
+92
+00:06:12,600 --> 00:06:15,880
+ And then I give a sequence number so that when she gets the postcards, she knows what
+
+93
+00:06:15,880 --> 00:06:18,320
+ order to put them back together.
+
+94
+00:06:18,320 --> 00:06:19,400
+ So I have to label each of these.
+
+95
+00:06:19,400 --> 00:06:22,240
+ And these are fixed width and fixed length.
+
+96
+00:06:22,240 --> 00:06:24,680
+ It's like a packet.
+
+97
+00:06:24,680 --> 00:06:29,040
+ I'm breaking a long message that might be very long into nothing so that each piece
+
+98
+00:06:29,040 --> 00:06:32,760
+ is a certain size so that we can all share it.
+
+99
+00:06:32,760 --> 00:06:41,640
+ And so then what I do is I send these, I put them all in my mailbox, and then I wait.
+
+100
+00:06:41,640 --> 00:06:48,960
+ And this magical thing called the post office picks them up, puts them in buildings.
+
+101
+00:06:48,960 --> 00:06:49,960
+ People sort them.
+
+102
+00:06:49,960 --> 00:06:50,960
+ They end up on trucks.
+
+103
+00:06:50,960 --> 00:06:57,520
+ They end up on planes, on trains, on donkeys by hand.
+
+104
+00:06:57,520 --> 00:07:00,560
+ And each of my postcards might take a different route.
+
+105
+00:07:00,560 --> 00:07:12,240
+ I mean, one of my postcards-- we should have a map here-- one of my postcards goes from
+
+106
+00:07:12,240 --> 00:07:18,960
+ Michigan to Chicago to Kansas City to San Francisco.
+
+107
+00:07:18,960 --> 00:07:25,240
+ Another of my postcards goes from Michigan to Chicago to Dallas to Denver to Kansas City
+
+108
+00:07:25,240 --> 00:07:28,000
+ to San Francisco.
+
+109
+00:07:28,000 --> 00:07:31,280
+ And my third postcard goes really crazy.
+
+110
+00:07:31,280 --> 00:07:37,480
+ It goes to Cleveland, and it goes to Atlanta, then it goes to Washington, DC, and then it
+
+111
+00:07:37,480 --> 00:07:44,120
+ goes to Chicago, and then it goes to Kansas City, and then it makes it to San Francisco.
+
+112
+00:07:44,120 --> 00:07:48,080
+ Now the fact that they took different paths, and they might not even arrive in order.
+
+113
+00:07:48,080 --> 00:07:49,900
+ Some might get past each other.
+
+114
+00:07:49,900 --> 00:07:51,640
+ They might get stuck somewhere.
+
+115
+00:07:51,640 --> 00:07:55,880
+ It doesn't matter because each one of these has been labeled both with the from and the
+
+116
+00:07:55,880 --> 00:07:57,200
+ to destination.
+
+117
+00:07:57,200 --> 00:08:01,200
+ So each of these intermediate locations doesn't have to get it to the final destination.
+
+118
+00:08:01,200 --> 00:08:02,840
+ They just have to get it closer.
+
+119
+00:08:02,840 --> 00:08:07,560
+ They make choices, and even if they make the wrong choice, it can be sort of dealt with
+
+120
+00:08:07,560 --> 00:08:09,980
+ one way or the other.
+
+121
+00:08:09,980 --> 00:08:12,400
+ So this is some big mystery.
+
+122
+00:08:12,400 --> 00:08:14,080
+ It's called the post office.
+
+123
+00:08:14,080 --> 00:08:16,480
+ It just takes these little cards with labels and moves them.
+
+124
+00:08:16,480 --> 00:08:19,960
+ It doesn't know if that's a YouTube video or if it's an email.
+
+125
+00:08:19,960 --> 00:08:20,960
+ It doesn't really care.
+
+126
+00:08:20,960 --> 00:08:24,120
+ It just has these little chunks to move around that have from and to addresses.
+
+127
+00:08:24,120 --> 00:08:29,420
+ I mean, that's the essence of the network, the internet, the cloud.
+
+128
+00:08:29,420 --> 00:08:31,000
+ That's why we draw this picture.
+
+129
+00:08:31,000 --> 00:08:32,400
+ You'll see like, ooh, it's a cloud.
+
+130
+00:08:32,400 --> 00:08:35,440
+ And that's because it's-- don't worry about what's inside here.
+
+131
+00:08:35,440 --> 00:08:38,880
+ It's all super mysterious, and don't worry about it.
+
+132
+00:08:38,880 --> 00:08:40,120
+ It just comes out.
+
+133
+00:08:40,120 --> 00:08:46,800
+ So after all that happens, Daphne, who happens to have the exact same mailbox as I do-- it's
+
+134
+00:08:46,800 --> 00:08:47,840
+ kind of rare.
+
+135
+00:08:47,840 --> 00:08:50,480
+ We both have a mailbox that's copyright creative commons.
+
+136
+00:08:50,480 --> 00:08:53,260
+ That's what's cool about this mailbox.
+
+137
+00:08:53,260 --> 00:08:55,560
+ At some point later, these things start appearing.
+
+138
+00:08:55,560 --> 00:08:59,000
+ She goes like, whoa, it looks like Chuck is sending me a note.
+
+139
+00:08:59,000 --> 00:09:02,480
+ But because of his limitation of postcards, he's only sent me one.
+
+140
+00:09:02,480 --> 00:09:06,200
+ Now I know who it's from, and I know who it's to, and I know that's the first of some number
+
+141
+00:09:06,200 --> 00:09:07,840
+ of messages.
+
+142
+00:09:07,840 --> 00:09:12,240
+ And then the next day, out comes another one, because that was the one that sort of went
+
+143
+00:09:12,240 --> 00:09:15,040
+ the more southerly route.
+
+144
+00:09:15,040 --> 00:09:16,200
+ And she goes, well, I'm missing something.
+
+145
+00:09:16,200 --> 00:09:17,960
+ I'll just sit and wait and see what happens.
+
+146
+00:09:17,960 --> 00:09:26,360
+ And then finally, many, many days later, the one that took the circuit-- the most circuitous--
+
+147
+00:09:26,360 --> 00:09:30,240
+ most roundabout route comes.
+
+148
+00:09:30,240 --> 00:09:36,560
+ And now Daphne can reassemble the messages, because she has the sequences.
+
+149
+00:09:36,560 --> 00:09:41,220
+ So she simply puts them back together-- one, two, three, boom.
+
+150
+00:09:41,220 --> 00:09:42,220
+ So she puts them back together.
+
+151
+00:09:42,220 --> 00:09:43,220
+ She has it.
+
+152
+00:09:43,220 --> 00:09:47,480
+ She sort of throws the postcards away, and she has the ultimate final message.
+
+153
+00:09:47,480 --> 00:09:49,240
+ That's packets.
+
+154
+00:09:49,240 --> 00:09:53,560
+ Packets are breaking a big message into small parts, labeling each one of them individually,
+
+155
+00:09:53,560 --> 00:09:56,960
+ and then throwing them into the shared network.
+
+156
+00:09:56,960 --> 00:10:00,480
+ And so this is what it looks like.
+
+157
+00:10:00,480 --> 00:10:13,480
+ The post office in this is called a gateway, OK, come on, gateway.
+
+158
+00:10:13,480 --> 00:10:14,800
+ So that's a gateway.
+
+159
+00:10:14,800 --> 00:10:16,920
+ So here's Michigan.
+
+160
+00:10:16,920 --> 00:10:18,600
+ Here's Stanford.
+
+161
+00:10:18,600 --> 00:10:19,720
+ Stanford has a gateway, too.
+
+162
+00:10:19,720 --> 00:10:21,560
+ That's like their post office.
+
+163
+00:10:21,560 --> 00:10:26,760
+ In the middle is the post office box.
+
+164
+00:10:26,760 --> 00:10:34,080
+ And the post office has intermediate locations, and it has trucks and locations.
+
+165
+00:10:34,080 --> 00:10:36,680
+ These are links and routers.
+
+166
+00:10:36,680 --> 00:10:47,320
+ And messages can take different paths, right?
+
+167
+00:10:47,320 --> 00:10:50,120
+ And then they arrive, and they're reassembled.
+
+168
+00:10:50,120 --> 00:10:53,360
+ And we have the ability to hook from home and stuff like that.
+
+169
+00:10:53,360 --> 00:10:56,960
+ So there's a local area network, LAN, LAN.
+
+170
+00:10:56,960 --> 00:11:02,120
+ And then there's this sort of like internet, the network of networks.
+
+171
+00:11:02,120 --> 00:11:03,640
+ It's like the post office.
+
+172
+00:11:03,640 --> 00:11:05,120
+ And it still breaks things into packets.
+
+173
+00:11:05,120 --> 00:11:06,680
+ They still come out as packets.
+
+174
+00:11:06,680 --> 00:11:12,600
+ And then Daphne has to reassemble them on her computer to create the message.
+
+175
+00:11:12,600 --> 00:11:17,680
+ So the research network, ARPANET, solved a lot of engineering problems.
+

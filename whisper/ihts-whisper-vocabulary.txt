@@ -1,0 +1,455 @@
+# Whisper vocabulary for Internet History, Technology, and Security
+# One term or phrase per line. Distinctive names and acronyms come first
+# because the Whisper prompt keeps only the front of this list.
+
+# Course / branding
+Internet History, Technology, and Security
+IHTS
+Internet History
+Internet Technology
+Internet Security
+Inside the Internet
+Dr. Chuck
+Dr. Charles Severance
+Charles Severance
+Chuck Severance
+csev
+University of Michigan
+Open Michigan
+Coursera
+IEEE
+IEEE Computer
+Creative Commons
+CC BY-SA
+CC BY
+
+# People
+Alan Turing
+Tony Sale
+John Forbes Nash
+Larry Smarr
+Tim Berners-Lee
+Robert Cailliau
+Paul Kunz
+Joseph Hardin
+Mitchell Baker
+Steve Jobs
+Van Jacobson
+Vint Cerf
+Len Kleinrock
+Leonard Kleinrock
+Katie Hafner
+Doug Van Houweling
+Nii Quaynor
+Bob Metcalfe
+Robert Metcalfe
+Larry Roberts
+Robert Kahn
+Jon Postel
+Frank Heart
+Alexander McKenzie
+Severo Ornstein
+Whitfield Diffie
+Martin Hellman
+Ralph Merkle
+Ron Rivest
+Adi Shamir
+Leonard Adleman
+Barry Leiner
+Richard Wiggins
+Matt Pinter
+Dave Malicke
+Benedict Cumberbatch
+Adam Smith
+Voltaire
+
+# Places, organizations, machines
+Bletchley Park
+Bombe
+Colossus
+Colossus computer
+Enigma
+Manchester Baby
+Ferranti Mark I
+Harvard Mark I
+ENIAC
+Princeton
+MIT
+A Beautiful Mind
+The Imitation Game
+CERN
+Stanford
+Stanford Linear Accelerator Center
+SLAC
+Stanford Research Institute
+SRI
+UCLA
+Bolter Hall
+University of Illinois
+Urbana-Champaign
+NCSA
+National Center for Supercomputing Applications
+University of Hawaii
+Michigan State University
+State of Michigan
+Merit Network
+Merit
+National Science Foundation
+IBM
+IBM 3270
+MCI
+PARC
+Xerox PARC
+Bolt, Beranek and Newman
+BBN
+ARPA
+ARPANET
+ARPANET Completion Report
+NSFNet
+NSFNET
+Internet2
+CENIC
+BITNET
+T1 backbone
+Cleveland FreeNet
+W3C
+World Wide Web Consortium
+World Wide Web
+World-Wide Web
+Gopher
+Mosaic
+Mosaic browser
+Netscape
+Mozilla
+Firefox
+Internet Explorer
+Safari
+NeXT
+Apache
+httpd
+Cernettes
+High-Energy Physics
+Hobbes Internet Timeline
+SIGCOMM
+Wikipedia
+Wikimedia Commons
+Amazon
+Verisign
+
+# History events and phrases
+first two packets
+Lo and Behold
+October 29, 1969
+governing dynamics
+land rush
+modern Internet
+open source
+code breaking
+store and forward
+store-and-forward
+store and forward networking
+dial-up
+dialup
+leased line
+leased lines
+regional networks
+supercomputer
+supercomputers
+
+# Link / internet / transport
+packet switching
+packet-switching
+packets
+packet loss
+routers
+router
+routing
+router table
+routing table
+routing tables
+hops
+hop
+Time to Live
+TTL
+traceroute
+tracert
+ping
+route
+destination network
+neighbor nodes
+adjacent links
+best effort
+bandwidth
+network loop
+loop
+network outage
+traffic control
+local area network
+LAN
+wide area network
+WAN
+shared network
+Ethernet
+Wi-Fi
+WiFi
+Wifi
+wireless Ethernet
+Wireless Ethernet
+Aloha network
+CSMA/CD
+Carrier Sense Multiple Access with Collision Detection
+collision detection
+token passing
+fiber optic
+optical
+satellite
+cable modem
+DSL
+Internet Protocol Suite
+TCP/IP
+OSI model
+Open Systems Interconnection
+layered network model
+layered architecture
+Application Layer
+application layer
+Transport Layer
+transport layer
+Internetwork Layer
+internetwork layer
+Internet Layer
+internet layer
+Link Layer
+link layer
+Physical Layer
+physical layer
+Transmission Control Protocol
+TCP
+Internet Protocol
+IP
+IPv4
+User Datagram Protocol
+UDP
+Domain Name System
+DNS
+Dynamic Host Configuration Protocol
+DHCP
+Network Address Translation
+NAT
+IP address
+IP addresses
+network number
+network prefix
+subnet
+non-routable address
+non-routable addresses
+ports
+port
+port numbers
+socket
+sockets
+protocol
+protocols
+Internet Engineering Task Force
+IETF
+Request for Comments
+RFC
+RFCs
+RFC 791
+Internet standards
+BOF
+
+# Applications
+Telnet
+SSH
+SMTP
+IMAP
+POP
+FTP
+HTTP
+HTTPS
+HTML
+URL
+Hypertext Transfer Protocol
+Hypertext Transport Protocol
+GET request
+HTTP request
+HTTP response
+browser
+web server
+mail server
+web service
+client
+server
+email
+file transfer
+proxy
+cache
+firewall
+Internet Service Provider
+ISP
+Internet Exchange Point
+peering points
+JavaScript
+Visual Basic
+Windows 95
+end-to-end argument
+TCP congestion avoidance
+acknowledgement
+retransmission
+buffers
+ASCII
+kitty videos
+
+# Address examples from the tech lectures
+192.168
+192.168.0.1
+192.168.0.20
+192.168.0.104
+192.168.*.*
+192.168/16 block
+141.211.144.188
+67.149.94.33
+67.149.102.75
+141.26.14.1
+141.26.14.7
+141.26.14.1-100
+
+# Security
+paranoia
+security tradeoff
+perfect security
+confidentiality
+integrity
+authentication
+authorization
+non-repudiation
+encryption
+decryption
+plaintext
+plain text
+ciphertext
+cipher text
+cryptosystem
+secret-key
+public-key
+symmetric-key
+asymmetric-key
+secret-key cryptosystem
+symmetric-key cryptosystem
+public-key cryptosystem
+key distribution
+secure key distribution
+shared secret
+out of band
+Alice and Bob
+Alice
+Bob
+Carol
+Carlos
+Charlie
+Chuck
+Dan
+Dave
+Eve
+eavesdropper
+passive attacker
+malicious intent
+Caesar cipher
+substitution cipher
+shift cipher
+secret decoder ring
+cipher wheel
+ROT13
+rot13.com
+plaintext alphabet
+ciphertext alphabet
+Break the Code
+cryptographic hash
+cryptographic hashes
+hash function
+cryptographic hash function
+message digest
+digest
+SHA-1
+SHA1
+SHA
+hashed password
+password hash
+password reset
+salt
+salted hash
+rainbow table
+brute force
+collision
+digital signature
+digital signatures
+message signing
+signed message
+message integrity
+insecure medium
+TLS
+Transport Layer Security
+SSL
+Secure Sockets Layer
+packet sniffing
+public key encryption
+public key
+private key
+key pair
+public/private key pair
+Diffie-Hellman
+RSA
+Fermat's little theorem
+certificate
+certificates
+certificate authority
+CA
+digital certificate
+public key certificate
+X.509
+HTTPS certificate
+browser lock
+padlock
+root certificate
+chain of trust
+man-in-the-middle
+MITM
+phishing
+malware
+virus
+worms
+Trojan horse
+botnet
+ransomware
+spyware
+social engineering
+Nmap
+nmap.org
+port scan
+port scanning
+service detection
+open port
+closed port
+filtered port
+
+# Lecture examples and asides
+Ovaltine
+Eat More Ovaltine
+Annie
+Santa
+Free Cookies
+Free Candy
+Candy
+toast
+Puhpx
+Visa928
+Bourne Ultimatum
+The Matrix
+Matrix Reloaded
+Trinity hacking scene
+Die Hard 4
+XKCD
+xkcd.com
+Le mieux est l'ennemi du bien
+Rama
