@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:10,000
+ [MUSIC]
+
+2
+00:00:30,000 --> 00:00:38,000
+ We knew from the beginning that the personal computer was the real computer. That was the computer that was going to change the world.
+
+3
+00:00:38,000 --> 00:00:47,000
+ But, you know, we're starting the centers program two years after the IBM PC came out. Maybe the XT was available at that time.
+
+4
+00:00:47,000 --> 00:00:57,000
+ The Mac was light years ahead of DOS on, you know, four color, black, white, magenta, and cyan.
+
+5
+00:00:57,000 --> 00:01:04,000
+ And so we did a lot of work with the Mac, but also even DOS.
+
+6
+00:01:04,000 --> 00:01:18,000
+ So the first thing was clear is Unix wizards knew how to do telnet and remote login to bring remote computers up on your screen.
+
+7
+00:01:18,000 --> 00:01:27,000
+ But ordinary folks with Macs and DOS didn't have a clue, so that's why we developed NCSA Telnet,
+
+8
+00:01:27,000 --> 00:01:35,000
+ which was software that allowed you to have multiple remote computers open on your screen and doing remote sessions in them,
+
+9
+00:01:35,000 --> 00:01:39,000
+ which is how you had to behave if you were going to be in a networked world.
+
+10
+00:01:39,000 --> 00:01:48,000
+ Well, of course, that was client server. And now, of course, that is the basis of the whole corporate IT industry.
+
+11
+00:01:48,000 --> 00:01:55,000
+ But back then, it just seemed like the logical next step to us as we moved to a networked world.
+
+12
+00:01:55,000 --> 00:02:05,000
+ We had this, we'd make these pictures of the Mac into our screen with a little Cray icon on the Mac, and then the title would be hide the Cray.
+
+13
+00:02:05,000 --> 00:02:14,000
+ Now, this was totally radical. Why? Because we were taking the supercomputer and the mass storage systems out of Livermore and Los Alamos
+
+14
+00:02:14,000 --> 00:02:20,000
+ and essentially just literally cloning them. I mean, we were using the Cray time sharing system.
+
+15
+00:02:20,000 --> 00:02:24,000
+ We were using the mass store software they used. It was literally just cloned it.
+
+16
+00:02:24,000 --> 00:02:33,000
+ But at Livermore and Los Alamos at that time, you did the word processing and you're editing on the Cray from a dumb terminal.
+
+17
+00:02:33,000 --> 00:02:40,000
+ There was no notion that you use the personal computer. There was no client server. There was just time sharing.
+
+18
+00:02:40,000 --> 00:02:49,000
+ So it was very radical, actually. And I think the other radical thing was distribution.
+
+19
+00:02:49,000 --> 00:02:55,000
+ You know, we could have taken Telnet and tried to keep the intellectual property or do whatever, you know, tie it up.
+
+20
+00:02:55,000 --> 00:03:00,000
+ But instead, we said if we're just going to get anywhere, let's just give it to everybody.
+
+21
+00:03:00,000 --> 00:03:03,000
+ Now, this was considered, again, kind of radical.
+
+22
+00:03:03,000 --> 00:03:11,000
+ Turned out that later on the authors of one of the authors, Gage Paulson, went out and started up a company, Intercon,
+
+23
+00:03:11,000 --> 00:03:14,000
+ which was later bought and it was a successful private sector company.
+
+24
+00:03:14,000 --> 00:03:21,000
+ But we didn't let that interfere with our primary mission, which was to get out software to enable people
+
+25
+00:03:21,000 --> 00:03:26,000
+ to be better able to use high performance computing than they would have otherwise.
+
+26
+00:03:26,000 --> 00:03:33,000
+ We invented the notion of -- well, I don't know if we invented it, but we adopted the notion of putting up the software
+
+27
+00:03:33,000 --> 00:03:42,000
+ on anonymous FTP servers and letting people download it and the rapid prototyping that the world now thinks is the way to go.
+
+28
+00:03:42,000 --> 00:03:46,000
+ I mean, that was being done 12 years ago with Telnet.
+
+29
+00:03:46,000 --> 00:03:51,000
+ Every time we'd come up with a new rev, we'd just put it up on the anonymous server. You want it, you take it down.
+
+30
+00:03:51,000 --> 00:04:00,000
+ If NCSA had decided, let's make a distribution unit in a warehouse and let's hire lots of secretaries to take people's names
+
+31
+00:04:00,000 --> 00:04:09,000
+ and numbers and let's charge for it, the internet would have been much more slow in coming because, you know,
+
+32
+00:04:09,000 --> 00:04:16,000
+ many people, large fraction, probably the people that first got on the internet did so using NCSA Telnet.
+
+33
+00:04:16,000 --> 00:04:21,000
+ Notice that it was DOS and Mac users that required it.
+
+34
+00:04:21,000 --> 00:04:29,000
+ So what this did is I think without NCSA Telnet, the internet would have stuck much more closely to its ARPANET roots,
+
+35
+00:04:29,000 --> 00:04:34,000
+ namely it would have been a UNIX environment with a more wizardy kind of approach.
+
+36
+00:04:34,000 --> 00:04:43,000
+ What we did was broaden out the user base to include personal computer users at the beginning of the takeoff of the internet
+
+37
+00:04:43,000 --> 00:04:46,000
+ or its handoff from ARPANET.
+
+38
+00:04:46,000 --> 00:05:00,000
+ And that I think had a lot to do with the culture of today's internet, which is that it's a broad-based, non-elite network.
+
+39
+00:05:00,000 --> 00:05:10,000
+ ARPANET was an extremely elite network with wonderful people, great visionaries that were involved in it, but it was very elite.
+
+40
+00:05:10,000 --> 00:05:17,000
+ It wasn't even the academic community, research community, much less everybody with a PC.
+
+41
+00:05:17,000 --> 00:05:22,000
+ So now Telnet essentially is client-server, right?
+
+42
+00:05:22,000 --> 00:05:28,000
+ NCSA Image, which we did in the late '80s is we helped develop scientific visualization,
+
+43
+00:05:28,000 --> 00:05:32,000
+ developed a lot of the things that led to today's special effects.
+
+44
+00:05:32,000 --> 00:05:38,000
+ In '87, the head of my computer graphics labs was Stefan Fangemeier.
+
+45
+00:05:38,000 --> 00:05:42,000
+ He did the first thunderstorm scientific visualization.
+
+46
+00:05:42,000 --> 00:05:47,000
+ Well, Stefan was in charge of all special effects for Twister.
+
+47
+00:05:47,000 --> 00:05:52,000
+ Stefan is the person who Newsweek said when Jurassic Park first came out,
+
+48
+00:05:52,000 --> 00:06:00,000
+ Stefan was the person who brought the dinosaurs to life and gave them attitude.
+
+49
+00:06:00,000 --> 00:06:03,000
+ Attitude was something that Stefan had.
+
+50
+00:06:03,000 --> 00:06:08,000
+ And I think that whole era is one that most people don't realize.
+
+51
+00:06:08,000 --> 00:06:15,000
+ Again, NCSA had a very pivotal, seminal role.
+
+52
+00:06:15,000 --> 00:06:24,000
+ But what we basically did during that late '80s period was to make the world safe for images.
+
+53
+00:06:24,000 --> 00:06:33,000
+ What NCSA Image did was basically we said we want to build a world of infrastructure in which
+
+54
+00:06:33,000 --> 00:06:39,000
+ it's as easy to move an image around as it is to move a word.
+
+55
+00:06:39,000 --> 00:06:45,000
+ That was our design parameters, and that's the way we talked about it back then.
+
+56
+00:06:45,000 --> 00:06:50,000
+ So that meant we had to scale the network, scale the disk drives, scale the compute power.
+
+57
+00:06:50,000 --> 00:06:56,000
+ We had to go to full color when the Mac II first came out, 256 color levels.
+
+58
+00:06:56,000 --> 00:06:58,000
+ We got 50 of them.
+
+59
+00:06:58,000 --> 00:07:02,000
+ Apple gave us 50 Mac IIs, which was like stunning in those days.
+
+60
+00:07:02,000 --> 00:07:10,000
+ We were in fact the largest funded academic group in the country for the Apple Advanced Technology Group.
+
+61
+00:07:10,000 --> 00:07:15,000
+ IBM at that time was telling their customers you don't need color.
+
+62
+00:07:15,000 --> 00:07:17,000
+ We've already provided it, as I said.
+
+63
+00:07:17,000 --> 00:07:20,000
+ You have four of them, black, white, cyan, and magenta.
+
+64
+00:07:20,000 --> 00:07:23,000
+ Why would you need more?
+
+65
+00:07:23,000 --> 00:07:29,000
+ So what we did was we took things that were on $100,000 computer graphics workstations
+
+66
+00:07:29,000 --> 00:07:34,000
+ of image processing that medical imaging people use, satellite reconnaissance people use,
+
+67
+00:07:34,000 --> 00:07:40,000
+ and we took all that, put it into software and NCSA Image on the Mac.
+
+68
+00:07:40,000 --> 00:07:46,000
+ So you could just move the mouse and do what it would have otherwise cost you $100,000 to do.
+
+69
+00:07:46,000 --> 00:07:48,000
+ And you'd have to be an elite specialist.
+
+70
+00:07:48,000 --> 00:07:52,000
+ But again, taking things that elite people knew how to do, could afford to do,
+
+71
+00:07:52,000 --> 00:07:56,000
+ and making it available to the masses.
+
+72
+00:07:56,000 --> 00:08:02,000
+ So by the early '90s, the next level really was collaboration software.
+
+73
+00:08:02,000 --> 00:08:06,000
+ Again, something that the private sector is now beginning to do.
+
+74
+00:08:06,000 --> 00:08:16,000
+ NCSA Collage was again a cross-platform Mac, DOS, Unix, synchronous collaboration environment
+
+75
+00:08:16,000 --> 00:08:20,000
+ in which you could have common whiteboards, color images,
+
+76
+00:08:20,000 --> 00:08:25,000
+ and a lot of what Collage has still isn't in the private sector offerings.
+
+77
+00:08:25,000 --> 00:08:27,000
+ And that was like 1990, '91.
+
+78
+00:08:27,000 --> 00:08:33,000
+ In fact, I remember we had a meeting in San Diego with a lot of the top government people,
+
+79
+00:08:33,000 --> 00:08:43,000
+ and we did a live demo that most people that were in the room will never forget.
+
+80
+00:08:43,000 --> 00:08:49,000
+ We had people at Cornell, at Pittsburgh, at NCSA, and at San Diego,
+
+81
+00:08:49,000 --> 00:08:55,000
+ all on a Collage synchronous link up from their workstations.
+
+82
+00:08:55,000 --> 00:09:01,000
+ And then we had a telephone conference call so that they were all simultaneously talking.
+
+83
+00:09:01,000 --> 00:09:10,000
+ We had this projected, I don't know, probably a Mac, onto the wall with the speakerphone.
+
+84
+00:09:10,000 --> 00:09:16,000
+ And what happened is one person would bring up a whiteboard, or they'd open up a color image,
+
+85
+00:09:16,000 --> 00:09:18,000
+ and then someone else would draw a line across it,
+
+86
+00:09:18,000 --> 00:09:22,000
+ and then up would come a sort of a contour map across that line of the image.
+
+87
+00:09:22,000 --> 00:09:25,000
+ And they were all in this conversation.
+
+88
+00:09:25,000 --> 00:09:30,000
+ And from where you were sitting in the room, it was all coming from this one speaker and one screen,
+
+89
+00:09:30,000 --> 00:09:32,000
+ because everything was melded together.
+
+90
+00:09:32,000 --> 00:09:34,000
+ And all of a sudden everybody got it.
+
+91
+00:09:34,000 --> 00:09:40,000
+ In cyberspace, distance doesn't exist.
+
+92
+00:09:40,000 --> 00:09:44,000
+ Everybody is in one point.
+
+93
+00:09:44,000 --> 00:09:54,000
+ And it was a whole psychological transformation that came about from that demo.
+
+94
+00:09:54,000 --> 00:09:57,000
+ Well, one of the things that we had to do as we were developing Collage
+
+95
+00:09:57,000 --> 00:10:02,000
+ was not just be able to bring in remote computers, which Telnet let us do,
+
+96
+00:10:02,000 --> 00:10:12,000
+ or people, which the Collage synchronicity allowed us to do, but also documents.
+
+97
+00:10:12,000 --> 00:10:24,000
+ So we set up a team to go after what would be the right document retrieval mechanism.
+
+98
+00:10:24,000 --> 00:10:29,000
+ And Dave Thompson, who was another one of our undergraduate, computer science undergraduate guys,
+
+99
+00:10:29,000 --> 00:10:34,000
+ he found this thing called the World Wide Web.
+
+100
+00:10:34,000 --> 00:10:40,000
+ And that seemed pretty cool, because it was not just documents, but it was hyperdocuments.
+
+101
+00:10:40,000 --> 00:10:49,000
+ And so we put a team developing a module to go into Collage, which became the Unix version of Mosaic.
+
+102
+00:10:49,000 --> 00:10:54,000
+ Mark Andresa and Eric Bina were the two Unix developers.
+
+103
+00:10:54,000 --> 00:10:59,000
+ And then we gradually developed Mac and Windows versions.
+
+104
+00:10:59,000 --> 00:11:01,000
+ By then, DOS had gone to Windows.
+
+105
+00:11:01,000 --> 00:11:06,000
+ But again, what this was is client multi-server.
+
+106
+00:11:06,000 --> 00:11:12,000
+ And it got to pick up so much momentum of its own that it sort of got dislodged from Collage
+
+107
+00:11:12,000 --> 00:11:14,000
+ and just became its own thing.
+
+108
+00:11:14,000 --> 00:11:20,000
+ And NCSA Mosaic, at the time it started, maybe there were, I don't know,
+
+109
+00:11:20,000 --> 00:11:24,000
+ maybe 100 web servers in the world, something like that.
+
+110
+00:11:24,000 --> 00:11:30,000
+ We also, at that time, developed the NCSA web server software,
+
+111
+00:11:30,000 --> 00:11:34,000
+ which until recently was the most used server software.
+
+112
+00:11:34,000 --> 00:11:41,000
+ And so again, we put it up on the NamUs FTP, let people bring it down, did the rapid prototyping.
+
+113
+00:11:41,000 --> 00:11:48,000
+ And before there was any commercialization of it,
+
+114
+00:11:48,000 --> 00:11:53,000
+ there was several million people around the world using Mosaic.
+
+115
+00:11:53,000 --> 00:11:58,000
+ And what it did is it set off a non-linear growth curve that's continued to this day.
+
+116
+00:11:58,000 --> 00:12:04,000
+ Once you had an easy-to-use point-and-click interface to the World Wide Web,
+
+117
+00:12:04,000 --> 00:12:07,000
+ then people started looking at the servers.
+
+118
+00:12:07,000 --> 00:12:13,000
+ Until then it had been mainly geeks looking at geeks.
+
+119
+00:12:13,000 --> 00:12:19,000
+ And when they saw how cool stuff looked when it was put on the web,
+
+120
+00:12:19,000 --> 00:12:24,000
+ people said, "Well, I have cooler stuff than that. I want people to see me."
+
+121
+00:12:24,000 --> 00:12:30,000
+ And so they got their copy of NCSA web server, HTTPD,
+
+122
+00:12:30,000 --> 00:12:35,000
+ and put it up their own web server and started putting their own stuff up.
+
+123
+00:12:35,000 --> 00:12:41,000
+ But then there was more stuff to look at, and therefore there was more reason to download the viewer.
+
+124
+00:12:41,000 --> 00:12:45,000
+ And so it just got into this bootstrap.
+
+125
+00:12:45,000 --> 00:12:48,000
+ It was, in the end, all driven by narcissism.
+
+126
+00:12:48,000 --> 00:12:55,000
+ I mean, it's basically people wanted to put their own stuff out that people could see who they were.
+
+127
+00:12:55,000 --> 00:12:58,000
+ It was a very strange effect.
+
+128
+00:12:58,000 --> 00:13:05,000
+ And then gradually, without going into the details, roughly speaking, a lot of the Mosaic programmers
+
+129
+00:13:05,000 --> 00:13:09,000
+ went off and joined Marc Andreessen and Jim Clark and formed Netscape.
+
+130
+00:13:09,000 --> 00:13:15,000
+ Microsoft licensed, as did a hundred other companies, the rights to use various things about Mosaic.
+
+131
+00:13:15,000 --> 00:13:22,000
+ And that led to the Internet Explorer and the two dominant browsers in the business.
+
+132
+00:13:28,000 --> 00:13:40,000
+ [MUSIC PLAYING]
+

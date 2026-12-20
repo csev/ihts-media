@@ -163,6 +163,9 @@ entries:
     sha256: da162daa836917d6ffad90ce90592715a653fcfc88cfd801f33fee2bf95b0e00
     duration: 423
     duration_text: '07:03'
+    caption_media_size: 79052588
+    caption_at: 2026-12-20
+    caption_by: whisper
     youtube_id: null
   01-Dawn/2012-06-Bletchley-IEEE.mov:
     logical_key: 01_Dawn_2012_06_Bletchley_IEEE
@@ -172,6 +175,9 @@ entries:
     sha256: ea38ba3d07232791ee32c174c73f238ddad7e6e7be0555e69afeb6af3fd90f24
     duration: 1490
     duration_text: '24:50'
+    caption_media_size: 276854286
+    caption_at: 2026-12-20
+    caption_by: whisper
     youtube_id: null
   02-Networking/110-BB-02-01-TTY-Bitnet.mp4:
     logical_key: 02_Networking_110_BB_02_01_TTY_Bitnet
@@ -277,6 +283,9 @@ entries:
     sha256: 359c8d05001d05b69bf3c4dc4eb18cd03b296d49961ba01c27d3a6a64e53bbbe
     duration: 820
     duration_text: '13:40'
+    caption_media_size: 154181277
+    caption_at: 2026-12-20
+    caption_by: whisper
     youtube_id: IvSppInW8uA
   03-Internet/210-BB-03-01-Smarr-99.mp4:
     logical_key: 03_Internet_210_BB_03_01_Smarr_99
@@ -790,6 +799,9 @@ entries:
     sha256: 787fe2234e947ef1cd407c696389ad8eeeec19c3ab8ef50cd56c63d70c3cd4a7
     duration: 445
     duration_text: '07:25'
+    caption_media_size: 138866710
+    caption_at: 2026-12-20
+    caption_by: whisper
     youtube_id: SfQYA0JQWkA
   90-Extras/024-2017-02-26-Bletchley-Reunion-3400-1080.mp4:
     logical_key: 90_Extras_024_2017_02_26_Bletchley_Reunion_3400_1080

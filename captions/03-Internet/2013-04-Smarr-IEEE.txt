@@ -1,0 +1,132 @@
+ [MUSIC]
+ We knew from the beginning that the personal computer was the real computer. That was the computer that was going to change the world.
+ But, you know, we're starting the centers program two years after the IBM PC came out. Maybe the XT was available at that time.
+ The Mac was light years ahead of DOS on, you know, four color, black, white, magenta, and cyan.
+ And so we did a lot of work with the Mac, but also even DOS.
+ So the first thing was clear is Unix wizards knew how to do telnet and remote login to bring remote computers up on your screen.
+ But ordinary folks with Macs and DOS didn't have a clue, so that's why we developed NCSA Telnet,
+ which was software that allowed you to have multiple remote computers open on your screen and doing remote sessions in them,
+ which is how you had to behave if you were going to be in a networked world.
+ Well, of course, that was client server. And now, of course, that is the basis of the whole corporate IT industry.
+ But back then, it just seemed like the logical next step to us as we moved to a networked world.
+ We had this, we'd make these pictures of the Mac into our screen with a little Cray icon on the Mac, and then the title would be hide the Cray.
+ Now, this was totally radical. Why? Because we were taking the supercomputer and the mass storage systems out of Livermore and Los Alamos
+ and essentially just literally cloning them. I mean, we were using the Cray time sharing system.
+ We were using the mass store software they used. It was literally just cloned it.
+ But at Livermore and Los Alamos at that time, you did the word processing and you're editing on the Cray from a dumb terminal.
+ There was no notion that you use the personal computer. There was no client server. There was just time sharing.
+ So it was very radical, actually. And I think the other radical thing was distribution.
+ You know, we could have taken Telnet and tried to keep the intellectual property or do whatever, you know, tie it up.
+ But instead, we said if we're just going to get anywhere, let's just give it to everybody.
+ Now, this was considered, again, kind of radical.
+ Turned out that later on the authors of one of the authors, Gage Paulson, went out and started up a company, Intercon,
+ which was later bought and it was a successful private sector company.
+ But we didn't let that interfere with our primary mission, which was to get out software to enable people
+ to be better able to use high performance computing than they would have otherwise.
+ We invented the notion of -- well, I don't know if we invented it, but we adopted the notion of putting up the software
+ on anonymous FTP servers and letting people download it and the rapid prototyping that the world now thinks is the way to go.
+ I mean, that was being done 12 years ago with Telnet.
+ Every time we'd come up with a new rev, we'd just put it up on the anonymous server. You want it, you take it down.
+ If NCSA had decided, let's make a distribution unit in a warehouse and let's hire lots of secretaries to take people's names
+ and numbers and let's charge for it, the internet would have been much more slow in coming because, you know,
+ many people, large fraction, probably the people that first got on the internet did so using NCSA Telnet.
+ Notice that it was DOS and Mac users that required it.
+ So what this did is I think without NCSA Telnet, the internet would have stuck much more closely to its ARPANET roots,
+ namely it would have been a UNIX environment with a more wizardy kind of approach.
+ What we did was broaden out the user base to include personal computer users at the beginning of the takeoff of the internet
+ or its handoff from ARPANET.
+ And that I think had a lot to do with the culture of today's internet, which is that it's a broad-based, non-elite network.
+ ARPANET was an extremely elite network with wonderful people, great visionaries that were involved in it, but it was very elite.
+ It wasn't even the academic community, research community, much less everybody with a PC.
+ So now Telnet essentially is client-server, right?
+ NCSA Image, which we did in the late '80s is we helped develop scientific visualization,
+ developed a lot of the things that led to today's special effects.
+ In '87, the head of my computer graphics labs was Stefan Fangemeier.
+ He did the first thunderstorm scientific visualization.
+ Well, Stefan was in charge of all special effects for Twister.
+ Stefan is the person who Newsweek said when Jurassic Park first came out,
+ Stefan was the person who brought the dinosaurs to life and gave them attitude.
+ Attitude was something that Stefan had.
+ And I think that whole era is one that most people don't realize.
+ Again, NCSA had a very pivotal, seminal role.
+ But what we basically did during that late '80s period was to make the world safe for images.
+ What NCSA Image did was basically we said we want to build a world of infrastructure in which
+ it's as easy to move an image around as it is to move a word.
+ That was our design parameters, and that's the way we talked about it back then.
+ So that meant we had to scale the network, scale the disk drives, scale the compute power.
+ We had to go to full color when the Mac II first came out, 256 color levels.
+ We got 50 of them.
+ Apple gave us 50 Mac IIs, which was like stunning in those days.
+ We were in fact the largest funded academic group in the country for the Apple Advanced Technology Group.
+ IBM at that time was telling their customers you don't need color.
+ We've already provided it, as I said.
+ You have four of them, black, white, cyan, and magenta.
+ Why would you need more?
+ So what we did was we took things that were on $100,000 computer graphics workstations
+ of image processing that medical imaging people use, satellite reconnaissance people use,
+ and we took all that, put it into software and NCSA Image on the Mac.
+ So you could just move the mouse and do what it would have otherwise cost you $100,000 to do.
+ And you'd have to be an elite specialist.
+ But again, taking things that elite people knew how to do, could afford to do,
+ and making it available to the masses.
+ So by the early '90s, the next level really was collaboration software.
+ Again, something that the private sector is now beginning to do.
+ NCSA Collage was again a cross-platform Mac, DOS, Unix, synchronous collaboration environment
+ in which you could have common whiteboards, color images,
+ and a lot of what Collage has still isn't in the private sector offerings.
+ And that was like 1990, '91.
+ In fact, I remember we had a meeting in San Diego with a lot of the top government people,
+ and we did a live demo that most people that were in the room will never forget.
+ We had people at Cornell, at Pittsburgh, at NCSA, and at San Diego,
+ all on a Collage synchronous link up from their workstations.
+ And then we had a telephone conference call so that they were all simultaneously talking.
+ We had this projected, I don't know, probably a Mac, onto the wall with the speakerphone.
+ And what happened is one person would bring up a whiteboard, or they'd open up a color image,
+ and then someone else would draw a line across it,
+ and then up would come a sort of a contour map across that line of the image.
+ And they were all in this conversation.
+ And from where you were sitting in the room, it was all coming from this one speaker and one screen,
+ because everything was melded together.
+ And all of a sudden everybody got it.
+ In cyberspace, distance doesn't exist.
+ Everybody is in one point.
+ And it was a whole psychological transformation that came about from that demo.
+ Well, one of the things that we had to do as we were developing Collage
+ was not just be able to bring in remote computers, which Telnet let us do,
+ or people, which the Collage synchronicity allowed us to do, but also documents.
+ So we set up a team to go after what would be the right document retrieval mechanism.
+ And Dave Thompson, who was another one of our undergraduate, computer science undergraduate guys,
+ he found this thing called the World Wide Web.
+ And that seemed pretty cool, because it was not just documents, but it was hyperdocuments.
+ And so we put a team developing a module to go into Collage, which became the Unix version of Mosaic.
+ Mark Andresa and Eric Bina were the two Unix developers.
+ And then we gradually developed Mac and Windows versions.
+ By then, DOS had gone to Windows.
+ But again, what this was is client multi-server.
+ And it got to pick up so much momentum of its own that it sort of got dislodged from Collage
+ and just became its own thing.
+ And NCSA Mosaic, at the time it started, maybe there were, I don't know,
+ maybe 100 web servers in the world, something like that.
+ We also, at that time, developed the NCSA web server software,
+ which until recently was the most used server software.
+ And so again, we put it up on the NamUs FTP, let people bring it down, did the rapid prototyping.
+ And before there was any commercialization of it,
+ there was several million people around the world using Mosaic.
+ And what it did is it set off a non-linear growth curve that's continued to this day.
+ Once you had an easy-to-use point-and-click interface to the World Wide Web,
+ then people started looking at the servers.
+ Until then it had been mainly geeks looking at geeks.
+ And when they saw how cool stuff looked when it was put on the web,
+ people said, "Well, I have cooler stuff than that. I want people to see me."
+ And so they got their copy of NCSA web server, HTTPD,
+ and put it up their own web server and started putting their own stuff up.
+ But then there was more stuff to look at, and therefore there was more reason to download the viewer.
+ And so it just got into this bootstrap.
+ It was, in the end, all driven by narcissism.
+ I mean, it's basically people wanted to put their own stuff out that people could see who they were.
+ It was a very strange effect.
+ And then gradually, without going into the details, roughly speaking, a lot of the Mosaic programmers
+ went off and joined Marc Andreessen and Jim Clark and formed Netscape.
+ Microsoft licensed, as did a hundred other companies, the rights to use various things about Mosaic.
+ And that led to the Internet Explorer and the two dominant browsers in the business.
+ [MUSIC PLAYING]
