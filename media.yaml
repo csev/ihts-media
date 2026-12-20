@@ -14,7 +14,9 @@ entries:
   00-Intro/005-2026-05-02-Promo-Udemy.m4v:
     logical_key: 00_Intro_005_2026_05_02_Promo_Udemy
     title: '005-2026-05-02-Promo-Udemy (2:18)'
+    title_ai: 'The Origins of the Internet: A Historical Perspective (2:18)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, codebreaking, bletchley park, technological evolution, historical context, cybersecurity, online education, programming history, digital history, ihts, ihts-lecture
     size: 174282631
     sha256: fb286721157bb9c18b81b24b62130d0683a325154f3b0b2022b0eee8b954fb30
     duration: 138
@@ -22,11 +24,16 @@ entries:
     caption_media_size: 174282631
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: d3b6308e3b514600db03848a7b3ca65a53abf80d27e94cfa7136a407590a4c0b
     youtube_id: null
+    description_ai: |
+      This course explores the history, technology, and security of the Internet, tracing its development from the 1940s to the present. It covers the early days of codebreaking at Bletchley Park and the evolution of the Internet through the contributions of individuals and institutions. The course emphasizes understanding technology within its historical and social context.
   00-Intro/010-2026-05-02-Udemy-Intro.m4v:
     logical_key: 00_Intro_010_2026_05_02_Udemy_Intro
     title: '010-2026-05-02-Udemy-Intro (6:36)'
+    title_ai: 'The Evolution of the Internet: History, Technology, and Security (6:36)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, technology development, online education, ARPANET, TCP/IP, security protocols, educational technology, lecture capture, digital media, learning tools interoperability, ihts, ihts-lecture
     size: 498200347
     sha256: 7ebb28b60a5bd270ca2b728feed5f9589c44456e9b7e583747ea27c318482599
     duration: 396
@@ -34,11 +41,16 @@ entries:
     caption_media_size: 498200347
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: c24e6a68367f09a564ae58a123764577f60ae6553184203e1ec47809a78abfbd
     youtube_id: null
+    description_ai: |
+      This video explores the history and development of the Internet, from its origins in the 1990s to modern technology. It covers the journey of internet protocols, early online education, and the importance of understanding the past to navigate the future of technology. The content is drawn from a course that blends Internet history with security and teaching technologies.
   00-Intro/2026-05-07-Udemy-TecSec-Book.m4v:
     logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Book
     title: '2026-05-07-Udemy-TecSec-Book (1:05)'
+    title_ai: 'Book Companion for Internet History, Technology, and Security (1:05)'
     tags: ihts, ihts-lecture
+    tags_ai: networking, internet, protocols, packets, sketch note, translation, book, lecture, udemy, companion, architecture, ihts, ihts-lecture
     size: 81731318
     sha256: 698e319309361d4516843c29204899c565ad56bdd8c215e2a6e702fd6f8c21de
     duration: 65
@@ -46,11 +58,16 @@ entries:
     caption_media_size: 81731318
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 047e39bccab10781f4705a98d8b277954d907cf239b27a9e0e09c948001d2687
     youtube_id: null
+    description_ai: |
+      Dr. Chuck Severance introduces a book titled 'Introduction to Networking, How the Internet Works' that complements the Udemy course. The book covers protocols, packets, and layered network architecture, and is available in print and online, with translations into Spanish, Greek, and Russian. It features sketch note artwork without text, making it a visual and accessible resource for learners.
   00-Intro/2026-05-07-Udemy-TecSec-Promo-NoBook.m4v:
     logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Promo_NoBook
     title: '2026-05-07-Udemy-TecSec-Promo-NoBook (2:41)'
+    title_ai: 'Understanding the Internet: History, Technology, and Security (2:41)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, network architecture, protocol standards, networked applications, technological history, ihts, ihts-lecture
     size: 200256506
     sha256: 7b22bda7caf7b3850fcbe39a25f2003154330317bdd4852cc3f45bdfc1374ee8
     duration: 161
@@ -58,11 +75,16 @@ entries:
     caption_media_size: 200256506
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 1eadbf235d27d6afb9ff7116eea3b82e7d5ed932c10f735629b62a0ad8395544
     youtube_id: null
+    description_ai: |
+      This course provides an introduction to the technical details of the internet and networked applications, focusing on understanding ideas rather than math or programming. It includes interviews with key figures in the early internet's development and explores the history, architecture, and human aspects of technology.
   00-Intro/2026-05-07-Udemy-TecSec-Wrap.m4v:
     logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Wrap
     title: '2026-05-07-Udemy-TecSec-Wrap (1:58)'
+    title_ai: 'The Human Story Behind the Internet (1:58)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, networking concepts, collaborative development, technological evolution, protocol standards, ihts, ihts-lecture
     size: 140605693
     sha256: 21e90a36374a10d45cfa6a93927610ee249dd0aea3f3b101a4cebf14efcd9ea6
     duration: 118
@@ -70,11 +92,16 @@ entries:
     caption_media_size: 140605693
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 846146901da11816e57f4e24f1c559941fb0853b11f824cd45e39c00558dac15
     youtube_id: null
+    description_ai: |
+      This course concludes with a reflection on the collaborative efforts and historical development that have shaped the internet. It highlights the importance of understanding networking concepts in today's technological landscape, emphasizing the enduring relevance of core internet principles.
   00-Intro/2026-05-08-Udemy-PKI-Intro.m4v:
     logical_key: 00_Intro_2026_05_08_Udemy_PKI_Intro
     title: '2026-05-08-Udemy-PKI-Intro (1:05)'
+    title_ai: 'The Crazy Idea of Diffie-Hellman-Merkel (1:05)'
     tags: ihts, ihts-lecture
+    tags_ai: key exchange, cryptography, protocol development, mathematical complexity, collaborative research, ihts, ihts-lecture
     size: 81768614
     sha256: f4304c809a0fcb10f3f598fdca4c5e0d6e3a349a6b79b09fff8fd670983b78b2
     duration: 65
@@ -82,11 +109,16 @@ entries:
     caption_media_size: 81768614
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: cbac5655bc581f325df851f649521bbb521c553ed9c57dde64d9d1409dccf987
     youtube_id: null
+    description_ai: |
+      This video explores the development of the Diffie-Hellman-Merkel key exchange protocol, highlighting how the initial idea was considered unconventional and complex. The transcript explains how the concept was challenging to grasp, leading to collaboration among three researchers who eventually refined the protocol through discussion and shared understanding.
   00-Intro/900-2026-05-02-Wrap.m4v:
     logical_key: 00_Intro_900_2026_05_02_Wrap
     title: '900-2026-05-02-Wrap (1:47)'
+    title_ai: 'The Evolution of the Internet: Choices, Technology, and Human Values (1:47)'
     tags: ihts, ihts-lecture
+    tags_ai: ARPANET, packet switching, World Wide Web, policy decisions, technical choices, human values, internet evolution, network growth, collaborative efforts, internet history, ihts, ihts-lecture
     size: 97442459
     sha256: 91231d0db7017b5554b64531f43d69cb5fa0dc680e8b5a1a91e7b858aef98c95
     duration: 107
@@ -94,11 +126,16 @@ entries:
     caption_media_size: 97442459
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 82f6e9c4a166b73d82025e39550820fed5d0d4ee0079c39d53488f95e2871215
     youtube_id: null
+    description_ai: |
+      This course explores the origins of the Internet, tracing its development from early research projects to its current global infrastructure. It highlights key technologies like ARPANET, packet switching, and the World Wide Web, as well as the human and policy decisions that shaped its growth. The course emphasizes that the Internet was not inevitable, but rather the result of technical innovations, collaborative efforts, and ethical considerations.
   01-Dawn/020-BB-01-01-Bletchley-TTY33.mp4:
     logical_key: 01_Dawn_020_BB_01_01_Bletchley_TTY33
     title: 'High Stakes Research in Computing and Communication (7:15)'
+    title_ai: 'The Birth of Electronic Computing and Code-breaking at Bletchley Park (7:15)'
     tags: ihts, ihts-lecture
+    tags_ai: code-breaking, electronic computing, Bletchley Park, World War II, mechanical computer, electronic computer, cryptography, Alan Turing, Enigma, wireless communication, ihts, ihts-lecture
     size: 995028462
     sha256: ff64d0c02a3a774af0e2b8bc8977ec24b250ee893d068a44fb2d601d1f4555de
     duration: 435
@@ -106,11 +143,16 @@ entries:
     caption_media_size: 995028462
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 8ba04c707076f24ecac3b876389a3080fcd09374375c8b902bf432ab80182816
     youtube_id: Kkcx8u8ggxU
+    description_ai: |
+      This lecture explores the origins of electronic computing and the critical role of Bletchley Park during World War II. It covers the development of code-breaking technologies, the transition from mechanical to electronic computers, and the impact of wartime research on modern technology and communications.
   01-Dawn/022-2012-06-Bletchley-csev.m4v:
     logical_key: 01_Dawn_022_2012_06_Bletchley_csev
     title: 'IEEE: Alan Turing at Bletchley Park (24:03)'
+    title_ai: 'Bletchley Park and the Birth of Modern Computing (24:03)'
     tags: ihts, ihts-lecture
+    tags_ai: Bletchley Park, Enigma, Colossus, Alan Turing, cryptography, World War II, computer science, codebreaking, Polish cryptography, Winston Churchill, military communications, encryption machines, ihts, ihts-lecture
     size: 1828909854
     sha256: 62cac882b3967bdb4ba27593b06c38cd28a9e45b35ec4427f326319e42c9642e
     duration: 1443
@@ -118,11 +160,16 @@ entries:
     caption_media_size: 1828909854
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: ef9329f5446baa7bc51398d7b8acbd57eeb122125b492c2d67231054aa97b8b9
     youtube_id: 5nK_ft0Lf1s
+    description_ai: |
+      This video explores the history of Bletchley Park, a secret facility during World War II where codebreakers worked to decrypt German messages. It highlights the role of Alan Turing and others in developing early computing technologies, including the Colossus machine, which was crucial for breaking enemy encryption. The video also discusses the collaboration between British and Polish cryptanalysts and the impact of Bletchley Park on the development of computer science.
   01-Dawn/030-BB-01-02-Bletchley-TTY33.mp4:
     logical_key: 01_Dawn_030_BB_01_02_Bletchley_TTY33
     title: 'The ''First'' Electronic Computers Around the World (2:45)'
+    title_ai: 'From Mechanical to Electronic Computing (2:45)'
     tags: ihts, ihts-lecture
+    tags_ai: computing history, electronic computation, postwar technology, computer architecture, computational innovation, ihts, ihts-lecture
     size: 400129316
     sha256: aa38e4e421d6c9e3a4c81d8d0863c23046241bf11ce141b517a942d26e1944bf
     duration: 165
@@ -130,11 +177,16 @@ entries:
     caption_media_size: 400129316
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 0a0b43adc55ebd72ba901fb9b4081456d0464bc8880d58c18da219fe06d6144e
     youtube_id: h0-yRBB-Xrs
+    description_ai: |
+      This video explores the transition from mechanical to electronic computers, highlighting the collective efforts of post-war researchers who moved from code-breaking to academic and peacetime computing. It discusses the rapid development of early electronic computers and their impact on computation technology.
   01-Dawn/035-2011-12-03-Monash-csev.m4v:
     logical_key: 01_Dawn_035_2011_12_03_Monash_csev
     title: 'IEEE: Monash Museum of Computing History (6:36)'
+    title_ai: 'Understanding Interface Evolution through Historical Technology (6:36)'
     tags: ihts, ihts-lecture
+    tags_ai: interface design, computing history, technological evolution, educational technology, historical artifacts, computer architecture, operating systems, punch cards, slide rules, museum education, ihts, ihts-lecture
     size: 522070992
     sha256: 1c397f95b54e1fe2c36abe3c6f51cc4d1bc6f86b2c820b861fa0d6ebeac0eece
     duration: 396
@@ -142,11 +194,16 @@ entries:
     caption_media_size: 522070992
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 3384d0e0943f3e4c3fb706f39cf216866f9348cdc4c291e261f444449f76bffb
     youtube_id: o7_dQbKPG_Q
+    description_ai: |
+      This video explores how understanding the history of computing technology helps students grasp the evolution of interfaces and the importance of preserving technological heritage. It highlights the use of historical artifacts in teaching computer science concepts, from early calculating machines to modern interfaces, and emphasizes the value of physical artifacts in educational settings.
   01-Dawn/040-BB-01-03-Bletchley-TTY33.mp4:
     logical_key: 01_Dawn_040_BB_01_03_Bletchley_TTY33
     title: 'Post-War Computing and Communication (11:51)'
+    title_ai: 'The Dawn of Computer Networking and Early Computing (11:51)'
     tags: ihts, ihts-lecture
+    tags_ai: postwar, academia, science departments, National Science Foundation, game theory, John Nash, schizophrenia, computing applications, teletype, dial-up modems, mainframe computers, networking, early computing, telecommunications, ihts, ihts-lecture
     size: 1352033025
     sha256: 98ecdff04c05717b2fc4f9ebe747444ffcaeb788aaf3bb86ff336485f530ce08
     duration: 711
@@ -154,11 +211,16 @@ entries:
     caption_media_size: 1352033025
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 919dfc52a4179e942cda865e74982fd31b7351feea2f9d6d2dc745f15d96fdee
     youtube_id: d2oNNonKn8U
+    description_ai: |
+      This video explores the historical context of computer networking and early computing in the 1950s and 1960s. It discusses the role of academia in post-war technological advancement, the development of science departments, and the transition from research to practical computing applications. The video also includes a demonstration of an early teletype system connected to a mainframe computer, highlighting the challenges and processes of early data communication.
   01-Dawn/2012-03-Monash-IEEE.mov:
     logical_key: 01_Dawn_2012_03_Monash_IEEE
     title: '2012-03-Monash-IEEE (7:03)'
+    title_ai: 'Exploring the Origins of Computing through Museum Exhibits (7:03)'
     tags: ihts, ihts-lecture
+    tags_ai: interface design, computing history, museum exhibits, slide rule, technological evolution, computer architecture, operating systems, historical context, educational technology, ihts, ihts-lecture
     size: 79052588
     sha256: da162daa836917d6ffad90ce90592715a653fcfc88cfd801f33fee2bf95b0e00
     duration: 423
@@ -166,11 +228,16 @@ entries:
     caption_media_size: 79052588
     caption_at: 2026-12-20
     caption_by: whisper
+    ai_caption_sha256: 82fc54d709354a50248ee9f29a09ffc64dcb9ca84cd23ec7c5104f04d0776a72
     youtube_id: null
+    description_ai: |
+      This video explores how understanding the history of computing technology can enhance students' comprehension of modern interfaces and IT systems. The instructor uses museum exhibits to show the evolution of computer interfaces, from early devices like punch cards and slide rules to modern systems, emphasizing the importance of historical context in technology education.
   01-Dawn/2012-06-Bletchley-IEEE.mov:
     logical_key: 01_Dawn_2012_06_Bletchley_IEEE
     title: '2012-06-Bletchley-IEEE (24:50)'
+    title_ai: 'Bletchley Park and the Birth of Modern Computing (24:50)'
     tags: ihts, ihts-lecture
+    tags_ai: Enigma, Colossus, Bletchley Park, Alan Turing, cryptography, computer science, WWII, cryptography breaking, early computing, wireless communications, codebreaking, mathematical computation, electronic computers, WWII codebreaking, cryptography history, computer history, cybersecurity, ihts, ihts-lecture
     size: 276854286
     sha256: ea38ba3d07232791ee32c174c73f238ddad7e6e7be0555e69afeb6af3fd90f24
     duration: 1490
@@ -178,11 +245,16 @@ entries:
     caption_media_size: 276854286
     caption_at: 2026-12-20
     caption_by: whisper
+    ai_caption_sha256: 445661b59c16dea10567df13fe8c1ce8aeccb2067553791d2194e63d1c826c92
     youtube_id: null
+    description_ai: |
+      This video explores the history of Bletchley Park, the secret center where Alan Turing and others broke the Enigma code during WWII. It highlights the collaborative efforts of mathematicians, engineers, and scientists to develop early computers like the Colossus, which played a crucial role in Allied victory. The video also discusses the broader impact of Bletchley Park on the development of computer science and cybersecurity.
   02-Networking/110-BB-02-01-TTY-Bitnet.mp4:
     logical_key: 02_Networking_110_BB_02_01_TTY_Bitnet
     title: 'Early Academic Networking Research (10:00)'
+    title_ai: 'Early Networking: Teletypes, Dial-Up, and Stored-Forward Communication (10:00)'
     tags: ihts, ihts-lecture
+    tags_ai: stored_forward_networking, dial_up, leased_lines, teletype, copper_wires, network_hops, data_transfer, academic_networking, network_latency, computer_connectivity, ihts, ihts-lecture
     size: 3079299861
     sha256: 15aae2321632c0f4fbd8b5796c76a8e23a091eb1b8d26365cbe6b99ee2178caa
     duration: 600
@@ -190,11 +262,16 @@ entries:
     caption_media_size: 3079299861
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 5a183daa0c2658f8643bf05e29e3e2215cff7dad709af1cb05d237c8c71d9d3d
     youtube_id: hoza7jv2Efc
+    description_ai: |
+      This video explores the early days of computer networking in the 1960s and 1970s, focusing on the physical and technical aspects of connecting to computers, using dial-up, leased lines, and stored-forward networking. It highlights the challenges of limited resources, the cost of distance, and the evolution of academic networking.
   02-Networking/120-BB-02-02-Packets.mp4:
     logical_key: 02_Networking_120_BB_02_02_Packets
     title: 'Packet Switched Networks (11:18)'
+    title_ai: 'The Origins of the Internet: ARPANET and Packet Switching (11:18)'
     tags: ihts, ihts-lecture
+    tags_ai: packet switching, ARPANET, network reliability, data transmission, military research, internet history, ihts, ihts-lecture
     size: 3372811656
     sha256: 8412735cf39dfce845f2fff7b6a1155161d4a345bd223735a645389a917bd834
     duration: 678
@@ -202,11 +279,16 @@ entries:
     caption_media_size: 3372811656
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 591acc3e91385a2c28f841a6c2e05315be25af58ebc3a17072fd96a2c9953085
     youtube_id: AH_N9-30Ju0
+    description_ai: |
+      This video explores the history of ARPANET, a research network developed in the 1960s by the U.S. Department of Defense. It discusses the motivations behind the project, including improving computing efficiency and ensuring network reliability. The video also explains the concept of packet switching, which revolutionized data transmission and forms the foundation of the modern internet.
   02-Networking/125-2013-05-Klienrock-csev.m4v:
     logical_key: 02_Networking_125_2013_05_Klienrock_csev
     title: 'IEEE: Len Kleinrock: The Theory of Packets (10:03)'
+    title_ai: 'Pioneering Packet Switching and Network Communication (10:03)'
     tags: ihts, ihts-lecture
+    tags_ai: packet switching, network communication, mathematical model, distributed control, shared systems, computer networking, information theory, queuing theory, data transmission, communication protocols, ihts, ihts-lecture
     size: 765519357
     sha256: cf895229582f2756cee6e68b29140284223626386b5442a65b19a39dd54ccc16
     duration: 603
@@ -214,11 +296,16 @@ entries:
     caption_media_size: 765519357
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 0175a997db79a84749ca140f84dff7fa9730058a7f990abe522b0727b84fc89c
     youtube_id: qsgrtrwydjw
+    description_ai: |
+      This video explores the early development of packet switching and network communication, focusing on the work of Dr. Chuck Severance. It details his journey from MIT to developing a mathematical model for shared communications, leading to the creation of packet switching technology, which became foundational for modern networking.
   02-Networking/130-BB-02-03-TTY33-Smarr.mp4:
     logical_key: 02_Networking_130_BB_02_03_TTY33_Smarr
     title: 'Packet Switching and the ARPANET (1:11)'
+    title_ai: 'Avoiding Network Loops in Data Transmission (1:11)'
     tags: ihts, ihts-lecture
+    tags_ai: network loops, data transmission, routing protocols, internet history, packet delivery, ihts, ihts-lecture
     size: 346378880
     sha256: 8f10371621f05c18d7d9b8ec153c93a3e150c6d3efac23ac2e9add5a61091e72
     duration: 71
@@ -226,11 +313,16 @@ entries:
     caption_media_size: 346378880
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: ff146b4d82afc853254291477903da621f3b4830545eb51b1fc46cc6158e7a14
     youtube_id: 4XXUzABvBcM
+    description_ai: |
+      This video explores the problem of data packets getting stuck in loops when routing through different nodes in a network, using an analogy with postal systems. It highlights the challenges of ensuring correct data delivery in the Internet and the historical effort required to solve this issue.
   02-Networking/132-2014-03-Lo-And-Behold-IHTS.m4v:
     logical_key: 02_Networking_132_2014_03_Lo_And_Behold_IHTS
     title: 'IEEE: Len Kleinrock: The First Two Packets on the Internet (12:38)'
+    title_ai: 'The Birth of the Internet: The First Message (12:38)'
     tags: ihts, ihts-lecture
+    tags_ai: ARPANET, ASCII, network design, packet switching, UCLA, Stanford Research Institute, first message, internet history, network topology, resource sharing, ihts, ihts-lecture
     size: 959531583
     sha256: 54173e0f1084b9f1abae79d5f1120918a8f35d05250b5ccc021bc45a512db524
     duration: 758
@@ -238,11 +330,16 @@ entries:
     caption_media_size: 959531583
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 251978603930cde115fbf67b9fcd2dee16e69ed63b5de079a5f40892959523a2
     youtube_id: uY7dUJT7OsU
+    description_ai: |
+      This video explores the origins of the Internet, focusing on the first message sent over the ARPANET in 1969. It details the historical context, technical design, and the significance of the first communication between UCLA and Stanford Research Institute, which marked the beginning of the modern internet.
   02-Networking/135-2013-05-Hafner-csev.m4v:
     logical_key: 02_Networking_135_2013_05_Hafner_csev
     title: 'IEEE: Katie Hafner - The History of the APANET (11:32)'
+    title_ai: 'The Untold Story of the Internet''s Origins (11:32)'
     tags: ihts, ihts-lecture
+    tags_ai: ARPANET, internet history, Larry Roberts, Ray Tomlinson, John Postel, IPTO, DARPA, email, Domain Name System, BBN, networking, technology development, ihts, ihts-lecture
     size: 878686945
     sha256: 33808da891bae9664da3bf2d871762aa448fbeddfdc036997c6868b3642359fe
     duration: 692
@@ -250,11 +347,16 @@ entries:
     caption_media_size: 878686945
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: a6c62c5fdf9fc266bbb77811a216c8751615294abc38ecb6f697cfb79c236cd1
     youtube_id: pJ51RMAjLGI
+    description_ai: |
+      This video explores the early history of the internet, focusing on the development of ARPANET, the key figures involved, and the challenges faced in bringing this revolutionary technology to life. It includes personal anecdotes, historical insights, and the impact of key individuals like Larry Roberts, Ray Tomlinson, and John Postel.
   02-Networking/140-BB-02-04-TTY33-Smarr.mp4:
     logical_key: 02_Networking_140_BB_02_04_TTY33_Smarr
     title: 'Supercomputers as Technology Drivers (3:36)'
+    title_ai: 'From 60 Computers to the Internet (3:36)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, computer network, national science foundation, supercomputer, research project, technology development, academic research, network infrastructure, cybersecurity, information technology, ihts, ihts-lecture
     size: 1096464068
     sha256: 0154e4588c962ba22403707a4dddfa3f044cc25931b087520db0d313f3b385f0
     duration: 216
@@ -262,11 +364,16 @@ entries:
     caption_media_size: 1096464068
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: be212b11f33a66f088c92722e8fff72adcc0d0c4b174326c039343eea2ccb411
     youtube_id: 8v92r7BU0_4
+    description_ai: |
+      This video explores the evolution of the internet from a small network of 60 computers in the 1970s to a global network. It discusses the challenges of funding and maintaining early computer systems, the role of the National Science Foundation, and the key figure of Larry Smarr in transforming the network into a widely used resource.
   02-Networking/150-BB-02-05-TTY33-Smarr.mp4:
     logical_key: 02_Networking_150_BB_02_05_TTY33_Smarr
     title: '150-BB-02-05-TTY33-Smarr (10:57)'
+    title_ai: 'Supercomputing and Academic Research Access (10:57)'
     tags: ihts, ihts-lecture
+    tags_ai: supercomputing, federal policy, academic research, internet development, computational resources, Cold War, ARPANET, networking, national science foundation, technological advancement, ihts, ihts-lecture
     size: 3615480681
     sha256: 88d2bd41c628bc7a37c56d4d9e8ca2b905c4bef9da6188c191237d512c8ec3c8
     duration: 657
@@ -274,11 +381,16 @@ entries:
     caption_media_size: 3615480681
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 7727ab021af2b5c0401084f0ad1711bc768bbeadc4d975f5bb7811c75d7c971c
     youtube_id: null
+    description_ai: |
+      This video explores the history of supercomputing and its role in academic research, focusing on the challenges faced by researchers in accessing these powerful tools. It highlights the shift in federal policy, the impact of Cold War-era priorities, and the eventual development of the internet as a result of efforts to improve access to computational resources in academia.
   03-Internet/2013-04-Smarr-IEEE.mov:
     logical_key: 03_Internet_2013_04_Smarr_IEEE
     title: 'Larry Smarr: A Network ''Just for Supercomputers'' (13:40)'
+    title_ai: 'NCSA''s Role in Shaping the Internet (13:40)'
     tags: ihts, ihts-lecture
+    tags_ai: Telnet, NCSA Image, Mosaic, ARPANET, client-server, open-source, internet history, software distribution, network infrastructure, scientific visualization, collaboration software, ihts, ihts-lecture
     size: 154181277
     sha256: 359c8d05001d05b69bf3c4dc4eb18cd03b296d49961ba01c27d3a6a64e53bbbe
     duration: 820
@@ -286,11 +398,16 @@ entries:
     caption_media_size: 154181277
     caption_at: 2026-12-20
     caption_by: whisper
+    ai_caption_sha256: 8df886ca7c9ad4d83f6b5811b23b9848c01b11ff68600bb0abd40ef9566ed0a4
     youtube_id: IvSppInW8uA
+    description_ai: |
+      This video explores the pioneering work of NCSA in developing critical internet technologies like Telnet, NCSA Image, and Mosaic, which helped transform the internet from a specialized research tool into a widely accessible network. The narrative highlights the shift from ARPANET to a broader, more user-friendly internet, emphasizing the importance of open-source distribution and innovation in shaping modern internet culture.
   03-Internet/210-BB-03-01-Smarr-99.mp4:
     logical_key: 03_Internet_210_BB_03_01_Smarr_99
     title: 'From Super Computers to NSFNet (3:13)'
+    title_ai: 'The Rise of the Merit Network (3:13)'
     tags: ihts, ihts-lecture
+    tags_ai: leased lines, network protocols, supercomputer centers, telecom lobbying, network infrastructure, research networks, NSF network, Merit Network, internet history, network development, ihts, ihts-lecture
     size: 537239331
     sha256: c7973bafad7abeff347aadeee96d4af7b3e9a845c8b71612f54ef62620b3a722
     duration: 193
@@ -298,11 +415,16 @@ entries:
     caption_media_size: 537239331
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 9a53331d91d80677739fe7df1777b70afe588e31fce91139df7d726556dad1a5
     youtube_id: _ZoblDYCcyM
+    description_ai: |
+      This video explores the development of the Merit Network, focusing on the University of Michigan's efforts to build a network despite not securing a supercomputer center. It highlights the role of telecom lobbyists, the use of leased lines, and the transition from research to production networks in the early days of internet history.
   03-Internet/215-2014-04-DVH-NSFNet-csev.m4v:
     logical_key: 03_Internet_215_2014_04_DVH_NSFNet_csev
     title: 'IEEE: Doug Van Houweling - Building the NSFNet (11:44)'
+    title_ai: 'The Birth of NSFNET and the Evolution of Internet Technology (11:44)'
     tags: ihts, ihts-lecture
+    tags_ai: NSFNET, supercomputing, TCP/IP, routing protocols, T1 circuits, DS3, IBM, MCI, internet backbone, network evolution, technical innovation, ihts, ihts-lecture
     size: 889298849
     sha256: 9ed81a2eebb843774517456384964756d48f439a7976089ddd9841f79dcb4bf9
     duration: 704
@@ -310,11 +432,16 @@ entries:
     caption_media_size: 889298849
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 4b958a8986da1272c777ef61e542a65e6355ab9098c125b7db415b0e7606fd46
     youtube_id: eThPe_obLIc
+    description_ai: |
+      This video explores the historical development of the NSFNET, focusing on the collaboration between the University of Michigan, IBM, MCI, and other organizations to create the early backbone of the internet. It details the challenges faced in establishing the network, the technical innovations required, and the eventual transition from T1 to DS3 technology. The narrative also touches on the political and business decisions that shaped the future of the internet.
   03-Internet/220-BB-03-02-Smarr-99.mp4:
     logical_key: 03_Internet_220_BB_03_02_Smarr_99
     title: 'Expanding NSFNet Around the World (2:21)'
+    title_ai: 'Building the Early Internet: A University''s Role (2:21)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, network design, university research, technology development, network growth, internet infrastructure, networking evolution, early internet, network operations, computer science, ihts, ihts-lecture
     size: 418080857
     sha256: 7ef5dae25f6ca9842d51a0866937c1ee0d2f74252a92f970216476e304b28109
     duration: 141
@@ -322,11 +449,16 @@ entries:
     caption_media_size: 418080857
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: adc40ba405a523282a3b8317f9e964332107f40d7dc2a6519ad3c379307e46ff
     youtube_id: qVHztKqRtCU
+    description_ai: |
+      This video explores the historical development of early internet technology, focusing on the University of Michigan's role in creating a fast-growing network. It highlights the challenges faced by pioneers like Larry Smarr, the innovative approach to securing funding, and the impact of the network on campus and national connectivity.
   03-Internet/225-2014-Nii-Quaynor-csev.m4v:
     logical_key: 03_Internet_225_2014_Nii_Quaynor_csev
     title: 'IEEE: Nii Quaynor: Bringing the Internet to Africa (12:25)'
+    title_ai: 'Building Connectivity in Africa: Private Sector and Community Efforts (12:25)'
     tags: ihts, ihts-lecture
+    tags_ai: internet infrastructure, private sector, academic collaboration, regional cooperation, technical standards, African Network Operators Group, internet governance, community development, internet policy, network operators, ihts, ihts-lecture
     size: 924210268
     sha256: 94e819bf7b4dcf4e3e570df108ed41b07ebd0b05e6556783a4b9c02c0d49469e
     duration: 745
@@ -334,11 +466,16 @@ entries:
     caption_media_size: 924210268
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 07f3ddf3d6ea8b7b001340e21347d22b39e60a331cdbae5a55a45c482b10cbab
     youtube_id: 5LXvSs_zugk
+    description_ai: |
+      This video explores how internet infrastructure development in Africa has been driven by private sector initiatives, academic collaboration, and community-driven efforts. It highlights the role of individuals and organizations in overcoming government inertia, fostering regional cooperation, and establishing technical standards. The discussion includes examples from Ghana, Egypt, South Africa, and other countries, as well as the evolution of the African Network Operators Group and the challenges of creating shared consensus in a decentralized environment.
   04-Web/230-BB-03-03-Smarr-99.mp4:
     logical_key: 04_Web_230_BB_03_03_Smarr_99
     title: '230-BB-03-03-Smarr-99 (3:38)'
+    title_ai: 'The Evolution of Internet Access and CERNets (3:38)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, academic networks, CERN, high-energy physics, internet expansion, network policies, CERNets, doo-wop, particle physics, internet culture, ihts, ihts-lecture
     size: 609381073
     sha256: 2510dbd458b2e9ea21ac86f8c61468f5bd1f6841a3b33cd724b1878eff96593f
     duration: 218
@@ -346,11 +483,16 @@ entries:
     caption_media_size: 609381073
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 1a8affb35f0ec4a08b4870589ab8a15d5a2b4e7730a54037f9201cd3bc68a4c1
     youtube_id: null
+    description_ai: |
+      This video explores the history of internet access, focusing on its early academic use and the expansion to non-academic users. It also highlights the role of CERN in the development of the internet, including the famous CERNets band and their connection to internet and physics themes.
   04-Web/240-BB-03-04-Smarr-99.mp4:
     logical_key: 04_Web_240_BB_03_04_Smarr_99
     title: 'The World-Wide-Web Emerges at CERN (4:06)'
+    title_ai: 'The Collider''s Love (4:06)'
     tags: ihts, ihts-lecture
+    tags_ai: network, collider, affection, technology, relationship, failure, dependency, communication, emotional neglect, programming, ihts, ihts-lecture
     size: 1242719886
     sha256: 3687840515bab570cfa26304bf2751cf0be69953524eff359c101d9adec274f2
     duration: 246
@@ -358,11 +500,16 @@ entries:
     caption_media_size: 1242719886
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: a35dcdfcb53d72ad2bbefee87ed5dadb9fb8e54ccaa9ce8e4c8f07304f9b5abc
     youtube_id: 1GOEhGBCn24
+    description_ai: |
+      This song uses metaphor to critique technological dependency and emotional neglect in a relationship, highlighting issues such as network failures, unreturned affection, and exclusive devotion to technology over a human partner.
   04-Web/250-BB-03-05-Smarr-99.mp4:
     logical_key: 04_Web_250_BB_03_05_Smarr_99
     title: '250-BB-03-05-Smarr-99 (8:05)'
+    title_ai: 'CERN Visits and Technological Experiences (8:05)'
     tags: ihts, ihts-lecture
+    tags_ai: CERN, Synch-O-Matic, pit tour, physicists, blues band, collaborative work, technology, internet history, educational video, scientific research, ihts, ihts-lecture
     size: 2531797611
     sha256: 079c2d32570ba4f45910e7257717ac3da22a5813e812c0ab7e69c6e28ff09135
     duration: 485
@@ -370,11 +517,16 @@ entries:
     caption_media_size: 2531797611
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 00be3257fd65bac7349d836fe7a95a2539205e4f5560ff641ed9c9db415e0f22
     youtube_id: null
+    description_ai: |
+      This video shares Dr. Chuck's personal experiences visiting CERN, including his work with Synch-O-Matic software, a tour of the CERN pit, and a unique encounter with physicists who also form a blues band. It highlights the blend of science, technology, and culture at CERN.
   04-Web/260-BB-03-06-Smarr-99.mp4:
     logical_key: 04_Web_260_BB_03_06_Smarr_99
     title: '260-BB-03-06-Smarr-99 (10:34)'
+    title_ai: 'The Birth of the World Wide Web (10:34)'
     tags: ihts, ihts-lecture
+    tags_ai: World Wide Web, CERN, Robert Caillou, Tim Berners-Lee, HTML, URL, Internet, Gopher, Mosaic, Web development, academic research, information sharing, ihts, ihts-lecture
     size: 3569899735
     sha256: f37393d7c693ef448c4074766414ed81c5a5c62e8bb2907a6cea1ee67efd1b34
     duration: 634
@@ -382,11 +534,16 @@ entries:
     caption_media_size: 3569899735
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 5196fd76e45f2eea3c83e7b43d7f2ba0cff940c4c7dff5dc8b9bc7fe822dfbbc
     youtube_id: null
+    description_ai: |
+      This video explores the early development of the World Wide Web, focusing on its origins at CERN in 1990. It features an interview with Robert Caillou, one of the co-inventors of the Web, discussing the motivations behind creating the Web, its impact on information sharing, and its evolution beyond academic use. The conversation also touches on the challenges of making the Web accessible and the role of early technologies like Gopher and Mosaic.
   04-Web/270-BB-03-07-Smarr-99.mp4:
     logical_key: 04_Web_270_BB_03_07_Smarr_99
     title: '270-BB-03-07-Smarr-99 (8:40)'
+    title_ai: 'The Evolution of the Web and Early Internet Design (8:40)'
     tags: ihts, ihts-lecture
+    tags_ai: web history, html evolution, internet design, early network technology, cern web server, database access, web server development, ihts, ihts-lecture
     size: 2032146854
     sha256: b629b72667d9b7ef8e14ab2970d9f80456334f59de04cd8d7c1a30e99ee259de
     duration: 520
@@ -394,11 +551,16 @@ entries:
     caption_media_size: 2032146854
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 5290a0f8accafe931e73adc4bca418b61fdf6d8107fc985a5bfc457f567985c9
     youtube_id: null
+    description_ai: |
+      This video explores the history of the internet, focusing on early design choices and the development of the World Wide Web. It covers the creator's experiences in the 1990s, the challenges of early network technology, and the pivotal moment when the web gained widespread interest at a scientific conference.
   04-Web/280-BB-03-08-Smarr-99.mp4:
     logical_key: 04_Web_280_BB_03_08_Smarr_99
     title: '280-BB-03-08-Smarr-99 (7:41)'
+    title_ai: 'The Evolution of the Web and Gopher (7:41)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, web development, gopher protocol, search engine, steve jobs, next computer, internet engineering, network technology, hypertext, campus-wide information system, ihts, ihts-lecture
     size: 1991310042
     sha256: 80af5c395258c08de09319aa27eb7b95042abf3e51bc18434fe5db87d1530186
     duration: 461
@@ -406,11 +568,16 @@ entries:
     caption_media_size: 1991310042
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: bcabbb5a89b3a91cd4b13ece7f942d9e99556d03b5508c1d89645834a964b728
     youtube_id: null
+    description_ai: |
+      This video explores the history of the World Wide Web and its early competitors, focusing on the development of search engines, the role of Gopher in the early internet, and the influence of Steve Jobs on the internet's formation. It highlights key technological advancements and the factors that contributed to the Web's eventual success.
   04-Web/285-2011-11-Insight-Steve-csev.m4v:
     logical_key: 04_Web_285_2011_11_Insight_Steve_csev
     title: 'IEEE: The Second Order Effects of Steve Jobs (11:50)'
+    title_ai: 'The Role of Apple and Next Technology in the Early Web Revolution (11:50)'
     tags: ihts, ihts-lecture
+    tags_ai: NextStep, web browser, web server, Next workstation, Internet history, World Wide Web, Steve Jobs, Apple, software development, multimedia experience, ihts, ihts-lecture
     size: 934632135
     sha256: 84da2b4a9cf90023130e68da38a6213b0547a368657527e00aaf4d3e51b7a27c
     duration: 710
@@ -418,11 +585,16 @@ entries:
     caption_media_size: 934632135
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: db0755d32f59010dc90d3ee940272d89ace3b9aa991717333b2ea286ff85b57b
     youtube_id: ia1bi1T4FY0
+    description_ai: |
+      This video explores how Steve Jobs' Apple and Next technologies influenced the development of the Internet and World Wide Web. It discusses the impact of NextStep development environments, the role of Next workstations in early web innovation, and how these technologies helped shape the multimedia experience of the web.
   05-Growth/310-BB-04-01-Mosiac-99.mp4:
     logical_key: 05_Growth_310_BB_04_01_Mosiac_99
     title: 'Mosaic at NCSA - The Browser for Everybody (3:53)'
+    title_ai: 'The Birth of the Web: NCSA and Mosaic (3:53)'
     tags: ihts, ihts-lecture
+    tags_ai: web browser, HTTP protocol, NCSA, Mosaic, World Wide Web, open source, software development, internet history, university of illinois, netscape, ihts, ihts-lecture
     size: 452824238
     sha256: 5dbf7c07b287e2df8c6a8825f4814a91f47e15d0938e2ccdf6e0ac43f06e7bb2
     duration: 233
@@ -430,11 +602,16 @@ entries:
     caption_media_size: 452824238
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: a85b9ec302beef65d7fe53376e2a3a70f651347d16bba7621aa697d8ec0999f0
     youtube_id: nha6lj1obHA
+    description_ai: |
+      This video explores the early development of the World Wide Web, focusing on the role of the National Center for Supercomputing Applications (NCSA) at the University of Illinois Urbana-Champaign. It highlights the creation of the first web browser, Mosaic, which enabled average users to access the web, and the transition of the web from an academic tool to a commercial platform through the formation of Netscape.
   05-Growth/315-2014-02-Hardin-IHTS.m4v:
     logical_key: 05_Growth_315_2014_02_Hardin_IHTS
     title: 'IEEE: Joseph Hardin: NCSA Mosaic (13:33)'
+    title_ai: 'NCSA Mosaic and the Birth of the Web (13:33)'
     tags: ihts, ihts-lecture
+    tags_ai: NCSA, Mosaic, web browser, TCP/IP, open source, supercomputing, collaboration tools, networking, internet history, computational science, ihts, ihts-lecture
     size: 1026613593
     sha256: f7dbc6ef89af0fe93b7141077a9d25f01a9a1dccd2b4a9bc5794be744679f374
     duration: 813
@@ -442,11 +619,16 @@ entries:
     caption_media_size: 1026613593
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 811629e7875aab61ad13ff1568484a90e7b4777e3647f421b39e07dc3ac7d70e
     youtube_id: -c8iWUh3Sv4
+    description_ai: |
+      This video explores the development of the NCSA Mosaic web browser, its impact on the early internet, and the collaborative environment at the National Center for Supercomputing Applications. It highlights the vision behind the project, the role of key individuals, and the transition from academic research to widespread adoption of web technologies.
   05-Growth/320-BB-04-02-Mosiac-99.mp4:
     logical_key: 05_Growth_320_BB_04_02_Mosiac_99
     title: 'The Year of the web (1994) (4:03)'
+    title_ai: 'The Rise and Fall of Netscape and the Birth of Firefox (4:03)'
     tags: ihts, ihts-lecture
+    tags_ai: Netscape, Microsoft, JavaScript, Mozilla, Firefox, World Wide Web Consortium, TCP/IP, open source, distributed computing, browser competition, ihts, ihts-lecture
     size: 859932565
     sha256: 20962f90e4657804c876e4332d9a74eb84c01edf0d4af229fbeccbe545fff2cd
     duration: 243
@@ -454,11 +636,16 @@ entries:
     caption_media_size: 859932565
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: a74ee72f17ff3cb9f2b30b53bd83e7f54f55b815b6b121ec9538da3bbde07625
     youtube_id: M76fsYsp4u0
+    description_ai: |
+      This video explores the history of Netscape, its competition with Microsoft, and the eventual emergence of Firefox from the Mozilla Foundation. It covers key events like the release of Mosaic, the development of JavaScript, and the transition from proprietary to open-source software.
   05-Growth/323-2011-12-16-Mozilla-Brendan-csev.m4v:
     logical_key: 05_Growth_323_2011_12_16_Mozilla_Brendan_csev
     title: 'IEEE: Brendan Eich - Creating JavaScript (11:27)'
+    title_ai: 'The Birth and Evolution of JavaScript (11:27)'
     tags: ihts, ihts-lecture
+    tags_ai: JavaScript, Netscape, web development, programming language, browser, Java, HTML, web standards, web security, web history, programming paradigms, web technologies, ihts, ihts-lecture
     size: 903138485
     sha256: 33f2f271a9608b103b20626357ff99f2bb83a3f1e11960bd92c0fc53a5946954
     duration: 687
@@ -466,11 +653,16 @@ entries:
     caption_media_size: 903138485
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: e2f292cfc2d1fd174aa9112d8213cde7c07621e5f3553e2f5af3ea28fb5f6a30
     youtube_id: IPxQ9kEaF8c
+    description_ai: |
+      This video explores the origins of JavaScript, its development at Netscape, and its evolution into a widely-used programming language for web development. It discusses the motivations behind creating JavaScript, its design philosophy, and its impact on the web ecosystem.
   05-Growth/326-2012-11-09-Mitchell-csev.m4v:
     logical_key: 05_Growth_326_2012_11_09_Mitchell_csev
     title: 'IEEE: Mitchell Baker - Mozilla Foundation (18:32)'
+    title_ai: 'Open Source Evolution and the Rise of Firefox (18:32)'
     tags: ihts, ihts-lecture
+    tags_ai: open source, Netscape, Mozilla, Firefox, browser, software development, project management, community collaboration, web history, technology evolution, ihts, ihts-lecture
     size: 1410146110
     sha256: 5b84a502d247804dccac410ca9986c599c66cce462d4ec9357075d6925cb5370
     duration: 1112
@@ -478,11 +670,16 @@ entries:
     caption_media_size: 1410146110
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 0f603dbc79029b63b5c525a28e9cb21bbf59dc0039b98bbc182b484c5976b2dc
     youtube_id: M-CYRO0PwQs
+    description_ai: |
+      This video explores the history of Netscape, the challenges of open source development, and the eventual rise of Firefox. It details the transition from Netscape Navigator to Mozilla, the internal tensions within the organization, and the eventual creation of a successful open source project that changed the browser landscape.
   05-Growth/330-BB-04-03-Mosaic-99.mp4:
     logical_key: 05_Growth_330_BB_04_03_Mosaic_99
     title: '330-BB-04-03-Mosaic-99 (1:22)'
+    title_ai: 'The Future of the Web and Cultural Revolution (1:22)'
     tags: ihts, ihts-lecture
+    tags_ai: web revolution, cultural revolution, internet history, web conference, technological advancement, ihts, ihts-lecture
     size: 333311207
     sha256: d684e284736f482e8ce450fdcf9552d8c833b48d905d2bd24c46466a0777947a
     duration: 82
@@ -490,11 +687,16 @@ entries:
     caption_media_size: 333311207
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 61431297f9bbe5f3429eb8d90adcd2957ddeb68328d2f5ab3b092053b3246af6
     youtube_id: null
+    description_ai: |
+      Dr. Chuck discusses his visit to the World Wide Web Conference and talks with Tim Berners-Lee about the future of the web. He explores the potential for a cultural revolution following the technological advancements of the internet.
   05-Growth/340-BB-04-04-Mosaic-99.mp4:
     logical_key: 05_Growth_340_BB_04_04_Mosaic_99
     title: '340-BB-04-04-Mosaic-99 (12:57)'
+    title_ai: 'The Vision and Impact of the Internet: From Tim Berners-Lee to Amazon and Open Source (12:57)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, web development, open source, Tim Berners-Lee, Jeff Bezos, Amazon, software foundation, web servers, dot-com crash, internet security, ihts, ihts-lecture
     size: 3276338282
     sha256: c3a1849f4ebd82caa68b12591cfb8a4fe44715778bd5ad9b100d49f2489d753d
     duration: 777
@@ -502,11 +704,16 @@ entries:
     caption_media_size: 3276338282
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 3c02e70c135f7367ba37f2b79c057c4f2067c22b888cee40afc22ce25ba51d4c
     youtube_id: null
+    description_ai: |
+      This video explores the early vision of the internet, the role of key figures like Tim Berners-Lee and Jeff Bezos in shaping its development, and the influence of open source software in driving technological progress. It highlights the growth of the web, the challenges of internet security, and the importance of maintaining the internet's open nature.
   05-Growth/342-1999-Stallman-IHTS.m4v:
     logical_key: 05_Growth_342_1999_Stallman_IHTS
     title: '342-1999-Stallman-IHTS (2:39)'
+    title_ai: 'Freedom in Software and Knowledge Sharing (2:39)'
     tags: ihts, ihts-lecture
+    tags_ai: free software, proprietary software, user freedom, open-source, community collaboration, web encyclopedia, software development, digital rights, knowledge sharing, ihts, ihts-lecture
     size: 198690624
     sha256: a2434923df75915c25c9ce55a5e3b8635f4aa8793a08312da31c1f63fdd81bd6
     duration: 159
@@ -514,11 +721,16 @@ entries:
     caption_media_size: 198690624
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: f21a4a5300d500714603723e5e7587885e8bccce9f3fc138b54168ec2c0cc737
     youtube_id: null
+    description_ai: |
+      This video explores the principles of free software, its contrast with proprietary software, and the role of community in open-source development. It also discusses the potential of the World Wide Web as a free encyclopedia, emphasizing user freedom and collaborative creation.
   05-Growth/344-2012-10-Behlendorf-csev.m4v:
     logical_key: 05_Growth_344_2012_10_Behlendorf_csev
     title: 'IEEE: Brian Behlendorf on the Apache Software Foundation (10:36)'
+    title_ai: 'The Birth of Open Source: Apache and the Collaborative Web (10:36)'
     tags: ihts, ihts-lecture
+    tags_ai: open_source, apache_project, meritocracy, right_to_fork, software_development, collaboration, web_server, open_source_license, community_contribution, software_industry, ihts, ihts-lecture
     size: 805638803
     sha256: 3ad882f46e6299be1ef43520c3b5b003269cf85d72eccfff18c7672859f68e88
     duration: 636
@@ -526,11 +738,16 @@ entries:
     caption_media_size: 805638803
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 22c833da6609c0a754b663d6a7e9dcf4fa087e2354a877ec26f4f5b50442eb82
     youtube_id: 6kRMlfIBMCY
+    description_ai: |
+      This video explores the origins of the Apache project, detailing how a group of webmasters formed a collaborative community to improve and maintain a free web server. It highlights the principles of open source, meritocracy, and the right to fork, and how these concepts have influenced the development of other open source projects like Linux. The video also touches on the transition from open source to commercial applications and the role of collaboration in software development.
   05-Growth/346-2012-11-Rasmus-csev.m4v:
     logical_key: 05_Growth_346_2012_11_Rasmus_csev
     title: '346-2012-11-Rasmus-csev (7:12)'
+    title_ai: 'The Birth and Growth of PHP (7:12)'
     tags: ihts, ihts-lecture
+    tags_ai: web browser, open source, PHP, CGI scripts, C programming, collaboration, software development, internet history, community contribution, code patches, version control, ihts, ihts-lecture
     size: 546722967
     sha256: 27ca249ea465d33694b9814075fe09c3b1e818078ed92586653e387eff27fd85
     duration: 432
@@ -538,11 +755,16 @@ entries:
     caption_media_size: 546722967
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 6b79719e937f2c22ef65615e811aa1e23ae4408e6ddc945675d8086af53b6dce
     youtube_id: null
+    description_ai: |
+      This video explores the origin of PHP, starting with the author's interest in the web in 1993, the creation of PHP as a productivity tool, its evolution into an open-source project, and the collaborative development model that allowed it to grow. It highlights the importance of community, low barriers to entry, and the philosophy behind PHP's development.
   05-Growth/350-BB-04-05-Mosaic-99.mp4:
     logical_key: 05_Growth_350_BB_04_05_Mosaic_99
     title: '350-BB-04-05-Mosaic-99 (0:16)'
+    title_ai: 'The Origins of the Internet (0:16)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, technological development, digital evolution, historical context, online infrastructure, ihts, ihts-lecture
     size: 182930376
     sha256: 258df014d884511b1f81bab95010ba4ed977bc30087fe3b479a1a08f4f0b89df
     duration: 16
@@ -550,11 +772,16 @@ entries:
     caption_media_size: 182930376
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: a8f5bc69bde8bc36b7ddc89aac884d86c5f74049fefe7f62160a50858c9f398b
     youtube_id: null
+    description_ai: |
+      This lecture explores the historical development of the internet, focusing on its origins and evolution rather than its current functions. The speaker thanks the audience for their attention and looks forward to the next session.
   06-Link/2012-10-08-Vint-csev.m4v:
     logical_key: 06_Link_2012_10_08_Vint_csev
     title: 'IEEE: Vint Cerf on the History of Packets (15:29)'
+    title_ai: 'The Birth and Evolution of Packet Switching (15:29)'
     tags: ihts, ihts-lecture
+    tags_ai: packet switching, message switching, queuing theory, network routing, ARPANET, TCP/IP, internet protocol, data communication, distributed communications, network architecture, ihts, ihts-lecture
     size: 1177076497
     sha256: eca9212e7dd4ece407d4259dd3f4e38598f35a0918ce246625ea7b006c2d67e9
     duration: 929
@@ -562,11 +789,16 @@ entries:
     caption_media_size: 1177076497
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: c04d5a099a52296129c5ab47988db13301c26f208bfb6e43319ba8fa80d0fc09
     youtube_id: jZJzNWOY0QI
+    description_ai: |
+      This video explores the history and development of packet switching, focusing on key figures and milestones from the 1960s to 1970s. It covers the early theoretical work by Len Kleinrock, the military-driven research by Paul Barron, the experimental demonstrations by Larry Roberts, and the eventual standardization of TCP/IP by Bob Kahn and Vint Cerf. The video highlights the transition from message switching to packet switching and the creation of the ARPANET, which laid the foundation for the modern internet.
   06-Link/2013-03-Metcalfe-csev.m4v:
     logical_key: 06_Link_2013_03_Metcalfe_csev
     title: 'IEEE: Bob Metcalfe: Ethernet at Forty (years old) (16:25)'
+    title_ai: 'Inventing Ethernet: From ALOHA to Modern Networks (16:25)'
     tags: ihts, ihts-lecture
+    tags_ai: Ethernet, ALOHA network, Manchester encoding, packet switching, LAN, coax cable, collision detection, network topology, digital signal, cable television, network standards, ihts, ihts-lecture
     size: 1249163910
     sha256: 4ff16b750c1a0214fa490aaa965242e25bad9fa552c960bad73bf35816270df8
     duration: 985
@@ -574,11 +806,16 @@ entries:
     caption_media_size: 1249163910
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 97bb21d392b3a3b0bb98eac51e8264bdfcebee803643bd5479402656b833038d
     youtube_id: m_agCPNGOzU
+    description_ai: |
+      This video explores the early development of Ethernet, focusing on the challenges of connecting personal computers in the 1970s. It details the invention of the ALOHA network, the transition to Ethernet, and the technical solutions that enabled high-speed data transmission. The narrative includes the creation of the first laser printer, the design of the network hardware, and the evolution of Ethernet standards over time.
   06-Link/CC-01-Link.mp4:
     logical_key: 06_Link_CC_01_Link
     title: 'Introduction: Link Layer (25:58)'
+    title_ai: 'Packet Networking and the Internet''s Layered Architecture (25:58)'
     tags: ihts, ihts-lecture
+    tags_ai: packet networking, hops, TCP/IP, link layer, Ethernet, carrier sense, media access, network architecture, internet history, packet switching, network infrastructure, ihts, ihts-lecture
     size: 2763350531
     sha256: 8c0c5554dbcf33dade58014c585d1696ccd68811eb13bf01f2cffa61e787b8fb
     duration: 1558
@@ -586,11 +823,16 @@ entries:
     caption_media_size: 2763350531
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 03a81426d7fd6340ead0918f85fa2d103715cfd9eefa371f8480d3b2d4cd7009
     youtube_id: LBigxrdgKtY
+    description_ai: |
+      This video explores the evolution of network technology, focusing on packet networking and the layered architecture of the Internet. It explains how data is transmitted across the network through packets, the concept of hops, and the development of the TCP/IP model. The video also covers the link layer, carrier sense media access, and the historical context of Ethernet and the Internet's infrastructure.
   06-Link/CC-02-IP.mp4:
     logical_key: 06_Link_CC_02_IP
     title: 'The InterNetwork Protocol (IP) (35:25)'
+    title_ai: 'Understanding IP Addresses and Network Routing (35:25)'
     tags: ihts, ihts-lecture
+    tags_ai: ip address, network routing, packet switching, traceroute, dynamic host configuration, network address translation, internet protocol, router tables, network prefix, data transmission, ihts, ihts-lecture
     size: 3771708411
     sha256: 61f65890757ca425320af438d733fb04bd723c9973f06ad9a7df7b99893498e5
     duration: 2125
@@ -598,11 +840,16 @@ entries:
     caption_media_size: 3771708411
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: edb68ca5702c8d5f67de40882b3cc891f973efdd09b9a3e48fefe05a92964808
     youtube_id: k1yggqTgw6Q
+    description_ai: |
+      This video explores the design and functionality of IP addresses, network routing, and how data is transmitted across the internet. It covers the concept of network prefixes, dynamic IP configuration, and the role of routers in moving packets through the internet. The discussion also includes the use of traceroute to diagnose network issues and the importance of simplifying complex problems in network design.
   06-Link/CC-03-DNS.mp4:
     logical_key: 06_Link_CC_03_DNS
     title: 'DNS - The Domain Name System (7:33)'
+    title_ai: 'Domain Name System Overview (7:33)'
     tags: ihts, ihts-lecture
+    tags_ai: domain name system, ip address, internet architecture, domain hierarchy, subdomain, network address, geolocation, distributed database, caching, domain ownership, ihts, ihts-lecture
     size: 801622206
     sha256: 5acf075ede3e5bb1be083cdc5f4238b73b24ecc94393b9d1aed987e74cc0804e
     duration: 453
@@ -610,11 +857,16 @@ entries:
     caption_media_size: 801622206
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 2d9e48a1ca33e4f923615ee61af86c5b2ad09092b78d96276952fbf81c88ddcb
     youtube_id: 4wCtinJrBLw
+    description_ai: |
+      This video explains the domain name system, its role in converting user-friendly names to IP addresses, and how it functions within the internet architecture. It covers the hierarchy of domain names, ownership, and the process of assigning subdomains.
   07-TCP/2011-12-10-Van-csev.m4v:
     logical_key: 07_TCP_2011_12_10_Van_csev
     title: 'IEEE: Van Jacobson - The Slow Start Algorithm (11:25)'
+    title_ai: 'TCP''s Clock and the Birth of the Internet (11:25)'
     tags: ihts, ihts-lecture
+    tags_ai: TCP, bandwidth, network protocol, packet filter, internet history, network performance, Berkeley Unix, TCP/IP, packet timing, network congestion, ihts, ihts-lecture
     size: 900825999
     sha256: 11dbcc2479a847bfc7b0ca44f8ae52d14e01e33e1be4e50cb6c12fd98e6319fb
     duration: 685
@@ -622,11 +874,16 @@ entries:
     caption_media_size: 900825999
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 0361130ff3c1ac9b6b97d04aaa181709a7ae28b51148a92805c1485ce648af7c
     youtube_id: QP4A6L7CEqA
+    description_ai: |
+      This video explores the challenges of connecting different network speeds and how TCP protocol was adapted to handle varying bandwidths. It discusses the early issues with network performance, the role of packet timing, and the development of TCP/IP, including the creation of the Berkeley Packet Filter (BPF) and the collaborative effort that led to the widespread adoption of TCP.
   07-TCP/CC-04-TCP.mp4:
     logical_key: 07_TCP_CC_04_TCP
     title: 'Transport Layer (9:20)'
+    title_ai: 'TCP and IP: The Internet''s Reliable Data Transfer (9:20)'
     tags: ihts, ihts-lecture
+    tags_ai: TCP, packet acknowledgment, retransmission, network reliability, flow control, internet protocol, transport layer, data transfer, ihts, ihts-lecture
     size: 991648056
     sha256: ca78f7e1ecbd0441d7c2c531e5030d6115f6b482748e842d11ea4a222a72e037
     duration: 560
@@ -634,11 +891,16 @@ entries:
     caption_media_size: 991648056
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 595209c92d9ac4d32074737dfb17de17e8a2e6eb2a3428a0ae851edf530a9c0f
     youtube_id: 23qXaHxkqL4
+    description_ai: |
+      This video explores the transport layer of the internet, focusing on how TCP compensates for potential errors in the IP layer. It explains the mechanisms for reliable data transfer, including packet acknowledgments and retransmission. The discussion also touches on the role of TCP in adapting to network conditions and the historical context of the internet's development.
   07-TCP/CC-05-TCP.mp4:
     logical_key: 07_TCP_CC_05_TCP
     title: 'TCP Wrap Up (2:06)'
+    title_ai: 'TCP and Reliable Data Transmission (2:06)'
     tags: ihts, ihts-lecture
+    tags_ai: transport control protocol, data buffering, ip layer, reliable transmission, network reliability, ihts, ihts-lecture
     size: 210351149
     sha256: 7785ed47959272a6cd6a8f339d86cbbe2c986ea98b672d84d77307d31fd09572
     duration: 126
@@ -646,11 +908,16 @@ entries:
     caption_media_size: 210351149
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: bd772b2b5a69b39a6d6cf4afe63a8f7ed41408664825c9ca726711c140c23bf6
     youtube_id: fC6UTSi5Eck
+    description_ai: |
+      This video explains how the Transport Control Protocol (TCP) compensates for the imperfections of the IP layer by buffering data and ensuring reliable, ordered delivery. It highlights TCP's role in providing a simple, end-to-end connection despite the complex nature of the underlying network.
   08-App/2013-01-Van-CCN-csev.m4v:
     logical_key: 08_App_2013_01_Van_CCN_csev
     title: 'IEEE: Van Jacobson - Content Centric Networking (9:37)'
+    title_ai: 'Reimagining Network Models for Information Distribution (9:37)'
     tags: ihts, ihts-lecture
+    tags_ai: network model, web communication, data distribution, information naming, TCP/IP, scalable infrastructure, content delivery, packet routing, network layer, application layer, ihts, ihts-lecture
     size: 731417685
     sha256: 200c80e502b9dadd1b235c50a88482378711a20ee65ff2a052e5b36d4ef69d58
     duration: 577
@@ -658,11 +925,16 @@ entries:
     caption_media_size: 731417685
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: f681180a3e5c3e56a7b90582d6abb6d42b4e9b3d54fbc6730102c1c529f681dd
     youtube_id: Bc-4PJPxfVQ
+    description_ai: |
+      This video explores the evolution of internet communication models, comparing the traditional telephony-based approach with the modern web-centric model. It discusses how the shift from computer-to-computer communication to user-generated content has changed the way data is transmitted and managed over the internet, highlighting the challenges of scaling media distribution and the need for a more information-driven network infrastructure.
   08-App/CC-06-App.mp4:
     logical_key: 08_App_CC_06_App
     title: 'Application Layer (25:53)'
+    title_ai: 'Application Layer and HTTP Protocol in Internet Communication (25:53)'
     tags: ihts, ihts-lecture
+    tags_ai: application layer, TCP, ports, HTTP, HTTP request response cycle, web server, telnet, protocol, internet architecture, client server, network communication, ihts, ihts-lecture
     size: 2756755068
     sha256: c4a95a57ed1b483ed5ba5985ed80d2d97dc21e5f9e9e25213d77d422da9090d4
     duration: 1553
@@ -670,11 +942,16 @@ entries:
     caption_media_size: 2756755068
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 63f1ddf12e24ffb241164e19bb4b7fe3b9e1a546d70f70c141e6e2897009ee90
     youtube_id: sPOiY5MtQqs
+    description_ai: |
+      This video explains the application layer of the Internet protocol stack, focusing on how applications communicate over the network. It discusses the role of TCP, ports, and the HTTP protocol, using examples like web browsing to illustrate how data is requested and delivered. The video also covers the basics of HTTP request-response cycles and how to interact with web servers using tools like telnet.
   09-Security/2015-12-Schneier-Learning-csev.m4v:
     logical_key: 09_Security_2015_12_Schneier_Learning_csev
     title: 'IEEE: Bruce Schneier - The Security Mindset (7:05)'
+    title_ai: 'The Mindset of Security: Thinking Like an Adversary (7:05)'
     tags: ihts, ihts-lecture
+    tags_ai: adversary relationship, security mindset, system failure, hacker mindset, security education, computer security, network security, embedded systems, cryptography, surveillance, ihts, ihts-lecture
     size: 540261911
     sha256: 6dcccdc322bb7fefc8a74c09fb74d1fdd3c19cfbd7dc7d147abdccae4d9570ec
     duration: 425
@@ -682,11 +959,16 @@ entries:
     caption_media_size: 540261911
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: dc7659869e61c35fef77ac4cfa0a53412509863973de938d6a1bccfc3c81bee6
     youtube_id: eZNzMKS7zjo
+    description_ai: |
+      Dr. Chuck Severance discusses the unique nature of computer security, emphasizing the adversary relationship and the mindset required to think about systems in terms of potential failures rather than just functionality. He highlights the importance of this thinking in various domains and the role of practice, mindset, and education in mastering security.
   09-Security/2016-03-Schneier-NIST-csev.m4v:
     logical_key: 09_Security_2016_03_Schneier_NIST_csev
     title: 'IEEE: Bruce Schneier - Building Cryptographic Systems (10:56)'
+    title_ai: 'Cryptography, Security, and the NSA (10:56)'
     tags: ihts, ihts-lecture
+    tags_ai: cryptography, NSA, mathematics, security, implementation, standards, vulnerabilities, encryption, algorithms, security margin, ihts, ihts-lecture
     size: 832748917
     sha256: ae9df7d4d47c453a70c1c32b2107bbf488b2dbfc7166e3ade671421fd45b4dca
     duration: 656
@@ -694,11 +976,16 @@ entries:
     caption_media_size: 832748917
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: c6bb9e68f4ad2974ef37e90357bbd0c36f953d6e4ac570ed6901e9a9059c4f61
     youtube_id: opT6pIfyGUs
+    description_ai: |
+      This video explores the role of cryptography in securing digital communications, the challenges posed by the NSA and other entities, and the importance of proper implementation and standards in ensuring security. It discusses the mathematics behind cryptography, the vulnerabilities in system design, and the value of open, competitive processes in developing secure systems.
   09-Security/DD-01-Security-Intro-A.mp4:
     logical_key: 09_Security_DD_01_Security_Intro_A
     title: 'Security Introduction (2:17)'
+    title_ai: 'Secure Communication in Cryptography (2:17)'
     tags: ihts, ihts-lecture
+    tags_ai: encryption, cryptography, secure communication, eavesdropping, malicious actors, ihts, ihts-lecture
     size: 227110721
     sha256: 652b3cadc6fdbcd9ac8d6a3fc48ce94d0f3204dac5ae43d07873b01075171710
     duration: 137
@@ -706,11 +993,16 @@ entries:
     caption_media_size: 227110721
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 394b9157ae483327d4fa2877d1dab91549c70fd809898541e935153558534f65
     youtube_id: YcX2r5MWkx0
+    description_ai: |
+      This lecture introduces the fundamental concepts of secure communication between Alice and Bob, highlighting the challenges posed by malicious actors. It explores the importance of encryption and the various threats faced in secure data transmission.
   09-Security/DD-01-Security-Intro-B.mp4:
     logical_key: 09_Security_DD_01_Security_Intro_B
     title: 'Understanding Security (9:04)'
+    title_ai: 'Security, Privacy, and the Arms Race (9:04)'
     tags: ihts, ihts-lecture
+    tags_ai: security, confidentiality, integrity, government, cryptography, cost-benefit, encryption, digital signatures, arms race, privacy, ihts, ihts-lecture
     size: 893267463
     sha256: 56280ab63cbbd0adf41c13ba5ab7f502f67a3a1b4aab1c499529a3b55b33cd4b
     duration: 544
@@ -718,11 +1010,16 @@ entries:
     caption_media_size: 893267463
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 07cc8a71c42091f65a73d8f6c8ab15f9262fe916366a9f7480c1c942e8fc12a0
     youtube_id: hWv8X4lQK30
+    description_ai: |
+      This video explores the concept of security, the different motivations behind it, and the role of governments in protecting or compromising information. It discusses the historical context of cryptography, the balance between security and cost, and the importance of confidentiality and integrity in digital communications.
   09-Security/DD-02-Security-Caesar.mp4:
     logical_key: 09_Security_DD_02_Security_Caesar
     title: 'Encryption and Confidentiality (20:49)'
+    title_ai: 'Confidentiality, Encryption, and the Caesar Cipher (20:49)'
     tags: ihts, ihts-lecture
+    tags_ai: confidentiality, encryption, decryption, Caesar cipher, shift, cryptography, key distribution, secret key, public key, cipher text, plaintext, symmetric key, asymmetric key, Bletchley Park, cryptographic hashes, ihts, ihts-lecture
     size: 1954473718
     sha256: 38038e98ff6a1ae10bba48e596079ab59c3cea8c5d5341465a0d4a9c54402b3b
     duration: 1249
@@ -730,11 +1027,16 @@ entries:
     caption_media_size: 1954473718
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: bef9ae0fcb2594a29a59562eb9e8d84f94fb1a9e40d8a7a5c99522daeade815c
     youtube_id: fO4mvWnri-g
+    description_ai: |
+      This video introduces the concepts of confidentiality in communication, focusing on encryption and decryption techniques. It explores the historical use of ciphers, such as the Caesar cipher, and demonstrates how to break simple encryption through shift analysis. The video also includes a practical exercise using a secret decoder ring to decrypt messages and discusses the importance of key distribution in secure communication.
   09-Security/DD-03-A-Security-Digest.mp4:
     logical_key: 09_Security_DD_03_A_Security_Digest
     title: 'Cryptographic Hashes and Integrity (8:46)'
+    title_ai: 'Integrity in Cryptography: Hash Functions and Digital Signatures (8:46)'
     tags: ihts, ihts-lecture
+    tags_ai: hash function, cryptographic hashing, digital signature, SHA-1, MD5, data integrity, message authentication, cryptographic hash, security, integrity, ihts, ihts-lecture
     size: 892960181
     sha256: e5379603fa0358f4ace15b3470664d3e593d8f48586b1fb4611c34a16cb681b0
     duration: 526
@@ -742,11 +1044,16 @@ entries:
     caption_media_size: 892960181
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: c39b1191a67e020b5f6adcdad7bed7ea85e7a77a1c2a85bf0b17df1618f86846
     youtube_id: _mlmuArWXH8
+    description_ai: |
+      This video explores the concept of data integrity in cryptography, explaining how cryptographic hashing ensures that data remains unaltered. It discusses the importance of hash functions, the difference between confidentiality and integrity, and the role of digital signatures in verifying the authenticity of messages. The video also covers well-known hash algorithms like SHA-1 and MD5, their strengths, and their limitations.
   09-Security/DD-03-B-Security-Digest.mp4:
     logical_key: 09_Security_DD_03_B_Security_Digest
     title: 'Hashing and Digital Signatures (21:48)'
+    title_ai: 'Hashing Passwords and Message Integrity (21:48)'
     tags: ihts, ihts-lecture
+    tags_ai: hashing, password security, cryptographic hash, message integrity, shared secret, digital signature, SHA-1, password verification, secure communication, ihts, ihts-lecture
     size: 2218950389
     sha256: cd219b50c35e78f9df5befdb9c959444bad19b567b11494b5ce370ed95d22709
     duration: 1308
@@ -754,11 +1061,16 @@ entries:
     caption_media_size: 2218950389
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: a473843d8cf81c214c2d57f5847f80f92bfd9d2f7669f6bd4efd3550274f0173
     youtube_id: -dglSvgyCF8
+    description_ai: |
+      This video explains how hashing is used to securely store passwords and ensure message integrity. It covers the concept of cryptographic hashes, how they are used to verify passwords without storing plain text, and how they can be applied to verify the authenticity and integrity of messages. The discussion includes examples of password hashing, the limitations of reversible hashes, and the use of shared secrets for message signing.
   10-WebSec/DD-04-A-Security-SSL.mp4:
     logical_key: 10_WebSec_DD_04_A_Security_SSL
     title: 'DD-04-A-Security-SSL (2:56)'
+    title_ai: 'Public Key Encryption and Its Role in Internet Security (2:56)'
     tags: ihts, ihts-lecture
+    tags_ai: public key encryption, asymmetric cryptography, internet security, key generation, cryptographic algorithms, ihts, ihts-lecture
     size: 291299112
     sha256: b63ccf7ee97245159f334fd6d889cecf877d1cd6e3348778dbbae68b1f5351c1
     duration: 176
@@ -766,11 +1078,16 @@ entries:
     caption_media_size: 291299112
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: deeacd854d13bcdace5b00c037e4c1de033b9e7f383b610090d319d5e3798631
     youtube_id: null
+    description_ai: |
+      This lecture explores the concept of public key encryption, a fundamental method in internet security that allows for secure communication without the need for shared secrets. It explains how public and private keys work together to ensure confidentiality and integrity in digital interactions.
   10-WebSec/DD-04-B-Security-SSL.mp4:
     logical_key: 10_WebSec_DD_04_B_Security_SSL
     title: 'Security Public/Private Key - Secure Sockets (16:18)'
+    title_ai: 'Public Private Key Encryption and Secure Communication (16:18)'
     tags: ihts, ihts-lecture
+    tags_ai: public private key, prime numbers, encryption, asymmetric keys, secure communication, ssl, https, cryptography, key exchange, network security, ihts, ihts-lecture
     size: 1607539566
     sha256: 3fd5baa11827961500270130607f41988bb5c1fd4db7475ccc73fd7e1ace3e22
     duration: 978
@@ -778,11 +1095,16 @@ entries:
     caption_media_size: 1607539566
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: 9a22e62867c8e9422afc190059697f79c1f0b793258f309ae2f3e49b491b8269
     youtube_id: D4U2D3xaOwI
+    description_ai: |
+      This video explains the concept of public private key encryption, its mathematical underpinnings, and how it ensures secure communication over the internet. It discusses the challenges of breaking the encryption, the role of prime numbers, and how secure sockets layer (SSL) protects data during transmission.
   10-WebSec/DD-05-Security-CA.mp4:
     logical_key: 10_WebSec_DD_05_Security_CA
     title: 'Security - Integrity and Certificate Authorities (19:07)'
+    title_ai: 'Understanding Digital Certificates and Secure Communication (19:07)'
     tags: ihts, ihts-lecture
+    tags_ai: digital certificates, public-private key encryption, certificate authorities, digital signatures, secure communication, trusted third parties, public key infrastructure, message digest, SSL, HTTPS, ihts, ihts-lecture
     size: 1857062599
     sha256: db8cf1007202c31dfec23da6b576baca0a663e7ca8a100703bacdbf56d8425fa
     duration: 1147
@@ -790,11 +1112,16 @@ entries:
     caption_media_size: 1857062599
     caption_at: 2026-05-08
     caption_by: whisper
+    ai_caption_sha256: e43d5b4f77e2c1a1a9f15df1b3c691d03f15412303afc7a38f62acd1ebdb59cf
     youtube_id: Dv_WjzBLrzU
+    description_ai: |
+      This video explains how digital certificates and public-private key encryption ensure secure communication over the internet. It covers the role of certificate authorities, how public keys are validated, and the importance of digital signatures in verifying the authenticity of websites like Amazon or Coursera.
   11-Final/2013-07-Graduation.mov:
     logical_key: 11_Final_2013_07_Graduation
     title: 'Graduation Ceremony with Curt Bonk (7:25)'
+    title_ai: 'The Four P-words and Four C-words of Learning (7:25)'
     tags: ihts, ihts-lecture
+    tags_ai: passion, purpose, persistence, playfulness, choice, commitment, connections, completion, ihts, ihts-lecture
     size: 138866710
     sha256: 787fe2234e947ef1cd407c696389ad8eeeec19c3ab8ef50cd56c63d70c3cd4a7
     duration: 445
@@ -802,11 +1129,16 @@ entries:
     caption_media_size: 138866710
     caption_at: 2026-12-20
     caption_by: whisper
+    ai_caption_sha256: ca0ee7357cdfae60e505c647b21d6b2cda73cecaec36e7dfb59f0ceabf5b1727
     youtube_id: SfQYA0JQWkA
+    description_ai: |
+      This video explores the key principles of learning and personal development through the lens of a graduation ceremony for an online course. The instructor, Dr. Chuck Severance, discusses the importance of passion, purpose, persistence, and playfulness, alongside choice, commitment, connections, and completion in the learning journey.
   90-Extras/024-2017-02-26-Bletchley-Reunion-3400-1080.mp4:
     logical_key: 90_Extras_024_2017_02_26_Bletchley_Reunion_3400_1080
     title: '024-2017-02-26-Bletchley-Reunion-3400-1080 (9:00)'
+    title_ai: 'Bletchley Park Class Reunion and Python Course Celebrations (9:00)'
     tags: ihts, ihts-lecture
+    tags_ai: Python, Bletchley Park, class reunion, internet history, technology, security, programming, course, mentor, student, community, ihts, ihts-lecture
     size: 303494461
     sha256: c608180dc858a047d35c261ee5ee53917b1ef588fe00f219ff3045cce31f4895
     duration: 540
@@ -814,11 +1146,16 @@ entries:
     caption_media_size: 303494461
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: bd8bcfc279f4a015299aff1ec6d8f31477c1a3066faea62fdbddbdafff37cf7c
     youtube_id: null
+    description_ai: |
+      This video captures a lively class reunion at Bletchley Park, where students and mentors from the Internet History, Technology, and Security course share personal stories, celebrate achievements, and discuss their experiences with Python and related courses. The event highlights the community and camaraderie among participants.
   90-Extras/045-2012-07-Office-NY-1400.mov:
     logical_key: 90_Extras_045_2012_07_Office_NY_1400
     title: '045-2012-07-Office-NY-1400 (1:20)'
+    title_ai: 'Live Office Hours in New York City (1:20)'
     tags: ihts, ihts-lecture
+    tags_ai: Coursera, office hours, New York City, education, technology, internet history, ihts, ihts-lecture
     size: 37199556
     sha256: c0b1d94cfce53f504f78fc5f2d37265cbf0c352b6ec68276a73eb202c288f67e
     duration: 80
@@ -826,11 +1163,16 @@ entries:
     caption_media_size: 37199556
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: f2c0129f9603a0cc36ac1a320f510d4a1dd47685236c8a156739a7144f235b97
     youtube_id: null
+    description_ai: |
+      Dr. Chuck Severance hosts a live Coursera office hours session at Washington Park in New York City, welcoming participants and expressing excitement about the new educational journey with Coursera.
   90-Extras/117-2012-10-27-Barcelona-01-1080.mp4:
     logical_key: 90_Extras_117_2012_10_27_Barcelona_01_1080
     title: '117-2012-10-27-Barcelona-01-1080 (1:17)'
+    title_ai: 'Welcome to Internet History, Technology, and Security Course (1:17)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, technology, security, course context, office hours, dr chuck, students, curriculum, education, online learning, ihts, ihts-lecture
     size: 53658166
     sha256: 8786fddcbd3ca9318f5e902659647d3d9da1e400292e08d2c9846a88546e7be8
     duration: 77
@@ -838,11 +1180,16 @@ entries:
     caption_media_size: 53658166
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: ea59807d707577c2f9215af1630811fec3ea914abebb3df3dc9edf1c6fd2b532
     youtube_id: null
+    description_ai: |
+      The video introduces the students and course context of Internet History, Technology, and Security, featuring Dr. Chuck and his students in Barcelona during office hours.
   90-Extras/145-2012-11-12-Amsterdam-IHTS-1080.mp4:
     logical_key: 90_Extras_145_2012_11_12_Amsterdam_IHTS_1080
     title: '145-2012-11-12-Amsterdam-IHTS-1080 (3:10)'
+    title_ai: 'Internet History, Technology, and Security Course Insights (3:10)'
     tags: ihts, ihts-lecture
+    tags_ai: Internet History, Technology, Security, Seven Layer OC Model, Digital Media, Peer Grading, Online Learning, Course Insights, Student Experiences, ihts, ihts-lecture
     size: 119314556
     sha256: 7609fc210831aae7dcbe4095b39486a4d6a63b07100fe651922d469d8c3471c4
     duration: 190
@@ -850,11 +1197,16 @@ entries:
     caption_media_size: 119314556
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: c026d634b5d5ba64b4507c23f5a27cc2ab8efbfd8953234df7628ed9403c1f0d
     youtube_id: null
+    description_ai: |
+      In this Office Hours session, students from around the world share their experiences and interests in the Internet History, Technology, and Security course. Topics include the origins of the Internet, digital interactive media, and the seven layer OC model. Students discuss how the course has enhanced their understanding of technology and its historical development.
   90-Extras/227-2017-05-11-Capetown-3400-1080.mp4:
     logical_key: 90_Extras_227_2017_05_11_Capetown_3400_1080
     title: '227-2017-05-11-Capetown-3400-1080 (2:32)'
+    title_ai: 'Students Share Experiences with IHTS Course (2:32)'
     tags: ihts, ihts-lecture
+    tags_ai: bioinformatics, machine learning, programming, web development, python, internet history, technology, security, mooc, academic, professional development, ihts, ihts-lecture
     size: 84048229
     sha256: 85ebfa2d496986351c6c17a4c8d23d58072edcdefcb689860c5d4d4234838ce8
     duration: 152
@@ -862,11 +1214,16 @@ entries:
     caption_media_size: 84048229
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: 38c86c6152b7be549db733939fd9d59fe54727846624dac655fc42bafd88903a
     youtube_id: null
+    description_ai: |
+      This video features students from the Internet History, Technology, and Security course sharing their personal experiences and how the course has influenced their academic and professional paths. Topics include bioinformatics, machine learning, programming, and web development.
   90-Extras/288-2014-05-office-NYC-1080.mp4:
     logical_key: 90_Extras_288_2014_05_office_NYC_1080
     title: '288-2014-05-office-NYC-1080 (2:26)'
+    title_ai: 'Welcome to the IHTS Course Introduction (2:26)'
     tags: ihts, ihts-lecture
+    tags_ai: course introduction, virtual meeting, coursera students, internet history, technology security, ihts, ihts-lecture
     size: 91732903
     sha256: 5dcd10889fd8663a3090b44b7a3b72cca38e7f0be2744678d81ba9e8134d2d90
     duration: 146
@@ -874,4 +1231,7 @@ entries:
     caption_media_size: 91732903
     caption_at: 2026-05-10
     caption_by: whisper
+    ai_caption_sha256: ce9128208d1befcbbbc46ae140dd3f9c0ebf5e47f2697ff24e5bb1b8611b1680
     youtube_id: null
+    description_ai: |
+      Dr. Chuck welcomes students to the Internet History, Technology, and Security course, highlighting the virtual meeting location and introducing participants from various backgrounds and locations. The session includes greetings, course context, and excitement about the upcoming class.
