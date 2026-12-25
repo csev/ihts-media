@@ -1,8 +1,42 @@
-# Whisper vocabulary for Internet History, Technology, and Security
-# One term or phrase per line. Distinctive names and acronyms come first
-# because the Whisper prompt keeps only the front of this list.
-
-# Course / branding
+# IHTS vocabulary: high-priority difficult names/acronyms first for Whisper.
+# Entire list is used as a spelling reference during optional Ollama cleanup.
+Robert Cailliau
+Paul Kunz
+Doug Van Houweling
+Len Kleinrock
+Vint Cerf
+Bob Kahn
+Jon Postel
+Brian Behlendorf
+Rasmus Lerdorf
+Marc Andreessen
+Brendan Eich
+Nmap
+TCP/IP
+ciphertext
+BOF
+Tony Sale
+Lorenz SZ 42
+Boelter Hall
+Bolt, Beranek and Newman
+NSFNet
+ARPANET
+NCSA
+SLAC
+Cernettes
+VisiCalc
+Mosaic
+Ralph Merkle
+Diffie-Hellman
+Bletchley Park
+Nii Quaynor
+Bruce Schneier
+ROT13
+Wireshark
+Larry Smarr
+Tim Berners-Lee
+Merit Network
+IETF
 Internet History, Technology, and Security
 IHTS
 Internet History
@@ -22,36 +56,23 @@ IEEE Computer
 Creative Commons
 CC BY-SA
 CC BY
-
-# People
 Alan Turing
-Tony Sale
 John Forbes Nash
-Larry Smarr
-Tim Berners-Lee
-Robert Cailliau
-Paul Kunz
 Joseph Hardin
 Mitchell Baker
 Steve Jobs
 Van Jacobson
-Vint Cerf
-Len Kleinrock
 Leonard Kleinrock
 Katie Hafner
-Doug Van Houweling
-Nii Quaynor
 Bob Metcalfe
 Robert Metcalfe
 Larry Roberts
 Robert Kahn
-Jon Postel
 Frank Heart
 Alexander McKenzie
 Severo Ornstein
 Whitfield Diffie
 Martin Hellman
-Ralph Merkle
 Ron Rivest
 Adi Shamir
 Leonard Adleman
@@ -62,9 +83,6 @@ Dave Malicke
 Benedict Cumberbatch
 Adam Smith
 Voltaire
-
-# Places, organizations, machines
-Bletchley Park
 Bombe
 Colossus
 Colossus computer
@@ -80,19 +98,15 @@ The Imitation Game
 CERN
 Stanford
 Stanford Linear Accelerator Center
-SLAC
 Stanford Research Institute
 SRI
 UCLA
-Bolter Hall
 University of Illinois
 Urbana-Champaign
-NCSA
 National Center for Supercomputing Applications
 University of Hawaii
 Michigan State University
 State of Michigan
-Merit Network
 Merit
 National Science Foundation
 IBM
@@ -100,12 +114,9 @@ IBM 3270
 MCI
 PARC
 Xerox PARC
-Bolt, Beranek and Newman
 BBN
 ARPA
-ARPANET
 ARPANET Completion Report
-NSFNet
 NSFNET
 Internet2
 CENIC
@@ -117,7 +128,6 @@ World Wide Web Consortium
 World Wide Web
 World-Wide Web
 Gopher
-Mosaic
 Mosaic browser
 Netscape
 Mozilla
@@ -127,7 +137,6 @@ Safari
 NeXT
 Apache
 httpd
-Cernettes
 High-Energy Physics
 Hobbes Internet Timeline
 SIGCOMM
@@ -135,8 +144,6 @@ Wikipedia
 Wikimedia Commons
 Amazon
 Verisign
-
-# History events and phrases
 first two packets
 Lo and Behold
 October 29, 1969
@@ -155,8 +162,6 @@ leased lines
 regional networks
 supercomputer
 supercomputers
-
-# Link / internet / transport
 packet switching
 packet-switching
 packets
@@ -191,8 +196,6 @@ WAN
 shared network
 Ethernet
 Wi-Fi
-WiFi
-Wifi
 wireless Ethernet
 Wireless Ethernet
 Aloha network
@@ -206,7 +209,6 @@ satellite
 cable modem
 DSL
 Internet Protocol Suite
-TCP/IP
 OSI model
 Open Systems Interconnection
 layered network model
@@ -251,15 +253,11 @@ sockets
 protocol
 protocols
 Internet Engineering Task Force
-IETF
 Request for Comments
 RFC
 RFCs
 RFC 791
 Internet standards
-BOF
-
-# Applications
 Telnet
 SSH
 SMTP
@@ -271,7 +269,6 @@ HTTPS
 HTML
 URL
 Hypertext Transfer Protocol
-Hypertext Transport Protocol
 GET request
 HTTP request
 HTTP response
@@ -300,8 +297,6 @@ retransmission
 buffers
 ASCII
 kitty videos
-
-# Address examples from the tech lectures
 192.168
 192.168.0.1
 192.168.0.20
@@ -314,8 +309,6 @@ kitty videos
 141.26.14.1
 141.26.14.7
 141.26.14.1-100
-
-# Security
 paranoia
 security tradeoff
 perfect security
@@ -328,7 +321,6 @@ encryption
 decryption
 plaintext
 plain text
-ciphertext
 cipher text
 cryptosystem
 secret-key
@@ -360,7 +352,6 @@ substitution cipher
 shift cipher
 secret decoder ring
 cipher wheel
-ROT13
 rot13.com
 plaintext alphabet
 ciphertext alphabet
@@ -398,7 +389,6 @@ public key
 private key
 key pair
 public/private key pair
-Diffie-Hellman
 RSA
 Fermat's little theorem
 certificate
@@ -424,7 +414,6 @@ botnet
 ransomware
 spyware
 social engineering
-Nmap
 nmap.org
 port scan
 port scanning
@@ -432,8 +421,6 @@ service detection
 open port
 closed port
 filtered port
-
-# Lecture examples and asides
 Ovaltine
 Eat More Ovaltine
 Annie
@@ -453,3 +440,142 @@ XKCD
 xkcd.com
 Le mieux est l'ennemi du bien
 Rama
+Internet Society
+ISOC
+AfNOG
+African Network Operators Group
+Tarek Kamel
+Steve Crocker
+Bob Taylor
+J. C. R. Licklider
+Lawrence Roberts
+Paul Baran
+Donald Davies
+Douglas Engelbart
+Vannevar Bush
+Ted Nelson
+Jim Clark
+Eric Bina
+Eric von Hippel
+Chris Blizzard
+Bill Joy
+Richard Stallman
+Free Software Foundation
+GNU
+Apache Software Foundation
+PHP
+Java
+NCSA Mosaic
+NCSA Telnet
+xMosaic
+WordStar
+Centrex
+MTS
+Michigan Terminal System
+Time-sharing
+Teletype Model 33
+ASR 33
+TTY
+TTY33
+Tommy Flowers
+Max Newman
+Gordon Welchman
+Lorenz
+Lorenz SZ 40
+Tunny
+Bomba
+Enigma machine
+Polish Cipher Bureau
+National Museum of Computing
+Alan Turing's
+Where Wizards Stay Up Late
+Matthew Lyon
+SPIRES
+WorldWideWeb
+NeXTcube
+CERN httpd
+Les Horribles Cernettes
+Network Operations Center
+NOC
+DARPA
+BB&N
+IMP
+Interface Message Processor
+Honeywell DDP-516
+NCP
+Network Control Protocol
+ALOHAnet
+EtherTalk
+AppleTalk
+UUCP
+ISDN
+FDDI
+10BASE-T
+MAC address
+ARP
+Address Resolution Protocol
+ICMP
+IPv6
+CIDR
+subnet mask
+dotted decimal
+loopback
+localhost
+default gateway
+private IP address
+public IP address
+root name server
+recursive resolver
+authoritative name server
+top-level domain
+TLD
+DNS record
+A record
+AAAA record
+CNAME
+TCP handshake
+sequence number
+flow control
+congestion control
+slow start
+sliding window
+round-trip time
+RTT
+content-centric networking
+CCN
+named data networking
+NDN
+tcpdump
+Hypertext Markup Language
+HTTP GET
+HTTP POST
+HTTP status code
+HTTP header
+URI
+RFC 822
+RFC 2616
+MD5
+SHA-256
+SHA-2
+SHA-3
+NIST
+AES
+DES
+HMAC
+PKI
+public key infrastructure
+Diffie-Hellman-Merkle
+certificate chain
+self-signed certificate
+certificate revocation
+VeriSign
+Let's Encrypt
+password hashing
+hash collision
+preimage
+cryptographic digest
+message authentication
+Introduction to Networking
+How the Internet Works
+Tsugi
+Sakai
