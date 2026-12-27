@@ -24,6 +24,7 @@ entries:
     sha256: fb286721157bb9c18b81b24b62130d0683a325154f3b0b2022b0eee8b954fb30
     duration: 138
     duration_text: '02:18'
+    container_creation: '2026-05-02T17:49:21.000000Z'
     caption_media_size: 174282631
     caption_at: 2026-05-10
     caption_by: whisper
@@ -33,16 +34,16 @@ entries:
   00-Intro/010-2026-05-02-Udemy-Intro.m4v:
     logical_key: 00_Intro_010_2026_05_02_Udemy_Intro
     youtube_id: null
-    title: '010-2026-05-02-Udemy-Intro (0:32)'
-    title_ai: 'The Evolution of the Internet: History, Technology, and Security (0:32)'
+    title: '010-2026-05-02-Udemy-Intro (6:36)'
+    title_ai: 'The Evolution of the Internet: History, Technology, and Security (6:36)'
     tags: ihts, ihts-lecture
     tags_ai: internet history, technology development, online education, ARPANET, TCP/IP, security protocols, educational technology, lecture capture, digital media, learning tools interoperability, ihts, ihts-lecture
-    size: 41664921
-    sha256: 4a5560d55fc8ac0f8a7b9b5666c87dd4cdd4c16903c83b861a2682d48f76a1e8
-    duration: 32
-    duration_text: '00:32'
-    added_at: 2026-12-23
-    container_creation: '2026-12-23T17:44:28.000000Z'
+    size: 498200347
+    sha256: 7ebb28b60a5bd270ca2b728feed5f9589c44456e9b7e583747ea27c318482599
+    duration: 396
+    duration_text: '06:36'
+    added_at: 2026-12-27
+    container_creation: '2026-05-02T17:35:06.000000Z'
     caption_media_size: 498200347
     caption_at: 2026-05-10
     caption_by: whisper
@@ -60,6 +61,7 @@ entries:
     sha256: 698e319309361d4516843c29204899c565ad56bdd8c215e2a6e702fd6f8c21de
     duration: 65
     duration_text: '01:05'
+    container_creation: '2026-05-07T23:44:14.000000Z'
     caption_media_size: 81731318
     caption_at: 2026-05-08
     caption_by: whisper
@@ -77,6 +79,7 @@ entries:
     sha256: 7b22bda7caf7b3850fcbe39a25f2003154330317bdd4852cc3f45bdfc1374ee8
     duration: 161
     duration_text: '02:41'
+    container_creation: '2026-05-07T23:40:22.000000Z'
     caption_media_size: 200256506
     caption_at: 2026-05-08
     caption_by: whisper
@@ -94,6 +97,7 @@ entries:
     sha256: 21e90a36374a10d45cfa6a93927610ee249dd0aea3f3b101a4cebf14efcd9ea6
     duration: 118
     duration_text: '01:58'
+    container_creation: '2026-05-07T23:44:24.000000Z'
     caption_media_size: 140605693
     caption_at: 2026-05-08
     caption_by: whisper
@@ -111,6 +115,7 @@ entries:
     sha256: f4304c809a0fcb10f3f598fdca4c5e0d6e3a349a6b79b09fff8fd670983b78b2
     duration: 65
     duration_text: '01:05'
+    container_creation: '2026-05-08T14:49:04.000000Z'
     caption_media_size: 81768614
     caption_at: 2026-05-08
     caption_by: whisper
@@ -128,6 +133,7 @@ entries:
     sha256: 91231d0db7017b5554b64531f43d69cb5fa0dc680e8b5a1a91e7b858aef98c95
     duration: 107
     duration_text: '01:47'
+    container_creation: '2026-05-02T17:39:11.000000Z'
     caption_media_size: 97442459
     caption_at: 2026-05-10
     caption_by: whisper
@@ -145,6 +151,7 @@ entries:
     sha256: ff64d0c02a3a774af0e2b8bc8977ec24b250ee893d068a44fb2d601d1f4555de
     duration: 435
     duration_text: '07:15'
+    container_creation: '2026-04-25T02:45:24.000000Z'
     caption_media_size: 995028462
     caption_at: 2026-05-10
     caption_by: whisper
@@ -162,6 +169,7 @@ entries:
     sha256: 62cac882b3967bdb4ba27593b06c38cd28a9e45b35ec4427f326319e42c9642e
     duration: 1443
     duration_text: '24:03'
+    container_creation: '2026-04-25T12:52:58.000000Z'
     caption_media_size: 1828909854
     caption_at: 2026-05-10
     caption_by: whisper
@@ -179,6 +187,7 @@ entries:
     sha256: aa38e4e421d6c9e3a4c81d8d0863c23046241bf11ce141b517a942d26e1944bf
     duration: 165
     duration_text: '02:45'
+    container_creation: '2026-04-26T23:24:00.000000Z'
     caption_media_size: 400129316
     caption_at: 2026-05-10
     caption_by: whisper
@@ -196,6 +205,7 @@ entries:
     sha256: 1c397f95b54e1fe2c36abe3c6f51cc4d1bc6f86b2c820b861fa0d6ebeac0eece
     duration: 396
     duration_text: '06:36'
+    container_creation: '2026-04-25T13:26:47.000000Z'
     caption_media_size: 522070992
     caption_at: 2026-05-10
     caption_by: whisper
@@ -213,6 +223,7 @@ entries:
     sha256: 98ecdff04c05717b2fc4f9ebe747444ffcaeb788aaf3bb86ff336485f530ce08
     duration: 711
     duration_text: '11:51'
+    container_creation: '2026-04-25T03:46:21.000000Z'
     caption_media_size: 1352033025
     caption_at: 2026-05-10
     caption_by: whisper
@@ -230,6 +241,7 @@ entries:
     sha256: da162daa836917d6ffad90ce90592715a653fcfc88cfd801f33fee2bf95b0e00
     duration: 423
     duration_text: '07:03'
+    container_creation: '2012-01-24T02:09:52.000000Z'
     caption_media_size: 79052588
     caption_at: 2026-12-20
     caption_by: whisper
@@ -247,6 +259,7 @@ entries:
     sha256: ea38ba3d07232791ee32c174c73f238ddad7e6e7be0555e69afeb6af3fd90f24
     duration: 1490
     duration_text: '24:50'
+    container_creation: '2012-05-24T17:28:35.000000Z'
     caption_media_size: 276854286
     caption_at: 2026-12-20
     caption_by: whisper
@@ -264,6 +277,7 @@ entries:
     sha256: 15aae2321632c0f4fbd8b5796c76a8e23a091eb1b8d26365cbe6b99ee2178caa
     duration: 600
     duration_text: '10:00'
+    container_creation: '2026-04-27T05:42:37.000000Z'
     caption_media_size: 3079299861
     caption_at: 2026-05-10
     caption_by: whisper
@@ -281,6 +295,7 @@ entries:
     sha256: 8412735cf39dfce845f2fff7b6a1155161d4a345bd223735a645389a917bd834
     duration: 678
     duration_text: '11:18'
+    container_creation: '2026-04-27T00:53:22.000000Z'
     caption_media_size: 3372811656
     caption_at: 2026-05-10
     caption_by: whisper
@@ -298,6 +313,7 @@ entries:
     sha256: cf895229582f2756cee6e68b29140284223626386b5442a65b19a39dd54ccc16
     duration: 603
     duration_text: '10:03'
+    container_creation: '2026-04-25T13:28:36.000000Z'
     caption_media_size: 765519357
     caption_at: 2026-05-10
     caption_by: whisper
@@ -315,6 +331,7 @@ entries:
     sha256: 8f10371621f05c18d7d9b8ec153c93a3e150c6d3efac23ac2e9add5a61091e72
     duration: 71
     duration_text: '01:11'
+    container_creation: '2026-04-26T23:47:20.000000Z'
     caption_media_size: 346378880
     caption_at: 2026-05-10
     caption_by: whisper
@@ -332,6 +349,7 @@ entries:
     sha256: 54173e0f1084b9f1abae79d5f1120918a8f35d05250b5ccc021bc45a512db524
     duration: 758
     duration_text: '12:38'
+    container_creation: '2026-04-25T15:14:03.000000Z'
     caption_media_size: 959531583
     caption_at: 2026-05-10
     caption_by: whisper
@@ -349,6 +367,7 @@ entries:
     sha256: 33808da891bae9664da3bf2d871762aa448fbeddfdc036997c6868b3642359fe
     duration: 692
     duration_text: '11:32'
+    container_creation: '2026-04-25T13:30:33.000000Z'
     caption_media_size: 878686945
     caption_at: 2026-05-10
     caption_by: whisper
@@ -366,6 +385,7 @@ entries:
     sha256: 0154e4588c962ba22403707a4dddfa3f044cc25931b087520db0d313f3b385f0
     duration: 216
     duration_text: '03:36'
+    container_creation: '2026-04-27T14:24:41.000000Z'
     caption_media_size: 1096464068
     caption_at: 2026-05-10
     caption_by: whisper
@@ -383,6 +403,7 @@ entries:
     sha256: 88d2bd41c628bc7a37c56d4d9e8ca2b905c4bef9da6188c191237d512c8ec3c8
     duration: 657
     duration_text: '10:57'
+    container_creation: '2026-04-27T14:21:30.000000Z'
     caption_media_size: 3615480681
     caption_at: 2026-05-10
     caption_by: whisper
@@ -400,6 +421,7 @@ entries:
     sha256: 359c8d05001d05b69bf3c4dc4eb18cd03b296d49961ba01c27d3a6a64e53bbbe
     duration: 820
     duration_text: '13:40'
+    container_creation: '2013-03-11T02:19:38.000000Z'
     caption_media_size: 154181277
     caption_at: 2026-12-20
     caption_by: whisper
@@ -417,6 +439,7 @@ entries:
     sha256: c7973bafad7abeff347aadeee96d4af7b3e9a845c8b71612f54ef62620b3a722
     duration: 193
     duration_text: '03:13'
+    container_creation: '2026-04-25T04:20:44.000000Z'
     caption_media_size: 537239331
     caption_at: 2026-05-10
     caption_by: whisper
@@ -434,6 +457,7 @@ entries:
     sha256: 9ed81a2eebb843774517456384964756d48f439a7976089ddd9841f79dcb4bf9
     duration: 704
     duration_text: '11:44'
+    container_creation: '2026-04-25T13:36:03.000000Z'
     caption_media_size: 889298849
     caption_at: 2026-05-10
     caption_by: whisper
@@ -451,6 +475,7 @@ entries:
     sha256: 7ef5dae25f6ca9842d51a0866937c1ee0d2f74252a92f970216476e304b28109
     duration: 141
     duration_text: '02:21'
+    container_creation: '2026-04-27T14:39:29.000000Z'
     caption_media_size: 418080857
     caption_at: 2026-05-10
     caption_by: whisper
@@ -468,6 +493,7 @@ entries:
     sha256: 94e819bf7b4dcf4e3e570df108ed41b07ebd0b05e6556783a4b9c02c0d49469e
     duration: 745
     duration_text: '12:25'
+    container_creation: '2026-04-25T14:03:55.000000Z'
     caption_media_size: 924210268
     caption_at: 2026-05-10
     caption_by: whisper
@@ -485,6 +511,7 @@ entries:
     sha256: 2510dbd458b2e9ea21ac86f8c61468f5bd1f6841a3b33cd724b1878eff96593f
     duration: 218
     duration_text: '03:38'
+    container_creation: '2026-04-27T15:40:49.000000Z'
     caption_media_size: 609381073
     caption_at: 2026-05-10
     caption_by: whisper
@@ -502,6 +529,7 @@ entries:
     sha256: 3687840515bab570cfa26304bf2751cf0be69953524eff359c101d9adec274f2
     duration: 246
     duration_text: '04:06'
+    container_creation: '2026-04-26T12:27:31.000000Z'
     caption_media_size: 1242719886
     caption_at: 2026-05-10
     caption_by: whisper
@@ -519,6 +547,7 @@ entries:
     sha256: 079c2d32570ba4f45910e7257717ac3da22a5813e812c0ab7e69c6e28ff09135
     duration: 485
     duration_text: '08:05'
+    container_creation: '2026-04-27T15:44:16.000000Z'
     caption_media_size: 2531797611
     caption_at: 2026-05-10
     caption_by: whisper
@@ -536,6 +565,7 @@ entries:
     sha256: f37393d7c693ef448c4074766414ed81c5a5c62e8bb2907a6cea1ee67efd1b34
     duration: 634
     duration_text: '10:34'
+    container_creation: '2026-04-27T15:53:27.000000Z'
     caption_media_size: 3569899735
     caption_at: 2026-05-10
     caption_by: whisper
@@ -553,6 +583,7 @@ entries:
     sha256: b629b72667d9b7ef8e14ab2970d9f80456334f59de04cd8d7c1a30e99ee259de
     duration: 520
     duration_text: '08:40'
+    container_creation: '2026-04-27T15:59:57.000000Z'
     caption_media_size: 2032146854
     caption_at: 2026-05-10
     caption_by: whisper
@@ -570,6 +601,7 @@ entries:
     sha256: 80af5c395258c08de09319aa27eb7b95042abf3e51bc18434fe5db87d1530186
     duration: 461
     duration_text: '07:41'
+    container_creation: '2026-04-27T16:04:53.000000Z'
     caption_media_size: 1991310042
     caption_at: 2026-05-10
     caption_by: whisper
@@ -587,6 +619,7 @@ entries:
     sha256: 84da2b4a9cf90023130e68da38a6213b0547a368657527e00aaf4d3e51b7a27c
     duration: 710
     duration_text: '11:50'
+    container_creation: '2026-04-25T13:01:30.000000Z'
     caption_media_size: 934632135
     caption_at: 2026-05-10
     caption_by: whisper
@@ -604,6 +637,7 @@ entries:
     sha256: 5dbf7c07b287e2df8c6a8825f4814a91f47e15d0938e2ccdf6e0ac43f06e7bb2
     duration: 233
     duration_text: '03:53'
+    container_creation: '2026-04-27T20:55:44.000000Z'
     caption_media_size: 452824238
     caption_at: 2026-05-10
     caption_by: whisper
@@ -621,6 +655,7 @@ entries:
     sha256: f7dbc6ef89af0fe93b7141077a9d25f01a9a1dccd2b4a9bc5794be744679f374
     duration: 813
     duration_text: '13:33'
+    container_creation: '2026-04-25T14:38:02.000000Z'
     caption_media_size: 1026613593
     caption_at: 2026-05-10
     caption_by: whisper
@@ -638,6 +673,7 @@ entries:
     sha256: 20962f90e4657804c876e4332d9a74eb84c01edf0d4af229fbeccbe545fff2cd
     duration: 243
     duration_text: '04:03'
+    container_creation: '2026-04-27T21:02:40.000000Z'
     caption_media_size: 859932565
     caption_at: 2026-05-10
     caption_by: whisper
@@ -655,6 +691,7 @@ entries:
     sha256: 33f2f271a9608b103b20626357ff99f2bb83a3f1e11960bd92c0fc53a5946954
     duration: 687
     duration_text: '11:27'
+    container_creation: '2026-04-25T14:29:08.000000Z'
     caption_media_size: 903138485
     caption_at: 2026-05-10
     caption_by: whisper
@@ -672,6 +709,7 @@ entries:
     sha256: 5b84a502d247804dccac410ca9986c599c66cce462d4ec9357075d6925cb5370
     duration: 1112
     duration_text: '18:32'
+    container_creation: '2026-04-25T12:47:42.000000Z'
     caption_media_size: 1410146110
     caption_at: 2026-05-10
     caption_by: whisper
@@ -689,6 +727,7 @@ entries:
     sha256: d684e284736f482e8ce450fdcf9552d8c833b48d905d2bd24c46466a0777947a
     duration: 82
     duration_text: '01:22'
+    container_creation: '2026-05-02T13:57:30.000000Z'
     caption_media_size: 333311207
     caption_at: 2026-05-10
     caption_by: whisper
@@ -706,6 +745,7 @@ entries:
     sha256: c3a1849f4ebd82caa68b12591cfb8a4fe44715778bd5ad9b100d49f2489d753d
     duration: 777
     duration_text: '12:57'
+    container_creation: '2026-04-27T21:16:16.000000Z'
     caption_media_size: 3276338282
     caption_at: 2026-05-10
     caption_by: whisper
@@ -723,6 +763,7 @@ entries:
     sha256: a2434923df75915c25c9ce55a5e3b8635f4aa8793a08312da31c1f63fdd81bd6
     duration: 159
     duration_text: '02:39'
+    container_creation: '2026-04-25T14:40:24.000000Z'
     caption_media_size: 198690624
     caption_at: 2026-05-10
     caption_by: whisper
@@ -740,6 +781,7 @@ entries:
     sha256: 3ad882f46e6299be1ef43520c3b5b003269cf85d72eccfff18c7672859f68e88
     duration: 636
     duration_text: '10:36'
+    container_creation: '2026-04-25T12:42:38.000000Z'
     caption_media_size: 805638803
     caption_at: 2026-05-10
     caption_by: whisper
@@ -757,6 +799,7 @@ entries:
     sha256: 27ca249ea465d33694b9814075fe09c3b1e818078ed92586653e387eff27fd85
     duration: 432
     duration_text: '07:12'
+    container_creation: '2026-04-25T12:35:02.000000Z'
     caption_media_size: 546722967
     caption_at: 2026-05-10
     caption_by: whisper
@@ -774,6 +817,7 @@ entries:
     sha256: 258df014d884511b1f81bab95010ba4ed977bc30087fe3b479a1a08f4f0b89df
     duration: 16
     duration_text: '00:16'
+    container_creation: '2026-04-25T05:22:52.000000Z'
     caption_media_size: 182930376
     caption_at: 2026-05-10
     caption_by: whisper
@@ -791,6 +835,7 @@ entries:
     sha256: eca9212e7dd4ece407d4259dd3f4e38598f35a0918ce246625ea7b006c2d67e9
     duration: 929
     duration_text: '15:29'
+    container_creation: '2026-05-04T05:29:45.000000Z'
     caption_media_size: 1177076497
     caption_at: 2026-05-08
     caption_by: whisper
@@ -808,6 +853,7 @@ entries:
     sha256: 4ff16b750c1a0214fa490aaa965242e25bad9fa552c960bad73bf35816270df8
     duration: 985
     duration_text: '16:25'
+    container_creation: '2026-05-04T01:44:43.000000Z'
     caption_media_size: 1249163910
     caption_at: 2026-05-08
     caption_by: whisper
@@ -825,6 +871,7 @@ entries:
     sha256: 8c0c5554dbcf33dade58014c585d1696ccd68811eb13bf01f2cffa61e787b8fb
     duration: 1558
     duration_text: '25:58'
+    container_creation: '2026-05-08T04:41:45.000000Z'
     caption_media_size: 2763350531
     caption_at: 2026-05-08
     caption_by: whisper
@@ -842,6 +889,7 @@ entries:
     sha256: 61f65890757ca425320af438d733fb04bd723c9973f06ad9a7df7b99893498e5
     duration: 2125
     duration_text: '35:25'
+    container_creation: '2026-05-04T02:25:11.000000Z'
     caption_media_size: 3771708411
     caption_at: 2026-05-08
     caption_by: whisper
@@ -859,6 +907,7 @@ entries:
     sha256: 5acf075ede3e5bb1be083cdc5f4238b73b24ecc94393b9d1aed987e74cc0804e
     duration: 453
     duration_text: '07:33'
+    container_creation: '2026-05-04T02:46:36.000000Z'
     caption_media_size: 801622206
     caption_at: 2026-05-08
     caption_by: whisper
@@ -876,6 +925,7 @@ entries:
     sha256: 11dbcc2479a847bfc7b0ca44f8ae52d14e01e33e1be4e50cb6c12fd98e6319fb
     duration: 685
     duration_text: '11:25'
+    container_creation: '2026-05-04T05:36:56.000000Z'
     caption_media_size: 900825999
     caption_at: 2026-05-08
     caption_by: whisper
@@ -893,6 +943,7 @@ entries:
     sha256: ca78f7e1ecbd0441d7c2c531e5030d6115f6b482748e842d11ea4a222a72e037
     duration: 560
     duration_text: '09:20'
+    container_creation: '2026-05-04T02:47:21.000000Z'
     caption_media_size: 991648056
     caption_at: 2026-05-08
     caption_by: whisper
@@ -910,6 +961,7 @@ entries:
     sha256: 7785ed47959272a6cd6a8f339d86cbbe2c986ea98b672d84d77307d31fd09572
     duration: 126
     duration_text: '02:06'
+    container_creation: '2026-05-04T02:56:25.000000Z'
     caption_media_size: 210351149
     caption_at: 2026-05-08
     caption_by: whisper
@@ -927,6 +979,7 @@ entries:
     sha256: 200c80e502b9dadd1b235c50a88482378711a20ee65ff2a052e5b36d4ef69d58
     duration: 577
     duration_text: '09:37'
+    container_creation: '2026-05-04T05:38:43.000000Z'
     caption_media_size: 731417685
     caption_at: 2026-05-08
     caption_by: whisper
@@ -944,6 +997,7 @@ entries:
     sha256: c4a95a57ed1b483ed5ba5985ed80d2d97dc21e5f9e9e25213d77d422da9090d4
     duration: 1553
     duration_text: '25:53'
+    container_creation: '2026-05-04T03:30:17.000000Z'
     caption_media_size: 2756755068
     caption_at: 2026-05-08
     caption_by: whisper
@@ -961,6 +1015,7 @@ entries:
     sha256: 6dcccdc322bb7fefc8a74c09fb74d1fdd3c19cfbd7dc7d147abdccae4d9570ec
     duration: 425
     duration_text: '07:05'
+    container_creation: '2026-05-04T06:27:36.000000Z'
     caption_media_size: 540261911
     caption_at: 2026-05-08
     caption_by: whisper
@@ -978,6 +1033,7 @@ entries:
     sha256: ae9df7d4d47c453a70c1c32b2107bbf488b2dbfc7166e3ade671421fd45b4dca
     duration: 656
     duration_text: '10:56'
+    container_creation: '2026-05-04T06:29:50.000000Z'
     caption_media_size: 832748917
     caption_at: 2026-05-08
     caption_by: whisper
@@ -995,6 +1051,7 @@ entries:
     sha256: 652b3cadc6fdbcd9ac8d6a3fc48ce94d0f3204dac5ae43d07873b01075171710
     duration: 137
     duration_text: '02:17'
+    container_creation: '2026-05-04T03:56:45.000000Z'
     caption_media_size: 227110721
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1012,6 +1069,7 @@ entries:
     sha256: 56280ab63cbbd0adf41c13ba5ab7f502f67a3a1b4aab1c499529a3b55b33cd4b
     duration: 544
     duration_text: '09:04'
+    container_creation: '2026-05-04T03:57:45.000000Z'
     caption_media_size: 893267463
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1029,6 +1087,7 @@ entries:
     sha256: 38038e98ff6a1ae10bba48e596079ab59c3cea8c5d5341465a0d4a9c54402b3b
     duration: 1249
     duration_text: '20:49'
+    container_creation: '2026-05-04T04:02:04.000000Z'
     caption_media_size: 1954473718
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1046,6 +1105,7 @@ entries:
     sha256: e5379603fa0358f4ace15b3470664d3e593d8f48586b1fb4611c34a16cb681b0
     duration: 526
     duration_text: '08:46'
+    container_creation: '2026-05-04T04:52:01.000000Z'
     caption_media_size: 892960181
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1063,6 +1123,7 @@ entries:
     sha256: cd219b50c35e78f9df5befdb9c959444bad19b567b11494b5ce370ed95d22709
     duration: 1308
     duration_text: '21:48'
+    container_creation: '2026-05-04T05:01:27.000000Z'
     caption_media_size: 2218950389
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1080,6 +1141,7 @@ entries:
     sha256: b63ccf7ee97245159f334fd6d889cecf877d1cd6e3348778dbbae68b1f5351c1
     duration: 176
     duration_text: '02:56'
+    container_creation: '2026-05-08T14:00:16.000000Z'
     caption_media_size: 291299112
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1097,6 +1159,7 @@ entries:
     sha256: 3fd5baa11827961500270130607f41988bb5c1fd4db7475ccc73fd7e1ace3e22
     duration: 978
     duration_text: '16:18'
+    container_creation: '2026-05-08T14:05:20.000000Z'
     caption_media_size: 1607539566
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1114,6 +1177,7 @@ entries:
     sha256: db8cf1007202c31dfec23da6b576baca0a663e7ca8a100703bacdbf56d8425fa
     duration: 1147
     duration_text: '19:07'
+    container_creation: '2026-05-08T13:48:57.000000Z'
     caption_media_size: 1857062599
     caption_at: 2026-05-08
     caption_by: whisper
@@ -1131,6 +1195,7 @@ entries:
     sha256: 787fe2234e947ef1cd407c696389ad8eeeec19c3ab8ef50cd56c63d70c3cd4a7
     duration: 445
     duration_text: '07:25'
+    container_creation: '2013-07-30T01:58:29.000000Z'
     caption_media_size: 138866710
     caption_at: 2026-12-20
     caption_by: whisper
