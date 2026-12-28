@@ -1,468 +1,910 @@
 1
-00:00:00,000 --> 00:00:05,800
- So I was a student at MIT, and I was scheduled on the wonderful scholarship program supported
+00:00:00,000 --> 00:00:03,440
+So I was a student at MIT and I
+was scheduled on the wonderful
 
 2
-00:00:05,800 --> 00:00:11,680
- by MIT Lincoln Labs to get a master's degree. And it was a very rigid schedule. You're going
+00:00:03,440 --> 00:00:07,930
+scholarship program, supported by
+MIT Lincoln Labs, to get a master's
 
 3
-00:00:11,680 --> 00:00:17,060
- to be done in two years, get a job at Lincoln Lab, and do research. And so I was on the
+00:00:07,930 --> 00:00:08,500
+degree.
 
 4
-00:00:17,060 --> 00:00:22,160
- program, and I was one of the few people who actually finished on time. And as I was finishing,
+00:00:08,500 --> 00:00:13,000
+And it was a very rigid schedule,
+you're going to be done in two years,
 
 5
-00:00:22,160 --> 00:00:29,080
- I scheduled to have my first child the summer of 1958, when we were going to be done. In
+00:00:13,000 --> 00:00:16,000
+get a job at Lincoln Lab,
+and do research.
 
 6
-00:00:29,080 --> 00:00:35,280
- that summer, my professor at the server mechanisms lab at MIT said, "You have to get a PhD."
+00:00:16,000 --> 00:00:19,000
+And so I was on the program and
+I was one of the few people who
 
 7
-00:00:35,280 --> 00:00:39,760
- I said, "I don't want to get a PhD. I've done this program. I'm scheduled. My child
+00:00:19,000 --> 00:00:20,500
+actually finished on time.
 
 8
-00:00:39,760 --> 00:00:44,240
- has just been born. So you've got to do it." So I kept twisting my arm, and finally I said,
+00:00:20,500 --> 00:00:24,070
+And as I was finishing, I scheduled
+to have my first child, the summer
 
 9
-00:00:44,240 --> 00:00:47,920
- "Okay, I'll do it. But I'm going to do it. I want to work on something that's really
+00:00:24,070 --> 00:00:26,500
+of 1958, when I was
+going to be done.
 
 10
-00:00:47,920 --> 00:00:53,280
- significant and not pittle around for the next three or four years." So I decided I'm
+00:00:26,500 --> 00:00:33,500
+In that summer, my professor at the
+Server Mechanisms Lab at MIT said,
 
 11
-00:00:53,280 --> 00:00:58,640
- going to work for the best professor I know at MIT, and that was Claude Shannon, the infamous,
+00:00:33,500 --> 00:00:35,000
+"You have to get a PhD."
 
 12
-00:00:58,640 --> 00:01:03,560
- wonderful, magnificent person, Claude Shannon. So I called him up, and he invited me to his
+00:00:35,000 --> 00:00:38,490
+I said, "I don't want to get a PhD,
+I've done this program, I'm
 
 13
-00:01:03,560 --> 00:01:07,900
- house, and we chatted a bit. Decided, yes, we're going to work together. The first thing
+00:00:38,490 --> 00:00:42,000
+scheduled, my child has just been
+born, so you've got to do it."
 
 14
-00:01:07,900 --> 00:01:14,600
- I started working on, actually, was a chess-playing program. Just working with a man was a delight.
+00:00:42,000 --> 00:00:45,020
+So he kept twisting my arm, and
+finally I said, "Okay, I'll do it, but
 
 15
-00:01:14,600 --> 00:01:19,960
- He was a great engineer, a great mathematician, smart as heck, could solve a problem like
+00:00:45,020 --> 00:00:46,000
+I'm going to do it.
 
 16
-00:01:19,960 --> 00:01:25,920
- that. And I looked around at my classmates, most of whom were working for him, and most
+00:00:46,000 --> 00:00:49,000
+I want to work on something that's
+really significant and not pittle
 
 17
-00:01:25,920 --> 00:01:29,840
- of them were working on the kind of work he had developed, namely the field of information
+00:00:49,000 --> 00:00:51,000
+around for the next
+three or four years."
 
 18
-00:01:29,840 --> 00:01:35,920
- theory and coding theory. And I looked at them, and I had taken those courses, and I
+00:00:51,000 --> 00:00:55,000
+So I decided I'm going to work for
+the best professor I know at MIT,
 
 19
-00:01:35,920 --> 00:01:40,200
- said, "You know, the work that they're doing is the work that he left behind. Those problems
+00:00:55,000 --> 00:00:57,000
+and that was Claude Shannon.
 
 20
-00:01:40,200 --> 00:01:45,000
- that are left over are hard and probably not of great significance, little bits and pieces
+00:00:57,000 --> 00:01:01,000
+The infamous, wonderful,
+magnificent person Claude Shannon.
 
 21
-00:01:45,000 --> 00:01:50,160
- left." I said, "That's not what I signed up for. I wanted something to be fun, exciting,
+00:01:01,000 --> 00:01:04,570
+So I called him up, and he brought
+me to his house, and we chatted a
 
 22
-00:01:50,160 --> 00:01:56,440
- and gene, and have impact." Meanwhile, being at MIT and Lincoln Laboratory, I was surrounded
+00:01:04,570 --> 00:01:07,000
+bit. Decided, yes,
+we're going to work together.
 
 23
-00:01:56,440 --> 00:02:00,720
- by computers. And I recognized, you know, one day these computers are going to have
+00:01:07,000 --> 00:01:11,000
+First thing I started working on,
+actually, was a chess-playing program.
 
 24
-00:02:00,720 --> 00:02:05,120
- to talk to each other. Because this is way early. Nobody was thinking about that at the
+00:01:11,000 --> 00:01:14,000
+Just working with the
+man was a delight.
 
 25
-00:02:05,120 --> 00:02:08,840
- time. But I said, "If they're going to talk to each other, what technology would support
+00:01:14,000 --> 00:01:18,470
+He was a great engineer, a great
+mathematician, smart as heck, could
 
 26
-00:02:08,840 --> 00:02:15,040
- their communication and their interaction?" And the answer is, there was nothing available.
+00:01:18,470 --> 00:01:20,500
+solve a problem like that.
 
 27
-00:02:15,040 --> 00:02:20,240
- So I had an approach. I figured the way to provide the communications would be to provide
+00:01:20,500 --> 00:01:25,000
+And I looked around at my classmates,
+most of whom were working for him,
 
 28
-00:02:20,240 --> 00:02:26,280
- the ability for shared communication links. Because I knew that computers, when they talk,
+00:01:25,000 --> 00:01:28,000
+and most of them were working on
+the kind of work he had developed,
 
 29
-00:02:26,280 --> 00:02:30,760
- they don't talk the way I am now continuously. They go blast, and they're quiet for a while.
+00:01:28,000 --> 00:01:32,000
+namely the field of information
+theory and coding theory.
 
 30
-00:02:30,760 --> 00:02:35,840
- Little while later, they suddenly come up and blast again. And you can't afford to dedicate
+00:01:32,000 --> 00:01:36,240
+And I looked at them, and I had
+taken those courses, and I said, "You
 
 31
-00:02:35,840 --> 00:02:41,280
- a communications connection for something which is almost never talking. But when it
+00:01:36,240 --> 00:01:39,000
+know, the work that they're doing
+is the work that he left behind.
 
 32
-00:02:41,280 --> 00:02:46,200
- wants to talk, it wants immediate access. So we had to not use the telephone network,
+00:01:39,000 --> 00:01:42,910
+Those problems that are left over
+are hard, and probably not of great
 
 33
-00:02:46,200 --> 00:02:50,720
- which is designed for continuous talking, the circuit switch network, but something
+00:01:42,910 --> 00:01:45,000
+significance,
+little bits and pieces left."
 
 34
-00:02:50,720 --> 00:02:57,320
- else. And I had an approach using some mathematical thinking, namely queuing theory. There was
+00:01:45,000 --> 00:01:49,070
+I said, "That's not what I signed up
+for. I wanted something to be fun,
 
 35
-00:02:57,320 --> 00:03:02,640
- a model I could develop. And it just made sense to do that which we had done in time
+00:01:49,070 --> 00:01:52,000
+exciting, challenging,
+and have impact."
 
 36
-00:03:02,640 --> 00:03:07,880
- sharing. In time sharing, you have a big computer, and a lot of people share it. When you're
+00:01:52,000 --> 00:01:56,920
+Meanwhile, being at MIT and Lincoln
+Laboratory, I was surrounded by
 
 37
-00:03:07,880 --> 00:03:13,560
- using it, I'm not. When you're not, I am. So we sort of interlace each other. Why not
+00:01:56,920 --> 00:01:58,000
+computers.
 
 38
-00:03:13,560 --> 00:03:19,040
- use communications the same way? We're going to set up communications capability, let everybody
+00:01:58,000 --> 00:02:01,030
+And I recognized, you know, one day
+these computers are going to have
 
 39
-00:03:19,040 --> 00:03:23,560
- jump in and share it, and they only get to use it when they have something to send. This
+00:02:01,030 --> 00:02:02,000
+to talk to each other.
 
 40
-00:03:23,560 --> 00:03:28,340
- is a new technology. So there's an approach. I have a mathematical tool to do it. It's
+00:02:02,000 --> 00:02:06,000
+Because this is way early, nobody
+was thinking about that at the time.
 
 41
-00:03:28,340 --> 00:03:32,760
- clearly important. It will have impact. And nobody's looked at this yet, so there's a
+00:02:06,000 --> 00:02:07,950
+But I said, "If they're going to
+talk to each other, what technology
 
 42
-00:03:32,760 --> 00:03:35,240
- lot of low-hanging fruit around it.
+00:02:07,950 --> 00:02:11,000
+would support their communication
+and their interaction?"
 
 43
-00:03:35,240 --> 00:03:41,400
- It's not that hard. It's not that hard. So it's perfect for me. So I started working
+00:02:11,000 --> 00:02:15,000
+And the answer is there
+was nothing available.
 
 44
-00:03:41,400 --> 00:03:47,080
- on that problem. Now, this was years before anybody needed this technology. In time sharing,
+00:02:15,000 --> 00:02:19,000
+So I had an approach. I figured the
+way to provide the communications
 
 45
-00:03:47,080 --> 00:03:51,800
- for example, which is the underlying technology that I adapted to communications, in time
+00:02:19,000 --> 00:02:23,000
+would be to provide the ability
+for shared communication links.
 
 46
-00:03:51,800 --> 00:03:57,600
- sharing, you want to let the little jobs go before the big jobs. Because why should a
+00:02:23,000 --> 00:02:26,630
+Because I knew that computers, when
+they talk, they don't talk the way
 
 47
-00:03:57,600 --> 00:04:01,360
- little guy wait a long time for a big job? He's just going to get in and get out. So
+00:02:26,630 --> 00:02:28,000
+I am now continuously.
 
 48
-00:04:01,360 --> 00:04:05,480
- when jobs come in, you ask them, "How long are you?" And they're all going to say, "I'm
+00:02:28,000 --> 00:02:31,240
+They go blast, and they're quiet for
+a while. Little while later, they
 
 49
-00:04:05,480 --> 00:04:09,880
- tiny." So you say, "Okay, you're tiny. I'll give you a little bit of time. And if you're
+00:02:31,240 --> 00:02:33,000
+suddenly come up and blast again.
 
 50
-00:04:09,880 --> 00:04:13,400
- tiny, you'll be out of there. No? I'll send you to the back of the queue and you get another
+00:02:33,000 --> 00:02:37,250
+And you can't afford to dedicate
+a communications connection for
 
 51
-00:04:13,400 --> 00:04:18,880
- tiny shot." The notion of round robin. So you get a little bit at a time. We're going
+00:02:37,250 --> 00:02:40,000
+something which is
+almost never talking.
 
 52
-00:04:18,880 --> 00:04:24,320
- to break you into little chunks. You get a chunk at a time. I said, "That's a great idea
+00:02:40,000 --> 00:02:44,000
+But when it wants to talk,
+it wants immediate access.
 
 53
-00:04:24,320 --> 00:04:29,720
- for sharing communications. We'll give everybody a little bit of communications time. The little
+00:02:44,000 --> 00:02:46,960
+So we had to not use the telephone
+network, which is designed for
 
 54
-00:04:29,720 --> 00:04:36,240
- ones will filter out. The short jobs will filter out." When I say job, I mean message.
+00:02:46,960 --> 00:02:52,000
+continuous talking, the circuit
+switch network, but something else.
 
 55
-00:04:36,240 --> 00:04:40,280
- A short message will filter out. And the long ones will take a little longer. And they don't
+00:02:52,000 --> 00:02:56,300
+And I had an approach using some
+mathematical thinking, namely queuing
 
 56
-00:04:40,280 --> 00:04:44,560
- mind being interrupted by the little guys. The important thing in this technology was
+00:02:56,300 --> 00:02:57,000
+theory.
 
 57
-00:04:44,560 --> 00:04:51,640
- not to make the very short messages wait behind very long messages. This automatic round robin,
+00:02:57,000 --> 00:03:00,820
+There was a model I could develop.
+And it just made sense to do that
 
 58
-00:04:51,640 --> 00:04:56,160
- which is now called packet switching, you chop things into fixed lengths. You give them
+00:03:00,820 --> 00:03:03,000
+which we had done in time sharing.
 
 59
-00:04:56,160 --> 00:05:00,920
- a little bit. If that's not enough, give them another piece, and they go flying through
+00:03:03,000 --> 00:03:07,000
+In time sharing, you have a big
+computer, and a lot of people share it.
 
 60
-00:05:00,920 --> 00:05:06,600
- the network on their own. So the idea of packetizing was important. The idea of distributed control,
+00:03:07,000 --> 00:03:09,000
+When you're using it, I'm not.
 
 61
-00:05:06,600 --> 00:05:10,800
- the idea of large shared systems in which you get some terrific design benefits came
+00:03:09,000 --> 00:03:13,000
+When you're not, I am.
+So we sort of interlace each other.
 
 62
-00:05:10,800 --> 00:05:16,320
- along. And so this got published. McGraw-Hill book. Nobody cared.
+00:03:13,000 --> 00:03:16,790
+Why not use communications the
+same way? We're going to set up
 
 63
-00:05:16,320 --> 00:05:18,320
- It got published early?
+00:03:16,790 --> 00:03:18,000
+communications capability,
 
 64
-00:05:18,320 --> 00:05:23,040
- Yeah, this was published. My dissertation ended in December '62. I graduated in June
+00:03:18,000 --> 00:03:21,310
+let everybody jump in and share it,
+and they only get to use it when
 
 65
-00:05:23,040 --> 00:05:26,520
- of '63. This book was published in 1964.
+00:03:21,310 --> 00:03:23,000
+they have something to send.
 
 66
-00:05:26,520 --> 00:05:27,520
- Nobody cared?
+00:03:23,000 --> 00:03:27,130
+This is a new technology. So there's
+an approach. I have a mathematical
 
 67
-00:05:27,520 --> 00:05:30,880
- Nobody cared. In fact, I went to AT&T, the biggest network at the time, and explained
+00:03:27,130 --> 00:03:28,000
+tool to do it.
 
 68
-00:05:30,880 --> 00:05:35,280
- to them, "You guys ought to give us good data communications." And their answer was, "What
+00:03:28,000 --> 00:03:31,660
+It's clearly important. It will
+have impact. And nobody's looked at
 
 69
-00:05:35,280 --> 00:05:39,080
- are you talking about? The United States is a copper mine. It's full of telephone wires.
+00:03:31,660 --> 00:03:35,000
+this yet, so there's a lot
+of low-hanging fruit around.
 
 70
-00:05:39,080 --> 00:05:44,800
- Use that." And I said, "No, no, you don't understand. It takes you 35 seconds to set
+00:03:35,000 --> 00:03:40,000
+It's not that hard. It's not that
+hard. So it's perfect for me.
 
 71
-00:05:44,800 --> 00:05:49,400
- up a call. You charge me a minimum of three minutes, and I want to send 100 milliseconds
+00:03:40,000 --> 00:03:43,820
+So I started working on that
+problem. Now, this was years before
 
 72
-00:05:49,400 --> 00:05:55,760
- of data." And their answer was, "Little boy, go away." So little boy went away, and with
+00:03:43,820 --> 00:03:46,000
+anybody needed this technology.
 
 73
-00:05:55,760 --> 00:06:00,280
- others developed this technology which ate their lunch. But nobody cared. And they said
+00:03:46,000 --> 00:03:49,460
+In time sharing, for example, which
+was the underlying technology that
 
 74
-00:06:00,280 --> 00:06:05,240
- it wouldn't work. And even if it did work, they want nothing to do with it. So that was
+00:03:49,460 --> 00:03:51,000
+I adapted to communications,
 
 75
-00:06:05,240 --> 00:06:10,600
- the environment we faced. It wasn't until years later when the government decided they
+00:03:51,000 --> 00:03:56,000
+in time sharing, you want to let the
+little jobs go before the big jobs.
 
 76
-00:06:10,600 --> 00:06:15,240
- needed a network that suddenly I saw a way in which I could implement the technology
+00:03:56,000 --> 00:03:59,240
+Because why should a little guy
+wait a long time for a big job? He's
 
 77
-00:06:15,240 --> 00:06:21,960
- I had. But getting back to what I said earlier, I set up this mathematical model. It was analytically
+00:03:59,240 --> 00:04:01,000
+just going to get in and get out.
 
 78
-00:06:21,960 --> 00:06:27,000
- intractable and still is, by the way. I had two choices. One is give up and find something
+00:04:01,000 --> 00:04:04,460
+So when jobs come in, you ask them,
+"How long are you?" And they're all
 
 79
-00:06:27,000 --> 00:06:34,000
- else, or two, make an assumption which allows me to move forward. So I introduced a mathematical
+00:04:04,460 --> 00:04:06,000
+going to say, "I'm tiny."
 
 80
-00:06:34,000 --> 00:06:39,320
- assumption which cracked the problem wide open. From that point, I could just sail through
+00:04:06,000 --> 00:04:09,000
+So you say, "Okay, you're tiny.
+I'll give you a little bit of time."
 
 81
-00:06:39,320 --> 00:06:45,840
- the solution, get the performance behavior, get the design principles going forward. But
+00:04:09,000 --> 00:04:11,000
+And if you're tiny,
+you'll be out of there.
 
 82
-00:06:45,840 --> 00:06:48,160
- then the question is, was that assumption any good?
+00:04:11,000 --> 00:04:14,460
+No? I'll send you to the back of
+the queue and you get another tiny
 
 83
-00:06:48,160 --> 00:06:50,160
- What was the assumption?
+00:04:14,460 --> 00:04:15,000
+shot.
 
 84
-00:06:50,160 --> 00:06:56,720
- The assumption was what I call the independence assumption, and it's absolutely a false assumption.
+00:04:15,000 --> 00:04:19,250
+The notion of round robin. So you
+get a little bit at a time. We're
 
 85
-00:06:56,720 --> 00:07:02,240
- It says when a message travels through the network, it changes its length independently
+00:04:19,250 --> 00:04:21,000
+going to break you
+into little chunks.
 
 86
-00:07:02,240 --> 00:07:07,520
- every time it hits a new node on its hop through the network. Mathematically, that creates an
+00:04:21,000 --> 00:04:24,680
+You get a chunk at a time. I said,
+"That's a great idea for sharing
 
 87
-00:07:07,520 --> 00:07:12,760
- independence which allows you to proceed with the analysis. But it's clearly not true.
+00:04:24,680 --> 00:04:26,000
+communications."
 
 88
-00:07:12,760 --> 00:07:18,240
- So what I had to do was to simulate a network with and without the assumption. I simulated
+00:04:26,000 --> 00:04:29,680
+We'll give everybody a little bit
+of communications time. The little
 
 89
-00:07:18,240 --> 00:07:24,320
- many networks on a machine at Lincoln Laboratory on the TX2 transistorized computer there.
+00:04:29,680 --> 00:04:31,000
+ones will filter out.
 
 90
-00:07:24,320 --> 00:07:30,320
- And I spent four months writing the simulation program without debugging a single line of
+00:04:31,000 --> 00:04:36,400
+The short jobs will filter out.
+When I say job, I mean message. The
 
 91
-00:07:30,320 --> 00:07:38,920
- it at a 2500 line assembly language simulation. And I knew if I didn't get that simulation
+00:04:36,400 --> 00:04:38,000
+short messages will filter out.
 
 92
-00:07:38,920 --> 00:07:44,920
- right, I would get no dissertation. Ran it, tested with and without the assumption, and
+00:04:38,000 --> 00:04:40,840
+And the long ones will take a little
+longer. And they don't mind being
 
 93
-00:07:44,920 --> 00:07:50,480
- the results were amazingly close. So I had my solution. I could prove it would work.
+00:04:40,840 --> 00:04:42,000
+interrupted by the little guys.
 
 94
-00:07:50,480 --> 00:07:54,220
- The package wouldn't fall on the floor. I could tell when things would work well and
+00:04:42,000 --> 00:04:46,330
+The important thing in this technology
+was not to make the very short
 
 95
-00:07:54,220 --> 00:07:59,040
- when they wouldn't. Got published. Again, still nobody cared about it. As I said, Lincoln
+00:04:46,330 --> 00:04:49,000
+messages wait behind
+very long messages.
 
 96
-00:07:59,040 --> 00:08:03,720
- Laboratory sent me for my master's dissertation. They also sent me for my Ph.D. So they supported
+00:04:49,000 --> 00:04:53,180
+This automatic round robin, which
+is now called packet switching, you
 
 97
-00:08:03,720 --> 00:08:11,440
- me for years. Wonderful economic, financial, research environment support. And I felt an
+00:04:53,180 --> 00:04:55,000
+chop things into fixed lengths.
 
 98
-00:08:11,440 --> 00:08:16,840
- obligation to work for them. And I was prepared to take a job at Lincoln Laboratory, which
+00:04:55,000 --> 00:04:58,660
+You give them a little bit. If that's
+not enough, you give them another
 
 99
-00:08:16,840 --> 00:08:22,000
- is a great institution. And so when I went to work there, the first thing they said is,
+00:04:58,660 --> 00:05:02,000
+piece and they go flying through
+the network on their own.
 
 100
-00:08:22,000 --> 00:08:27,700
- "Look, Len, why don't you look outside before you can commit to work here. Make sure there's
+00:05:02,000 --> 00:05:05,640
+So the idea of packetizing was
+important. The idea of distributed
 
 101
-00:08:27,700 --> 00:08:33,940
- nothing out there that you really would like better." This was a magnificent step on their
+00:05:05,640 --> 00:05:06,000
+control.
 
 102
-00:08:33,940 --> 00:08:40,480
- part. So I took a trip to the West Coast. I went to some of the aerospace companies.
+00:05:06,000 --> 00:05:09,660
+The idea of large shared systems in
+which you get some terrific design
 
 103
-00:08:40,480 --> 00:08:45,200
- I was not interested in university position at all. But it turns out when I was going
+00:05:09,660 --> 00:05:11,000
+benefits came along.
 
 104
-00:08:45,200 --> 00:08:50,320
- up to San Francisco to look at some of the high-tech companies up there, a friend of
+00:05:11,000 --> 00:05:16,000
+Until this got published,
+McGraw-Hill book, nobody cared.
 
 105
-00:08:50,320 --> 00:08:56,400
- mine suggested I interview with Berkeley. So I did. I interviewed. I came back. They
+00:05:16,000 --> 00:05:18,000
+It got published early?
 
 106
-00:08:56,400 --> 00:09:03,320
- lost my case. They changed the chairman. I never heard from them. But on sabbatical,
+00:05:18,000 --> 00:05:22,860
+My dissertation ended in December
+'62. I graduated in June '63. This
 
 107
-00:09:03,320 --> 00:09:07,880
- one of the professors that interviewed me came to MIT, or just finishing my Ph.D. then,
+00:05:22,860 --> 00:05:25,000
+book was published in 1964.
 
 108
-00:09:07,880 --> 00:09:12,320
- and he sees me in the hall and says, "Kleinrock, how are you?" And he thinks that I'm looking
+00:05:25,000 --> 00:05:26,000
+And nobody cared?
 
 109
-00:09:12,320 --> 00:09:18,880
- for an academic position. So he contacts one of his friends here at UCLA, who then invites
+00:05:26,000 --> 00:05:30,000
+Nobody cared. In fact, I went to AT&T,
+the biggest network at the time,
 
 110
-00:09:18,880 --> 00:09:24,680
- me out here, offers me a job, and now I've got a dilemma. Do I want to teach? Do I want
+00:05:30,000 --> 00:05:31,000
+and explained to them,
 
 111
-00:09:24,680 --> 00:09:29,200
- to cross the United States, or it's almost like on a wagon train 3,000 miles away from
+00:05:31,000 --> 00:05:34,000
+"You guys ought to give us
+good data communications."
 
 112
-00:09:29,200 --> 00:09:34,520
- the East Coast, where the world is, family is, for a job paying half that I could earn
+00:05:34,000 --> 00:05:36,540
+And their answer was, "What are you
+talking about? The United States is
 
 113
-00:09:34,520 --> 00:09:40,640
- back at MIT Lincoln Labs, and try something I've never tried before? So I went to the
+00:05:36,540 --> 00:05:40,000
+a copper mine. It's full of
+telephone wires. Use that."
 
 114
-00:09:40,640 --> 00:09:45,760
- books at Lincoln Lab, and I said, "Look, I've got this offer. It looks attractive. It's
+00:05:40,000 --> 00:05:44,860
+And I said, "No, no, you don't
+understand. It takes you 35 seconds to
 
 115
-00:09:45,760 --> 00:09:51,760
- a new challenge. What should I do?" And there was a wonderful answer they gave. They said,
+00:05:44,860 --> 00:05:46,000
+set up a call.
 
 116
-00:09:51,760 --> 00:09:58,880
- "Try it. If you don't like it, come back." Wow is right. Well, I came here in August
+00:05:46,000 --> 00:05:48,840
+You charge me a minimum of three
+minutes, and I want to send 100
 
 117
-00:09:58,880 --> 00:10:02,080
- of '63, 50 years ago, and I'm still here.
+00:05:48,840 --> 00:05:50,000
+milliseconds of data."
 
+118
+00:05:50,000 --> 00:05:54,000
+And their answer was,
+"Little boy, go away."
+
+119
+00:05:54,000 --> 00:05:57,630
+So little boy went away, and with
+others developed this technology
+
+120
+00:05:57,630 --> 00:05:59,000
+which ate their lunch.
+
+121
+00:05:59,000 --> 00:06:02,150
+But nobody cared. And they said it
+wouldn't work. And even if it did
+
+122
+00:06:02,150 --> 00:06:05,000
+work, they want
+nothing to do with it.
+
+123
+00:06:05,000 --> 00:06:08,000
+So that was the
+environment we faced.
+
+124
+00:06:08,000 --> 00:06:11,630
+It wasn't until years later when
+the government decided they needed a
+
+125
+00:06:11,630 --> 00:06:14,800
+network that suddenly I saw a way
+in which I could implement the
+
+126
+00:06:14,800 --> 00:06:16,000
+technology I had.
+
+127
+00:06:16,000 --> 00:06:20,300
+But getting back to what I said
+earlier, I set up this mathematical
+
+128
+00:06:20,300 --> 00:06:24,000
+model. It was analytically
+intractable, and still is, by the way.
+
+129
+00:06:24,000 --> 00:06:28,870
+I had two choices. One is give up
+and find something else, or two, make
+
+130
+00:06:28,870 --> 00:06:32,000
+an assumption which
+allows me to move forward.
+
+131
+00:06:32,000 --> 00:06:36,980
+So I introduced a mathematical
+assumption which cracked the problem
+
+132
+00:06:36,980 --> 00:06:38,000
+wide open.
+
+133
+00:06:38,000 --> 00:06:40,660
+From that point, I could just
+sail through the solution, get the
+
+134
+00:06:40,660 --> 00:06:45,000
+performance behavior, get the
+design principles going forward.
+
+135
+00:06:45,000 --> 00:06:48,000
+But then the question is,
+was that assumption any good?
+
+136
+00:06:48,000 --> 00:06:50,000
+What was the assumption?
+
+137
+00:06:50,000 --> 00:06:53,960
+The assumption was what I call the
+independence assumption, and it's
+
+138
+00:06:53,960 --> 00:06:56,000
+absolutely a false assumption.
+
+139
+00:06:56,000 --> 00:07:00,350
+It says when a message travels
+through the network, it changes its
+
+140
+00:07:00,350 --> 00:07:04,780
+length independently every time it
+hits a new node on its hop through
+
+141
+00:07:04,780 --> 00:07:06,000
+the network.
+
+142
+00:07:06,000 --> 00:07:09,200
+Mathematically, that creates an
+independence which allows you to
+
+143
+00:07:09,200 --> 00:07:12,000
+proceed with the analysis,
+but it's clearly not true.
+
+144
+00:07:12,000 --> 00:07:16,860
+So what I had to do was to simulate
+a network with and without the
+
+145
+00:07:16,860 --> 00:07:18,000
+assumption.
+
+146
+00:07:18,000 --> 00:07:22,000
+I simulated many networks on a machine
+at Lincoln Laboratory, on the TX2
+
+147
+00:07:22,000 --> 00:07:24,000
+transistorized computer there.
+
+148
+00:07:24,000 --> 00:07:28,860
+And I spent four months writing
+the simulation program without
+
+149
+00:07:28,860 --> 00:07:35,400
+debugging a single line of it at
+a 2,500 line assembly language
+
+150
+00:07:35,400 --> 00:07:37,000
+simulation.
+
+151
+00:07:37,000 --> 00:07:40,780
+And I knew if I didn't get that
+simulation right, I would get no
+
+152
+00:07:40,780 --> 00:07:42,000
+dissertation.
+
+153
+00:07:42,000 --> 00:07:46,860
+Ran it, tested with and without the
+assumption, and the results were
+
+154
+00:07:46,860 --> 00:07:48,000
+amazingly close.
+
+155
+00:07:48,000 --> 00:07:50,000
+So I had my solution.
+I could prove it would work.
+
+156
+00:07:50,000 --> 00:07:53,260
+The package wouldn't fall on the
+floor. I could tell when things would
+
+157
+00:07:53,260 --> 00:07:55,000
+work well and when they wouldn't.
+
+158
+00:07:55,000 --> 00:07:58,000
+Got published. Again,
+still nobody cared about it.
+
+159
+00:07:58,000 --> 00:08:01,000
+As I said, Lincoln Laboratory sent
+me for my master's dissertation.
+
+160
+00:08:01,000 --> 00:08:03,000
+They also sent me for my PhD.
+
+161
+00:08:03,000 --> 00:08:08,470
+So they supported me for years.
+Wonderful economic, financial, research
+
+162
+00:08:08,470 --> 00:08:10,000
+environment support.
+
+163
+00:08:10,000 --> 00:08:14,410
+And I felt an obligation to work for
+them. And I was prepared to take a
+
+164
+00:08:14,410 --> 00:08:18,000
+job at Lincoln Laboratory,
+which is a great institution.
+
+165
+00:08:18,000 --> 00:08:22,390
+And so when I went to work there,
+the first thing they said is, "Look,
+
+166
+00:08:22,390 --> 00:08:26,000
+Len, why don't you look outside
+before you can commit to work here?
+
+167
+00:08:26,000 --> 00:08:29,000
+Make sure there's nothing out there
+that you really would like better."
+
+168
+00:08:29,000 --> 00:08:34,000
+This was a magnificent
+step on their part.
+
+169
+00:08:34,000 --> 00:08:38,860
+So I took a trip to the West Coast.
+I went to some of the aerospace
+
+170
+00:08:38,860 --> 00:08:43,000
+companies. I was not interested
+in university position at all.
+
+171
+00:08:43,000 --> 00:08:46,790
+But it turns out when I was going
+up to San Francisco to look at some
+
+172
+00:08:46,790 --> 00:08:49,000
+of the high-tech companies up there,
+
+173
+00:08:49,000 --> 00:08:54,000
+a friend of mine suggested I
+interview with Berkeley. So I did.
+
+174
+00:08:54,000 --> 00:08:58,150
+I interviewed. I came back.
+They lost my case. They changed the
+
+175
+00:08:58,150 --> 00:09:01,000
+chairman. I never heard from them.
+
+176
+00:09:01,000 --> 00:09:05,330
+But on sabbatical, one of the
+professors that interviewed me came to
+
+177
+00:09:05,330 --> 00:09:08,000
+MIT while I was just
+finishing my PhD then.
+
+178
+00:09:08,000 --> 00:09:11,920
+And he sees me in the hall and says,
+"Cleanrock, how are you?" And he
+
+179
+00:09:11,920 --> 00:09:15,000
+thinks that I'm looking
+for an academic position.
+
+180
+00:09:15,000 --> 00:09:19,340
+So he contacts one of his friends
+here at UCLA, who then invites me out
+
+181
+00:09:19,340 --> 00:09:21,000
+here, offers me a job.
+
+182
+00:09:21,000 --> 00:09:25,130
+And now I've got a dilemma. Do I
+want to teach? Do I want to cross the
+
+183
+00:09:25,130 --> 00:09:26,000
+United States?
+
+184
+00:09:26,000 --> 00:09:29,960
+It's almost like on a wagon train
+3,000 miles away from the East Coast
+
+185
+00:09:29,960 --> 00:09:32,000
+where the world is, family is,
+
+186
+00:09:32,000 --> 00:09:36,240
+for a job paying half that I could
+earn back at MIT Lincoln Labs, and
+
+187
+00:09:36,240 --> 00:09:39,000
+try something I've
+never tried before.
+
+188
+00:09:39,000 --> 00:09:43,290
+So I went to the books at Lincoln
+Lab and I said, "Look, I've got this
+
+189
+00:09:43,290 --> 00:09:47,000
+offer. It looks attractive.
+It's a new challenge.
+
+190
+00:09:47,000 --> 00:09:51,160
+What should I do?" And there was
+a wonderful answer they gave. They
+
+191
+00:09:51,160 --> 00:09:55,000
+said, "Len, try it.
+If you don't like it, come back."
+
+192
+00:09:55,000 --> 00:10:00,850
+Wow, is right. Well, I came here in
+August of '63, 50 years ago, and I'm
+
+193
+00:10:00,850 --> 00:10:02,000
+still here.

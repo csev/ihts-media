@@ -1,200 +1,194 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:03.000
- - So welcome to our lecture on public key encryption,
+00:00:00.000 --> 00:00:03.500
+So welcome to our lecture on public
+key encryption, where we're going
 
-00:00:03.000 --> 00:00:06.640
- where we're going to go back to confidentiality.
+00:00:03.500 --> 00:00:06.000
+to go back to confidentiality.
 
-00:00:06.640 --> 00:00:09.080
- And so here we go.
+00:00:06.000 --> 00:00:11.570
+And so, so here we go. If you
+recall, we've been having these two
 
-00:00:09.080 --> 00:00:12.000
- If you recall, we've been having these two topics
+00:00:11.570 --> 00:00:14.000
+topics that have been
+our theme throughout.
 
-00:00:12.000 --> 00:00:14.640
- that have been our theme throughout.
+00:00:14.000 --> 00:00:20.620
+Just some grizzly, oh sorry,
+I'm starting to talk in ROT13. Let's
 
-00:00:14.640 --> 00:00:19.640
- Just some grizzly, oh sorry, I'm starting to talk in ROT13.
+00:00:20.620 --> 00:00:23.000
+translate this back to non-ROT13.
 
-00:00:19.640 --> 00:00:24.040
- Let's translate this back to non-ROT13.
+00:00:23.000 --> 00:00:26.510
+The terminology, the two kind of
+themes we've been following over the
 
-00:00:24.040 --> 00:00:26.640
- The terminology, the two kind of themes we've been following
+00:00:26.510 --> 00:00:29.000
+last couple of lectures
+in this lecture
 
-00:00:26.640 --> 00:00:29.440
- over the last couple of lectures in this lecture
+00:00:29.000 --> 00:00:34.990
+are confidentiality and integrity.
+And confidentiality is hiding, right,
 
-00:00:29.440 --> 00:00:31.320
- are confidentiality and integrity.
+00:00:34.990 --> 00:00:36.000
+shielding information,
 
-00:00:31.320 --> 00:00:34.800
- And confidentiality is hiding, right?
+00:00:36.000 --> 00:00:39.000
+not leaking information to people
+that you don't want to show it to.
 
-00:00:34.800 --> 00:00:37.560
- Shielding information, not leaking information to people
+00:00:39.000 --> 00:00:42.000
+And integrity is making sure that
+you know who you're dealing with.
 
-00:00:37.560 --> 00:00:39.280
- that you don't want to show it to.
+00:00:42.000 --> 00:00:46.000
+And in the previous lecture, we really
+talked about kind of real light,
 
-00:00:39.280 --> 00:00:41.080
- And integrity is making sure
+00:00:46.000 --> 00:00:49.000
+approachable ways of
+ensuring confidentiality
 
-00:00:41.080 --> 00:00:42.240
- that you know who you're dealing with.
+00:00:49.000 --> 00:00:53.010
+with things like Caesar Cipher,
+and then integrity using a simple
 
-00:00:42.240 --> 00:00:45.200
- And then the previous lecture, we really talked about
+00:00:53.010 --> 00:00:56.000
+message digest based
+on a shared secret.
 
-00:00:45.200 --> 00:00:47.760
- kind of real light, approachable ways
+00:00:56.000 --> 00:01:00.580
+So the problem with all of those
+things that we just saw is that they
 
-00:00:47.760 --> 00:00:51.160
- of ensuring confidentiality with things like Caesar Cipher,
+00:01:00.580 --> 00:01:02.000
+require a shared secret.
 
-00:00:51.160 --> 00:00:54.200
- and then integrity using a simple message digest
+00:01:02.000 --> 00:01:05.360
+And the problem in the world of
+the internet is it's just really
 
-00:00:54.200 --> 00:00:56.040
- that based on a shared secret.
+00:01:05.360 --> 00:01:09.000
+difficult for every one
+of us before we establish,
 
-00:00:56.040 --> 00:00:58.680
- So the problem with all of those things
+00:01:09.000 --> 00:01:17.310
+before we can make any purchases or
+whatever at Amazon that we somehow
 
-00:00:58.680 --> 00:01:02.720
- that we just saw is that they require a shared secret.
+00:01:17.310 --> 00:01:19.000
+have to drive to Amazon headquarters
 
-00:01:02.720 --> 00:01:04.560
- And the problem in the world of the internet
+00:01:19.000 --> 00:01:24.531
+and get a shared secret from Amazon.
+They'll open up a book and say,
 
-00:01:04.560 --> 00:01:06.400
- is it's just really difficult
+00:01:24.531 --> 00:01:26.000
+"Okay, hi Chuck, I see who you are,
 
-00:01:06.400 --> 00:01:09.520
- for every one of us before we establish,
+00:01:26.000 --> 00:01:28.970
+and here's our shared secret." And
+you walk away, and as long as you
 
-00:01:09.520 --> 00:01:16.360
- before we can make any purchases or whatever at Amazon
+00:01:28.970 --> 00:01:31.000
+carry that shared
+secret away you go.
 
-00:01:16.360 --> 00:01:19.680
- that we somehow have to drive to Amazon headquarters
+00:01:31.000 --> 00:01:35.000
+And if the shared secret is lost,
+it's difficult to review both.
 
-00:01:19.680 --> 00:01:22.480
- and get a shared secret from Amazon.
+00:01:35.000 --> 00:01:40.630
+So as the internet, and frankly in
+general, as security needed to be
 
-00:01:22.480 --> 00:01:26.040
- They'll open up a book and say, okay, hi Chuck,
+00:01:40.630 --> 00:01:43.000
+able to work at arm's length,
 
-00:01:26.040 --> 00:01:27.960
- I see who you are and here's our shared secret.
+00:01:43.000 --> 00:01:46.210
+meaning that you couldn't always
+bring everybody together and hand out
 
-00:01:27.960 --> 00:01:29.760
- And you walk away and as long as you carry
+00:01:46.210 --> 00:01:47.000
+shared secrets
 
-00:01:29.760 --> 00:01:31.960
- that shared secret, away you go.
+00:01:47.000 --> 00:01:51.000
+and then have them go to the far
+reaches of the world and communicate,
 
-00:01:31.960 --> 00:01:33.800
- And if the shared secret is lost,
+00:01:51.000 --> 00:01:56.700
+public key encryption was identified
+as an extremely elegant solution
 
-00:01:33.800 --> 00:01:36.040
- it's difficult to review both.
+00:01:56.700 --> 00:01:58.000
+to this problem.
 
-00:01:36.040 --> 00:01:38.840
- So as the internet and frankly, in general,
+00:01:58.000 --> 00:02:04.170
+And so it was proposed by Diffie and
+Hellman in 1976, and it relies on
 
-00:01:38.840 --> 00:01:43.800
- as security needed to be able to work at arm's length,
+00:02:04.170 --> 00:02:05.000
+two keys.
 
-00:01:43.800 --> 00:01:46.480
- meaning that you couldn't always bring everybody together
+00:02:05.000 --> 00:02:08.621
+It's asymmetric, meaning we're not
+using the same key to encrypt as
 
-00:01:46.480 --> 00:01:48.000
- and hand out shared secrets
+00:02:08.621 --> 00:02:11.000
+decrypt the way we were
+in the previous lectures.
 
-00:01:48.000 --> 00:01:49.960
- and then have them go to the far reaches of the world
+00:02:11.000 --> 00:02:15.050
+These are asymmetric. There is a
+public key, which actually does not
 
-00:01:49.960 --> 00:01:54.840
- and communicate, public key encryption was identified
+00:02:15.050 --> 00:02:18.000
+need any protection whatsoever,
+and a private key.
 
-00:01:54.840 --> 00:01:58.480
- as a extremely elegant solution to this problem.
+00:02:18.000 --> 00:02:21.520
+And the idea is they're generated
+inside of a computer. You generate
 
-00:01:58.480 --> 00:02:02.920
- And so it was proposed by Diffie and Hellman in 1976.
+00:02:21.520 --> 00:02:23.000
+the public key and the private key.
 
-00:02:02.920 --> 00:02:05.320
- And it relies on two keys.
+00:02:23.000 --> 00:02:26.280
+You send out the public key.
+The public key is used to do the
 
-00:02:05.320 --> 00:02:07.520
- It's asymmetric, meaning that we're not using
+00:02:26.280 --> 00:02:29.000
+encryption, and the private key
+is used to do the decryption.
 
-00:02:07.520 --> 00:02:09.440
- the same key to encrypt as decrypt
+00:02:29.000 --> 00:02:33.140
+And they're related mathematically
+in a way that's well understood but
 
-00:02:09.440 --> 00:02:11.280
- the way we were in the previous lectures.
+00:02:33.140 --> 00:02:36.000
+difficult to compute for a key
+length that's large enough.
 
-00:02:11.280 --> 00:02:12.360
- These are asymmetric.
+00:02:36.000 --> 00:02:39.000
+So there's a public
+key and a private key.
 
-00:02:12.360 --> 00:02:14.000
- There is a public key,
+00:02:39.000 --> 00:02:43.206
+So I'd like you to take a look at
+this little video up on YouTube of
 
-00:02:14.000 --> 00:02:17.160
- which is actually does not need any protection whatsoever
+00:02:43.206 --> 00:02:48.000
+Diffie, Hellman, and Merkle,
+the inventors of this.
 
-00:02:17.160 --> 00:02:18.360
- and a private key.
+00:02:48.000 --> 00:02:53.070
+And I think it's a great video. I
+would love it if this were my video,
 
-00:02:18.360 --> 00:02:20.960
- And the idea is they're generated inside of a computer.
-
-00:02:20.960 --> 00:02:23.160
- You generate the public key and the private key,
-
-00:02:23.160 --> 00:02:24.520
- you send out the public key,
-
-00:02:24.520 --> 00:02:26.960
- the public key is used to do the encryption
-
-00:02:26.960 --> 00:02:29.240
- and then private key is used to do the decryption.
-
-00:02:29.240 --> 00:02:31.160
- And they're related mathematically
-
-00:02:31.160 --> 00:02:33.400
- in a way that's well understood,
-
-00:02:33.400 --> 00:02:36.840
- but difficult to compute for a key length that's large enough.
-
-00:02:36.840 --> 00:02:39.640
- So there's a public key and a private key.
-
-00:02:39.640 --> 00:02:42.320
- So I'd like you to take a look at this little video
-
-00:02:42.320 --> 00:02:45.840
- up on YouTube of Diffie, Hellman and Merkel,
-
-00:02:45.840 --> 00:02:47.200
- the inventors of this.
-
-00:02:47.200 --> 00:02:50.880
- And I think it's a great video.
-
-00:02:50.880 --> 00:02:53.000
- I would love it if this were my video,
-
-00:02:53.000 --> 00:02:54.360
- but I didn't produce this video.
-
-00:02:54.360 --> 00:02:56.120
- So, uh, so take a quick look.
-
+00:02:53.070 --> 00:02:56.000
+but I didn't produce this video.
+So take a quick look.

@@ -1,124 +1,206 @@
 1
-00:00:00,000 --> 00:00:25,180
- The Free Software Foundation's mission is to promote users' freedom to copy and redistribute
+00:00:00,000 --> 00:00:23,710
+The Free Software Foundation's mission
+is to promote users' freedom to
 
 2
-00:00:25,180 --> 00:00:27,220
- and change software.
+00:00:23,710 --> 00:00:25,180
+copy and redistribute
 
 3
-00:00:27,220 --> 00:00:30,140
- Free software refers to freedom, not price.
+00:00:25,180 --> 00:00:30,160
+and change software. Free software
+refers to freedom, not price. So the
 
 4
-00:00:30,140 --> 00:00:36,660
- The alternative to free software is proprietary software, proprietary software that subjugates
+00:00:30,160 --> 00:00:30,620
+alternative to
 
 5
-00:00:36,660 --> 00:00:38,460
- and divides the users.
+00:00:30,620 --> 00:00:36,740
+free software is proprietary software
+that subjugates and divides the
 
 6
-00:00:38,460 --> 00:00:39,620
- That's what's wrong about it.
+00:00:36,740 --> 00:00:38,660
+users. That's what's
 
 7
-00:00:39,620 --> 00:00:41,460
- It's because it divides and subjugates people.
+00:00:38,660 --> 00:00:41,702
+wrong about it. It's because it
+divides and subjugates people. It
 
 8
-00:00:41,460 --> 00:00:43,980
- It doesn't respect users' freedom.
+00:00:41,702 --> 00:00:42,940
+doesn't respect users'
 
 9
-00:00:43,980 --> 00:00:48,060
- It doesn't allow users to be part of a community, and that's why it's wrong.
+00:00:42,940 --> 00:00:46,950
+freedom. It doesn't allow users to
+be part of a community, and that's
 
 10
-00:00:48,060 --> 00:00:51,940
- It's not wrong for programmers to make money, and as long as they can make money in a way
+00:00:46,950 --> 00:00:48,060
+why it's wrong.
 
 11
-00:00:51,940 --> 00:00:55,180
- that respects the freedom of other people, I think that's good.
+00:00:48,060 --> 00:00:51,040
+It's not wrong for programmers to
+make money, and as long as they can
 
 12
-00:00:55,180 --> 00:00:59,740
- After all, I'm a programmer and I'm not unhappy when I make some money, but I only do it in
+00:00:51,040 --> 00:00:51,940
+make money in a way
 
 13
-00:00:59,740 --> 00:01:02,260
- ways that respect the freedom of other people.
+00:00:51,940 --> 00:00:55,170
+that respects the freedom of other
+people, I think that's good. After
 
 14
-00:01:02,260 --> 00:01:08,580
- Back in the 1980s, it was possible for people to speculate, speculatively assume that we
+00:00:55,170 --> 00:00:56,260
+all, I'm a programmer
 
 15
-00:01:08,580 --> 00:01:13,340
- couldn't possibly do such a big job because nobody would write the software if they weren't
+00:00:56,260 --> 00:01:00,040
+and I'm not unhappy when I make
+some money, but I only do it in ways
 
 16
-00:01:13,340 --> 00:01:14,340
- getting paid.
+00:01:00,040 --> 00:01:01,040
+that respect the
 
 17
-00:01:14,340 --> 00:01:18,940
- Well, now we know from experience that lots of people will work on free software even
+00:01:01,040 --> 00:01:04,900
+freedom of other people. Back in the
+1980s, it was possible for people
 
 18
-00:01:18,940 --> 00:01:23,500
- if they don't get paid, and at the same time, a number of people have found ways to get
+00:01:04,900 --> 00:01:07,300
+to speculate, speculatively
 
 19
-00:01:23,500 --> 00:01:30,420
- paid to write free software, so we've now shown that we can do very large jobs.
+00:01:07,300 --> 00:01:11,530
+assume that we couldn't possibly do
+such a big job because nobody would
 
 20
-00:01:30,420 --> 00:01:36,260
- We can produce a broad spectrum of software that is very high quality and that users like
+00:01:11,530 --> 00:01:12,740
+write the software
 
 21
-00:01:36,260 --> 00:01:37,260
- to use.
+00:01:12,740 --> 00:01:16,590
+if they weren't getting paid. Well,
+now we know from experience that
 
 22
-00:01:37,260 --> 00:01:42,020
- Well, I think that the World Wide Web should eventually become the free encyclopedia of
+00:01:16,590 --> 00:01:17,580
+lots of people will
 
 23
-00:01:42,020 --> 00:01:46,340
- all knowledge, that it should have articles covering every topic that you'd want to have
+00:01:17,580 --> 00:01:21,460
+work on free software even if they
+don't get paid, and at the same time,
 
 24
-00:01:46,340 --> 00:01:52,940
- in an encyclopedia, and every one of these articles should be available for access at
+00:01:21,460 --> 00:01:22,420
+a number of people
 
 25
-00:01:52,940 --> 00:02:00,260
- no charge, and that people should be permitted to redistribute them also, and also to quote
+00:01:22,420 --> 00:01:27,410
+have found ways to get paid to write
+free software. So we've now shown
 
 26
-00:02:00,260 --> 00:02:04,860
- parts, any part of the article in a new article.
+00:01:27,410 --> 00:01:28,620
+that we can do
 
 27
-00:02:04,860 --> 00:02:10,260
- I think that they'll be written mostly by teachers, college teachers, high school teachers.
+00:01:28,620 --> 00:01:33,870
+very large jobs. We can produce a
+broad spectrum of software that is
 
 28
-00:02:10,260 --> 00:02:16,940
- You know, if each one writes an article a year, if each, say, not every teacher, because
+00:01:33,870 --> 00:01:35,600
+very high quality and
 
 29
-00:02:16,940 --> 00:02:21,580
- obviously they won't all do this, but if a couple of thousand teachers get involved and
+00:01:35,600 --> 00:01:39,110
+that users like to use. I think
+that the World Wide Web should
 
 30
-00:02:21,580 --> 00:02:26,420
- each one writes an article per year, that's not a very large part of your time, and that'll
+00:01:39,110 --> 00:01:40,780
+eventually become the free
 
 31
-00:02:26,420 --> 00:02:28,300
- get the job done in a decade or two.
+00:01:40,780 --> 00:01:44,790
+encyclopedia of all knowledge. It
+should have articles covering every
 
+32
+00:01:44,790 --> 00:01:46,020
+topic that you'd want
+
+33
+00:01:46,020 --> 00:01:51,030
+to have in an encyclopedia, and
+every one of these articles should be
+
+34
+00:01:51,030 --> 00:01:52,180
+available for
+
+35
+00:01:52,180 --> 00:01:57,780
+access at no charge, and people
+should be permitted to redistribute
+
+36
+00:01:57,780 --> 00:01:59,520
+them also, and also
+
+37
+00:01:59,520 --> 00:02:05,780
+to quote any part of the article in
+a new article. I think that they'll
+
+38
+00:02:05,780 --> 00:02:06,740
+be written mostly
+
+39
+00:02:06,740 --> 00:02:11,600
+by teachers, college teachers, high
+school teachers. You know, if each
+
+40
+00:02:11,600 --> 00:02:12,480
+one writes an
+
+41
+00:02:12,480 --> 00:02:17,250
+article a year, if each, say, not
+every teacher, because obviously they
+
+42
+00:02:17,250 --> 00:02:18,620
+won't all do this,
+
+43
+00:02:18,620 --> 00:02:22,610
+but if a couple of thousand teachers
+get involved and each one writes
+
+44
+00:02:22,610 --> 00:02:23,900
+an article per year, that's
+
+45
+00:02:23,900 --> 00:02:27,340
+not a very large part of your time,
+and that'll get the job done in a
+
+46
+00:02:27,340 --> 00:02:28,340
+decade or two.

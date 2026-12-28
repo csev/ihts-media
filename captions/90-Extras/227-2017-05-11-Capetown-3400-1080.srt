@@ -1,152 +1,210 @@
 1
-00:00:00,000 --> 00:00:05,740
- Hello everybody, we are here in Cape Town, South Africa with yet another wonderful office
+00:00:00,000 --> 00:00:04,180
+Hello everybody, we are here in
+Cape Town, South Africa with yet
 
 2
-00:00:05,740 --> 00:00:12,480
- hours just down the hill from UCT, University of Cape Town and as usual I'd like to introduce
+00:00:04,180 --> 00:00:09,540
+another wonderful office hours just
+down the hill from UCT, University
 
 3
-00:00:12,480 --> 00:00:17,780
- you to your fellow students, let them say hi and a little message, whatever. So here
+00:00:09,540 --> 00:00:13,760
+of Cape Town, and as usual I'd like
+to introduce you to your fellow
 
 4
-00:00:17,780 --> 00:00:18,780
- we go.
+00:00:13,760 --> 00:00:17,790
+students, let them say hi, and a
+little message, whatever. So here we
 
 5
-00:00:18,780 --> 00:00:19,780
- So, yeah, you'll be first.
+00:00:17,790 --> 00:00:19,000
+go.
 
 6
-00:00:19,780 --> 00:00:24,780
- Hi, I'm Christy, I'm doing a PhD in bioinformatics and the course is really helpful to me.
+00:00:19,000 --> 00:00:21,000
+So, yeah, you'll be first.
 
 7
-00:00:24,780 --> 00:00:25,780
- Thanks.
+00:00:21,000 --> 00:00:24,050
+Hi, I'm Christy, I'm doing a PhD in
+bioinformatics, and the course has
 
 8
-00:00:25,780 --> 00:00:32,140
- Hi, my name is Kabango, I did this course last year. Now I'm doing machine learning.
+00:00:24,050 --> 00:00:26,000
+really helped me. Thanks.
 
 9
-00:00:32,140 --> 00:00:33,140
- Machine learning, great.
+00:00:26,000 --> 00:00:30,610
+Hi, my name is Kabangu, I did this
+course last year, now I'm doing
 
 10
-00:00:33,140 --> 00:00:41,420
- Hi, I'm Rian and I did the course last year, it's my first programming and I can't stop.
+00:00:30,610 --> 00:00:32,000
+machine learning.
 
 11
-00:00:41,420 --> 00:00:42,420
- Great, great.
+00:00:32,000 --> 00:00:34,000
+Machine learning, great.
 
 12
-00:00:42,420 --> 00:00:47,980
- Hi, it's Jeff here. Yeah, and I did most of the Python courses last year and I've just
+00:00:34,000 --> 00:00:39,320
+Hi, I'm Rian, and I did the course
+last year, it's my first programming
 
 13
-00:00:47,980 --> 00:00:53,940
- been enjoying all the MOOC ideas and yeah, just keep programming and do your thing.
+00:00:39,320 --> 00:00:43,000
+on the Nikon stop. Great, great.
 
 14
-00:00:53,940 --> 00:00:59,660
- Hi, I'm Steven Marquardt from UCT and my email address features in the Python MOOC.
+00:00:43,000 --> 00:00:46,790
+Hi, it's Jeff here, yeah, and I
+did most of the Python courses last
 
 15
-00:00:59,660 --> 00:01:06,220
- Yeah, yeah, so Steven is famous in the Python MOOC. He's the, in chapter 6 we parse his
+00:00:46,790 --> 00:00:50,720
+year, and I've just been enjoying
+all the MOOC ideas, and yeah, just
 
 16
-00:01:06,220 --> 00:01:14,620
- email name to find @UCTACZA. So, Steven, famous email address. I'll put something over top
+00:00:50,720 --> 00:00:53,000
+keep programming and do your thing.
 
 17
-00:01:14,620 --> 00:01:17,660
- of you that says something about your famous email address.
+00:00:53,000 --> 00:00:58,300
+Cool. I'm Steven Marquardt from UCT,
+and my email address features in
 
 18
-00:01:17,660 --> 00:01:24,260
- Hi everyone, I'm Joseph. I did the Internet History course and I found it very helpful.
+00:00:58,300 --> 00:00:59,000
+the Python MOOC.
 
 19
-00:01:24,260 --> 00:01:27,980
- I'm also doing the Python for everyone.
+00:00:59,000 --> 00:01:05,160
+Yeah, yeah, so Steven is famous
+in the Python MOOC, he's the, in
 
 20
-00:01:27,980 --> 00:01:28,980
- Great, thanks.
+00:01:05,160 --> 00:01:12,040
+chapter 6 we parse his email name
+to find @UCTACZA, so, Steven, famous
 
 21
-00:01:28,980 --> 00:01:35,860
- Hello, my name is Darry. I started with the Internet History course. I have a telecom
+00:01:12,040 --> 00:01:15,890
+email address, I'll put something
+over top of you that says something
 
 22
-00:01:35,860 --> 00:01:38,620
- teacher background, but now I work as a web developer.
+00:01:15,890 --> 00:01:18,000
+about your famous email address.
 
 23
-00:01:38,620 --> 00:01:40,220
- You work as a web developer?
+00:01:18,000 --> 00:01:22,520
+Hey, hi everyone, I'm Joseph, I did
+the internet history course, and I
 
 24
-00:01:40,220 --> 00:01:41,220
- Yeah.
+00:01:22,520 --> 00:01:27,000
+found it very helpful, and I'm
+also doing the Python for everyone.
 
 25
-00:01:41,220 --> 00:01:42,940
- You weren't a web developer before?
+00:01:27,000 --> 00:01:29,000
+Great, thanks.
 
 26
-00:01:42,940 --> 00:01:45,780
- No, I'm mixed in the two.
+00:01:29,000 --> 00:01:33,370
+Hello, my name is Dary, I started
+with the internet history course, I
 
 27
-00:01:45,780 --> 00:01:48,300
- Oh cool, cool.
+00:01:33,370 --> 00:01:38,000
+have a telecom computer background,
+but now I work as a web developer.
 
 28
-00:01:48,300 --> 00:01:52,740
- Hi, my name is Joey and I finally met Dr. Chuck. Thank you for the course.
+00:01:38,000 --> 00:01:40,000
+You work as a web developer?
 
 29
-00:01:52,740 --> 00:01:56,780
- And I finally met Joey and had to come all the way to South Africa to meet Joey.
+00:01:40,000 --> 00:01:41,000
+Yeah.
 
 30
-00:01:56,780 --> 00:01:57,780
- Cool.
+00:01:41,000 --> 00:01:43,000
+You weren't a web developer before?
 
 31
-00:01:57,780 --> 00:02:02,300
- Hi, I'm John and I'm an engineer and I use the Python I learnt every day at work.
+00:01:43,000 --> 00:01:48,000
+No, I'm mixed in, too.
 
 32
-00:02:02,300 --> 00:02:03,300
- Cool.
+00:01:48,000 --> 00:01:51,300
+Hi, my name is Joey, and I finally
+met Dr. Chuck, thank you for the
 
 33
-00:02:03,300 --> 00:02:09,340
- Hi, I'm Kat. I'm also an engineer and I really enjoyed all of Dr. Chuck's courses and I hope
+00:01:51,300 --> 00:01:52,000
+course.
 
 34
-00:02:09,340 --> 00:02:11,740
- that there are going to be a few more coming out in the future.
+00:01:52,000 --> 00:01:56,080
+And I finally met Joey, and had to
+come all the way to South Africa to
 
 35
-00:02:11,740 --> 00:02:16,620
- Yes, indeed. Okay, so could you point it back at me again?
+00:01:56,080 --> 00:01:57,000
+meet Joey.
 
 36
-00:02:16,620 --> 00:02:21,300
- Okay, so there you have it. Yet another successful office hours. It was really, we had a great
+00:01:57,000 --> 00:02:01,130
+Hi, I'm John, and I'm an engineer,
+and I use the Python I learnt every
 
 37
-00:02:21,300 --> 00:02:26,540
- time. We almost got kicked out of the coffee shop, but we didn't. I think the next office
+00:02:01,130 --> 00:02:03,000
+day at work. Cool.
 
 38
-00:02:26,540 --> 00:02:31,100
- hours might be in Denver. So if you see this, maybe we'll see you in Denver. Cheers.
+00:02:03,000 --> 00:02:06,310
+Hi, I'm Kat, I'm also an engineer,
+and I really enjoyed all of Dr.
 
+39
+00:02:06,310 --> 00:02:09,350
+Chuck's courses, and I hope that
+there are going to be a few more
+
+40
+00:02:09,350 --> 00:02:11,000
+coming out in the future.
+
+41
+00:02:11,000 --> 00:02:16,000
+Yes, indeed, okay, so could
+you point it back at me again?
+
+42
+00:02:16,000 --> 00:02:20,170
+Okay, so there you have it, yet
+another successful office hours, it was
+
+43
+00:02:20,170 --> 00:02:23,640
+really, we had a great time, we
+almost got kicked out of the coffee
+
+44
+00:02:23,640 --> 00:02:25,000
+shop, but we didn't.
+
+45
+00:02:25,000 --> 00:02:28,250
+I think the next office hours might
+be in Denver, so if you see this,
+
+46
+00:02:28,250 --> 00:02:32,000
+maybe we'll see you
+in Denver. Cheers.

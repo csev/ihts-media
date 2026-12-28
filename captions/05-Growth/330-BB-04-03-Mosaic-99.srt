@@ -1,24 +1,113 @@
 1
-00:00:00,000 --> 00:00:17,000
- Last month I was off in Boston for the fourth annual World Wide Web Conference, and I had the opportunity to talk to the inventor of the World Wide Web, Tim Berners-Lee, and I asked him a little bit about where we're going with this web stuff, and we have just a little bit of footage from Tim telling us where that's going to be.
+00:00:00,000 --> 00:00:05,390
+Last month I was off in Boston for
+the fourth annual World Wide Web
 
 2
-00:00:23,000 --> 00:00:36,000
- You didn't see nothing yet, but you wait until people assume the web. When the web becomes something you can assume, when the web and the infrastructure is all laid down and we have an information space, then it will be time for the next revolution. Who knows what that will be?
+00:00:05,390 --> 00:00:08,000
+Conference, and I had the opportunity
+to talk to the inventor of the
 
 3
-00:00:36,000 --> 00:00:43,000
- It's hard to imagine a greater revolution than what we've seen. I mean, I go to the smallest places and everybody's putting up a web page.
+00:00:08,000 --> 00:00:11,000
+World Wide Web, Tim Berners-Lee,
+and I asked him a little bit about
 
 4
-00:00:44,000 --> 00:01:00,000
- Right, but the web could only take place, the web revolution could only take place because the internet, which had been a quieter, smaller revolution, but that of the internet itself quietly being deployed throughout the world had happened because the internet was something people could assume the web revolution could take place.
+00:00:11,000 --> 00:00:13,000
+where we're going
+with this web stuff.
 
 5
-00:01:00,000 --> 00:01:10,000
- When the web is something you can assume, then maybe a cultural revolution, an isocultural revolution, an unicultural revolution, or maybe we'll find ways of doing things better that we hadn't imagined.
+00:00:13,000 --> 00:00:15,970
+And we have just a little bit of
+footage from Tim telling us where
 
 6
-00:01:12,000 --> 00:01:22,000
- Pretty neat, Rich. One of the things that I liked about it was he just said his idea was the next step is something completely different, a cultural revolution as compared to just a little more technology.
+00:00:15,970 --> 00:00:17,000
+that's going to be.
 
+7
+00:00:23,000 --> 00:00:26,720
+You didn't see nothing yet. But you
+wait until people assume the web.
+
+8
+00:00:26,720 --> 00:00:30,190
+When the web becomes something you
+can assume, when the web and the
+
+9
+00:00:30,190 --> 00:00:33,300
+infrastructure is all laid down and
+we have an information space, then
+
+10
+00:00:33,300 --> 00:00:36,000
+it will be time for the next revolution.
+Who knows what that will be?
+
+11
+00:00:36,000 --> 00:00:40,320
+It's hard to imagine a greater
+revolution than what we've seen. I mean,
+
+12
+00:00:40,320 --> 00:00:43,000
+I go to the smallest places and
+everybody's putting up a web page.
+
+13
+00:00:43,000 --> 00:00:46,920
+Right, but the web could only take
+place, the web revolution could only
+
+14
+00:00:46,920 --> 00:00:50,650
+take place because the internet,
+which had been a quieter, smaller
+
+15
+00:00:50,650 --> 00:00:54,540
+revolution, but that of the internet
+itself, quietly being deployed
+
+16
+00:00:54,540 --> 00:00:58,010
+throughout the world, had happened
+because the internet was something
+
+17
+00:00:58,010 --> 00:01:00,000
+people could assume the web
+revolution could take place.
+
+18
+00:01:00,000 --> 00:01:02,910
+When the web is something you
+can assume, then maybe a cultural
+
+19
+00:01:02,910 --> 00:01:06,470
+revolution, an isocultural revolution,
+an unicultural revolution, or
+
+20
+00:01:06,470 --> 00:01:10,000
+maybe we'll find ways of doing things
+better that we hadn't imagined.
+
+21
+00:01:11,000 --> 00:01:14,620
+Pretty neat, Rich. One of the things
+that I liked about it was he just
+
+22
+00:01:14,620 --> 00:01:18,200
+said his idea was the next step is
+something completely different, a
+
+23
+00:01:18,200 --> 00:01:22,000
+cultural revolution as compared
+to just a little more technology.

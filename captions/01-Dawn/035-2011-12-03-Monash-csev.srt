@@ -1,264 +1,448 @@
 1
-00:00:00,000 --> 00:00:24,760
- But students get a better understanding of something if they know the history, know where
+00:00:00,000 --> 00:00:19,280
+[Music]
 
 2
-00:00:24,760 --> 00:00:27,880
- it's come from, that's my view.
+00:00:19,280 --> 00:00:22,240
+That students get a better understanding
+of something if they know the
 
 3
-00:00:27,880 --> 00:00:33,760
- So when I go to class, when I go to the interface design class for instance, I can take them
+00:00:22,240 --> 00:00:23,440
+history of it,
 
 4
-00:00:33,760 --> 00:00:39,600
- down to the museum and show them what an early interface was.
+00:00:23,440 --> 00:00:27,600
+know where it's come from,
+that's my view.
 
 5
-00:00:39,600 --> 00:00:45,840
- We talk about interface design and they think of their handheld computer, their laptop, their
+00:00:27,600 --> 00:00:31,600
+So when I go to class, when I go
+to the interface design class for
 
 6
-00:00:45,840 --> 00:00:50,960
- desktop and they look at the screen and they think that's an interface and sure it is,
+00:00:31,600 --> 00:00:38,080
+instance, I can take them down to the
+museum and show them what an early
 
 7
-00:00:50,960 --> 00:00:53,120
- but how did we get there?
+00:00:38,080 --> 00:00:39,360
+interface was.
 
 8
-00:00:53,120 --> 00:00:54,560
- What was the early interface of computers?
+00:00:39,360 --> 00:00:44,400
+We talk about interface design and
+they think of their their handheld
 
 9
-00:00:54,560 --> 00:00:58,600
- So I take them down to the Ferranti series and they say well what's the interface here
+00:00:44,400 --> 00:00:44,800
+computer,
 
 10
-00:00:58,600 --> 00:00:59,600
- with a computer?
+00:00:44,800 --> 00:00:47,600
+their laptop, their desktop, and they
+look at the screen and they think
 
 11
-00:00:59,600 --> 00:01:06,880
- So it's giving them the idea of what an interface is by taking them back to something that looks
+00:00:47,600 --> 00:00:48,800
+that's,
 
 12
-00:01:06,880 --> 00:01:12,280
- very primitive and then we look at the evolution of interfaces over time, we look at the different
+00:00:48,800 --> 00:00:51,920
+you know, that's an interface. Sure
+it is, but we, you know, how did we
 
 13
-00:01:12,280 --> 00:01:18,160
- applications, you know we go back and look at PhysiCalc and WordStar and things like that
+00:00:51,920 --> 00:00:52,800
+get there?
 
 14
-00:01:18,160 --> 00:01:23,600
- and sort of progress through the different versions of these different products.
+00:00:52,800 --> 00:00:55,680
+What was the early interface with
+computers? And I take them down to the
 
 15
-00:01:23,600 --> 00:01:25,920
- Do you actually have like running PhysiCalc?
+00:00:55,680 --> 00:00:58,800
+Ferranti series and they say, well,
+what's the interface here with a
 
 16
-00:01:25,920 --> 00:01:33,800
- No, no we don't, no I've sourced it from the web, but I think it just broadens their
+00:00:58,800 --> 00:00:59,200
+computer?
 
 17
-00:01:33,800 --> 00:01:41,240
- outlook on IT and I think it's a danger with computing students that they can become very
+00:00:59,200 --> 00:01:05,360
+So it's giving them the idea of
+what an interface is by taking them
 
 18
-00:01:41,240 --> 00:01:47,080
- focused on the latest and quickly discard the technology they're using when the next
+00:01:05,360 --> 00:01:05,680
+back to
 
 19
-00:01:47,080 --> 00:01:50,160
- one comes along and forget about it.
+00:01:05,680 --> 00:01:10,080
+something that looks very primitive
+and then we look at the evolution of
 
 20
-00:01:50,160 --> 00:01:55,080
- Even before we had the museum we were lucky we had here CyRack, I've mentioned CyRack
+00:01:10,080 --> 00:01:14,160
+interfaces over time. We look at the
+different applications, you know,
 
 21
-00:01:55,080 --> 00:02:01,240
- to you, the world's number four digital stored program computer, it's left over, used till
+00:01:14,160 --> 00:01:14,400
+we go
 
 22
-00:02:01,240 --> 00:02:08,240
- about 65, so about 72 or so, it arrived on campus just for storage purposes, but we put
+00:01:14,400 --> 00:01:19,040
+back and look at VisiCalc and WordStar
+and things like that and sort of
 
 23
-00:02:08,240 --> 00:02:10,520
- it in a display area.
+00:01:19,040 --> 00:01:23,440
+progress through the different
+versions of these different products.
 
 24
-00:02:10,520 --> 00:02:18,160
- When I first arrived with my teaching here in about 88, I would always take my introduction
+00:01:23,440 --> 00:01:27,200
+You actually have like running VisiCalc?
+No, no, we don't. No, no, I've
 
 25
-00:02:18,160 --> 00:02:24,920
- to computer architecture students past, it had so much to tell students about the origin
+00:01:27,200 --> 00:01:31,360
+sourced it from the web.
 
 26
-00:02:24,920 --> 00:02:29,920
- of operating systems, the primary function of operating systems to allocate resources
+00:01:31,360 --> 00:01:37,520
+But I think it just broadens their
+outlook on IT and I think it's a
 
 27
-00:02:29,920 --> 00:02:32,440
- and the efficiency of use of resources.
+00:01:37,520 --> 00:01:37,920
+danger
 
 28
-00:02:32,440 --> 00:02:37,360
- With the programming students I can show them things like punch cards and things like this,
+00:01:37,920 --> 00:01:41,840
+with computing students that they
+become very, can become very focused
 
 29
-00:02:37,360 --> 00:02:42,720
- you know how do we get information into the computers and show them things like that.
+00:01:41,840 --> 00:01:42,080
+on the
 
 30
-00:02:42,720 --> 00:02:52,680
- So it might be part of one class in a semester that I use the museum in particular for my
+00:01:42,080 --> 00:01:46,960
+latest and quickly discard the
+technology they're using when the next
 
 31
-00:02:52,680 --> 00:02:58,180
- classes, and others use it too in similar ways, but we do have school children coming
+00:01:46,960 --> 00:01:51,600
+one comes along and forget about it.
+Even before we had the museum, we
 
 32
-00:02:58,180 --> 00:03:05,480
- on visits and then we have about an hour tour and we take them through the museum, starting
+00:01:51,600 --> 00:01:51,760
+were
 
 33
-00:03:05,480 --> 00:03:11,080
- with the calculating machines and we talk about what do people do before computers and
+00:01:51,760 --> 00:01:56,640
+lucky. We had here SIRAC. I've mentioned
+SIRAC to you, yeah, the world's
 
 34
-00:03:11,080 --> 00:03:16,920
- I've got things like this, what is a computer, where do we get the name of computing from,
+00:01:56,640 --> 00:01:56,960
+number
 
 35
-00:03:16,920 --> 00:03:24,520
- and I've got this picture of women using slide rules in 1948 I think it was, this is in America,
+00:01:56,960 --> 00:02:02,357
+four digital stored program computer.
+It's left over, used till about
 
 36
-00:03:24,520 --> 00:03:30,960
- doing their calculations and the idea that the first computers were people, okay, and
+00:02:02,357 --> 00:02:07,760
+'65, so about '72 or so it arrived
+on campus just for storage purposes.
 
 37
-00:03:30,960 --> 00:03:35,500
- often they were women, so that's kind of an interesting bit of social history there.
+00:02:07,760 --> 00:02:12,720
+But we put it in a display area.
+When I first arrived with my teaching
 
 38
-00:03:35,500 --> 00:03:41,000
- So trying to connect the computers and state of the technology to what was happening at
+00:02:12,720 --> 00:02:18,720
+here in about '88 to teach, I would
+always take my introduction to
 
 39
-00:03:41,000 --> 00:03:42,880
- society at the time.
+00:02:18,720 --> 00:02:22,960
+computer architecture students past,
+but it had so much
 
 40
-00:03:42,880 --> 00:03:45,280
- The physical artefacts are very important to that.
+00:02:22,960 --> 00:02:26,640
+to tell students about the origin
+of operating systems, the primary
 
 41
-00:03:45,280 --> 00:03:49,860
- That idea of the physical we still carry forward even today as we're looking to see what we
+00:02:26,640 --> 00:02:27,120
+function
 
 42
-00:03:49,860 --> 00:03:54,520
- can do with the full museum that we've created now.
+00:02:27,120 --> 00:02:31,680
+of operating systems to allocate
+resources and the efficiency of use of
 
 43
-00:03:54,520 --> 00:04:01,600
- We've toyed with ideas of a web-based series of exhibitions, photographing all of the artefacts,
+00:02:31,680 --> 00:02:35,360
+resources. With the programming
+students, I can show them things like
 
 44
-00:04:01,600 --> 00:04:05,720
- making sure that people can sort of browse through and move through halls.
+00:02:35,360 --> 00:02:36,480
+punch cards
 
 45
-00:04:05,720 --> 00:04:13,840
- We feel that even with that web-based teaching methods we would still like to have physical
+00:02:36,480 --> 00:02:39,100
+and things like this, you know,
+how do we get information into the
 
 46
-00:04:13,840 --> 00:04:14,840
- artefacts.
+00:02:39,100 --> 00:02:39,600
+computers
 
 47
-00:04:14,840 --> 00:04:19,480
- We've toyed with a box of artefacts that we would send out to schools that are working
+00:02:39,600 --> 00:02:46,320
+and show them things like that. So
+it might be part of one class in a
 
 48
-00:04:19,480 --> 00:04:22,440
- on our program, that do an educational program.
+00:02:46,320 --> 00:02:52,080
+semester that I use the
+museum in particular for,
 
 49
-00:04:22,440 --> 00:04:25,600
- So the physical hands-on is a very important thing.
+00:02:52,080 --> 00:02:55,840
+for my classes, and others
+use it too in similar ways.
 
 50
-00:04:25,600 --> 00:04:31,600
- Museum curators understand it, people who aren't museum curators tend not to.
+00:02:55,840 --> 00:02:59,040
+But we do have school
+children coming on visits,
 
 51
-00:04:31,600 --> 00:04:38,880
- We had a staff member in our school.
+00:02:59,040 --> 00:03:03,360
+and then we have about an
+hour tour and we take them
 
 52
-00:04:38,880 --> 00:04:43,800
- When we started the museum I was talking to her and said, "Oh, we will have slide wheels
+00:03:03,360 --> 00:03:09,200
+through the museum. Starting with
+the calculating machines, and we talk
 
 53
-00:04:43,800 --> 00:04:44,800
- in there."
+00:03:09,200 --> 00:03:12,160
+about what did people do before
+computers, and I've got things like
 
 54
-00:04:44,800 --> 00:04:52,600
- Now she had done an Honours degree in maths and she had not heard, not that she hadn't
+00:03:12,160 --> 00:03:16,560
+this. What is a computer? Where did
+we get the name of computing from?
 
 55
-00:04:52,600 --> 00:04:56,040
- seen a slide wheel, she didn't even know what one was.
+00:03:16,560 --> 00:03:19,920
+And I've got this picture
+of women using slide rules
 
 56
-00:04:56,040 --> 00:05:02,480
- And that to me was amazing because when I went to uni everyone carried a slide wheel.
+00:03:19,920 --> 00:03:24,400
+in 1948, I think it was,
+in, this is in America,
 
 57
-00:05:02,480 --> 00:05:07,320
- We all had, this is my slide wheel from my university days, we all had these as science
+00:03:24,400 --> 00:03:28,640
+doing their calculations, and the
+idea that the first computers were
 
 58
-00:05:07,320 --> 00:05:11,320
- students, engineering students, we all had these tools.
+00:03:28,640 --> 00:03:33,040
+people, okay, and often they
+were women. So that's kind of an
 
 59
-00:05:11,320 --> 00:05:18,480
- And she was probably ten years younger than me and suddenly had no idea what I was even
+00:03:33,040 --> 00:03:34,080
+interesting bit of
 
 60
-00:05:18,480 --> 00:05:20,400
- talking about, hadn't heard the word.
+00:03:34,080 --> 00:03:39,040
+social history there. So trying
+to connect the computers and
 
 61
-00:05:20,400 --> 00:05:30,000
- So I think that really made me realise that history is just so quickly forgotten and there's
+00:03:39,040 --> 00:03:42,720
+state of the technology to what was
+happening in society at the time.
 
 62
-00:05:30,000 --> 00:05:39,960
- a danger that we just, yeah, we forget about these things and if we don't have them around
+00:03:42,720 --> 00:03:46,000
+The physical artifacts are very
+important to that. That idea of the
 
 63
-00:05:39,960 --> 00:05:45,960
- for people to see they forget about the history of, you know, the technology that they're
+00:03:46,000 --> 00:03:46,560
+physical,
 
 64
-00:05:45,960 --> 00:05:46,960
- using.
+00:03:46,560 --> 00:03:49,970
+we still carry forward even today
+as we're looking to see what we can
 
 65
-00:05:46,960 --> 00:05:51,800
- So yeah, it's a real danger.
+00:03:49,970 --> 00:03:54,240
+do with the full museum
+that we've created now.
 
 66
-00:06:16,960 --> 00:06:36,280
- [Music]
+00:03:54,240 --> 00:03:59,237
+We've toyed with ideas of a
+web-based series of exhibitions,
 
+67
+00:03:59,237 --> 00:04:00,320
+photographing
+
+68
+00:04:00,320 --> 00:04:03,040
+all of the artifacts, making sure
+that people can sort of browse
+
+69
+00:04:03,040 --> 00:04:08,960
+through and move through halls.
+We feel that even with that
+
+70
+00:04:08,960 --> 00:04:13,360
+web-based teaching methods,
+we would still like to have
+
+71
+00:04:13,360 --> 00:04:17,840
+physical artifacts. We've toyed with
+a box of artifacts that we would
+
+72
+00:04:17,840 --> 00:04:18,240
+send out
+
+73
+00:04:18,240 --> 00:04:21,200
+to schools that are working on our
+program, they do an educational
+
+74
+00:04:21,200 --> 00:04:22,160
+program.
+
+75
+00:04:22,160 --> 00:04:26,080
+So the physical hands-on is a very
+important thing. Museum curators
+
+76
+00:04:26,080 --> 00:04:29,440
+understand it. People who
+aren't museum curators tend
+
+77
+00:04:29,440 --> 00:04:36,240
+not to. We had a
+staff member in our,
+
+78
+00:04:36,240 --> 00:04:40,480
+in our school,
+when we started the museum
+
+79
+00:04:40,480 --> 00:04:44,240
+I was talking to her and said oh
+we will have slide wheels in there.
+
+80
+00:04:44,240 --> 00:04:49,120
+Now she had done an Honours
+Degree in Maths and she
+
+81
+00:04:49,120 --> 00:04:54,320
+had not heard, not that she hadn't
+seen a slide wheel, she didn't even
+
+82
+00:04:54,320 --> 00:04:59,120
+know what one was.
+And that to me was amazing because
+
+83
+00:04:59,120 --> 00:05:02,950
+when I went to uni, everyone carried
+a slide wheel. You know we all had,
+
+84
+00:05:02,950 --> 00:05:03,200
+this is
+
+85
+00:05:03,200 --> 00:05:07,280
+my slide wheel from my university
+days, we all had these as science
+
+86
+00:05:07,280 --> 00:05:11,840
+students, engineering students,
+we all had these tools and she was
+
+87
+00:05:11,840 --> 00:05:17,360
+probably 10 years younger
+than me and suddenly had no
+
+88
+00:05:17,360 --> 00:05:21,200
+idea what I was even talking about,
+hadn't heard the word. So I think
+
+89
+00:05:21,200 --> 00:05:27,520
+that really made me realise that
+history is just so quickly forgotten
+
+90
+00:05:27,520 --> 00:05:35,120
+and there's a danger that we just,
+
+91
+00:05:35,120 --> 00:05:40,080
+we forget about these things and
+if we don't have them around for
+
+92
+00:05:40,080 --> 00:05:40,480
+people to
+
+93
+00:05:40,480 --> 00:05:45,520
+see, they forget about the history
+of, you know, the technology that
+
+94
+00:05:45,520 --> 00:06:01,520
+they're using and I think
+that's a real danger.
+
+95
+00:06:16,080 --> 00:06:38,160
+[Music]

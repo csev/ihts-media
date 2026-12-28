@@ -1,156 +1,313 @@
- so one of the things about this public private key encryption is now that we know about it it's like
- whoa it's pretty obvious and frankly caesar and the germans and everybody could have used this idea
- they just hadn't thought of it yet and the other thing that's kind of interesting if you look into
- the story of this is that the first reaction people got when they start thinking about this is like it
- can't be this easy no it's sort of both easy and hard but but the concept is real elegant and really
- beautiful and that is that we have this public key so the public key is part of a public private pair
- and it's used to do the encryption the beautiful beauty is it's computationally difficult to recover
- that private key from the public key and the encrypted text the key thing is it's not impossible
- and that's kind of one of the interesting philosophies of security that that we started
- at the very beginning and talking about security the perfect security is kind of impossible to
- achieve unless you simply don't send anything and so public private key asymmetric keys is
- well understood as to how you would break it everyone knows how to break it the problem is
- is that computers aren't fast enough to break it and when computers get faster it will just make
- the keys bigger so the mathematics of this makes it impractical to break i mean literally impractical
- break now i think we can safely assume that governments probably have enough computation
- to crack these once in a great while i mean if they're not cracking every transaction between
- you and target when you want to buy something but if they really have to they can record the
- encrypted transmissions and if they really had to and took a long time i have no idea how long it
- would be they can break it so that's actually kind of a neat way to think about this by revealing it
- all frankly any computer scientist could make a name for them their whole life if they proved
- that there was something wrong with this by revealing the algorithm revealing the cracking
- technique if someone can come up with a better cracking technique it is like fame and glory
- forever which means that we're pretty sure that there's no good way to crack this other than the
- brute force mechanism that requires a large amount of computation so if you're going to use public
- private key encryption you have to generate a pair and it starts by charging choosing two really
- large random numbers with hundreds if not thousands of digits that are prime so you kind of choose a
- choose a random number really big and then you kind of look around for a nearby prime number
- and you choose two of those and then you multiply them okay getting an even larger number and then
- through some steps through some calculations you compute the public and the private keys from that
- large number the essence of this are those two prime numbers prime numbers of course are numbers
- that you only divide by themselves in one which means they have no factors which means they're
- kind of like looking for a needle in a haystack and so the public and private key is really based on
- these two prime numbers if you could figure out what the prime numbers were you'd be okay but the
- computational difficulties finding the prime numbers that are extremely large and finding the
- right prime numbers that are extremely large so it's easy to do some calculations in one
- direction but not another so for example what are the factors of 55 million 124 thousand 159
- quick but if i simply ask you what do you multiply 70 919 to get that 55 million number
- that's easy you do a division and it turns out that you can find out 69 61 really easy right so
- if i just say what are these two numbers that's hard if i say given this number what's the other
- number that's trivial so you can think of this as the decryption is where the receiver of the message
- knows kind of half of the calculation whereas the world doesn't know either half of it doesn't know
- the calculation so it has to figure out both halves whereas the receiver only has to figure out one
- hand and so that's how asking the question of what are the the factors versus given one what's the
- other so it takes a problem that's easy makes it computationally nearly impossible but again not
- impossible just nearly impossible okay so here's the notion so you're about to type your visa card
- into a credit card into like amazon's webpage and so what happens is is that amazon will
- has a public key and a private key that they retain and they will send you the public key
- across a medium the internet they're going to send this to you somehow but the bad guys eve
- or charlie or whoever they are the bad guys this is alice and bob right eve and charlie are always
- looking so even charlie kid is intercepted and you assume that they can this is the key don't don't
- try to pretend they can't even though it's very difficult for them to do it but you assume they
- can so the public key comes across it is simply sent to you as part of the beginning of establishing
- a search secure connection and the bad guys see it too or gals they see it too so the public key
- comes to you and then what you do is you encrypt using that public key and create some encrypted
- text cipher text which you then send back across the danger where eve and charlie are watching
- and it comes across they intercept the encrypted text they've intercepted the public key and they
- can try as hard as they like with supercomputers to derive this and frankly like i said if they
- had months and months and months and really fast computers they could okay but because amazon is
- in sole possession of the private key and it never left amazon servers it is a very simple matter for
- amazon to decrypt and get your plain text that happens very quickly just like if you kind of
- know half of the prime number calculation figuring out the other prime number is really really easy
- okay so so again these people see all this information and yet is computationally virtually
- impossible for all practical purposes to do it and so it's beautiful because there was no need to
- protect the public key we never had to get in the same room and away it goes so you just amazon just
- blasts out its public key and we encrypt using amazon's public key we can't decrypt it but we
- don't need to decrypt it all we need to do is send it to amazon and voila it works so the beautiful
- thing is is the public keys can be distributed they can be intercepted and it does not matter
- so with this notion of public private key encryption in general we made a change to
- http a layer a mini layer is in the data model if you remember way back perhaps you've forgotten
- about the layered model remember that layered model application transport internet
- remember this is sort of one computer and this is the other computer these are the routers
- routers these are the hops there's like 15 of these remember remember all this
- so it comes back not on us okay so if you recall just sort of to briefly remember that
- the transport layer is responsible for the retransmission it gives us the appearance
- of a reliable ordered connection between the our application and the bar application
- http is one of the application protocols and so there is a little mini layer that that is
- layered in sort of seamlessly on top of the transport layer that basically takes plain text
- and encrypts it and turns it into cipher text and then cipher text on the way out and turns it back
- into plain text okay and so what happens is is these applications just send plain text and out
- comes plain text and there's a little bit of extra glue in the middle here that's sort of a secure
- transport secure sockets layer this is this thing here is often called a socket so ck
- you know it'd be good if i could spell socket so this is a socket and then the red part is a secure
- socket so the applications kind of don't encrypt the data at all there is a library that encrypts
- it and the other thing is is that all the rest of the internet the internet the link layer the
- routers nothing the ethernet the fiber they don't even know the difference between cryptids text and
- non-cryptic text because the encrypted text wanders around fully encrypted addresses are not encrypted
- and so it stays encrypted all the way through the entire network it actually if you then think about
- the fact that this is the moment that it leaves your computer the only thing so the plain text
- comes in here gets encrypted here encrypted comes down the only thing that leaves your computer is
- encrypted text and it makes it all the way across the encrypted text goes into amazon so this is
- amazon this is you the encrypted text finds its way through all these things and it comes in
- encrypted and it actually doesn't get encrypted until it's sort of right at the point where amazon's
- web server that's going to actually charge a credit card so this is actually beautifully elegant
- in that the rest of the network is blissfully unaware
- that any encryption is happening it's just moving the data so this did not require any change again
- the beauty of a layered architecture did not require any change sort of below the transport
- layer and as a matter of fact all of the sequencing and retransmission that happens in the tcp layer
- that happens with the encrypted stuff too because it's just encrypted it's just text it's gibberish
- text it's not the original visa card number that you're sending you're sending one two three and
- out comes you know wxy the wxy just goes it retransmitted all this crap just works it's like
- beautiful it's a beautiful thing it's absolutely beautiful thing
- and it's just like this mini layer kind of between the app it's like the top
- slice of the app transport layer that's how i'm drawing it right here it's like this little kind
- of top extra little thing says you know what we're going to transport but actually help me out and
- give me some encryption while we're at it and there's all kinds of cool stuff that goes back
- and forth the public and private keys get exchanged that's all kind of stuff we don't worry about we
- just send data and get data back pretty cool huh so this really solves the problem of the fact that
- we basically should assume that everything between our computer and the destination computer this is
- you this is amazon right everything here this is all dangerous there's some like terrifyingly
- scary individual that's watching everything doing packet sniffing this might be eve the eavesdropper
- this looks like a little he he looked pretty tough right and and so that even the wireless
- right this is the wi-fi connection the wi-fi is dangerous now the reality is is these things
- aren't all that dangerous the wi-fi is probably the weakest link of these whole thing but we have to
- assume that it's dangerous right we we want to assume that the only thing that's safe and
- unfortunately if you put viruses in your computer then they can get at the plain text if amazon
- loses its data somehow then they get the plain text right but but basically you know we want to
- distrust all of this okay so this concept is called transport layer security also called
- ssl also known as https https for secure and it's kind of like between the tcp layer and the
- application layer or the top half the tcp layer is the way i like to think about it
- it's because it's based on public private key encryption it's difficult but not impossible
- normal people don't have the kind of equipment to break it and even governments if they can break
- it i don't even know i'm not an expert i don't hang out with the government so i don't really know
- but assume that if they really put their mind to it in a very narrow situation if you become really
- interesting they will find your credit cards probably there's easier ways to get your credit
- cards than by decrypting your text so it's hard to decrypt and as i mentioned because of the
- layered architecture the tcp layer ip and link layers are completely unaware
- so you'll you you see this in the form of urls that start with https right they start with https
- www.facebook.com versus http and there was a time a few years back where um you know they were it
- used to be a little more expensive inside of the servers to do https that still is and so some sites
- would try to do some of their activity without using secure protocols and others would use uh
- use non-secure and secure and then flip you back and forth like if you're typing your password
- the problem was is that there was actually still sensitive data being sent even across the insecure
- and there was a quite a famous uh thing where people could install a firefox plugin and watch
- facebook non-secure facebook things go back and forth across like a starbucks and it would just
- show you all the people's facebook accounts and you could log in as them and post as them
- and so you've seen a situation where companies are just starting to use https for everything
- you as a user have to be aware to see if you're typing anything sensitive never type it into a
- url that doesn't say https okay never do that you're typing password uh credit card number any kind
- of personal information make sure you're doing https and make sure that that you know what it is
- we'll talk about that uh in a bit we'll talk a little bit more about that in a bit so so if we
- take a look and we think about where the bad guys are at the bad guys are kind of everything
- and this secure tcp runs is the one part of the layer of architecture that runs
- from within your laptop to within the server and so then if we kind of assume the worst the the
- backbone is pretty safe the wi-fi is probably the most dangerous right but when we do secure system
- tcp secure system to system tcp we are doing the encryption right here inside your computer before
- it leaves and we're only doing the decryption right when it comes back into computer so the
- decryption and encryption are happening inside of amazon's computer and inside of your computer
- and nothing else so secure sockets is pretty good now the place where you're still danger
- is there might be a virus that's watching your keystrokes right this is why virus
- checking is so important because at some point you're typing it into your computer and the
- greatest danger you have to losing your data is really two things one that you've got a virus or
- b somebody has redirected you not to talk to evil amazon instead of amazon and that's what we'll
- talk about in the next lecture how to know how does these browsers really know they're talking
- to the real amazon and that is not confidentiality confidentiality is stopping the bad guy from seeing
- what you're sending as they're eavesdropping eve is eavesdropping okay now the next thing is the
- question of is this the real amazon or is this a fake amazon so we'll talk about that next
+So one of the things about this public-private key encryption is now
+that we know about it, it's like,
+"Whoa, it's pretty obvious." And frankly, Caesar and the Germans and
+everybody could have used this
+idea, they just hadn't thought of it yet. And the other thing that's
+kind of interesting, if you look
+into the story of this, is that the first reaction people got when they
+start thinking about this is
+like, "It can't be this easy." No, it's sort of both easy and hard, but
+the concept is real elegant
+and really beautiful, and that is that we have this public key. So the
+public key is part of a
+public-private pair, and it's used to do the encryption. The beauty is
+it's computationally
+difficult to recover that private key from the public key and the
+encrypted text. The key thing
+is it's not impossible. And that's kind of one of the interesting
+philosophies of security that we
+started at the very beginning in talking about security, that perfect
+security is kind of
+impossible to achieve unless you simply don't send anything. And so
+public-private key, asymmetric
+keys, is well understood as to how you would break it. Everyone knows
+how to break it. The problem is,
+is that computers aren't fast enough to break it. And when computers
+get faster, it will just make
+the keys bigger. So the mathematics of this makes it impractical to
+break. I mean, literally
+impractical break. Now, I think we can safely assume that governments
+probably have enough
+computation to crack these once in a great while. I mean, they're not
+cracking every transaction
+between you and Target when you want to buy something, but if they
+really have to, they can
+record the encrypted transmissions. And if they really had to and took
+a long time, I have no idea
+how long it would be, they can break it. So that's actually kind of a
+neat way to think about this.
+By revealing it all, frankly, any computer scientist could make a name
+for them their whole
+life if they proved that there was something wrong with this. By
+revealing the algorithm,
+revealing the cracking technique, if someone can come up with a better
+cracking technique,
+it is like fame and glory forever, which means that we're pretty sure
+that there's no good
+way to crack this other than the brute force mechanism that requires a
+large amount of computation.
+So if you're going to use public-private key encryption, you have to
+generate a pair.
+And it starts by choosing two really large random numbers with hundreds,
+if not thousands of digits
+that are prime. So you kind of choose a random number, really big, and
+then you kind of look
+around for a nearby prime number, and you choose two of those. And then
+you multiply them, okay,
+getting an even larger number. And then through some steps, through
+some calculations, you compute
+the public and the private keys from that large number. The essence of
+this are those two prime
+numbers. Prime numbers, of course, are numbers that you only divide by
+themselves in one, which
+means they have no factors, which means they're kind of like looking
+for a needle in a haystack.
+And so the public and private key is really based on these two prime
+numbers. If you could
+figure out what the prime numbers were, you'd be okay. But the
+computational difficulty is
+finding the prime numbers that are extremely large and finding the
+right prime numbers that
+are extremely large. So it's easy to do some calculations in one
+direction, but not in the
+other. So for example, what are the factors of 55,124,159? Quick. But
+if I simply ask you,
+what do you multiply 70,919 to get that 55 million number? That's easy.
+You do a division.
+And it turns out that you can find out 69,61 really easy, right? So if
+I just say, what are
+these two numbers? That's hard. If I say, given this number, what's the
+other number? That's
+trivial. So you can think of this as the decryption is where the
+receiver of the message knows kind
+of half of the calculation, whereas the world doesn't know either half
+of it, doesn't know
+the calculation. So it has to figure out both halves, whereas the
+receiver only has to figure
+out one half. And so that's how asking the question of what are the
+factors versus given one,
+what's the other? So it takes a problem that's easy, makes it
+computationally nearly impossible,
+but again, not impossible, just nearly impossible. Okay. So here's the
+notion. So you're about to
+type your Visa card into a credit card into like Amazon's webpage. And
+so what happens is,
+is that Amazon will has a public key and a private key that they retain
+and they will send you the
+public key across a medium, the internet, they're going to send this to
+you somehow, but the bad
+guys, Eve or Charlie or whoever they are, the bad guys, this is Alice
+and Bob and even Charlie,
+you're always looking. So even Charlie kid is intercepted and you
+assume that they can,
+this is the key. Don't, don't try to pretend they can't, even though
+it's very difficult for them
+to do it, but you assume they can. So the public key comes across. It
+is simply sent to you as part
+of the beginning of establishing a secure connection. And the bad guys
+see it too, or gals,
+they see it too. So the public key comes to you. And then what you do
+is you encrypt using that
+public key and create some encrypted text, cipher text, which you then
+send back across the danger
+where Eve and Charlie are watching. And it comes across, they intercept
+the encrypted text. They've
+intercepted the public key and they, they can try as hard as they like
+with super computers to derive
+this. And frankly, like I said, if they had months and months and
+months and really fast computers,
+they could. Okay. But because Amazon is in sole possession of the
+private key and it never left
+Amazon servers, it is a very simple matter for Amazon to decrypt and
+get your plain text. It
+happens very quickly, just like if you kind of know half of the prime
+number calculation, figuring out
+the other prime number is really, really easy. Okay. So, so again,
+these people see all this
+information and yet is computationally virtually impossible for all
+practical purposes to do it.
+And so it's beautiful because there was no need to protect the public
+key. We never had to get in the
+same room and away it goes. So you just, Amazon just blasts out its
+public key and we encrypt using
+Amazon's public key. We can't decrypt it, but we don't need to decrypt
+it. All we need to do is
+send it to Amazon and voila, it works. So the beautiful thing is, is
+the public keys can be
+distributed. They can be intercepted and it does not matter. So with
+this notion of public, private
+key encryption in general, we made a change to HTTP. A layer, a mini
+layer is in the data model.
+If you remember way back, perhaps you've forgotten about the layered
+model. Remember that layered
+model application, transport, internet. Remember this is sort of one
+computer and this is the other
+computer. These are the routers, routers. These are the hops. There's
+like 15 of these. Remember,
+remember all this? So it comes back, not on us. Okay. So if you recall,
+just sort of to briefly
+remember that the transport layer is responsible for the retransmission.
+It gives us the appearance
+of a reliable ordered connection between our application and the bar
+application. HTTP is
+one of the application protocols. And so there is a little mini layer
+that is layered in sort of
+seamlessly on top of the transport layer that basically takes plain
+text and encrypts it and
+turns it into cipher text and then cipher text on the way out and turns
+it back into plain text.
+Okay. And so what happens is, is these applications just send plain
+text and out comes plain text.
+And there's a little bit of extra glue in the middle here. That's sort
+of a secure transport,
+secure sockets layer. This is, this thing here is often called a socket
+SOCK. It'd be good if I could
+spell socket. So this is a socket. And then the red part is a secure
+socket. So the applications
+kind of don't encrypt the data at all. There is a library that encrypts
+it. And the other thing is,
+is that all the rest of the internet, the internet, the link layer, the
+routers,
+nothing, the ethernet, the fiber, they don't even know the difference
+between cryptic text and
+non-cryptic text because the encrypted text wanders around fully
+encrypted addresses are not encrypted.
+And so it stays encrypted all the way through the entire network. It
+actually, if you then think
+about the fact that this is the moment that it leaves your computer,
+the only thing, so the plain
+text comes in here, it gets encrypted here, encrypted comes down. The
+only thing that leaves
+your computer is encrypted text and it makes it all the way across. The
+encrypted text goes into
+Amazon. So this is Amazon. This is you. The encrypted text finds its
+way through all these things
+and it comes in encrypted and it actually doesn't get encrypted until
+it's sort of right at the
+point where Amazon's web server that's going to actually charge a
+credit card. So this is actually
+beautifully elegant in that the rest of the network is blissfully
+unaware
+that any encryption is happening. It's just moving the data. So this
+did not require any change.
+Again, the beauty of a layered architecture did not require any change
+sort of below the transport
+layer. And as a matter of fact, all of the sequencing and retransmission
+that happens in
+the TCP layer, that happens with the encrypted stuff too because it's
+just encrypted. It's just
+text. It's gibberish text. It's not the original Visa card number that
+you're sending. You're
+sending one, two, three, and out comes WXY. The WXY just goes. It's
+retransmitted. All this crap
+just works. It's like beautiful. It's a beautiful thing. It's
+absolutely beautiful thing. And it's
+just like this mini layer kind of between the app. It's like the top
+slice of the transport layer.
+That's how I'm drawing it right here. It's like this little kind of top
+extra little thing says,
+you know what? We're going to transport, but actually help me out and
+give me some encryption
+while we're at it. And there's all kinds of cool stuff that goes back
+and forth. The public and
+private keys get exchanged. That's all kind of stuff we don't worry
+about. We just send data
+and get data back. Pretty cool, huh? So this really solves the problem
+of the fact that we basically
+should assume that everything between our computer and the destination
+computer, this is you, this is
+Amazon, right? Everything here. This is all dangerous. There's some
+terrifyingly scary
+individual that's watching everything, doing packet sniffing. This
+might be Eve, the eavesdropper.
+This looks like a little he. He looks pretty tough, right? And so even
+the wireless, right?
+This is the Wi-Fi connection. The Wi-Fi is dangerous. Now, the reality
+is these things
+aren't all that dangerous. The Wi-Fi is probably the weakest link of
+this whole thing.
+But we have to assume that it's dangerous. We want to assume that the
+only thing that's safe,
+and unfortunately, if you put viruses in your computer, then they can
+get at the plain text.
+If Amazon loses its data somehow, then they get the plain text, right?
+But basically,
+we want to distrust all of this, okay? So this concept is called
+transport layer security,
+also called SSL, also known as HTTPS, HTTPS for secure. And it's kind
+of like between the TCP
+layer and the application layer, or the top half of the TCP layer is
+the way I like to think about
+it. Because it's based on public-private key encryption, it's difficult,
+but not impossible.
+Normal people don't have the kind of equipment to break it. And even
+governments, if they can
+break it, I don't even know. I'm not an expert. I don't hang out with
+the government. So I don't
+really know. But assume that if they really put their mind to it in a
+very narrow situation,
+if you become really interesting, they will find your credit cards.
+Probably there's easier ways
+to get your credit cards than by decrypting your text. So it's hard to
+decrypt.
+And as I mentioned, because of the layered architecture, the TCP layer,
+IP and link layers are completely unaware. So you see this in the form
+of URLs that start
+with HTTPS. They start with HTTPS, www.facebook.com versus HTTP. And
+there was a time a few years back
+where it used to be a little more expensive inside of the servers to do
+HTTPS. It still is.
+And so some sites would try to do some of their activity without using
+secure protocols.
+And others would use use non-secure and secure and then flip you back
+and forth. Like if you're
+typing your password. The problem was, is that there was actually still
+sensitive data being sent
+even across the insecure. And there was a quite a famous thing where
+people could install a
+Firefox plugin and watch non-secure Facebook things go back and forth
+across like a Starbucks.
+And it would just show you all the people's Facebook accounts and you
+could log in as them
+and post as them. And so you've seen a situation where companies are
+just starting to use HTTPS
+for everything. You as a user have to be aware to see if you're typing
+anything sensitive,
+never type it into a URL that doesn't say HTTPS. Okay. Never do that.
+If you're typing a password,
+credit card number, any kind of personal information, make sure you're
+doing HTTPS
+and make sure that you know what it is. We'll talk about that in a bit.
+We'll talk a little
+bit more about that in a bit. So if we take a look and we think about
+where the bad guys are at,
+the bad guys are kind of everything. And this secure TCP runs is the
+one part of the layer
+of architecture that runs from within your laptop to within the server.
+And so then if we kind of
+assume the worst, the backbone is pretty safe. The wifi is probably the
+most dangerous, right?
+But when we do secure system to system TCP, we are doing the encryption
+right here inside your
+computer before it leaves. And we're only doing the decryption right
+when it comes back into
+computer. So the decryption and encryption are happening inside of
+Amazon's computer and inside
+of your computer and nothing else. So secure sockets is pretty good.
+Now the place where you're
+still danger is there might be a virus that's watching your keystrokes,
+right? This is why
+virus checking is so important because at some point you're typing it
+into your computer and
+the greatest danger you have to losing your data is really two things.
+One, that you've got a virus
+or B, somebody has redirected you not to talk to evil Amazon instead of
+Amazon. And that's what
+we'll talk about in the next lecture. How does these browsers really
+know they're talking to
+the real Amazon? And that is not confidentiality. Confidentiality is
+stopping the bad guy from seeing
+what you're sending as they're eavesdropping. Eve is eavesdropping,
+okay? Now the next thing
+is the question of is this the real Amazon or is this a fake Amazon? So
+we'll talk about that next.

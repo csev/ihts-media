@@ -1,2150 +1,1957 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:01.240
- Welcome back.
+00:00:00.000 --> 00:00:03.840
+Welcome back. So I hope you enjoyed
+that. Now I want to make it real
 
-00:00:01.240 --> 00:00:02.980
- So I hope you enjoyed that.
+00:00:03.840 --> 00:00:09.360
+clear that when I give you a 15 minute
+video of an amazing inventor and
 
-00:00:02.980 --> 00:00:05.600
- Now, I want to make it real clear that when I give you
+00:00:09.360 --> 00:00:13.280
+computer scientist, you don't have
+to remember every word that that
 
-00:00:05.600 --> 00:00:09.760
- a 15-minute video of an amazing inventor and computer
+00:00:13.280 --> 00:00:15.000
+person says, okay?
 
-00:00:09.760 --> 00:00:13.280
- scientist, you don't have to remember every word
+00:00:15.000 --> 00:00:20.080
+It's more important to get the gist
+of it. I try to cover the things I
 
-00:00:13.280 --> 00:00:16.160
- that that person says, OK?
+00:00:20.080 --> 00:00:24.210
+really want you to know in my slides,
+and you might want to listen to
 
-00:00:16.160 --> 00:00:18.160
- It's more important to get the gist of it.
+00:00:24.210 --> 00:00:28.000
+it more than once or listen
+to my slides and then go back.
 
-00:00:18.160 --> 00:00:20.520
- I try to cover the things I really
+00:00:28.000 --> 00:00:33.100
+I don't want you to memorize it.
+I wanted to give you smart people. I
 
-00:00:20.520 --> 00:00:22.560
- want you to know in my slides.
+00:00:33.100 --> 00:00:36.850
+want you to hear from the smart
+people who did all this cool work in
 
-00:00:22.560 --> 00:00:25.200
- And you might want to listen to it more than once,
+00:00:36.850 --> 00:00:40.900
+their own words, but when we hear
+from their own words, they're
 
-00:00:25.200 --> 00:00:27.760
- or listen to my slides and then go back.
+00:00:40.900 --> 00:00:43.000
+sometimes pretty technical.
 
-00:00:27.760 --> 00:00:30.280
- But I don't want you to memorize it.
+00:00:43.000 --> 00:00:46.990
+So just relax and enjoy listening
+to these people and understand that
 
-00:00:30.280 --> 00:00:33.360
- I wanted to give you smart people.
+00:00:46.990 --> 00:00:50.960
+you're not going to get everything,
+but hopefully you'll come back and
 
-00:00:33.360 --> 00:00:35.880
- I want you to hear from the smart people who
+00:00:50.960 --> 00:00:53.000
+you'll get more and more later.
 
-00:00:35.880 --> 00:00:38.800
- did all this cool work in their own words.
+00:00:53.000 --> 00:00:57.390
+So the idea was that he really
+started with this idea of wireless,
 
-00:00:38.800 --> 00:00:40.600
- But when we hear from their own words,
+00:00:57.390 --> 00:01:01.880
+which was we're going to share one
+medium, and the wireless and the
 
-00:00:40.600 --> 00:00:43.160
- they're sometimes pretty technical.
+00:01:01.880 --> 00:01:07.000
+wire, the ethernet wire that he built,
+the coaxial cable that he built,
 
-00:00:43.160 --> 00:00:47.060
- So just relax and enjoy listening to these people
+00:01:07.000 --> 00:01:12.000
+was like a giant radio
+except it ran in the ceiling.
 
-00:00:47.060 --> 00:00:49.320
- and understand that you're not going to get everything.
+00:01:12.000 --> 00:01:18.360
+So the design ended up really simple,
+and that's been good for ethernet
 
-00:00:49.320 --> 00:00:51.020
- But hopefully, you'll come back and you'll
+00:01:18.360 --> 00:01:24.360
+over the years, and later Wi-Fi is
+a variation of ethernet. And so it
 
-00:00:51.020 --> 00:00:52.980
- get more and more later.
+00:01:24.360 --> 00:01:27.500
+turns out to be sometimes it's best
+to build something simple, but that
 
-00:00:52.980 --> 00:00:57.920
- So the idea was that he really started with this idea
+00:01:27.500 --> 00:01:30.000
+just make it go really fast
+and make it really cheap.
 
-00:00:57.920 --> 00:01:01.680
- of wireless, which was we're going to share one medium.
+00:01:30.000 --> 00:01:33.690
+He also formed the company 3Com,
+which was one of the first
 
-00:01:01.680 --> 00:01:04.640
- And the wireless and the wire, the ethernet wire
+00:01:33.690 --> 00:01:37.800
+manufacturers of PC cards, and so
+back in the day you would go buy a PC
 
-00:01:04.640 --> 00:01:07.360
- that he built, the coaxial cable that he built,
+00:01:37.800 --> 00:01:41.700
+and you would go buy a 3Com card
+and you'd plug it into the back of
 
-00:01:07.360 --> 00:01:11.720
- was like a giant radio, except it ran in the ceiling.
+00:01:41.700 --> 00:01:43.000
+your computer.
 
-00:01:11.720 --> 00:01:13.880
- And so the design ended up really simple.
+00:01:43.000 --> 00:01:48.490
+And so there was a time when San
+Francisco Stadium Candlestick Park was
 
-00:01:13.880 --> 00:01:17.160
- And that's been good for ethernet over the years.
+00:01:48.490 --> 00:01:54.170
+named 3Com Stadium, and our friend
+Bob Metcalfe was involved in all of
 
-00:01:17.160 --> 00:01:21.680
- And later, Wi-Fi is a variation of ethernet.
+00:01:54.170 --> 00:01:55.000
+that.
 
-00:01:21.680 --> 00:01:24.840
- And so it turns out to be sometimes it's
+00:01:55.000 --> 00:01:59.210
+He's done many things throughout
+his life, and we're honored to have
 
-00:01:24.840 --> 00:01:26.720
- best to build something simple, but that just
+00:01:59.210 --> 00:02:00.000
+met him.
 
-00:01:26.720 --> 00:01:29.720
- make it go really fast and make it really cheap.
+00:02:00.000 --> 00:02:04.240
+So we started with this four-layer
+architecture that says we're going
 
-00:01:29.720 --> 00:01:32.160
- He also formed the company 3Com, which
+00:02:04.240 --> 00:02:08.610
+to break down a big problem of
+cooperating applications across various
 
-00:01:32.160 --> 00:01:35.720
- was one of the first manufacturers of PC cards.
+00:02:08.610 --> 00:02:10.000
+kinds of networks.
 
-00:01:35.720 --> 00:01:38.740
- And so back in the day, you would go buy a PC
+00:02:10.000 --> 00:02:14.040
+We're going to break it down, and
+we just got done talking about the
 
-00:01:38.740 --> 00:01:41.200
- and you would go buy a 3Com card and you'd plug it
+00:02:14.040 --> 00:02:15.000
+link layer.
 
-00:01:41.200 --> 00:01:42.840
- into the back of your computer.
+00:02:15.000 --> 00:02:21.300
+Clearly 20,000, maybe 50,000
+engineers have spent the last 20 years
 
-00:01:42.840 --> 00:01:47.360
- And so there was a time when San Francisco Stadium Candlestick
+00:02:21.300 --> 00:02:25.430
+figuring out how to make this work,
+because the layered architecture
 
-00:01:47.360 --> 00:01:49.840
- Park was named 3Com Stadium.
+00:02:25.430 --> 00:02:32.070
+lets them think, although it was
+informed, they had 20,000, 50,000, I
 
-00:01:49.840 --> 00:01:54.800
- And our friend Bob Metcalfe was involved in all of that.
+00:02:32.070 --> 00:02:36.580
+don't know, 20,000 engineers that
+think about that problem and they
 
-00:01:54.800 --> 00:01:56.880
- So he's done many things throughout his life.
+00:02:36.580 --> 00:02:39.000
+ignore the rest of the problems.
 
-00:01:56.880 --> 00:01:59.120
- And we're honored to have met him.
+00:02:39.000 --> 00:02:43.000
+Okay, they ignore the
+rest of the problems.
 
-00:01:59.120 --> 00:02:03.480
- So we started with this four-layer architecture
+00:02:43.000 --> 00:02:47.000
+That's great, because they've gotten
+really good at this one problem.
 
-00:02:03.480 --> 00:02:06.780
- that says we're going to break down a big problem of cooperating
+00:02:47.000 --> 00:02:52.040
+Now we're going to go like, you know,
+I don't know how many engineers,
 
-00:02:06.780 --> 00:02:09.480
- applications across various kinds of networks.
+00:02:52.040 --> 00:02:57.000
+let's just make it up, 5K engineers,
+think about this next problem. The
 
-00:02:09.480 --> 00:02:10.680
- We're going to break it down.
+00:02:57.000 --> 00:03:02.270
+next problem is called, oh, my color's
+got to change, the inter-network
 
-00:02:10.680 --> 00:02:14.480
- And we just got done talking about the link layer.
+00:03:02.270 --> 00:03:06.840
+layer. It is the notion of forwarding
+each of the postcards with a from
 
-00:02:14.480 --> 00:02:17.920
- It's literally 20,000, maybe 50,000 engineers
+00:03:06.840 --> 00:03:11.160
+and a to address, forwarding enough
+times to get them all the way
 
-00:02:17.920 --> 00:02:21.360
- have spent the last 20 years figuring out
+00:03:11.160 --> 00:03:13.000
+across the network.
 
-00:02:21.360 --> 00:02:22.840
- how to make this work.
+00:03:13.000 --> 00:03:17.330
+That's the next problem we're
+going to solve. We're going to stop
 
-00:02:22.840 --> 00:02:27.000
- Because the layered architecture lets them think,
+00:03:17.330 --> 00:03:19.240
+thinking about the link layer. We're
+just going to assume it works. It's
 
-00:02:27.000 --> 00:02:31.560
- although it was informed, they have 20,000, 50,000--
+00:03:19.240 --> 00:03:20.000
+just magic.
 
-00:02:31.560 --> 00:02:36.240
- I don't know-- 20,000 engineers that think about that problem
+00:03:20.000 --> 00:03:23.550
+That's what a layered architecture
+gives you. You don't worry about the
 
-00:02:36.240 --> 00:02:39.000
- and they ignore the rest of the problems.
+00:03:23.550 --> 00:03:26.790
+stuff above you. You don't worry
+about the stuff below you. You focus
 
-00:02:39.000 --> 00:02:42.880
- They ignore the rest of the problems.
+00:03:26.790 --> 00:03:31.000
+like crazy on the stuff
+that you're focusing on.
 
-00:02:42.880 --> 00:02:44.920
- That's great, because they've gotten really
+00:03:31.000 --> 00:03:38.970
+So, the link layer only works on one
+link, right? It worries about one
 
-00:02:44.920 --> 00:02:46.960
- good at this one problem.
+00:03:38.970 --> 00:03:46.450
+link, and there might be 15 or so
+of these links, but the internet
 
-00:02:46.960 --> 00:02:49.480
- Now we're going to go like-- I don't know how many engineers.
+00:03:46.450 --> 00:03:52.300
+layer worries about all the links
+and the proper sequence of links to
 
-00:02:49.480 --> 00:02:51.520
- Let's just make it up-- 5K engineers
+00:03:52.300 --> 00:03:57.000
+follow to get from UM to Stanford.
 
-00:02:51.520 --> 00:02:53.480
- think about this next problem.
+00:03:57.000 --> 00:04:00.980
+That's a kind of complex problem.
+We're not even going to worry about
 
-00:02:53.480 --> 00:02:57.360
- The next problem is called-- oh, my color's got to change--
+00:04:00.980 --> 00:04:05.680
+reliability. We're just going to
+worry about if I had a postcard with a
 
-00:02:57.360 --> 00:03:00.200
- the inter-network layer.
+00:04:05.680 --> 00:04:10.490
+from and a to address, a packet, can
+I get it there? How will I forward
 
-00:03:00.200 --> 00:03:07.200
- It is the notion of forwarding each of the postcards
+00:04:10.490 --> 00:04:11.000
+it?
 
-00:03:07.200 --> 00:03:10.760
- with a from and a to address, forwarding enough times
+00:04:11.000 --> 00:04:16.090
+I assume the link layer is perfect.
+So, the internet layer is the first
 
-00:03:10.760 --> 00:03:13.240
- to get them all the way across the network.
+00:04:16.090 --> 00:04:20.680
+end to end, because if you recall,
+this vertical set of boxes is the
 
-00:03:13.240 --> 00:03:15.680
- That's the next problem we're going to solve.
+00:04:20.680 --> 00:04:24.960
+host starting computer, and this
+vertical set of boxes is the
 
-00:03:15.680 --> 00:03:18.320
- We're going to stop thinking about the link layer.
+00:04:24.960 --> 00:04:27.000
+destination computer.
 
-00:03:18.320 --> 00:03:19.860
- We're just going to assume it works.
+00:04:27.000 --> 00:04:36.940
+You buy all four of these things,
+application, transport, IP, and the
 
-00:03:19.860 --> 00:03:20.800
- It's just magic.
+00:04:36.940 --> 00:04:42.800
+link is all part of this one gadget.
+So, IP is best effort, and it's
 
-00:03:20.800 --> 00:03:22.960
- That's what a layered architecture gives you.
+00:04:42.800 --> 00:04:44.550
+okay to drop data if things go bad,
+and that's one of its most charming
 
-00:03:22.960 --> 00:03:24.800
- You don't worry about the stuff above you.
+00:04:44.550 --> 00:04:45.000
+features.
 
-00:03:24.800 --> 00:03:26.640
- You don't worry about the stuff below you.
+00:04:45.000 --> 00:04:50.660
+But what it had to introduce, in
+addition to the ethernet addresses or
 
-00:03:26.640 --> 00:03:31.440
- You focus like crazy on the stuff that you're focusing on.
+00:04:50.660 --> 00:04:57.000
+the media access layer, MAC addresses,
+is an address of the destination.
 
-00:03:31.440 --> 00:03:40.560
- So the link layer only works on one link.
+00:04:57.000 --> 00:05:00.150
+Now, if you remember, the MAC
+addresses, the addresses for the link
 
-00:03:40.560 --> 00:03:42.440
- It worries about one link.
+00:05:00.150 --> 00:05:03.800
+layer, come from the manufacturer.
+The moment this equipment is
 
-00:03:42.440 --> 00:03:45.720
- And there might be 15 or so of these links.
+00:05:03.800 --> 00:05:07.000
+manufactured,
+it is burned in a serial number.
 
-00:03:45.720 --> 00:03:49.160
- But the internet layer worries about all the links
+00:05:07.000 --> 00:05:10.750
+These move all around the world. If
+this runs here at the University of
 
-00:03:49.160 --> 00:03:53.920
- and the proper sequence of links to follow
+00:05:10.750 --> 00:05:14.390
+Michigan, it needs one address
+to connect to the network, one IP
 
-00:03:53.920 --> 00:03:57.720
- to get from UM to Stanford.
+00:05:14.390 --> 00:05:18.000
+address. If it runs in Stanford,
+it needs a different IP address.
 
-00:03:57.720 --> 00:04:00.000
- That's a kind of complex problem.
+00:05:18.000 --> 00:05:22.550
+So, we have to be able to change
+these. They're assigned differently.
 
-00:04:00.000 --> 00:04:01.920
- We're not even going to worry about reliability.
+00:05:22.550 --> 00:05:27.215
+So, it's the worldwide number, that
+is your, like, postcard address.
 
-00:04:01.920 --> 00:04:05.480
- We're just going to worry about if I had a postcard
+00:05:27.215 --> 00:05:27.490
+It's
 
-00:04:05.480 --> 00:04:09.480
- with a from and a to address, a packet, can I get it there?
+00:05:27.490 --> 00:05:32.130
+like a phone number, right? So,
+wherever I'm at, you call my phone, and
 
-00:04:09.480 --> 00:04:11.240
- How will I forward it?
+00:05:32.130 --> 00:05:36.620
+this gadget rings. So, it's address,
+well, that's actually kind of a
 
-00:04:11.240 --> 00:04:13.280
- I assume the link layer is perfect.
+00:05:36.620 --> 00:05:39.000
+bad example,
+because I use the same phone number.
 
-00:04:13.280 --> 00:04:15.640
- So the internet layer is the first end to end.
+00:05:39.000 --> 00:05:45.130
+Okay, ignore that. Phones use magic.
+They use crazy magic. So, in
 
-00:04:15.640 --> 00:04:18.760
- Because if you recall, this vertical set of boxes
+00:05:45.130 --> 00:05:49.800
+computers, they're not as cool
+as phones. You have to change the
 
-00:04:18.760 --> 00:04:21.360
- is the host starting computer.
+00:05:49.800 --> 00:05:52.300
+address everywhere you go. We'll
+talk about how you change the address
 
-00:04:21.360 --> 00:04:25.000
- And this vertical set of boxes is the destination computer.
+00:05:52.300 --> 00:05:53.000
+everywhere you go.
 
-00:04:25.000 --> 00:04:29.760
- So in this little Raspberry Pi, all four of these things--
+00:05:53.000 --> 00:05:58.080
+The IP addresses are based on where
+the station is connected. They do
 
-00:04:29.760 --> 00:04:34.080
- application, transport, IP, and the link--
+00:05:58.080 --> 00:06:02.910
+get reorganized once in a great while,
+but not very often. And you can
 
-00:04:34.080 --> 00:04:37.800
- is all part of this one gadget.
+00:06:02.910 --> 00:06:07.800
+even go to various websites on the
+Internet, and say IP address lookup
 
-00:04:37.800 --> 00:04:39.360
- So IP is best effort.
+00:06:07.800 --> 00:06:12.130
+is the most common search, and it
+will tell you something about where
 
-00:04:39.360 --> 00:04:41.480
- And it's OK to drop data if things go bad.
+00:06:12.130 --> 00:06:13.000
+you're coming from, right?
 
-00:04:41.480 --> 00:04:45.240
- And that's one of its most charming features.
+00:06:13.000 --> 00:06:15.750
+And it will kind of be sometimes
+really weird, because you might be at
 
-00:04:45.240 --> 00:04:48.520
- But what it had to introduce in addition to the ethernet
+00:06:15.750 --> 00:06:18.540
+a Starbucks, and it might send it
+all to St. Louis, and it might say,
 
-00:04:48.520 --> 00:04:52.920
- addresses, or the media access layer, MAC addresses,
+00:06:18.540 --> 00:06:21.610
+oh, you're coming from St. Louis,
+even if you're not. So, you can look
 
-00:04:52.920 --> 00:04:57.160
- is an address of the destination.
+00:06:21.610 --> 00:06:24.840
+it up, and you can look up other
+addresses as well. You can say, oh,
 
-00:04:57.160 --> 00:04:59.280
- Now, if you remember, the MAC addresses,
+00:06:24.840 --> 00:06:27.000
+here's an IP address.
+I'm going to look this one up.
 
-00:04:59.280 --> 00:05:00.800
- the addresses for the link layer,
+00:06:27.000 --> 00:06:30.530
+First, it starts by looking yours
+up, but you can put in different
 
-00:05:00.800 --> 00:05:02.080
- come from the manufacturer.
+00:06:30.530 --> 00:06:35.610
+addresses, like in this particular
+one. If I put a different address in
 
-00:05:02.080 --> 00:05:04.520
- The moment this equipment is manufactured,
+00:06:35.610 --> 00:06:40.000
+here, it will actually
+go look that address up.
 
-00:05:04.520 --> 00:05:07.000
- it is burned in a serial number.
+00:06:40.000 --> 00:06:45.090
+So, the IP address format, it's four
+numbers that are separated by dots.
 
-00:05:07.000 --> 00:05:09.040
- These move all around the world.
+00:06:45.090 --> 00:06:49.810
+Each of the numbers can be
+between 1 and 255, and it's just a
 
-00:05:09.040 --> 00:05:11.200
- If this runs here at the University of Michigan,
+00:06:49.810 --> 00:06:55.270
+representation of a 32-bit number.
+Back in the day, they kept the
 
-00:05:11.200 --> 00:05:14.960
- it needs one address to connect to the network, one IP address.
+00:06:55.270 --> 00:07:00.000
+numbers small, because they didn't
+want to use all the computer memory.
 
-00:05:14.960 --> 00:05:17.880
- And if it runs in Stanford, it needs a different IP address.
+00:07:00.000 --> 00:07:06.740
+And so, this is an example of an IP
+address. Four numbers between 0 and
 
-00:05:17.880 --> 00:05:19.420
- So we have to be able to change these.
+00:07:06.740 --> 00:07:15.270
+255, separated by dots. Now, the
+address is broken into two parts.
 
-00:05:19.420 --> 00:05:21.440
- They're assigned differently.
+00:07:15.270 --> 00:07:19.310
+There is the network number part,
+which is the prefix, and then there
 
-00:05:21.440 --> 00:05:24.880
- So it's the worldwide number.
+00:07:19.310 --> 00:07:22.000
+is the computer
+number within network.
 
-00:05:24.880 --> 00:05:26.560
- That is your postcard address.
+00:07:22.000 --> 00:07:27.130
+And it's kind of like phone numbers
+were before cell phones, where the
 
-00:05:26.560 --> 00:05:28.280
- It's like a phone number, right?
+00:07:27.130 --> 00:07:32.100
+area code was where the phone was,
+and then this was within that area
 
-00:05:28.280 --> 00:05:32.840
- So wherever I'm at, you call my phone, and this gadget rings.
+00:07:32.100 --> 00:07:36.670
+code where to find it. And even
+the older days, these were actually
 
-00:05:32.840 --> 00:05:38.160
- So it's address-- well, that's actually kind of a bad example,
+00:07:36.670 --> 00:07:38.000
+geographic, too.
 
-00:05:38.160 --> 00:05:40.040
- because I use the same phone number.
+00:07:38.000 --> 00:07:42.310
+So, these numbers would be neighborhoods
+or whatever. These days, it's
 
-00:05:40.040 --> 00:05:41.560
- Ignore that.
+00:07:42.310 --> 00:07:46.340
+all electronic, so the precise mapping
+of a phone number to a geography
 
-00:05:41.560 --> 00:05:42.600
- Phones use magic.
+00:07:46.340 --> 00:07:50.040
+is less precise, and that's why
+you get a cell phone number and you
 
-00:05:42.600 --> 00:05:43.720
- They use crazy magic.
+00:07:50.040 --> 00:07:54.140
+move to a whole new state and you
+keep your old cell phone number,
 
-00:05:43.720 --> 00:05:49.040
- So in computers, they're not as cool as phones.
+00:07:54.140 --> 00:07:56.000
+because it's become electronic.
 
-00:05:49.040 --> 00:05:51.040
- You have to change the address everywhere you go.
+00:07:56.000 --> 00:08:00.350
+But in the early days, when it was
+actual relays and switches making
 
-00:05:51.040 --> 00:05:53.680
- We'll talk about how you change the address everywhere you go.
+00:08:00.350 --> 00:08:04.660
+the phone numbers work, they
+actually had to do with where. It's
 
-00:05:53.680 --> 00:05:58.560
- The IP addresses are based on where the station is connected.
+00:08:04.660 --> 00:08:09.460
+actually kind of fascinating how
+phones work. I ought to teach a class
 
-00:05:58.560 --> 00:06:02.200
- They do get reorganized once in a great while, but not very often.
+00:08:09.460 --> 00:08:13.000
+on how phone switches
+worked in the 1800s.
 
-00:06:02.200 --> 00:06:05.440
- And you can even go to various websites on the internet
+00:08:13.000 --> 00:08:18.160
+It's actually quite fascinating,
+because they were surprisingly simple.
 
-00:06:05.440 --> 00:06:10.360
- and say, IP address lookup is the most common search.
+00:08:18.160 --> 00:08:23.120
+That's the interesting part. How
+simple turn of the century, well, turn
 
-00:06:10.360 --> 00:06:13.960
- And it will tell you something about where you're coming from, right?
+00:08:23.120 --> 00:08:28.000
+of last century, phone numbers were.
+So, let's get back to IP addresses.
 
-00:06:13.960 --> 00:06:15.660
- And it would kind of be sometimes really weird,
+00:08:28.000 --> 00:08:32.690
+There's four numbers. Some part of
+those four numbers is a prefix. We
 
-00:06:15.660 --> 00:06:17.120
- because you might be at a Starbucks,
+00:08:32.690 --> 00:08:37.140
+call that the network number. And
+when the packet is in the middle of
 
-00:06:17.120 --> 00:06:19.040
- and it might send it all to St. Louis, and it might say,
+00:08:37.140 --> 00:08:41.830
+the network, it doesn't really look
+at these numbers. It only looks at
 
-00:06:19.040 --> 00:06:21.360
- oh, you're coming from St. Louis, even if you're not.
+00:08:41.830 --> 00:08:46.090
+the prefix. So, it kind of thinks
+of all the packets going to a piece
 
-00:06:21.360 --> 00:06:22.240
- So you can look it up.
+00:08:46.090 --> 00:08:50.000
+of University of Michigan
+as 141211 star star.
 
-00:06:22.240 --> 00:06:24.200
- And you can look up other addresses as well.
+00:08:50.000 --> 00:08:53.810
+And then we, we assign these numbers
+within Michigan. And then this
 
-00:06:24.200 --> 00:06:26.280
- You can say, oh, here's an IP address.
+00:08:53.810 --> 00:08:58.000
+number is assigned to us by the
+internet authority that assigns numbers.
 
-00:06:26.280 --> 00:06:27.600
- I'm going to look this one up.
+00:08:58.000 --> 00:09:00.280
+So we say, hey, we need some more.
+And they give us a prefix. Then
 
-00:06:27.600 --> 00:06:29.520
- First, it starts by looking yours up.
+00:09:00.280 --> 00:09:04.000
+within that prefix, we get to
+set up all the other things.
 
-00:06:29.520 --> 00:06:31.760
- But you can put in different addresses,
+00:09:04.000 --> 00:09:09.830
+So, this network number, which is
+the prefix of the IP address, is the
 
-00:06:31.760 --> 00:06:33.520
- like in this particular one.
+00:09:09.830 --> 00:09:15.640
+way that a packet is routed through
+the internet as it progresses
 
-00:06:33.520 --> 00:06:35.840
- If I put a different address in here,
+00:09:15.640 --> 00:09:20.800
+through the internet. And so it's
+sort of like, if I start with, if I
 
-00:06:35.840 --> 00:06:40.080
- it will actually go look that address up.
+00:09:20.800 --> 00:09:26.110
+start with my computer here at UVM,
+and that's my number, that's my
 
-00:06:40.080 --> 00:06:43.120
- So the IP address format, it's four numbers
+00:09:26.110 --> 00:09:27.000
+actual number.
 
-00:06:43.120 --> 00:06:44.960
- that are separated by dots.
+00:09:27.000 --> 00:09:31.630
+And here's a Stanford computer,
+and that's its number, right? And I
 
-00:06:44.960 --> 00:06:49.960
- Each of the numbers can be between 1 and 255.
+00:09:31.630 --> 00:09:37.290
+send a packet, and I say, okay, this,
+I'm going to send it from 141211,
 
-00:06:49.960 --> 00:06:53.200
- And it's just a representation of a 32-bit number.
+00:09:37.290 --> 00:09:42.000
+144, 188, to 67, 149, yada, yada.
 
-00:06:53.200 --> 00:06:55.640
- Back in the day, they kept the numbers small,
+00:09:42.000 --> 00:09:46.300
+And as soon as the packet enters the
+network, it doesn't throw the data
 
-00:06:55.640 --> 00:07:00.280
- because they didn't want to use all the computer memory.
+00:09:46.300 --> 00:09:50.830
+away, but it stops thinking about
+it. It only looks at the prefix. And
 
-00:07:00.280 --> 00:07:03.400
- And so this is an example of an IP address.
+00:09:50.830 --> 00:09:55.110
+so it's simplified, greatly simplifies
+what the routers have to do as
 
-00:07:03.400 --> 00:07:09.480
- Four numbers between 0 and 255, separated by dots.
+00:09:55.110 --> 00:09:58.000
+it goes across the
+hops in the internet.
 
-00:07:09.480 --> 00:07:14.920
- Now, the address is broken into two parts.
+00:09:58.000 --> 00:10:01.660
+It's greatly simplified because it
+only looks at the first part. It
 
-00:07:14.920 --> 00:07:18.880
- There is the network number part, which is the prefix.
+00:10:01.660 --> 00:10:06.030
+doesn't have to look at the whole
+thing. And then it starts making
 
-00:07:18.880 --> 00:07:22.600
- And then there is the computer number within network.
+00:10:06.030 --> 00:10:12.000
+decisions as to how to get there.
+Says, okay, I'll hop it over here.
 
-00:07:22.600 --> 00:07:24.440
- And it's kind of like phone numbers
+00:10:12.000 --> 00:10:12.980
+And it's like in Kansas City and
+says, oh, what am I going to do here?
 
-00:07:24.440 --> 00:07:29.720
- were before cell phones, where the area code was
+00:10:12.980 --> 00:10:14.000
+And I'll pick one of those two
+links and I'll go over here.
 
-00:07:29.720 --> 00:07:31.160
- where the phone was.
+00:10:14.000 --> 00:10:19.080
+And then as it exits the network,
+it dumps it somehow onto Stanford's
 
-00:07:31.160 --> 00:07:34.800
- And then this was within that area code, where to find it.
+00:10:19.080 --> 00:10:23.580
+campus. And then it finds its way,
+oh, it didn't find it to this one,
 
-00:07:34.800 --> 00:07:38.840
- And even the older days, these were actually geographic too.
+00:10:23.580 --> 00:10:29.000
+it found its way to that one. There
+you go. Unpredictable computers.
 
-00:07:38.840 --> 00:07:41.800
- So these numbers would be neighborhoods or whatever.
+00:10:29.000 --> 00:10:32.760
+In the campus, these numbers mean
+something, and the Stanford campus
 
-00:07:41.800 --> 00:07:43.120
- These days, it's all electronic.
+00:10:32.760 --> 00:10:36.510
+uses those numbers to get the thing
+to the actual real computer. And so
 
-00:07:43.120 --> 00:07:47.920
- So the precise mapping of a phone number to a geography
+00:10:36.510 --> 00:10:40.190
+it sort of used this prefix. You
+know, it has a real number, but then
 
-00:07:47.920 --> 00:07:49.960
- is less precise.
+00:10:40.190 --> 00:10:44.360
+it uses the prefix in the middle,
+and then the real number reappears at
 
-00:07:49.960 --> 00:07:51.780
- And that's why you get a cell phone number.
+00:10:44.360 --> 00:10:46.000
+the end.
 
-00:07:51.780 --> 00:07:53.360
- And you move to a whole new state.
+00:10:46.000 --> 00:10:52.840
+So it's a network number, and it
+greatly simplifies. It's complex
 
-00:07:53.360 --> 00:07:54.860
- You keep your old cell phone number,
+00:10:52.840 --> 00:10:57.020
+enough to be in the middle and have
+to worry about all these things
 
-00:07:54.860 --> 00:07:56.560
- because it's become electronic.
+00:10:57.020 --> 00:11:01.440
+coming from Kansas City and Beijing
+and like where these things go to
 
-00:07:56.560 --> 00:07:59.760
- But in the early days, when it was actual relays and switches
+00:11:01.440 --> 00:11:06.000
+have to look at each one and know
+where every computer is, is crazy.
 
-00:07:59.760 --> 00:08:02.400
- making the phone numbers work, they actually
+00:11:06.000 --> 00:11:11.080
+So that's why they call it the
+inter-network protocol, because it says
 
-00:08:02.400 --> 00:08:06.000
- had to do with where.
+00:11:11.080 --> 00:11:15.830
+there's one network, there's another
+network, and the only thing I care
 
-00:08:06.000 --> 00:08:08.040
- It's actually kind of fascinating how phones work.
+00:11:15.830 --> 00:11:21.000
+about is the network number, and I
+am the inter-network protocol, IP,
 
-00:08:08.040 --> 00:08:11.960
- I ought to teach a class on how phone switches worked
+00:11:21.000 --> 00:11:22.000
+inter-network protocol.
 
-00:08:11.960 --> 00:08:13.480
- in the 1800s.
+00:11:22.000 --> 00:11:25.310
+I'm just getting these things from
+one network to another network, and
 
-00:08:13.480 --> 00:08:17.320
- Actually quite fascinating, because they
+00:11:25.310 --> 00:11:28.380
+then it's up to that network to figure
+out how to get the darn thing to
 
-00:08:17.320 --> 00:08:18.400
- were surprisingly simple.
+00:11:28.380 --> 00:11:31.630
+the right computer within it, and
+it's up to Stanford to figure out how
 
-00:08:18.400 --> 00:08:20.000
- That's the interesting part.
+00:11:31.630 --> 00:11:34.000
+to get it to the right
+computer at Stanford.
 
-00:08:20.000 --> 00:08:22.600
- How simple turn of the century-- well,
+00:11:34.000 --> 00:11:39.180
+So these things are called the
+network number. It's the prefix of the
 
-00:08:22.600 --> 00:08:24.880
- turn of last century-- phone numbers were.
+00:11:39.180 --> 00:11:40.000
+IP address.
 
-00:08:24.880 --> 00:08:28.760
- So let's get back to IP addresses.
+00:11:40.000 --> 00:11:43.990
+Now the key thing that it's really
+a beautiful, beautiful design,
 
-00:08:28.760 --> 00:08:30.480
- There's four numbers.
+00:11:43.990 --> 00:11:47.820
+because the center of the network
+is both exceedingly complex in one
 
-00:08:30.480 --> 00:08:33.400
- Some part of those four numbers is a prefix.
+00:11:47.820 --> 00:11:52.000
+way, that it's so big and so fast,
+but exceedingly simple in the other.
 
-00:08:33.400 --> 00:08:36.000
- We call that the network number.
+00:11:52.000 --> 00:11:56.480
+It just has to move the data from
+point A to point B, and if you think
 
-00:08:36.000 --> 00:08:39.560
- And when the packet is in the middle of the network,
+00:11:56.480 --> 00:12:01.350
+about it, it's even simpler. If we
+look at it from the perspective of
 
-00:08:39.560 --> 00:08:41.160
- it doesn't really look at these numbers.
+00:12:01.350 --> 00:12:06.000
+this router, the router here
+I've got circled, right?
 
-00:08:41.160 --> 00:08:42.400
- It only looks at the prefix.
+00:12:06.000 --> 00:12:10.100
+It just received a packet. It
+looks at the network number, and it
 
-00:08:42.400 --> 00:08:44.840
- So it kind of thinks of all the packets going
+00:12:10.100 --> 00:12:14.000
+actually doesn't even care to some
+degree where it really belongs.
 
-00:08:44.840 --> 00:08:49.920
- to a piece of the University of Michigan as 141, 211 star star.
+00:12:14.000 --> 00:12:18.670
+It only has one of two choices. It's
+going to go this way. It's going
 
-00:08:49.920 --> 00:08:52.940
- And then we assign these numbers within Michigan.
+00:12:18.670 --> 00:12:22.000
+to go that way, right?
+Which one's better?
 
-00:08:52.940 --> 00:08:54.960
- And then this number is assigned to us
+00:12:22.000 --> 00:12:27.660
+And it turns out if you look at it,
+either one would work. It turns out
 
-00:08:54.960 --> 00:08:58.000
- by the internet authority that assigns numbers.
+00:12:27.660 --> 00:12:31.500
+this one is better, but if I went
+this way, it would just take an extra
 
-00:08:58.000 --> 00:08:59.380
- So we say, hey, we need some more.
+00:12:31.500 --> 00:12:34.000
+tenth of a second
+or something, right?
 
-00:08:59.380 --> 00:09:00.600
- And they give us a prefix.
+00:12:34.000 --> 00:12:37.480
+So it turns out the decisions that
+are made don't even have to be
 
-00:09:00.600 --> 00:09:04.440
- Then within that prefix, we get to set up all the other things.
+00:12:37.480 --> 00:12:41.780
+perfect. You can make the wrong
+decision, and the network automatically
 
-00:09:04.440 --> 00:09:11.200
- So this network number, which is the prefix of the IP address,
+00:12:41.780 --> 00:12:45.000
+corrects. That's part of
+the goal of the network.
 
-00:09:11.200 --> 00:09:14.620
- is the way that a packet is routed through the internet
+00:12:45.000 --> 00:12:49.150
+And so it really simplifies and
+limits the need for each router to
 
-00:09:14.620 --> 00:09:17.080
- as it progresses through the internet.
+00:12:49.150 --> 00:12:53.860
+understand the entire network, which
+makes these routers-- I draw them
 
-00:09:17.080 --> 00:09:23.600
- And so it's sort of like if I start with my computer here
+00:12:53.860 --> 00:12:58.180
+small in these diagrams on purpose
+because we think of them as small
 
-00:09:23.600 --> 00:09:27.120
- at U of M, and that's my number, that's my actual number.
+00:12:58.180 --> 00:13:02.560
+and fast and only solving a really
+tiny problem, but doing it really
 
-00:09:27.120 --> 00:09:31.000
- And here's a Stanford computer, and that's its number.
+00:13:02.560 --> 00:13:04.000
+super awesome.
 
-00:09:31.000 --> 00:09:32.720
- And I send a packet.
+00:13:04.000 --> 00:13:09.760
+So routers maintain what we call
+router tables, and they maintain a
 
-00:09:32.720 --> 00:09:38.640
- And I say, OK, I'm going to send it from 141, 211, 144, 188,
+00:13:09.760 --> 00:13:15.650
+list of network numbers and the
+best outbound route for each of the
 
-00:09:38.640 --> 00:09:41.840
- to 67, 149, yada yada.
+00:13:15.650 --> 00:13:17.000
+network numbers.
 
-00:09:41.840 --> 00:09:45.600
- As soon as the packet enters the network,
+00:13:17.000 --> 00:13:21.680
+Now, the other thing that they do
+is they pass routes back and forth,
 
-00:09:45.600 --> 00:09:48.280
- it doesn't throw the data away, but it stops thinking about it.
+00:13:21.680 --> 00:13:25.000
+and this is how they
+adapt to errors, right?
 
-00:09:48.280 --> 00:09:50.280
- It only looks at the prefix.
+00:13:25.000 --> 00:13:28.380
+They get updated dynamically. They
+ask each other for the best place.
 
-00:09:50.280 --> 00:09:55.440
- And so it greatly simplifies what the routers have to do
+00:13:28.380 --> 00:13:31.550
+If they see a network number they
+haven't seen before, they ask their
 
-00:09:55.440 --> 00:09:58.040
- as it goes across the hops in the internet.
+00:13:31.550 --> 00:13:35.780
+neighbors, then their neighbors'
+neighbors, and they go, oh, OK, I got
 
-00:09:58.040 --> 00:09:59.840
- It's greatly simplified because it only
+00:13:35.780 --> 00:13:38.000
+a good way to get to 67149.
 
-00:09:59.840 --> 00:10:00.960
- looks at the first part.
+00:13:38.000 --> 00:13:42.550
+And so there's all kinds of
+communication, but it's relatively slow,
 
-00:10:00.960 --> 00:10:04.000
- It doesn't have to look at the whole thing.
+00:13:42.550 --> 00:13:45.000
+and it doesn't have to be perfect.
 
-00:10:04.000 --> 00:10:05.460
- And then it starts making decisions
+00:13:45.000 --> 00:13:50.100
+And so router tables are what routers
+have, but they're indexed by the
 
-00:10:05.460 --> 00:10:06.400
- as to how to get there.
+00:13:50.100 --> 00:13:55.031
+network number of the packets,
+not the host of the destination. So
 
-00:10:06.400 --> 00:10:08.640
- It says, OK, I'll hop it over here.
+00:13:55.031 --> 00:13:55.480
+that's
 
-00:10:08.640 --> 00:10:10.000
- And it's like in Kansas City.
+00:13:55.480 --> 00:13:59.130
+an amazing, amazing improvement in
+the performance and efficiency of
 
-00:10:10.000 --> 00:10:11.560
- And it says, what am I going to do here?
+00:13:59.130 --> 00:14:01.000
+the internet core, the IP core.
 
-00:10:11.560 --> 00:10:14.800
- And I'll pick one of those two links, and I'll go over here.
+00:14:01.000 --> 00:14:07.070
+So it's really quite simple, right?
+You basically have a local area
 
-00:10:14.800 --> 00:10:16.780
- And then as it exits the network,
+00:14:07.070 --> 00:14:13.560
+network on your campus. This might
+actually be your house, too. House
 
-00:10:16.780 --> 00:10:19.700
- it dumps it somehow onto Stanford's campus.
+00:14:13.560 --> 00:14:16.600
+is kind of like a campus. And you
+can do all the crazy things you want,
 
-00:10:19.700 --> 00:10:22.880
- And then it finds its way-- oh, it didn't find it to this one.
+00:14:16.600 --> 00:14:17.000
+hundreds of computers,
 
-00:10:22.880 --> 00:10:24.120
- It found its way to that one.
+00:14:17.000 --> 00:14:22.790
+hundreds of servers, and thousands
+of laptops, and you get one address
 
-00:10:24.120 --> 00:10:27.240
- There you go, unpredictable computers.
+00:14:22.790 --> 00:14:28.650
+that is the address of your campus.
+It's the network number of your
 
-00:10:27.240 --> 00:10:30.520
- So within the Stanford campus, these numbers mean something.
+00:14:28.650 --> 00:14:31.000
+campus to the rest of the world.
 
-00:10:30.520 --> 00:10:32.780
- And the Stanford campus uses those numbers
+00:14:31.000 --> 00:14:37.600
+And then all over the world, people
+can send to you, and by simply
 
-00:10:32.780 --> 00:10:35.560
- to get the thing to the actual real computer.
+00:14:37.600 --> 00:14:44.320
+looking at the prefix, data makes
+it to you. It keeps this really
 
-00:10:35.560 --> 00:10:38.480
- And so it sort of used this prefix.
+00:14:44.320 --> 00:14:47.000
+simple and really fast.
+OK? So it's beautiful.
 
-00:10:38.480 --> 00:10:40.640
- It has a real number, but then it
+00:14:47.000 --> 00:14:51.080
+That's what the network number, one
+area code, one network number. It's
 
-00:10:40.640 --> 00:10:42.600
- uses the prefix in the middle.
+00:14:51.080 --> 00:14:55.330
+the only thing that has to be kept
+track of. A whole UM campus can be
 
-00:10:42.600 --> 00:10:45.480
- And then the real number reappears at the end.
+00:14:55.330 --> 00:14:59.030
+characterized within the core of
+the network as basically a single
 
-00:10:45.480 --> 00:10:47.320
- So that's called a network number.
+00:14:59.030 --> 00:15:00.000
+network number.
 
-00:10:47.320 --> 00:10:51.200
- And it greatly simplifies.
+00:15:00.000 --> 00:15:04.740
+Now, the reality is, it's usually
+a few of these, because they get
 
-00:10:51.200 --> 00:10:55.440
- It's complex enough to be in the middle
+00:15:04.740 --> 00:15:09.640
+given to you in smaller chunks,
+so you end up with 20 or 30 of these
 
-00:10:55.440 --> 00:10:58.640
- and have to worry about all these things coming from Kansas
+00:15:09.640 --> 00:15:14.000
+things for your campus if
+you're a medium to large campus.
 
-00:10:58.640 --> 00:11:02.080
- City and Beijing and where these things go.
+00:15:14.000 --> 00:15:19.980
+OK. So now I want to talk a little
+bit about the problem of computers
 
-00:11:02.080 --> 00:11:04.660
- To have to look at each one and know where every computer is
+00:15:19.980 --> 00:15:25.720
+that move around. So you have a
+laptop, and you use it at your local
 
-00:11:04.660 --> 00:11:06.040
- is crazy.
+00:15:25.720 --> 00:15:32.140
+coffee shop, and then you close the
+lid, and you go home and open it,
 
-00:11:06.040 --> 00:11:10.040
- So that's why they call it the inter-network protocol,
+00:15:32.140 --> 00:15:34.000
+and it works at home.
 
-00:11:10.040 --> 00:11:12.160
- because it says there's one network,
+00:15:34.000 --> 00:15:37.290
+And then you close the lid, and you
+go to school, and you open it, and
 
-00:11:12.160 --> 00:11:14.920
- there's another network, and the only thing I care about
+00:15:37.290 --> 00:15:40.930
+talk to wireless at school, and it
+works. It's like, hey, Dr. Chuck,
 
-00:11:14.920 --> 00:11:16.800
- is the network number.
+00:15:40.930 --> 00:15:44.130
+you just told me that I have to have
+this address, and I can't talk on
 
-00:11:16.800 --> 00:11:19.280
- And I am the inter-network protocol,
+00:15:44.130 --> 00:15:47.480
+the internet if I don't have the
+right address, and the packets are
 
-00:11:19.280 --> 00:11:22.460
- IP, inter-network protocol.
+00:15:47.480 --> 00:15:50.000
+routed based on the
+prefix of this address.
 
-00:11:22.460 --> 00:11:24.280
- I'm just getting these things from one network
+00:15:50.000 --> 00:15:55.090
+Why is it that I can be three places,
+coffee shop, home, and school,
 
-00:11:24.280 --> 00:11:25.160
- to another network.
+00:15:55.090 --> 00:16:00.120
+and it seems like everything works?
+Well, that's because while your
 
-00:11:25.160 --> 00:11:27.080
- And then it's up to that network to figure out
+00:16:00.120 --> 00:16:05.300
+computer has an ethernet address
+that's baked in at the factory, most
 
-00:11:27.080 --> 00:11:29.840
- how to get the darn thing to the right computer within it.
+00:16:05.300 --> 00:16:10.000
+computers are configured when they
+first open up and connect to a Wi-Fi
 
-00:11:29.840 --> 00:11:31.380
- And it's up to Stanford to figure out
+00:16:10.000 --> 00:16:14.000
+to ask, instead of having an IP
+address configured in your computer,
 
-00:11:31.380 --> 00:11:34.120
- how to get it to the right computer at Stanford.
+00:16:14.000 --> 00:16:19.000
+they send a request out to say,
+hey, I'm new here.
 
-00:11:34.120 --> 00:11:37.840
- So these things are called the network number.
+00:16:19.000 --> 00:16:23.010
+Is there anyone who will give me
+an IP address that I might use for
 
-00:11:37.840 --> 00:11:39.960
- It's the prefix of the IP address.
+00:16:23.010 --> 00:16:28.840
+this particular location? And if
+there is an access point, say at your
 
-00:11:39.960 --> 00:11:42.200
- Now the key thing that-- it's really a beautiful, beautiful
+00:16:28.840 --> 00:16:34.640
+Starbucks, it says, sure, use this
+one. You're at Starbucks. That's a
 
-00:11:42.200 --> 00:11:45.440
- design, because the center of the network
+00:16:34.640 --> 00:16:37.000
+good number for Starbucks.
 
-00:11:45.440 --> 00:11:49.560
- is both exceedingly complex in one way, that it's so big
+00:16:37.000 --> 00:16:42.080
+Now it turns out that the prefix of
+this is exactly the prefix that the
 
-00:11:49.560 --> 00:11:52.200
- and so fast, but exceedingly simple in the other.
+00:16:42.080 --> 00:16:46.630
+world sees all this traffic to
+Starbucks, so it's actually kind of a
 
-00:11:52.200 --> 00:11:56.760
- It just has to move the data from point A to point B.
+00:16:46.630 --> 00:16:50.000
+real address,
+and it gives you an address.
 
-00:11:56.760 --> 00:11:59.400
- And if you think about it, it's even simpler.
+00:16:50.000 --> 00:16:54.790
+So you ask, when your thing comes up,
+it asks, what can I get, and then
 
-00:11:59.400 --> 00:12:03.160
- If we look at it from the perspective of this router,
+00:16:54.790 --> 00:16:59.080
+it's told what address to use. So
+you're using one address while you're
 
-00:12:03.160 --> 00:12:06.240
- the router here I've got circled,
+00:16:59.080 --> 00:17:02.850
+at Starbucks, a different address
+at home, and a different address yet
 
-00:12:06.240 --> 00:12:08.200
- it just received a packet.
+00:17:02.850 --> 00:17:04.000
+again at school.
 
-00:12:08.200 --> 00:12:10.000
- It looks at the network number.
+00:17:04.000 --> 00:17:10.000
+So that's called the dynamic
+host configuration protocol.
 
-00:12:10.000 --> 00:12:12.360
- And it actually doesn't even care to some degree
+00:17:10.000 --> 00:17:21.650
+Now it turns out with schools and
+homes and there's just too many
 
-00:12:12.360 --> 00:12:14.240
- where it really belongs.
+00:17:21.650 --> 00:17:33.980
+computers to give every computer a
+real address, and so we have these
 
-00:12:14.240 --> 00:12:16.720
- It only has one of two choices.
+00:17:33.980 --> 00:17:38.200
+special addresses. They're called
+the non-routable addresses. So you'll
 
-00:12:16.720 --> 00:12:18.120
- It's going to go this way.
+00:17:38.200 --> 00:17:38.510
+probably notice if you go to one
+person's house, you will have an IP
 
-00:12:18.120 --> 00:12:20.880
- It's going to go that way.
+00:17:38.510 --> 00:17:39.000
+address of
+182.168.something.something.
 
-00:12:20.880 --> 00:12:22.680
- Which one's better?
+00:17:39.000 --> 00:17:42.333
+If you go to a different
+person's house, it will also be
 
-00:12:22.680 --> 00:12:27.400
- And it turns out, if you look at it, either one would work.
+00:17:42.333 --> 00:17:44.000
+192.168.something.something.
 
-00:12:27.400 --> 00:12:29.280
- Turns out this one is better.
+00:17:44.000 --> 00:17:48.480
+And you go to your house, it's
+192.168.something.something. And you're
 
-00:12:29.280 --> 00:12:32.240
- But if I went this way, it would just take an extra tenth
+00:17:48.480 --> 00:17:52.000
+like, how can that work?
+I seem to have the same address.
 
-00:12:32.240 --> 00:12:34.120
- of a second or something.
+00:17:52.000 --> 00:17:57.100
+Well, that's because of a technology
+called network address translation,
 
-00:12:34.120 --> 00:12:36.360
- So it turns out the decisions that are made
+00:17:57.100 --> 00:18:01.340
+where each of the home routers
+actually has a unique and distinct
 
-00:12:36.360 --> 00:12:38.720
- don't even have to be perfect.
+00:18:01.340 --> 00:18:04.000
+address, but you're not seeing it.
 
-00:12:38.720 --> 00:12:41.680
- You can make the wrong decision, and the network automatically
+00:18:04.000 --> 00:18:07.620
+It's giving you a temporary address,
+an address that really can't run
 
-00:12:41.680 --> 00:12:42.200
- corrects.
+00:18:07.620 --> 00:18:09.000
+at all on the Internet.
 
-00:12:42.200 --> 00:12:44.920
- That's part of the goal of the network.
+00:18:09.000 --> 00:18:12.320
+It only lives within the house,
+but then as your packets leave the
 
-00:12:44.920 --> 00:12:47.720
- And so it really simplifies and limits
+00:18:12.320 --> 00:18:16.020
+house or leave the Starbucks, the
+real address is put in, and then when
 
-00:12:47.720 --> 00:12:51.880
- the need for each router to understand
+00:18:16.020 --> 00:18:19.430
+it comes back, the real address is
+taken out and your local address is
 
-00:12:51.880 --> 00:12:54.240
- the entire network, which makes these routers--
+00:18:19.430 --> 00:18:20.000
+put in.
 
-00:12:54.240 --> 00:12:55.960
- I draw them small in these diagrams
+00:18:20.000 --> 00:18:24.480
+So they're called non-routable
+addresses because if they ever escaped
 
-00:12:55.960 --> 00:13:00.120
- on purpose, because we think of them as small and fast,
+00:18:24.480 --> 00:18:29.130
+into the real Internet, they'd be
+like, oh, those are for your house.
 
-00:13:00.120 --> 00:13:02.000
- and only solving a really tiny problem,
+00:18:29.130 --> 00:18:33.370
+They're not supposed to go very far,
+and I don't even know where they
 
-00:13:02.000 --> 00:13:04.080
- but doing it really super awesome.
+00:18:33.370 --> 00:18:35.450
+go. They go nowhere in the core of
+the Internet, but they go properly
 
-00:13:04.080 --> 00:13:09.080
- So routers maintain what we call router tables.
+00:18:35.450 --> 00:18:36.000
+inside your house.
 
-00:13:09.080 --> 00:13:12.360
- And they maintain a list of network numbers
+00:18:36.000 --> 00:18:42.470
+So the way this ends up working is
+if you are at your coffee shop, the
 
-00:13:12.360 --> 00:13:17.800
- and the best outbound route for each of the network numbers.
+00:18:42.470 --> 00:18:50.000
+coffee shop has an address. You
+associate with their base access point.
 
-00:13:17.800 --> 00:13:19.480
- Now, the other thing that they do
+00:18:50.000 --> 00:18:53.000
+It gives you a non-routable
+address to use locally.
 
-00:13:19.480 --> 00:13:22.560
- is they pass routes back and forth.
+00:18:53.000 --> 00:18:58.100
+And then as your traffic gets sent,
+this address is changed to that
 
-00:13:22.560 --> 00:13:25.440
- And this is how they adapt to errors, right?
+00:18:58.100 --> 00:19:02.440
+address. You never see this happening.
+It's done as the packet goes
 
-00:13:25.440 --> 00:13:26.760
- They get updated dynamically.
+00:19:02.440 --> 00:19:04.000
+through the base station.
 
-00:13:26.760 --> 00:13:29.060
- They ask each other for the best place.
+00:19:04.000 --> 00:19:07.650
+And then when the packet comes back,
+it comes back with this address,
 
-00:13:29.060 --> 00:13:31.480
- If they see a network number they haven't seen before,
+00:19:07.650 --> 00:19:11.390
+but then as it goes through the base
+station, it switches back to this
 
-00:13:31.480 --> 00:13:34.600
- they ask their neighbors, then their neighbor's neighbors.
+00:19:11.390 --> 00:19:12.000
+address.
 
-00:13:34.600 --> 00:13:38.520
- And they go, oh, OK, I got a good way to get to 67, 149.
+00:19:12.000 --> 00:19:15.740
+So even though this address is not
+the real address the network sees,
 
-00:13:38.520 --> 00:13:40.960
- And so there's all kinds of communication,
+00:19:15.740 --> 00:19:18.000
+they see you having
+this address here.
 
-00:13:40.960 --> 00:13:45.280
- but it's relatively slow and it doesn't have to be perfect.
+00:19:18.000 --> 00:19:22.380
+So if you would do an IP lookup
+from a coffee shop, the coffee shop
 
-00:13:45.280 --> 00:13:47.560
- And so router tables are what routers have,
+00:19:22.380 --> 00:19:27.440
+will be identified. You will see the
+IP address here. And if you looked
 
-00:13:47.560 --> 00:13:50.280
- but they're indexed by the network number of the packets,
+00:19:27.440 --> 00:19:32.200
+at your laptop, your laptop would
+not have that same address because
 
-00:13:50.280 --> 00:13:52.480
- not the host of the destination.
+00:19:32.200 --> 00:19:41.000
+it's being translated
+in the access point.
 
-00:13:52.480 --> 00:13:55.960
- So that's an amazing, amazing improvement
+00:19:41.000 --> 00:19:52.650
+So then you go home. And at home,
+your access point has a different
 
-00:13:55.960 --> 00:13:59.000
- in the performance and efficiency of the internet
+00:19:52.650 --> 00:20:01.190
+address, but your computer asks your
+access point for an address, and
 
-00:13:59.000 --> 00:14:01.880
- core, the IP core.
+00:20:01.190 --> 00:20:04.000
+it gets a local address
+that's generated locally.
 
-00:14:01.880 --> 00:14:04.600
- So it's really quite simple, right?
+00:20:04.000 --> 00:20:09.090
+And again, there's a mapping. It's
+called NAT. N-A-T. I don't want to
 
-00:14:04.600 --> 00:14:08.880
- You basically have a local area network on your campus.
+00:20:09.090 --> 00:20:13.000
+change the color. N-A-T.
+Network Address Translation.
 
-00:14:08.880 --> 00:14:11.360
- This might actually be your house, too.
+00:20:13.000 --> 00:20:17.060
+So as the packet goes through, it
+takes out the one address and puts in
 
-00:14:11.360 --> 00:14:13.840
- House is kind of like a campus.
+00:20:17.060 --> 00:20:21.090
+the second. Data comes back, it
+takes the address out, and puts the
 
-00:14:13.840 --> 00:14:16.000
- And you can do all the crazy things you want,
+00:20:21.090 --> 00:20:22.000
+local one in.
 
-00:14:16.000 --> 00:14:19.040
- hundreds of computers, hundreds of servers,
+00:20:22.000 --> 00:20:25.520
+And the same thing happens at school.
+So you're at school finally, and
 
-00:14:19.040 --> 00:14:20.960
- and thousands of laptops.
+00:20:25.520 --> 00:20:28.850
+you get a different address. They're
+not the same, but you look and the
 
-00:14:20.960 --> 00:14:27.360
- And you get one address that is the address of your campus.
+00:20:28.850 --> 00:20:30.000
+prefixes are the same.
 
-00:14:27.360 --> 00:14:29.640
- It's the network number of your campus
+00:20:30.000 --> 00:20:32.550
+It's like they should be the same
+place, but they're completely
 
-00:14:29.640 --> 00:14:31.160
- to the rest of the world.
+00:20:32.550 --> 00:20:35.760
+different because your school has
+a different address, and there's a
 
-00:14:31.160 --> 00:14:35.200
- And then all over the world, people can send to you.
+00:20:35.760 --> 00:20:40.000
+translation that goes back and forth
+as the data goes around and around.
 
-00:14:35.200 --> 00:14:40.280
- And by simply looking at the prefix, data makes it to you.
+00:20:40.000 --> 00:20:45.289
+So just for the distance of the
+local Wi-Fi or whatever, use these
 
-00:14:40.280 --> 00:14:45.760
- Keeps this really simple and really fast.
+00:20:45.289 --> 00:20:50.100
+192.168 numbers, and then they're
+translated to the real numbers by your
 
-00:14:45.760 --> 00:14:47.320
- So it's beautiful.
+00:20:50.100 --> 00:20:52.000
+network access points.
 
-00:14:47.320 --> 00:14:48.480
- That's with a network number.
+00:20:52.000 --> 00:20:59.480
+So these are illegal inside this
+network. So if it ever saw a 192.168,
 
-00:14:48.480 --> 00:14:50.800
- One area code, one network number.
+00:20:59.480 --> 00:21:06.090
+it would just throw that packet
+away. They're only for very local
 
-00:14:50.800 --> 00:14:52.560
- It's the only thing has to be kept track of.
+00:21:06.090 --> 00:21:08.000
+connections.
 
-00:14:52.560 --> 00:14:56.800
- A whole UM campus can be characterized
+00:21:08.000 --> 00:21:24.140
+So with that, I'm wondering if by
+now you know why this is funny. I'll
 
-00:14:56.800 --> 00:14:59.900
- within the core of the network as basically a single network
+00:21:24.140 --> 00:21:32.000
+give you a minute.
 
-00:14:59.900 --> 00:15:00.400
- number.
+00:21:32.000 --> 00:21:40.000
+Okay, so the reason this is funny is
+she traced the killer's IP address,
 
-00:15:00.400 --> 00:15:03.560
- And the reality is, it's usually a few of these,
+00:21:40.000 --> 00:21:47.010
+and it had a prefix of 192.168, which
+means the killer had to be within
 
-00:15:03.560 --> 00:15:06.160
- because they get given to you in smaller chunks.
+00:21:47.010 --> 00:21:53.000
+a relatively short radius, using
+likely the same Wi-Fi access point,
 
-00:15:06.160 --> 00:15:09.200
- So you end up with 20 or 30 of these things for your campus
+00:21:53.000 --> 00:21:56.000
+which means it was close.
 
-00:15:09.200 --> 00:15:11.080
- if you're a medium to large campus.
+00:21:56.000 --> 00:22:04.200
+Very scary. I hope you think it's
+funny. Of course, XKCD is never
 
-00:15:11.080 --> 00:15:20.160
- So now I want to talk a little bit about the problem
+00:22:04.200 --> 00:22:10.000
+exactly funny, but it hopefully
+makes you smile a little bit.
 
-00:15:20.160 --> 00:15:23.320
- of computers that move around.
+00:22:10.000 --> 00:22:19.070
+So up to now, I've been talking about
+this cloud network that's magic,
 
-00:15:23.320 --> 00:15:26.200
- So you have a laptop.
+00:22:19.070 --> 00:22:28.150
+and the packets take different routes,
+and we don't know, but they show
 
-00:15:26.200 --> 00:15:29.180
- And you use it at your local coffee shop.
+00:22:28.150 --> 00:22:33.000
+up. Remember the mailbox? They just
+show up or don't show up, right?
 
-00:15:29.180 --> 00:15:30.520
- And then you close the lid.
+00:22:33.000 --> 00:22:38.090
+So it turns out that sometimes we
+as engineers want to take a look at
 
-00:15:30.520 --> 00:15:32.880
- And you go home and open it.
+00:22:38.090 --> 00:22:43.250
+what's going on inside the Internet,
+and it turned out that there was a
 
-00:15:32.880 --> 00:15:34.200
- And it works at home.
+00:22:43.250 --> 00:22:48.290
+feature they added early on to help
+diagnose problems in the Internet
 
-00:15:34.200 --> 00:15:35.440
- And then you close the lid.
+00:22:48.290 --> 00:22:52.800
+that we still use today, and it's
+so convenient that it's built right
 
-00:15:35.440 --> 00:15:36.200
- And you go to school.
+00:22:52.800 --> 00:22:54.000
+into your operating system.
 
-00:15:36.200 --> 00:15:38.280
- And you open it and talk to wireless at school.
+00:22:54.000 --> 00:22:57.420
+If you have a Macintosh or Linux,
+Traceroute is built in, and if you
 
-00:15:38.280 --> 00:15:39.520
- And it works.
+00:22:57.420 --> 00:23:01.140
+have Windows, you've got to install
+Traceroute. So just say Windows,
 
-00:15:39.520 --> 00:15:41.600
- It's like, hey, Dr. Chuck, you just
+00:23:01.140 --> 00:23:04.000
+install Traceroute,
+and you'll find something.
 
-00:15:41.600 --> 00:15:43.580
- told me that I have to have this address.
+00:23:04.000 --> 00:23:10.600
+But there was a problem. So if you
+recall, I said that each router sees
 
-00:15:43.580 --> 00:15:45.120
- And I can't talk on the internet if I
+00:23:10.600 --> 00:23:16.870
+the world very narrowly and simply
+sees a packet and makes a decision
 
-00:15:45.120 --> 00:15:47.000
- don't have the right address.
+00:23:16.870 --> 00:23:22.700
+in one place. So let's say that
+here comes a packet on the way to
 
-00:15:47.000 --> 00:15:50.160
- And the packets are routed based on the prefix of this address.
+00:23:22.700 --> 00:23:27.000
+Stanford, and these routers are
+sort of strangely configured.
 
-00:15:50.160 --> 00:15:52.920
- Why is it that I can be three places--
+00:23:27.000 --> 00:23:30.990
+This router thinks it should go there,
+this router thinks it should go
 
-00:15:52.920 --> 00:15:56.120
- coffee shop, home, and school--
+00:23:30.990 --> 00:23:34.760
+there, and this router thinks it
+should go there. Well, it comes in and
 
-00:15:56.120 --> 00:15:57.680
- and it seems like everything works?
+00:23:34.760 --> 00:23:37.000
+goes like, oh, well,
+I know where that one goes there.
 
-00:15:57.680 --> 00:16:02.960
- Well, that's because while your computer has an ethernet
+00:23:37.000 --> 00:23:43.320
+So if you end up with this misconfigured
+router situation, you end up
 
-00:16:02.960 --> 00:16:05.800
- address that's baked in at the factory,
+00:23:43.320 --> 00:23:49.520
+with your data going round and round
+in circles. It would actually like
 
-00:16:05.800 --> 00:16:08.880
- most computers are configured when they first open up
+00:23:49.520 --> 00:23:53.000
+crush the network because
+it's like a whirlpool.
 
-00:16:08.880 --> 00:16:11.680
- and connect to a Wi-Fi to ask, instead
+00:23:53.000 --> 00:23:57.310
+You can't even notice that it's
+happening because there might actually
 
-00:16:11.680 --> 00:16:14.560
- of having an IP address configured in your computer,
+00:23:57.310 --> 00:24:01.720
+be, you know, 10. You know, there
+might be a bunch of them, and then it
 
-00:16:14.560 --> 00:16:19.600
- they send a request out to say, hey, I'm new here.
+00:24:01.720 --> 00:24:04.000
+comes back and you
+send it around again.
 
-00:16:19.600 --> 00:16:22.120
- Is there anyone who will give me an IP address that I might
+00:24:04.000 --> 00:24:07.770
+So you're filling up all your bandwidth.
+It's never going to get there
 
-00:16:22.120 --> 00:16:25.240
- use for this particular location?
+00:24:07.770 --> 00:24:11.580
+unless something changes, unless
+something crashes. It's not going to
 
-00:16:25.240 --> 00:16:29.480
- And if there is an access point, say, at your Starbucks,
+00:24:11.580 --> 00:24:14.000
+change because these routers
+think that's the best thing to do.
 
-00:16:29.480 --> 00:16:33.560
- it says, sure, use this one.
+00:24:14.000 --> 00:24:19.090
+They're mistaken, but they are.
+They can be mistaken because they're
 
-00:16:33.560 --> 00:16:34.840
- You're at Starbucks.
+00:24:19.090 --> 00:24:22.000
+operating with
+imperfect information.
 
-00:16:34.840 --> 00:16:36.880
- That's a good number for Starbucks.
+00:24:22.000 --> 00:24:27.090
+So how would you solve this problem?
+It's like the routers are
 
-00:16:36.880 --> 00:16:39.120
- Now, it turns out that the prefix of this
+00:24:27.090 --> 00:24:31.100
+imperfect. So they solve the problem
+with a thing called the time to
 
-00:16:39.120 --> 00:16:41.840
- is exactly the prefix that the world sees
+00:24:31.100 --> 00:24:32.000
+live field.
 
-00:16:41.840 --> 00:16:43.640
- all this traffic to Starbucks.
+00:24:32.000 --> 00:24:36.180
+So much like the network address
+translation tweaks the addresses on
 
-00:16:43.640 --> 00:16:46.800
- So it's actually kind of a real address.
+00:24:36.180 --> 00:24:40.290
+the way in and on the way out, the
+time to live is a field that routers
 
-00:16:46.800 --> 00:16:50.280
- And it gives you an address.
+00:24:40.290 --> 00:24:41.000
+change.
 
-00:16:50.280 --> 00:16:53.560
- So you ask-- when your thing comes up, it asks,
+00:24:41.000 --> 00:24:45.030
+Every time a packet goes through a
+router, it subtracts one from this
 
-00:16:53.560 --> 00:16:54.800
- what can I get?
+00:24:45.030 --> 00:24:50.070
+field. And it starts with a number
+between 25. It can be as high as 255,
 
-00:16:54.800 --> 00:16:56.880
- And then it's told what address to use.
+00:24:50.070 --> 00:24:52.000
+but it's usually like 25.
 
-00:16:56.880 --> 00:16:59.400
- So you're using one address while you're at Starbucks,
+00:24:52.000 --> 00:24:57.510
+And what happens is, is every time
+the packet goes through a router,
 
-00:16:59.400 --> 00:17:02.280
- a different address at home, and a different address yet again
+00:24:57.510 --> 00:25:00.000
+the number goes down by one.
 
-00:17:02.280 --> 00:17:04.200
- at school.
+00:25:00.000 --> 00:25:05.090
+So if it was, it would come in here
+as 255, then it would go through
 
-00:17:04.200 --> 00:17:10.240
- So that's called the dynamic host configuration protocol.
+00:25:05.090 --> 00:25:11.230
+here at 254, then 253. It would
+come back, it would be 252. And what
 
-00:17:10.240 --> 00:17:14.800
- Now, it turns out with schools and homes
+00:25:11.230 --> 00:25:15.310
+would happen is eventually it would
+get to one of these guys and it hit
 
-00:17:14.800 --> 00:17:20.400
- and there's just too many computers
+00:25:15.310 --> 00:25:16.000
+zero.
 
-00:17:20.400 --> 00:17:24.280
- to give every computer a real address.
+00:25:16.000 --> 00:25:20.480
+And they would decide, okay, you've
+been running around too long. We
 
-00:17:24.280 --> 00:17:27.240
- And so we have these special addresses.
+00:25:20.480 --> 00:25:26.000
+will throw you away. So the number
+goes down, and it always goes down,
 
-00:17:27.240 --> 00:17:30.480
- They're called the non-routable addresses.
+00:25:26.000 --> 00:25:29.000
+but then when it hits zero,
+they throw the packet away.
 
-00:17:30.480 --> 00:17:33.600
- So you'll probably notice if you go to one person's house,
+00:25:29.000 --> 00:25:34.120
+They say, you have been through
+255 hops. Chances are good, you're
 
-00:17:33.600 --> 00:17:38.920
- you will have an IP address of 192.168.something.something.
+00:25:34.120 --> 00:25:36.000
+never going to get
+to your destination.
 
-00:17:38.920 --> 00:17:40.280
- Go to a different person's house,
+00:25:36.000 --> 00:25:43.100
+So the traceroute command sort of
+cheats. Normal packets are sent with
 
-00:17:40.280 --> 00:17:43.920
- it'll also be 192.168.something.something.
+00:25:43.100 --> 00:25:48.000
+a TTL or time to live of like 30,
+30 hops or 40 hops.
 
-00:17:43.920 --> 00:17:48.000
- And you go to your house, it's 192.168.something.something.
+00:25:48.000 --> 00:25:53.760
+But what traceroute does is sends
+broken packets. It turns out that
 
-00:17:48.000 --> 00:17:49.800
- And you're like, how can that work?
+00:25:53.760 --> 00:26:00.000
+when a router throws away your packet,
+most of the time it is courteous.
 
-00:17:49.800 --> 00:17:51.520
- I seem to have the same address.
+00:26:00.000 --> 00:26:05.250
+And it sends you back a notification.
+It says, hi, I got your packet, I
 
-00:17:51.520 --> 00:17:54.920
- Well, that's because of a technology called network
+00:26:05.250 --> 00:26:10.670
+decremented it, subtracted one, and
+it got to zero, and I threw it away.
 
-00:17:54.920 --> 00:18:00.160
- address translation, where each of the home routers
+00:26:10.670 --> 00:26:15.580
+Sorry about that. Here's who I am.
+I mean, I really feel bad about
 
-00:18:00.160 --> 00:18:02.480
- actually has a unique and distinct address,
+00:26:15.580 --> 00:26:18.950
+throwing your packet away. Maybe you
+want to figure something else out.
 
-00:18:02.480 --> 00:18:04.160
- but you're not seeing it.
+00:26:18.950 --> 00:26:20.000
+I don't know,
+something must be messed up.
 
-00:18:04.160 --> 00:18:05.960
- It's giving you a temporary address,
+00:26:20.000 --> 00:26:23.500
+It can't be my fault, but I threw
+it away. So what traceroute does is
 
-00:18:05.960 --> 00:18:09.000
- an address that really can't run at all on the internet.
+00:26:23.500 --> 00:26:27.030
+it first sends a packet with a time
+to live of one. So the first router
 
-00:18:09.000 --> 00:18:11.120
- It only lives within the house.
+00:26:27.030 --> 00:26:31.090
+goes like, whoa, this has been around
+a long time. Sets a zero, throws
 
-00:18:11.120 --> 00:18:14.720
- But then as your packets leave the house or leave the Starbucks,
+00:26:31.090 --> 00:26:33.000
+it away, then sends a note back.
 
-00:18:14.720 --> 00:18:16.000
- the real address is put in.
+00:26:33.000 --> 00:26:37.050
+Then traceroute sends a packet of
+two across. It goes hop, hop, and it
 
-00:18:16.000 --> 00:18:18.480
- And then when it comes back, the real address is taken out
+00:26:37.050 --> 00:26:41.210
+gets thrown away, and a little
+note comes back. So you can kind of
 
-00:18:18.480 --> 00:18:20.440
- and your local address is put in.
+00:26:41.210 --> 00:26:46.100
+build a map by sending enough
+packets and getting kind of a return
 
-00:18:20.440 --> 00:18:22.280
- So they're called non-routable addresses,
+00:26:46.100 --> 00:26:49.000
+rejection from one of the routers.
 
-00:18:22.280 --> 00:18:24.780
- because if they ever escaped into the real internet,
+00:26:49.000 --> 00:26:54.090
+It would have got there. So if, for
+example, I do a traceroute from the
 
-00:18:24.780 --> 00:18:27.560
- they'd be like, oh, those are for your house.
+00:26:54.090 --> 00:26:58.070
+University of Michigan to Stanford,
+if I did it now it would be a
 
-00:18:27.560 --> 00:18:29.120
- They're not supposed to go very far.
+00:26:58.070 --> 00:27:03.000
+different set of things,
+I get this output.
 
-00:18:29.120 --> 00:18:30.680
- And I don't even know where they go.
+00:27:03.000 --> 00:27:06.990
+And if I take a look at this, this
+is the hop. So there's the first one,
 
-00:18:30.680 --> 00:18:33.400
- They go nowhere in the core of the internet,
+00:27:06.990 --> 00:27:11.610
+two, three, four, through fourteen.
+Fourteen hops. So it takes fourteen
 
-00:18:33.400 --> 00:18:36.240
- but they go properly inside your house.
+00:27:11.610 --> 00:27:15.730
+hops. Now interestingly, again, I
+don't remember what the hop count was
 
-00:18:36.240 --> 00:18:39.000
- So the way this ends up working is
+00:27:15.730 --> 00:27:19.520
+in the store and forward days, but
+it's quite a few. And that's because
 
-00:18:39.000 --> 00:18:43.080
- if you are at your coffee shop, the coffee shop
+00:27:19.520 --> 00:27:21.000
+it's optimizing geography.
 
-00:18:43.080 --> 00:18:49.720
- has an address you associate with their base access point.
+00:27:21.000 --> 00:27:26.080
+And so you can see the first hop is
+on my campus. Then the second and
 
-00:18:49.720 --> 00:18:53.360
- It gives you a non-routable address to use locally.
+00:27:26.080 --> 00:27:30.720
+third hop are bouncing around my
+campus some more. Now we don't quite
 
-00:18:53.360 --> 00:18:56.400
- And then as your traffic gets sent,
+00:27:30.720 --> 00:27:35.290
+know where this one is, but now
+it's on a national network called
 
-00:18:56.400 --> 00:18:59.480
- this address is changed to that address.
+00:27:35.290 --> 00:27:39.000
+Internet2, Internet2, Internet2.
 
-00:18:59.480 --> 00:19:01.000
- You never see this happening.
+00:27:39.000 --> 00:27:43.604
+This is probably going across the
+country. And then it ends up on
 
-00:19:01.000 --> 00:19:04.440
- It's done as the packet goes through the base station.
+00:27:43.604 --> 00:27:44.100
+scenic,
 
-00:19:04.440 --> 00:19:06.240
- And then when the packet comes back,
+00:27:44.100 --> 00:27:48.660
+which I think is sort of California's
+network. It bounces through
 
-00:19:06.240 --> 00:19:08.200
- it comes back with this address.
+00:27:48.660 --> 00:27:52.000
+California a couple
+of times. Let's see.
 
-00:19:08.200 --> 00:19:09.920
- But then as it goes to the base station,
+00:27:52.000 --> 00:27:57.590
+HPRLAX, that's Los Angeles. This is,
+I don't know where that is, Los
 
-00:19:09.920 --> 00:19:12.240
- it switches back to this address.
+00:27:57.590 --> 00:28:03.650
+Angeles. Now it looks like it's making
+to Oakland. I don't know. There's
 
-00:19:12.240 --> 00:19:14.760
- So even though this address is not the real address
+00:28:03.650 --> 00:28:08.780
+probably some meaning to these
+things. So it's making it through
 
-00:19:14.760 --> 00:19:18.800
- the network sees, they see you having this address here.
+00:28:08.780 --> 00:28:11.910
+Oakland. And then it's going to
+Stanford from something Oakland. I don't
 
-00:19:18.800 --> 00:19:22.000
- So if you would do an IP lookup from a coffee shop,
+00:28:11.910 --> 00:28:13.000
+know.
 
-00:19:22.000 --> 00:19:23.600
- the coffee shop will be identified.
+00:28:13.000 --> 00:28:16.990
+But now it's on the Stanford campus
+and now it has three more hops to
 
-00:19:23.600 --> 00:19:25.240
- You will see the IP address here.
+00:28:16.990 --> 00:28:21.260
+get across the Stanford campus to
+the Stanford campus' web server. Now
 
-00:19:25.240 --> 00:19:27.160
- And if you looked at your laptop,
+00:28:21.260 --> 00:28:26.000
+what's also going on here is it's
+keeping track of how long it's taking.
 
-00:19:27.160 --> 00:19:28.960
- your laptop would not have that same address
+00:28:26.000 --> 00:28:32.180
+It sends each one a couple of times.
+And so these are milliseconds. So
 
-00:19:28.960 --> 00:19:37.480
- because it's being translated in the access point.
+00:28:32.180 --> 00:28:39.090
+milliseconds are thousandths of a
+second. So 534 milliseconds is a half
 
-00:19:37.480 --> 00:19:43.280
- So then you go home.
+00:28:39.090 --> 00:28:42.560
+a second. 490 is a half a second. So
+these are like half a second, half
 
-00:19:46.040 --> 00:19:52.980
- And at home, your access point has a different address.
+00:28:42.560 --> 00:28:43.000
+a second.
 
-00:19:52.980 --> 00:20:01.640
- But your computer asks your access point for an address.
+00:28:43.000 --> 00:28:48.980
+Wait, no, no. Sorry, not half a
+second. That'd be 4,000. Well, 1,000
 
-00:20:01.640 --> 00:20:04.120
- And it gets a local address that's generated locally.
+00:28:48.980 --> 00:28:53.440
+milliseconds would be one second.
+So I got that all wrong. So 0.49
 
-00:20:04.120 --> 00:20:06.040
- And again, there's a mapping.
+00:28:53.440 --> 00:28:58.290
+milliseconds is like half of a
+thousandth of a second. So that's fast.
 
-00:20:06.040 --> 00:20:13.800
- It's called NAT, N-A-T, network address translation.
+00:28:58.290 --> 00:29:04.420
+Fast. Six milliseconds is six one
+thousandths of a second. Seventy six
 
-00:20:13.800 --> 00:20:17.600
- So as the packet goes through, it takes out the one address
+00:29:04.420 --> 00:29:10.650
+milliseconds, which is nine hops
+away. That's seventy six thousandths
 
-00:20:17.600 --> 00:20:18.880
- and puts in the second.
+00:29:10.650 --> 00:29:18.000
+or seven one hundredths. So it
+takes about seven one hundredths.
 
-00:20:18.880 --> 00:20:19.600
- Data comes back.
+00:29:18.000 --> 00:29:24.710
+So like seventy seven over a thousand.
+So no, seven one hundredths,
 
-00:20:19.600 --> 00:20:22.440
- It takes the address out and puts the local one in.
+00:29:24.710 --> 00:29:29.000
+sorry, seven one
+hundredths of a second.
 
-00:20:22.440 --> 00:20:24.360
- And the same thing happens at school.
+00:29:29.000 --> 00:29:34.760
+So that's an a tenth of a second
+to get through 14 routers from
 
-00:20:24.360 --> 00:20:25.920
- So you're at school finally.
+00:29:34.760 --> 00:29:37.000
+Michigan to Stanford.
 
-00:20:25.920 --> 00:20:27.400
- And you get a different address.
+00:29:37.000 --> 00:29:42.000
+Less than a tenth of a second.
+Pretty impressive.
 
-00:20:27.400 --> 00:20:28.880
- They're not the same, but you look,
+00:29:42.000 --> 00:29:47.090
+Now, if I do a trace route from Ann
+Arbor, Michigan to East Lansing,
 
-00:20:28.880 --> 00:20:30.200
- and the prefixes are the same.
+00:29:47.090 --> 00:29:52.130
+Michigan, Michigan State University,
+we have a very close connection. I
 
-00:20:30.200 --> 00:20:31.920
- It's like they should be the same place.
+00:29:52.130 --> 00:29:59.540
+mentioned the Merit Network where
+we've had a close connection for a
 
-00:20:31.920 --> 00:20:34.080
- But they're completely different because your school
+00:29:59.540 --> 00:30:01.000
+long time.
 
-00:20:34.080 --> 00:20:35.520
- has a different address.
+00:30:01.000 --> 00:30:06.140
+So not only is it fewer hops, it's
+only eight hops to get to Michigan
 
-00:20:35.520 --> 00:20:38.200
- And there is a translation that goes back and forth
+00:30:06.140 --> 00:30:11.380
+State. If you look at the if you
+look at the hops here, I'm bouncing
 
-00:20:38.200 --> 00:20:40.000
- as the data goes around and around.
+00:30:11.380 --> 00:30:14.000
+around the campus for three.
 
-00:20:40.000 --> 00:20:43.360
- So just for the distance of the local Wi-Fi
+00:30:14.000 --> 00:30:18.480
+I'm bouncing through the state for
+two and bouncing on the Michigan
 
-00:20:43.360 --> 00:20:47.160
- or whatever, use these 192.168 numbers.
+00:30:18.480 --> 00:30:23.140
+State campus for three. So it's a
+total of eight, two hops to get to
 
-00:20:47.160 --> 00:20:49.760
- And then they're translated to the real numbers
+00:30:23.140 --> 00:30:27.820
+three hops to get across my campus,
+two hops to get across the state of
 
-00:20:49.760 --> 00:20:52.080
- by your network access points.
+00:30:27.820 --> 00:30:31.000
+Michigan and three
+hops to get on campus.
 
-00:20:52.080 --> 00:20:55.840
- So these are illegal inside this network.
+00:30:31.000 --> 00:30:37.630
+And it's really fast. It's nine one
+thousandths of a second, which is
 
-00:20:55.840 --> 00:21:00.340
- So if it ever saw a 192.168, it would just
+00:30:37.630 --> 00:30:44.250
+less than a hundredth of a second.
+So really fast. You can kind of see
 
-00:21:00.340 --> 00:21:03.400
- throw that packet away.
+00:30:44.250 --> 00:30:46.000
+it. Now, if you ran this trace route
+more than once, this might change.
 
-00:21:03.400 --> 00:21:08.400
- They're only for very local connections.
+00:30:46.000 --> 00:30:50.860
+It doesn't change too fast, but legally
+it could change. I mean, there's
 
-00:21:08.400 --> 00:21:14.120
- So with that, I'm wondering if by now you
+00:30:50.860 --> 00:30:53.000
+no guarantee it's
+going to be the same.
 
-00:21:14.120 --> 00:21:17.320
- know why this is funny.
+00:30:53.000 --> 00:30:56.470
+It's highly likely it's going to be
+the same because the most efficient
 
-00:21:17.320 --> 00:21:22.840
- I'll give you a minute.
+00:30:56.470 --> 00:30:59.000
+way is not going to change
+within a few seconds.
 
-00:21:22.840 --> 00:21:36.560
- OK, so the reason this is funny is she
+00:30:59.000 --> 00:31:01.700
+But if you start in the middle of
+the day and you do it the next day,
 
-00:21:36.560 --> 00:21:40.520
- traced the killer's IP address, and it
+00:31:01.700 --> 00:31:05.000
+it might change quite a bit.
+So it'd be something to play with.
 
-00:21:40.520 --> 00:21:44.960
- had a prefix of 192.168, which means
+00:31:05.000 --> 00:31:10.180
+Run it, print it out, run it again
+at midnight, run it in at noon, see
 
-00:21:44.960 --> 00:21:49.600
- the killer had to be within a relatively short radius,
+00:31:10.180 --> 00:31:16.000
+if your trace route is different.
+Interesting.
 
-00:21:49.600 --> 00:21:53.800
- using likely the same Wi-Fi access point, which
+00:31:16.000 --> 00:31:20.815
+So here's an example of a trace
+route from University of Michigan to
 
-00:21:53.800 --> 00:21:57.120
- means it was close.
+00:31:20.815 --> 00:31:23.000
+Peking University in China.
 
-00:21:57.120 --> 00:21:59.960
- Very scary.
+00:31:23.000 --> 00:31:29.860
+And so it's again, you know, it's
+it bounces through the state of my
 
-00:21:59.960 --> 00:22:02.480
- Hope you think it's funny.
+00:31:29.860 --> 00:31:33.000
+campus for a couple of hops.
 
-00:22:02.480 --> 00:22:06.000
- Of course, XKCD is never exactly funny,
+00:31:33.000 --> 00:31:38.340
+My campus for a couple of hops. It
+bounces around the United States for
 
-00:22:06.000 --> 00:22:08.000
- but it hopefully makes you smile a little bit.
+00:31:38.340 --> 00:31:40.000
+a couple of hops.
 
-00:22:08.000 --> 00:22:24.520
- So up to now, I've been talking about this cloud network that's
+00:31:40.000 --> 00:31:45.190
+And then it starts crossing the
+Pacific Ocean. It goes this there's
 
-00:22:24.520 --> 00:22:27.200
- magic, and the packets take different routes.
+00:31:45.190 --> 00:31:49.250
+traffic actually went through Seoul,
+Korea, and then it ended up in
 
-00:22:27.200 --> 00:22:29.440
- And we don't know, but they show up.
+00:31:49.250 --> 00:31:50.000
+Beijing.
 
-00:22:29.440 --> 00:22:30.920
- Remember the mailbox?
+00:31:50.000 --> 00:31:53.790
+Now, the interesting thing is you
+can see that it looks like it's
 
-00:22:30.920 --> 00:22:33.320
- They just show up or don't show up, right?
+00:31:53.790 --> 00:31:59.200
+taking about sixty one thousandths
+or six one hundredths just over a
 
-00:22:33.320 --> 00:22:38.640
- So it turns out that sometimes we, as engineers,
+00:31:59.200 --> 00:32:00.000
+just almost.
 
-00:22:38.640 --> 00:22:41.880
- want to take a look at what's going on inside the internet.
+00:32:00.000 --> 00:32:05.090
+Well, half a tenth of a second to
+get across the country. And then it
 
-00:22:41.880 --> 00:22:45.920
- And it turned out that there was a feature they added early
+00:32:05.090 --> 00:32:07.000
+starts taking longer.
 
-00:22:45.920 --> 00:22:48.760
- on to help diagnose problems in the internet
+00:32:07.000 --> 00:32:10.780
+And then by the time it's going
+all the way to China and back, it's
 
-00:22:48.760 --> 00:22:50.480
- that we still use today.
+00:32:10.780 --> 00:32:15.000
+doing 256 milliseconds, which
+is about a quarter of a second.
 
-00:22:50.480 --> 00:22:52.840
- And it's so convenient that it's built right
+00:32:15.000 --> 00:32:21.380
+Now, the big difference here is
+likely not traffic. It is likely the
 
-00:22:52.840 --> 00:22:54.520
- into your operating system.
+00:32:21.380 --> 00:32:23.000
+speed of light.
 
-00:22:54.520 --> 00:22:57.800
- If you have a Macintosh or Linux, Traceroute is built in.
+00:32:23.000 --> 00:32:30.440
+It is how fast it takes light to
+get across the Pacific Ocean. So it
 
-00:22:57.800 --> 00:23:00.260
- And if you have Windows, you've got to install Traceroute.
+00:32:30.440 --> 00:32:32.000
+takes a while.
 
-00:23:00.260 --> 00:23:03.920
- So just say Windows, install Traceroute, and you'll find something.
+00:32:32.000 --> 00:32:43.990
+And the reason I think it's most
+likely these numbers are pretty
 
-00:23:03.920 --> 00:23:06.480
- But there was a problem.
+00:32:43.990 --> 00:32:47.000
+consistent.
 
-00:23:06.480 --> 00:23:13.440
- So if you recall, I said that each router sees the world very narrowly
+00:32:47.000 --> 00:32:54.000
+It's low traffic because
+these are very consistent.
 
-00:23:13.440 --> 00:23:18.040
- and simply sees a packet and makes a decision one place.
+00:32:54.000 --> 00:32:57.160
+Pretty much all the time. So that
+suggests that we're not waiting for
 
-00:23:18.040 --> 00:23:23.680
- So let's say that here comes a packet on the way to Stanford.
+00:32:57.160 --> 00:32:58.000
+any traffic.
 
-00:23:23.680 --> 00:23:27.040
- And these routers are sort of strangely configured.
+00:32:58.000 --> 00:33:04.670
+We're waiting through as fast as
+we physically can, which is some
 
-00:23:27.040 --> 00:23:29.300
- This router thinks it should go there.
+00:33:04.670 --> 00:33:11.000
+combination of the speed of the
+link and the speed of light.
 
-00:23:29.300 --> 00:23:31.600
- This router thinks it should go there.
+00:33:11.000 --> 00:33:17.360
+So we just got done talking about
+how we add to every packet this
 
-00:23:31.600 --> 00:23:33.840
- And this router thinks it should go there.
+00:33:17.360 --> 00:33:21.000
+global number, the IP address.
 
-00:23:33.840 --> 00:23:34.600
- Well, it comes in.
+00:33:21.000 --> 00:33:24.510
+So as the prefix of the network
+number in the Internet part, the
 
-00:23:34.600 --> 00:23:37.600
- It goes like, oh, well, I know where that one goes, there.
+00:33:24.510 --> 00:33:29.000
+Internet work where it's really moving
+data from one network to another
 
-00:23:37.600 --> 00:23:42.920
- So if you end up with this misconfigured router situation,
+00:33:29.000 --> 00:33:33.560
+network and leaving it up to those
+destination networks, how to how to
 
-00:23:42.920 --> 00:23:48.320
- you end up with your data going round and round in circles.
+00:33:33.560 --> 00:33:35.000
+move it.
 
-00:23:48.320 --> 00:23:53.320
- It would actually crush the network, because it's like a whirlpool.
+00:33:35.000 --> 00:33:39.060
+We end up really simplifying the
+postcard and the postcard ends up
 
-00:23:53.320 --> 00:23:55.260
- You can't even notice that it's happening,
+00:33:39.060 --> 00:33:41.000
+being a really apt example.
 
-00:23:55.260 --> 00:24:00.160
- because there might actually be 10.
+00:33:41.000 --> 00:33:44.490
+But the key thing, especially
+when thinking about the four layer
 
-00:24:00.160 --> 00:24:01.620
- There might be a bunch of them.
+00:33:44.490 --> 00:33:48.400
+architecture, the reason that I think
+TCP/IP succeeded was in this real
 
-00:24:01.620 --> 00:24:04.420
- And then it comes back, and you send it around again.
+00:33:48.400 --> 00:33:52.000
+complex problem of moving data
+between billions of computers.
 
-00:24:04.420 --> 00:24:06.000
- So you're filling up all your bandwidth.
+00:33:52.000 --> 00:33:56.200
+It kept the part in the middle
+real simple. It doesn't try to be
 
-00:24:06.000 --> 00:24:09.320
- It's never going to get there unless something changes,
+00:33:56.200 --> 00:34:00.070
+perfect. It doesn't try to retransmit
+data, doesn't try to store it,
 
-00:24:09.320 --> 00:24:11.080
- unless something crashes.
+00:34:00.070 --> 00:34:02.000
+doesn't try to keep
+it in the right order.
 
-00:24:11.080 --> 00:24:13.380
- It's not going to change, because these routers think
+00:34:02.000 --> 00:34:05.730
+It doesn't try to say that if this
+packet went here, I'm going to make
 
-00:24:13.380 --> 00:24:14.580
- that's the best thing to do.
+00:34:05.730 --> 00:34:09.610
+sure the next one goes there. The
+two packets, if one gets ahead, we
 
-00:24:14.580 --> 00:24:15.680
- They're mistaken.
+00:34:09.610 --> 00:34:11.000
+don't really care.
 
-00:24:15.680 --> 00:24:16.380
- But they are.
+00:34:11.000 --> 00:34:17.400
+It means it really fast and really
+scalable. And by keeping it simple
 
-00:24:16.380 --> 00:24:18.080
- They can be mistaken, because they're
+00:34:17.400 --> 00:34:22.000
+and really fast,
+it solves really an amazing problem.
 
-00:24:18.080 --> 00:24:22.160
- operating with imperfect information.
+00:34:22.000 --> 00:34:26.100
+But we yet have other problems
+to solve. So I want to close this
 
-00:24:22.160 --> 00:24:26.240
- So how would you solve this problem?
+00:34:26.100 --> 00:34:31.000
+lecture by introducing
+you to another person.
 
-00:24:26.240 --> 00:24:28.440
- Routers are imperfect.
+00:34:31.000 --> 00:34:35.320
+So Vint Cerf was a graduate student
+as the whole notion of packet
 
-00:24:28.440 --> 00:24:30.000
- So they solve the problem with a thing
+00:34:35.320 --> 00:34:41.000
+switching was being sort of examined
+both in the federal government at
 
-00:24:30.000 --> 00:24:32.560
- called the time to live field.
+00:34:41.000 --> 00:34:44.000
+the Defense Advanced Research
+Project Agency, DARPA,
 
-00:24:32.560 --> 00:24:35.240
- So much like the network address translation
+00:34:44.000 --> 00:34:50.560
+and in higher education, both in
+the United States and Europe, UK and
 
-00:24:35.240 --> 00:24:38.200
- tweaks the addresses on the way in and on the way out,
+00:34:50.560 --> 00:34:52.000
+elsewhere.
 
-00:24:38.200 --> 00:24:41.440
- the time to live is a field that routers change.
+00:34:52.000 --> 00:34:56.180
+And so Vint Cerf was kind of at the
+right place at the right time. And
 
-00:24:41.440 --> 00:24:43.540
- Every time a packet goes through a router,
+00:34:56.180 --> 00:34:58.000
+we can be very thankful for that.
 
-00:24:43.540 --> 00:24:46.200
- it subtracts one from this field.
+00:34:58.000 --> 00:35:03.380
+He's credited as being one of the
+fathers of the ARPANET, which, of
 
-00:24:46.200 --> 00:24:49.160
- And it starts with a number between 25.
+00:35:03.380 --> 00:35:06.000
+course, begat the intranet.
 
-00:24:49.160 --> 00:24:52.320
- It can be as high as 255, but it's usually like 25.
+00:35:06.000 --> 00:35:11.959
+And so Vint is going to talk to us,
+in a sense, going back even
 
-00:24:52.320 --> 00:24:56.360
- And what happens is every time the packet
+00:35:11.959 --> 00:35:13.000
+pre-ARPANET
 
-00:24:56.360 --> 00:25:00.080
- goes through a router, the number goes down by one.
+00:35:13.000 --> 00:35:17.000
+and bring us up packets
+and what packets mean,
 
-00:25:00.080 --> 00:25:03.960
- So if it was-- it would come in here as 255.
+00:35:17.000 --> 00:35:22.050
+and then how that all flowed into
+the ARPANET and how the ARPANET
 
-00:25:03.960 --> 00:25:07.600
- Then it would go through here at 254, and 253.
-
-00:25:07.600 --> 00:25:08.600
- It would come back.
-
-00:25:08.600 --> 00:25:10.200
- It would be 252.
-
-00:25:10.200 --> 00:25:12.400
- And what would happen is eventually it
-
-00:25:12.400 --> 00:25:16.100
- would get to one of these guys, and it hit 0.
-
-00:25:16.100 --> 00:25:19.880
- And they would decide, OK, you've been running around
-
-00:25:19.880 --> 00:25:20.800
- too long.
-
-00:25:20.800 --> 00:25:22.720
- We will throw you away.
-
-00:25:22.720 --> 00:25:26.680
- So the number goes down, and it always goes down.
-
-00:25:26.680 --> 00:25:29.640
- But then when it hits 0, they throw the packet away.
-
-00:25:29.640 --> 00:25:33.560
- They say, you have been through 255 hops.
-
-00:25:33.560 --> 00:25:35.120
- Chances are good you're never going
-
-00:25:35.120 --> 00:25:37.320
- to get to your destination.
-
-00:25:37.320 --> 00:25:41.880
- So the traceroute command sort of cheats.
-
-00:25:41.880 --> 00:25:46.760
- Normal packets are sent with a TTL, or time to live, of like 30.
-
-00:25:46.760 --> 00:25:49.120
- 30 hops, or 40 hops.
-
-00:25:49.120 --> 00:25:54.400
- But what traceroute does is sends broken packets.
-
-00:25:54.400 --> 00:25:58.560
- It turns out that when a router throws away your packet,
-
-00:25:58.560 --> 00:26:00.640
- most of the time it is courteous.
-
-00:26:00.640 --> 00:26:03.880
- And it sends you back a notification and says, hi.
-
-00:26:03.880 --> 00:26:05.040
- I got your packet.
-
-00:26:05.040 --> 00:26:09.800
- I decremented it, subtracted one, and it got to 0.
-
-00:26:09.800 --> 00:26:12.080
- And I threw it away.
-
-00:26:12.080 --> 00:26:13.520
- Sorry about that.
-
-00:26:13.520 --> 00:26:14.960
- Here's who I am.
-
-00:26:14.960 --> 00:26:17.320
- I mean, I really feel bad about throwing your packet away.
-
-00:26:17.320 --> 00:26:18.680
- Maybe you want to figure something else out.
-
-00:26:18.680 --> 00:26:19.000
- I don't know.
-
-00:26:19.000 --> 00:26:20.360
- Something must be messed up.
-
-00:26:20.360 --> 00:26:22.800
- It can't be my fault, but I threw it away.
-
-00:26:22.800 --> 00:26:24.960
- So what traceroute does is it first sends a packet
-
-00:26:24.960 --> 00:26:26.840
- with a time to live of 1.
-
-00:26:26.840 --> 00:26:28.600
- So the first router goes like, whoa, this
-
-00:26:28.600 --> 00:26:30.440
- has been around a long time.
-
-00:26:30.440 --> 00:26:31.840
- Sets it to 0, throws it away.
-
-00:26:31.840 --> 00:26:33.440
- Then sends a note back.
-
-00:26:33.440 --> 00:26:36.480
- Then traceroute sends a packet of 2 across.
-
-00:26:36.480 --> 00:26:38.680
- It goes hop, hop, and it gets thrown away,
-
-00:26:38.680 --> 00:26:40.440
- and a little note comes back.
-
-00:26:40.440 --> 00:26:44.240
- So you can kind of build a map by sending enough packets
-
-00:26:44.240 --> 00:26:47.400
- and getting kind of a return rejection
-
-00:26:47.400 --> 00:26:49.760
- from one of the routers.
-
-00:26:49.760 --> 00:26:51.280
- It would have got there.
-
-00:26:51.280 --> 00:26:53.880
- So if, for example, I do a traceroute
-
-00:26:53.880 --> 00:26:58.560
- from the University of Michigan to Stanford, if I did it now,
-
-00:26:58.560 --> 00:27:00.960
- it'd be a different set of things.
-
-00:27:00.960 --> 00:27:03.200
- I get this output.
-
-00:27:03.200 --> 00:27:05.640
- And if I take a look at this, this is the hop.
-
-00:27:05.640 --> 00:27:09.320
- So there's the first 1, 2, 3, 4, through 14.
-
-00:27:09.320 --> 00:27:10.520
- 14 hops.
-
-00:27:10.520 --> 00:27:11.600
- So it takes 14 hops.
-
-00:27:11.600 --> 00:27:13.160
- Now interestingly, again, I don't
-
-00:27:13.160 --> 00:27:15.960
- remember what the hop count was in the store and forward days,
-
-00:27:15.960 --> 00:27:17.520
- but it's quite a few.
-
-00:27:17.520 --> 00:27:21.960
- And that's because it's optimizing geography.
-
-00:27:21.960 --> 00:27:27.120
- And so you can see the first hop is on my campus.
-
-00:27:27.120 --> 00:27:31.120
- Then the second and third hop are bouncing around my campus
-
-00:27:31.120 --> 00:27:32.480
- some more.
-
-00:27:32.480 --> 00:27:34.640
- Now we don't quite know where this one is,
-
-00:27:34.640 --> 00:27:37.600
- but now it's on a national network called Internet 2,
-
-00:27:37.600 --> 00:27:39.320
- Internet 2, Internet 2.
-
-00:27:39.320 --> 00:27:42.440
- This is probably going across the country.
-
-00:27:42.440 --> 00:27:45.800
- And then it ends up on Scenic, which I think
-
-00:27:45.800 --> 00:27:47.920
- is sort of California's network.
-
-00:27:47.920 --> 00:27:50.520
- It bounces through California a couple times.
-
-00:27:50.520 --> 00:27:52.520
- Let's see.
-
-00:27:52.520 --> 00:27:56.240
- HPRLAX, that's Los Angeles.
-
-00:27:56.240 --> 00:27:58.320
- This is-- I don't know where that is.
-
-00:27:58.320 --> 00:27:59.880
- Los Angeles.
-
-00:27:59.880 --> 00:28:02.520
- Now it looks like it's making it to Oakland.
-
-00:28:02.520 --> 00:28:03.140
- I don't know.
-
-00:28:03.140 --> 00:28:05.060
- There's probably some meaning to these things.
-
-00:28:05.060 --> 00:28:07.360
- So it's making it through Oakland.
-
-00:28:07.360 --> 00:28:11.280
- And then it's going to Stanford from something Oakland.
-
-00:28:11.280 --> 00:28:12.960
- I don't know.
-
-00:28:12.960 --> 00:28:14.840
- But now it's on the Stanford campus.
-
-00:28:14.840 --> 00:28:16.440
- And now it has three more hops to get
-
-00:28:16.440 --> 00:28:20.400
- across the Stanford campus to the Stanford campus' web server.
-
-00:28:20.400 --> 00:28:24.080
- Now what's also going on here is it's keeping track
-
-00:28:24.080 --> 00:28:25.840
- of how long it's taking.
-
-00:28:25.840 --> 00:28:28.120
- It sends each one a couple of times.
-
-00:28:28.120 --> 00:28:30.080
- And so these are milliseconds.
-
-00:28:30.080 --> 00:28:32.920
- So milliseconds are thousandths of a second.
-
-00:28:32.920 --> 00:28:36.960
- So 534 milliseconds is a half a second.
-
-00:28:36.960 --> 00:28:38.880
- 490 is a half a second.
-
-00:28:38.880 --> 00:28:42.800
- So these are like half a second, half a second.
-
-00:28:42.800 --> 00:28:43.840
- Oh, wait, no, no.
-
-00:28:43.840 --> 00:28:45.400
- Sorry, not half a second.
-
-00:28:45.400 --> 00:28:46.800
- That'd be 4,000.
-
-00:28:46.800 --> 00:28:49.840
- Well, 1,000 milliseconds would be one second.
-
-00:28:49.840 --> 00:28:51.360
- So I got that all wrong.
-
-00:28:51.360 --> 00:28:56.680
- So 0.49 milliseconds is like half of a thousandth of a second.
-
-00:28:56.680 --> 00:28:59.040
- So that's fast, fast.
-
-00:28:59.040 --> 00:29:03.400
- Six milliseconds is one thousandth of a second.
-
-00:29:03.400 --> 00:29:08.520
- 76 milliseconds, which is nine hops away.
-
-00:29:08.520 --> 00:29:12.880
- That's 76 thousandths, or 7/100.
-
-00:29:12.880 --> 00:29:18.760
- So it takes about 7/100.
-
-00:29:18.760 --> 00:29:23.480
- So like 77 over 1,000.
-
-00:29:23.480 --> 00:29:29.640
- So no, 7/100, sorry, 7/100 of a second.
-
-00:29:29.640 --> 00:29:34.840
- So less than a tenth of a second to get through 14 routers
-
-00:29:34.840 --> 00:29:37.520
- from Michigan to Stanford.
-
-00:29:37.520 --> 00:29:40.120
- Less than a tenth of a second.
-
-00:29:40.120 --> 00:29:42.400
- Pretty impressive.
-
-00:29:42.400 --> 00:29:47.280
- Now, if I do a trace route from Ann Arbor, Michigan,
-
-00:29:47.280 --> 00:29:50.440
- to East Lansing, Michigan, Michigan State University,
-
-00:29:50.440 --> 00:29:52.080
- we have a very close connection.
-
-00:29:52.080 --> 00:29:54.360
- I mentioned the Merit Network, where we've had a close
-
-00:29:54.360 --> 00:29:55.600
- connection for a long time.
-
-00:29:55.600 --> 00:30:04.520
- So not only is it fewer hops, it's only eight hops
-
-00:30:04.520 --> 00:30:06.760
- to get to Michigan State.
-
-00:30:06.760 --> 00:30:10.280
- If you look at the hops here, I'm
-
-00:30:10.280 --> 00:30:14.320
- bouncing around the campus for three.
-
-00:30:14.320 --> 00:30:17.120
- I'm bouncing through the state for two,
-
-00:30:17.120 --> 00:30:21.160
- and bouncing on the Michigan State campus for three.
-
-00:30:21.160 --> 00:30:25.760
- So it's a total of eight, three hops to get across my campus,
-
-00:30:25.760 --> 00:30:28.240
- two hops to get across the state of Michigan,
-
-00:30:28.240 --> 00:30:31.080
- and three hops to get on campus.
-
-00:30:31.080 --> 00:30:33.440
- And it's really fast.
-
-00:30:33.440 --> 00:30:39.880
- It's 9/1000 of a second, which is less than 1/100 of a second.
-
-00:30:39.880 --> 00:30:41.240
- So really fast.
-
-00:30:41.240 --> 00:30:42.360
- You can kind of see it.
-
-00:30:42.360 --> 00:30:44.920
- Now, if you ran this trace route more than once,
-
-00:30:44.920 --> 00:30:46.200
- this might change.
-
-00:30:46.200 --> 00:30:50.160
- It doesn't change too fast, but legally it could change.
-
-00:30:50.160 --> 00:30:52.880
- I mean, there's no guarantee it's going to be the same.
-
-00:30:52.880 --> 00:30:55.520
- It's highly likely it's going to be the same, because the most
-
-00:30:55.520 --> 00:30:58.640
- efficient way is not going to change within a few seconds.
-
-00:30:58.640 --> 00:31:00.320
- But if you start in the middle of the day,
-
-00:31:00.320 --> 00:31:02.840
- and you do it the next day, it might change quite a bit.
-
-00:31:02.840 --> 00:31:05.800
- So it'd be something to play with.
-
-00:31:05.800 --> 00:31:09.880
- Run it, print it out, run it again at midnight,
-
-00:31:09.880 --> 00:31:14.080
- run it in at noon, see if your trace route is different.
-
-00:31:14.080 --> 00:31:16.320
- Interesting.
-
-00:31:16.320 --> 00:31:18.760
- So here's an example of a trace route
-
-00:31:18.760 --> 00:31:24.640
- from University of Michigan to Peking University in China.
-
-00:31:24.640 --> 00:31:31.280
- And so again, it bounces through my campus
-
-00:31:31.280 --> 00:31:33.800
- for a couple of hops.
-
-00:31:33.800 --> 00:31:35.680
- My campus for a couple of hops.
-
-00:31:35.680 --> 00:31:40.720
- It bounces around the United States for a couple of hops.
-
-00:31:40.720 --> 00:31:45.400
- And then it starts crossing the Pacific Ocean.
-
-00:31:45.400 --> 00:31:48.920
- There's traffic actually went through Seoul, Korea.
-
-00:31:48.920 --> 00:31:50.800
- And then it ended up in Beijing.
-
-00:31:50.800 --> 00:31:53.640
- Now, the interesting thing is you can see that it looks like
-
-00:31:53.640 --> 00:31:59.760
- it's taking about 61,000 or 6/100, just over a--
-
-00:31:59.760 --> 00:32:02.880
- just almost, well, half a tenth of a second,
-
-00:32:02.880 --> 00:32:05.240
- to get across the country.
-
-00:32:05.240 --> 00:32:07.040
- And then it starts taking longer.
-
-00:32:07.040 --> 00:32:11.120
- And then by the time it's going all the way to China and back,
-
-00:32:11.120 --> 00:32:13.480
- it's doing 256 milliseconds, which
-
-00:32:13.480 --> 00:32:15.840
- is about a quarter of a second.
-
-00:32:15.840 --> 00:32:20.600
- Now, the big difference here is likely not traffic.
-
-00:32:20.600 --> 00:32:23.840
- It is likely the speed of light.
-
-00:32:23.840 --> 00:32:30.040
- It is how fast it takes light to get across the Pacific Ocean.
-
-00:32:30.040 --> 00:32:32.600
- So it takes a while.
-
-00:32:32.600 --> 00:32:37.040
- The reason I think it's most likely that these numbers are
-
-00:32:37.040 --> 00:32:46.920
- pretty consistent [INAUDIBLE]
-
-00:32:46.920 --> 00:32:49.920
- It's low traffic because these are very consistent.
-
-00:32:49.920 --> 00:32:54.000
- [INAUDIBLE]
-
-00:32:54.000 --> 00:32:55.360
- Pretty much all the time.
-
-00:32:55.360 --> 00:32:57.800
- So that suggests that we're not waiting for any traffic.
-
-00:32:57.800 --> 00:33:00.520
- We're getting through as fast as we physically can,
-
-00:33:00.520 --> 00:33:02.880
- which is some combination of the speed of the link
-
-00:33:02.880 --> 00:33:03.880
- and the speed of light.
-
-00:33:07.540 --> 00:33:10.440
- [KNOCKING]
-
-00:33:10.440 --> 00:33:17.000
- So we just got done talking about how we add to every packet
-
-00:33:17.000 --> 00:33:20.680
- this global number, the IP address.
-
-00:33:20.680 --> 00:33:23.120
- It has the prefix of the network number.
-
-00:33:23.120 --> 00:33:25.680
- In the internet part, the internetwork,
-
-00:33:25.680 --> 00:33:28.160
- where it's really moving data from one network
-
-00:33:28.160 --> 00:33:31.120
- to another network and leaving it up to those destination
-
-00:33:31.120 --> 00:33:36.560
- networks, how to move it, we end up really simplifying
-
-00:33:36.560 --> 00:33:37.360
- the postcard.
-
-00:33:37.360 --> 00:33:41.400
- And the postcard ends up being a really apt example.
-
-00:33:41.400 --> 00:33:43.520
- But the key thing, especially when
-
-00:33:43.520 --> 00:33:45.480
- thinking about the four layer architecture,
-
-00:33:45.480 --> 00:33:48.320
- the reason that I think TCP/IP succeeded
-
-00:33:48.320 --> 00:33:50.680
- was in this real complex problem of moving data
-
-00:33:50.680 --> 00:33:52.680
- between billions of computers.
-
-00:33:52.680 --> 00:33:55.880
- It kept the part in the middle real simple.
-
-00:33:55.880 --> 00:33:57.240
- It doesn't try to be perfect.
-
-00:33:57.240 --> 00:33:59.320
- It doesn't try to retransmit data.
-
-00:33:59.320 --> 00:34:00.480
- It doesn't try to store it.
-
-00:34:00.480 --> 00:34:02.400
- It doesn't try to keep it in the right order.
-
-00:34:02.400 --> 00:34:04.520
- It doesn't try to say that if this packet went here,
-
-00:34:04.520 --> 00:34:06.520
- I'm going to make sure the next one goes there.
-
-00:34:06.520 --> 00:34:10.960
- The two packets, if one gets ahead, we don't really care.
-
-00:34:10.960 --> 00:34:14.440
- It means it really fast and really scalable.
-
-00:34:14.440 --> 00:34:19.960
- And by keeping it simple and really fast,
-
-00:34:19.960 --> 00:34:21.800
- it solves really an amazing problem.
-
-00:34:21.800 --> 00:34:24.320
- But we yet have other problems to solve.
-
-00:34:24.320 --> 00:34:29.920
- So I want to close this lecture by introducing you
-
-00:34:29.920 --> 00:34:31.640
- to another person.
-
-00:34:31.640 --> 00:34:34.560
- So Vint Cerf was a graduate student,
-
-00:34:34.560 --> 00:34:38.680
- as the whole notion of packet switching was being examined,
-
-00:34:38.680 --> 00:34:42.440
- both in the federal government at the Defense Advanced
-
-00:34:42.440 --> 00:34:47.760
- Research Project Agency, DARPA, and in higher education,
-
-00:34:47.760 --> 00:34:52.480
- both in the United States and Europe, UK, and elsewhere.
-
-00:34:52.480 --> 00:34:56.160
- And so Vint Cerf was at the right place at the right time.
-
-00:34:56.160 --> 00:34:58.480
- And we can be very thankful for that.
-
-00:34:58.480 --> 00:35:02.440
- He's credited as being one of the fathers of the ARPANET,
-
-00:35:02.440 --> 00:35:06.400
- which, of course, begat the internet.
-
-00:35:06.400 --> 00:35:10.400
- And so Vint is going to talk to us, in a sense,
-
-00:35:10.400 --> 00:35:15.880
- going back even pre-ARPANET, and bring us up packets
-
-00:35:15.880 --> 00:35:18.880
- and what packets mean, and then how that all flowed
-
-00:35:18.880 --> 00:35:23.120
- into the ARPANET, and how the ARPANET evolved
-
-00:35:23.120 --> 00:35:24.960
- to become the internet.
-
-00:35:24.960 --> 00:35:26.520
- Enjoy.
-
+00:35:22.050 --> 00:35:25.000
+evolved to become
+the internet. Enjoy.

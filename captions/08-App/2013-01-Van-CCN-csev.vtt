@@ -1,317 +1,599 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:22.500
- We're having massive scaling problems today, trying to join together the very information-centric
+00:00:00.000 --> 00:00:20.000
+We're having massive scaling problems
+today, trying to join together
+
+00:00:20.000 --> 00:00:22.500
+the very information-centric
 
 00:00:22.500 --> 00:00:29.860
- web model with the very host-centric TCP/IP model.
+web model with the very
+host-centric TCP/IP model.
 
-00:00:29.860 --> 00:00:39.000
- If you look at how the net has evolved, it started as a telephone system for computers.
+00:00:29.860 --> 00:00:36.350
+If you look at how the net has
+evolved, it started as a telephone
 
-00:00:39.000 --> 00:00:46.280
- The model was computers wanted to exchange data, people wanted their computers to be
+00:00:36.350 --> 00:00:39.000
+system for computers.
 
-00:00:46.280 --> 00:00:48.660
- able to exchange data.
+00:00:39.000 --> 00:00:44.920
+The model was computers wanted to
+exchange data, people wanted their
 
-00:00:48.660 --> 00:00:57.940
- The model we had for communication for 140 years had been the phone system.
+00:00:44.920 --> 00:00:46.500
+computers to be able
 
-00:00:57.940 --> 00:01:02.900
- So we said, "Okay, they want to have a conversation, because communication is conversation over
+00:00:46.500 --> 00:00:48.660
+to exchange data.
 
-00:01:02.900 --> 00:01:04.520
- long distances.
+00:00:48.660 --> 00:00:56.680
+The model we had for communication
+for 140 years had been the phone
 
-00:01:04.520 --> 00:01:13.580
- And so let's make protocols and infrastructure that allows computers to have a conversation."
+00:00:56.680 --> 00:00:57.940
+system.
 
-00:01:13.580 --> 00:01:21.420
- First cut of that, things like the ARPANET networks that would handle different bandwidths.
+00:00:57.940 --> 00:01:00.990
+So we said, "Okay, they want
+to have a conversation, because
 
-00:01:21.420 --> 00:01:28.200
- They didn't require all of the global clock distribution of a telephony network, instead
+00:01:00.990 --> 00:01:02.940
+communication is conversation over
 
-00:01:28.200 --> 00:01:33.360
- they substituted buffering.
+00:01:02.940 --> 00:01:04.540
+long distances.
 
-00:01:33.360 --> 00:01:41.680
- One crucial thing coming out of Paul Barron was, unlike the phone system where the communication
+00:01:04.540 --> 00:01:09.900
+And so let's make protocols and
+infrastructure that allows computers to
 
-00:01:41.680 --> 00:01:47.800
- was all about building a wire, you know, hop by hop, link by link between the two endpoints,
+00:01:09.900 --> 00:01:13.440
+have a conversation."
 
-00:01:47.800 --> 00:01:55.000
- he was basically instructing the switching system how to make one long wire, Paul said,
+00:01:13.440 --> 00:01:18.510
+First cut of that, things like the
+ARPANET networks that would handle
 
-00:01:55.000 --> 00:01:59.440
- "Don't do it that way, just identify the endpoints and let the network take care of getting the
+00:01:18.510 --> 00:01:21.420
+different bandwidths.
 
-00:01:59.440 --> 00:02:00.440
- data there."
+00:01:21.420 --> 00:01:27.010
+They didn't require all of the global
+clock distribution of a telephony
 
-00:02:00.440 --> 00:02:05.480
- So this is great, it's just completely changed the world.
+00:01:27.010 --> 00:01:28.220
+network, instead
 
-00:02:05.480 --> 00:02:12.160
- But the bulk of that change didn't happen in the 70s and 80s and early 90s when the
+00:01:28.220 --> 00:01:33.380
+they substituted buffering.
 
-00:02:12.160 --> 00:02:16.800
- net was first growing out, it happened in the late 90s and the 2000s when the web took
+00:01:33.380 --> 00:01:39.450
+One crucial thing coming out of Paul
+Beran was, unlike the phone system
 
-00:02:16.800 --> 00:02:17.800
- off.
+00:01:39.450 --> 00:01:41.700
+where the communication
 
-00:02:17.800 --> 00:02:23.620
- And it had nothing whatsoever to do with computers having a conversation model, it had to do
+00:01:41.700 --> 00:01:46.420
+was all about building a wire, hop
+by hop, link by link, between the
 
-00:02:23.620 --> 00:02:27.280
- with people creating and consuming content.
+00:01:46.420 --> 00:01:47.860
+two endpoints, it
 
-00:02:27.280 --> 00:02:37.760
- And the web sort of showed us for the first time what happens if we leave behind this
+00:01:47.860 --> 00:01:53.220
+was basically instructing the
+switching system how to make one long
 
-00:02:37.760 --> 00:02:45.520
- 18th century model of telephony and instead we start to look at not the wires but the
+00:01:53.220 --> 00:01:55.280
+wire, Paul said, "Don't
 
-00:02:45.520 --> 00:02:47.400
- information in the wires.
+00:01:55.280 --> 00:01:58.480
+do it that way, just identify the
+endpoints and let the network take
 
-00:02:47.400 --> 00:02:53.160
- And the web gave us a structure where you could name information, not the process of
+00:01:58.480 --> 00:02:00.460
+care of getting the data there."
 
-00:02:53.160 --> 00:02:57.480
- getting it, but the information itself, say, "I want this webpage, I want this YouTube
+00:02:00.460 --> 00:02:06.690
+So this is great, it's just completely
+changed the world, but the bulk
 
-00:02:57.480 --> 00:03:05.760
- video, I want this Amazon personal page," and you would get back a set of content, some
+00:02:06.690 --> 00:02:08.300
+of that change didn't
 
-00:03:05.760 --> 00:03:09.120
- thing that represented that name that you gave.
+00:02:08.300 --> 00:02:13.480
+happen in the 70s and 80s and early
+90s when the net was first growing
 
-00:03:09.120 --> 00:03:18.920
- But if we recast the way we think about the low-level infrastructure, don't say the web
+00:02:13.480 --> 00:02:18.260
+out. It happened in the late 90s
+and the 2000s when the web took off.
 
-00:03:18.920 --> 00:03:27.360
- is an overlay on top of TCP/IP, which is the way it's implemented today, but say if 99%
+00:02:18.260 --> 00:02:21.590
+And it had nothing whatsoever
+to do with computers having a
 
-00:03:27.360 --> 00:03:33.040
- plus of what we do is web-like stuff, is there a model that lets us do the same stuff at
+00:02:21.590 --> 00:02:23.620
+conversation model, it had to do
 
-00:03:33.040 --> 00:03:34.040
- the packet level?
+00:02:23.620 --> 00:02:27.300
+with people creating
+and consuming content.
 
-00:03:34.040 --> 00:03:39.520
- So we make it the basis of our communication rather than saying it has to be an overlay.
+00:02:27.300 --> 00:02:34.810
+And the web showed us for the
+first time what happens if we leave
 
-00:03:39.520 --> 00:03:44.480
- So you can create videos, you can put them on your own website, and you have to pray
+00:02:34.810 --> 00:02:38.540
+behind this 18th century
 
-00:03:44.480 --> 00:03:50.200
- that they never get popular because if they get popular, your ISP is almost immediately
+00:02:38.540 --> 00:02:44.440
+model of telephony and instead we
+start to look at not the wires but
 
-00:03:50.200 --> 00:03:54.880
- going to shut you down because your link will be completely saturated, what we used to call
+00:02:44.440 --> 00:02:46.060
+the information
 
-00:03:54.880 --> 00:03:56.880
- the slash dot effect.
+00:02:46.060 --> 00:02:47.060
+in the wires.
 
-00:03:56.880 --> 00:03:59.500
- That's intrinsic to the conversational model.
+00:02:47.060 --> 00:02:52.050
+And the web gave us a structure
+where you could name information, not
 
-00:03:59.500 --> 00:04:04.260
- We don't do broadcast TV by making phone calls to a TV station.
+00:02:52.050 --> 00:02:53.140
+the process of
 
-00:04:04.260 --> 00:04:09.640
- If you want to put media distribution over TCP/IP, you have to figure out some way to
+00:02:53.140 --> 00:02:56.530
+getting it, but the information
+itself, say, "I want this webpage, I
 
-00:04:09.640 --> 00:04:18.320
- lie to the network so that YouTube.com, which TCP thinks is a location, is identified by
+00:02:56.530 --> 00:02:57.460
+want this YouTube
 
-00:04:18.320 --> 00:04:22.840
- an IP address, you've got to make sure that it's not a location, that it's spread across
+00:02:57.460 --> 00:03:03.780
+video, I want this Amazon personal
+page," and you would get back a set
 
-00:04:22.840 --> 00:04:24.520
- the entire planet.
+00:03:03.780 --> 00:03:05.760
+of content, some
 
-00:04:24.520 --> 00:04:33.640
- So while we spent most of the '90s growing the internet and having the protocols work
+00:03:05.760 --> 00:03:09.140
+thing that represented
+that name that you gave.
 
-00:04:33.640 --> 00:04:41.680
- for us, now if you look at YouTube, Google, Amazon, Facebook, Twitter, all of these very
+00:03:09.140 --> 00:03:16.750
+What if we recast the way we think
+about the low-level infrastructure,
 
-00:04:41.680 --> 00:04:50.560
- heavily used services that manifest themselves to the net as an IP address, looks like a
+00:03:16.750 --> 00:03:18.580
+not, don't say the
 
-00:04:50.560 --> 00:04:58.240
- single location, but if they're a single location with hundreds of millions of users, the traffic
+00:03:18.580 --> 00:03:23.970
+web is an overlay on top of TCP/IP,
+which is the way it's implemented
 
-00:04:58.240 --> 00:05:03.200
- in a conversational model always scales like the popularity, it scales like the number
+00:03:23.970 --> 00:03:25.480
+today, but say,
 
-00:05:03.200 --> 00:05:04.200
- of consumers.
+00:03:25.480 --> 00:03:31.060
+if 99% plus of what we do is web-like
+stuff, is there a model that lets
 
-00:05:04.200 --> 00:05:12.860
- If you're doing a Twitter update or a video that wants to be seen by millions, you can't
+00:03:31.060 --> 00:03:32.160
+us do the same
 
-00:05:12.860 --> 00:05:17.560
- deploy it in a conversational model, and we spend all our time fooling the net.
+00:03:32.160 --> 00:03:36.230
+stuff at the packet level if we make
+it the basis of our communication
 
-00:05:17.560 --> 00:05:22.360
- Information that's sort of qualitatively the same, it's all naming or identity information,
+00:03:36.230 --> 00:03:37.460
+rather than saying
 
-00:05:22.360 --> 00:05:25.680
- but it's spread randomly across the whole damn packet.
+00:03:37.460 --> 00:03:39.860
+it has to be an overlay?
 
-00:05:25.680 --> 00:05:30.840
- So we've got source and destination addresses that conventionally we think of as layer three,
+00:03:39.860 --> 00:03:43.660
+You can create videos, you can put
+them on your own website, and you
 
-00:05:30.840 --> 00:05:38.080
- and so it's up at front to be used by the network layer, and then we've got ports that
+00:03:43.660 --> 00:03:44.660
+have to pray that
 
-00:05:38.080 --> 00:05:41.820
- are layer four, and so they're a little bit deeper in because they're supposed to be used
+00:03:44.660 --> 00:03:46.500
+they never get popular.
 
-00:05:41.820 --> 00:05:46.440
- by the end node for its demoxing to get you to a particular application.
+00:03:46.500 --> 00:03:50.090
+Because if they get popular, your
+ISP is almost immediately going to
 
-00:05:46.440 --> 00:05:52.200
- And inside of that, we've got sequence numbers, which are being used when you get to the application
+00:03:50.090 --> 00:03:51.300
+shut you down because
 
-00:05:52.200 --> 00:05:58.400
- for it to reassemble the larger unit, and inside of that, we've got URLs, which are
+00:03:51.300 --> 00:03:55.820
+your link will be completely saturated,
+what we used to call a slash
 
-00:05:58.400 --> 00:06:04.640
- used by a higher level part of the application, the non-transport part of the application.
+00:03:55.820 --> 00:03:56.820
+dot effect.
 
-00:06:04.640 --> 00:06:08.960
- You've just got all of this information, it's all fundamentally name information.
+00:03:56.820 --> 00:03:59.460
+That's intrinsic to the
+conversational model.
 
-00:06:08.960 --> 00:06:10.760
- What do these bits mean?
+00:03:59.460 --> 00:04:04.220
+We don't do broadcast TV by making
+phone calls to a TV station.
 
-00:06:10.760 --> 00:06:17.600
- If you pull together the source addresses, the ports, the sequence numbers, the URLs,
+00:04:04.220 --> 00:04:08.620
+If you want to put media distribution
+over TCP/IP, you have to figure
 
-00:06:17.600 --> 00:06:24.320
- they all give you context for the information, they're all the name of the information.
+00:04:08.620 --> 00:04:09.620
+out some way to
 
-00:06:24.320 --> 00:06:31.600
- Rather than having Amazon's load balancer, which is trying to figure out, all right,
+00:04:09.620 --> 00:04:16.620
+lie to the network so that YouTube.com,
+which TCP thinks is a location,
 
-00:06:31.600 --> 00:06:38.880
- which of my 50,000 unused machines is currently handling this customer's request, so I have
+00:04:16.620 --> 00:04:18.300
+is identified by
 
-00:06:38.880 --> 00:06:42.880
- to look at the addresses, I have to look at the ports, I have to look at the sequence
+00:04:18.300 --> 00:04:21.820
+an IP address, you've got to make
+sure that it's not a location, that
 
-00:06:42.880 --> 00:06:46.600
- numbers, I have to look at the cookies in order to dispatch the sucker to where it's
+00:04:21.820 --> 00:04:24.660
+it's spread across
+the entire planet.
 
-00:06:46.600 --> 00:06:47.600
- going.
+00:04:24.660 --> 00:04:31.870
+How we spent most of the '90s
+growing the internet and having the
 
-00:06:47.600 --> 00:06:52.400
- What if I say packets have a name on the front, and all of that information just gets collected
+00:04:31.870 --> 00:04:33.980
+protocols work for
 
-00:06:52.400 --> 00:06:57.320
- to the name, and at any point in the network, you look at as much of that name as you need
+00:04:33.980 --> 00:04:34.980
+us.
 
-00:06:57.320 --> 00:06:59.080
- to look at to do your job.
+00:04:34.980 --> 00:04:40.600
+Now, if you look at YouTube, Google,
+Amazon, Facebook, Twitter, all of
 
-00:06:59.080 --> 00:07:03.640
- If just the front part will work, because all you're doing is gross level story, just
+00:04:40.600 --> 00:04:42.120
+these very heavily
 
-00:07:03.640 --> 00:07:05.500
- look at the front.
+00:04:42.120 --> 00:04:48.870
+used services that manifest themselves
+to the net as an IP address,
 
-00:07:05.500 --> 00:07:09.240
- If you need to look at more of it, we don't have layers.
+00:04:48.870 --> 00:04:50.860
+looks like a single
 
-00:07:09.240 --> 00:07:14.860
- What we have is a set of structured information.
+00:04:50.860 --> 00:04:56.560
+location, but if they're a single
+location with hundreds of millions of
 
-00:07:14.860 --> 00:07:18.080
- We know that we're going to be looking at different parts of it for different reasons,
+00:04:56.560 --> 00:04:58.260
+users, the traffic
 
-00:07:18.080 --> 00:07:24.080
- so we put topologically sensitive information like amazon.com, stick that at the front,
+00:04:58.260 --> 00:05:02.280
+in a conversational model always
+scales like the popularity, it scales
 
-00:07:24.080 --> 00:07:29.920
- because you can use that to make scalable routing tables.
+00:05:02.280 --> 00:05:04.220
+like the number of consumers.
 
-00:07:29.920 --> 00:07:35.200
- When it gets there, we don't want to say there's a transport protocol and there's various layers,
+00:05:04.220 --> 00:05:10.700
+If you're doing a Twitter update
+or a video that wants to be seen by
 
-00:07:35.200 --> 00:07:39.240
- just say, "Yeah, there's a job that I'm doing when I get to amazon.com, and it requires
+00:05:10.700 --> 00:05:12.900
+millions, you can't
 
-00:07:39.240 --> 00:07:41.160
- me to look at this much."
+00:05:12.900 --> 00:05:16.890
+deploy it in a conversational model
+and we spend all our time fooling
 
-00:07:41.160 --> 00:07:49.640
- If you don't care where you're getting the data, if all that matters to you is what the
+00:05:16.890 --> 00:05:17.580
+the net.
 
-00:07:49.640 --> 00:07:58.360
- data is, not where it comes from, then all of this memory that has to be in the network
+00:05:17.580 --> 00:05:22.390
+It's qualitatively the same, it's
+all naming or identity information,
 
-00:07:58.360 --> 00:08:06.800
- as buffering in order to manage the multiplexing of the network, suddenly that becomes a viable
+00:05:22.390 --> 00:05:24.020
+but it's spread randomly
 
-00:08:06.800 --> 00:08:08.040
- source of data.
+00:05:24.020 --> 00:05:26.100
+across the whole damn packet.
 
-00:08:08.040 --> 00:08:15.000
- The way it happens today is you're watching a YouTube video, that means the bits leave
+00:05:26.100 --> 00:05:29.700
+We've got source and destination
+addresses that conventionally we think
 
-00:08:15.000 --> 00:08:19.640
- some server at YouTube, they go into the downstream gateway's memory, they get pulled out of that
+00:05:29.700 --> 00:05:30.620
+of as layer three
 
-00:08:19.640 --> 00:08:24.080
- memory, put into a wire, go into the next top gateway's memory, and they're bouncing
+00:05:30.620 --> 00:05:36.670
+and so it's up at front to be used
+by the network layer and then we've
 
-00:08:24.080 --> 00:08:29.760
- memory to memory through all these interconnecting wires until they get to you.
+00:05:36.670 --> 00:05:38.060
+got ports that
 
-00:08:29.760 --> 00:08:37.020
- If the two of us are watching the same video, then the immediate upstream gateway gets one
+00:05:38.060 --> 00:05:40.900
+are layer four and so they're a
+little bit deeper in because they're
 
-00:08:37.020 --> 00:08:43.240
- copy of the video going to me, and another separate copy of exactly the same video going
+00:05:40.900 --> 00:05:41.820
+supposed to be used
 
-00:08:43.240 --> 00:08:46.520
- to you.
+00:05:41.820 --> 00:05:46.380
+by the end node for its demoxing to
+get you to a particular application.
 
-00:08:46.520 --> 00:08:52.720
- They both went through that gateway's memory.
+00:05:46.380 --> 00:05:50.370
+Then, inside of that we've got
+sequence numbers which are being used
 
-00:08:52.720 --> 00:08:57.560
- Is it this conversational abstraction that we're putting on because the gateway doesn't
+00:05:50.370 --> 00:05:52.260
+when you get to the application
 
-00:08:57.560 --> 00:09:00.360
- know that we're consuming the same content?
+00:05:52.260 --> 00:05:57.800
+for it to reassemble the larger unit
+and inside of that we've got URLs
 
-00:09:00.360 --> 00:09:03.000
- What it sees is two different conversations.
+00:05:57.800 --> 00:06:01.340
+which are used by a
 
-00:09:03.000 --> 00:09:07.720
- It can't look in its memory and say, "Oh, I've got that, I can give it to you."
+00:06:01.340 --> 00:06:04.000
+higher level part of the application,
+the non-transport part of the
 
-00:09:07.720 --> 00:09:13.240
- You have to fetch a new copy and you have to fetch it all the way from YouTube.
+00:06:04.000 --> 00:06:04.700
+application.
 
-00:09:13.240 --> 00:09:22.960
- That's what's giving us the abysmal scaling is having the load scale like the popularity
+00:06:04.700 --> 00:06:07.650
+You've just got all of this information,
+it's all fundamentally name
 
-00:09:22.960 --> 00:09:29.060
- is strictly a function of the data can only originate at one place.
+00:06:07.650 --> 00:06:08.980
+information, it's what
 
-00:09:29.060 --> 00:09:34.040
- If you just care about the data, just start going towards that place and as soon as you
+00:06:08.980 --> 00:06:10.820
+do these bits mean?
 
-00:09:34.040 --> 00:09:37.280
- run into the data, okay, now you've got a copy, you're done with your distribution.
+00:06:10.820 --> 00:06:16.040
+If you pull together the source
+addresses, the ports, the sequence
 
+00:06:16.040 --> 00:06:17.580
+numbers, the URLs,
+
+00:06:17.580 --> 00:06:19.820
+they all give you context
+for the information.
+
+00:06:19.820 --> 00:06:24.500
+They're all the name
+of the information.
+
+00:06:24.500 --> 00:06:31.250
+Rather than having Amazon's load
+balancer which is trying to figure out
+
+00:06:31.250 --> 00:06:32.260
+which of my
+
+00:06:32.260 --> 00:06:38.540
+50,000 unused machines is currently
+handling this customer's request.
+
+00:06:38.540 --> 00:06:41.960
+I have to look at the addresses, I
+have to look at the ports, I have to
+
+00:06:41.960 --> 00:06:42.900
+look at the sequence
+
+00:06:42.900 --> 00:06:46.080
+numbers, I have to look at the cookies
+in order to dispatch the sucker
+
+00:06:46.080 --> 00:06:47.780
+to where it's going.
+
+00:06:47.780 --> 00:06:50.660
+What if I say packets have a
+name on the front and all of that
+
+00:06:50.660 --> 00:06:52.380
+information just gets collected
+
+00:06:52.380 --> 00:06:56.250
+to the name and at any point in the
+network you look at as much of that
+
+00:06:56.250 --> 00:06:57.300
+name as you need
+
+00:06:57.300 --> 00:06:59.060
+to look at to do your job.
+
+00:06:59.060 --> 00:07:02.540
+If just the front part will work
+because all you're doing is gross
+
+00:07:02.540 --> 00:07:03.780
+level story, just look
+
+00:07:03.780 --> 00:07:05.500
+at the front.
+
+00:07:05.500 --> 00:07:09.220
+If you need to look at more of it,
+we don't have layers.
+
+00:07:09.220 --> 00:07:14.860
+What we have is a set of
+structured information.
+
+00:07:14.860 --> 00:07:17.300
+We know that we're going to be
+looking at different parts of it for
+
+00:07:17.300 --> 00:07:18.100
+different reasons
+
+00:07:18.100 --> 00:07:22.690
+so we put topologically sensitive
+information like amazon.com, stick
+
+00:07:22.690 --> 00:07:25.220
+that at the front because
+
+00:07:25.220 --> 00:07:29.900
+you can use that to make
+scalable routing tables.
+
+00:07:29.900 --> 00:07:33.540
+When it gets there we don't want
+to say there's a transport protocol
+
+00:07:33.540 --> 00:07:34.980
+and there's various layers
+
+00:07:34.980 --> 00:07:38.540
+to say yeah, there's a job that I'm
+doing when I get to amazon.com and
+
+00:07:38.540 --> 00:07:41.140
+it requires me to look at this much.
+
+00:07:41.140 --> 00:07:48.350
+If you don't care where you're getting
+the data, if all that matters to
+
+00:07:48.350 --> 00:07:49.660
+you is what the
+
+00:07:49.660 --> 00:07:56.580
+data is, not where it comes from,
+then all of this memory that has to
+
+00:07:56.580 --> 00:07:58.380
+be in the network
+
+00:07:58.380 --> 00:08:04.020
+is buffering in order to manage
+the multiplexing of the network,
+
+00:08:04.020 --> 00:08:06.820
+suddenly that becomes a viable
+
+00:08:06.820 --> 00:08:08.060
+source of data.
+
+00:08:08.060 --> 00:08:13.730
+The way it happens today is you're
+watching a YouTube video that means
+
+00:08:13.730 --> 00:08:15.020
+the bits leave
+
+00:08:15.020 --> 00:08:18.450
+some server at YouTube, they go into
+the downstream gateway's memory,
+
+00:08:18.450 --> 00:08:19.660
+they get pulled out of that
+
+00:08:19.660 --> 00:08:23.117
+memory put into a wire, go into
+the next top gateway's memory and
+
+00:08:23.117 --> 00:08:24.460
+they're bouncing memory
+
+00:08:24.460 --> 00:08:29.780
+to memory through all these interconnecting
+wires until they get to you.
+
+00:08:29.780 --> 00:08:34.810
+If the two of us are watching the
+same video, then the immediate
+
+00:08:34.810 --> 00:08:37.020
+upstream gateway gets one
+
+00:08:37.020 --> 00:08:41.960
+copy of the video going to me and
+another separate copy of exactly the
+
+00:08:41.960 --> 00:08:43.240
+same video going
+
+00:08:43.240 --> 00:08:46.500
+to you.
+
+00:08:46.500 --> 00:08:52.700
+They both went through
+that gateway's memory.
+
+00:08:52.700 --> 00:08:56.060
+Because of this conversational
+abstraction that we're putting on,
+
+00:08:56.060 --> 00:08:57.160
+because the gateway
+
+00:08:57.160 --> 00:09:00.760
+doesn't know that we're consuming
+the same content, what it sees is two
+
+00:09:00.760 --> 00:09:03.020
+different conversations,
+
+00:09:03.020 --> 00:09:07.080
+it can't look in its memory and say,
+"Oh, I've got that, I can give it
+
+00:09:07.080 --> 00:09:07.740
+to you."
+
+00:09:07.740 --> 00:09:12.300
+You have to fetch a new copy and you
+have to fetch it all the way from
+
+00:09:12.300 --> 00:09:13.260
+YouTube.
+
+00:09:13.260 --> 00:09:20.670
+That's what's giving us the abysmal
+scaling is having the load scale
+
+00:09:20.670 --> 00:09:22.980
+like the popularity
+
+00:09:22.980 --> 00:09:29.080
+is strictly a function of the data
+can only originate at one place.
+
+00:09:29.080 --> 00:09:33.060
+If you just care about the data,
+just start going towards that place
+
+00:09:33.060 --> 00:09:34.060
+and as soon as you
+
+00:09:34.060 --> 00:09:36.590
+run into the data, okay, now you've
+got a copy, you're done with your
+
+00:09:36.590 --> 00:09:37.340
+distribution.

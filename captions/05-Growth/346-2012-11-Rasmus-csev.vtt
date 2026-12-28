@@ -1,242 +1,501 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.560
- Alright, so it started in 1993 when I saw the Mosaic web browser. That was when I got
+00:00:00.000 --> 00:00:05.070
+Alright, so it started in 1993 when
+I saw the Mosaic web browser. That
 
-00:00:05.560 --> 00:00:10.200
- really interested in the web. I'd been doing gopher and IRC and other Internet related things
+00:00:05.070 --> 00:00:07.000
+was when I got really
+interested in the web.
 
-00:00:10.200 --> 00:00:17.120
- before then, but with Mosaic, I could suddenly explain what I was doing to my mother. So I
+00:00:07.000 --> 00:00:10.680
+I'd been doing gopher and IRC and
+other internet related things before
 
-00:00:17.120 --> 00:00:22.720
- knew this thing was going to be very, very interesting. I was living in Mountain View,
+00:00:10.680 --> 00:00:11.000
+then.
 
-00:00:22.720 --> 00:00:28.320
- California, but I moved back to Toronto to do consulting, and I ended up consulting for
+00:00:11.000 --> 00:00:16.000
+But with Mosaic, I could suddenly
+explain what I was doing to my mother.
 
-00:00:28.320 --> 00:00:33.400
- a number of companies, and I wrote the same code over and over. Basically CGI scripts
+00:00:16.000 --> 00:00:20.000
+So I knew this thing was going
+to be very, very interesting.
 
-00:00:33.400 --> 00:00:41.080
- written in C, and I wrote similar code to handle forms and post data and filtering and
+00:00:20.000 --> 00:00:24.000
+I was living in Mountain View,
+California, but I moved back to Toronto
 
-00:00:41.080 --> 00:00:44.720
- all the sort of common web things you end up having to write in C if you're writing
+00:00:24.000 --> 00:00:26.000
+to do consulting.
 
-00:00:44.720 --> 00:00:52.400
- raw CCGI programs. So that was getting tedious. I'm not very interested in programming. It's
+00:00:26.000 --> 00:00:30.760
+And I ended up consulting for a
+number of companies and I wrote the
 
-00:00:52.400 --> 00:00:57.440
- kind of tedious and boring, so if I could reduce the amount of time I had to spend programming
+00:00:30.760 --> 00:00:32.000
+same code over and over.
 
-00:00:57.440 --> 00:01:05.040
- and maximize the output and get to the solution quicker, that was my goal with PHP. I put
+00:00:32.000 --> 00:00:34.000
+Basically CGI scripts written in C.
 
-00:01:05.040 --> 00:01:10.680
- together all my common stuff into a C library, hacked it into the NCSA web server, and then
+00:00:34.000 --> 00:00:41.000
+And I wrote similar code to handle
+forms and post data and filtering.
 
-00:01:10.680 --> 00:01:15.520
- added a little templating system on top of that to let me easily call into it. And that
+00:00:41.000 --> 00:00:43.990
+And all those sort of common web
+things you end up having to write in C
 
-00:01:15.520 --> 00:01:21.080
- was the first version of PHP. It was a productivity tool for myself, so I could very quickly go
+00:00:43.990 --> 00:00:47.000
+if you're writing raw CGI programs.
 
-00:01:21.080 --> 00:01:26.360
- to a new client and whip up a new web application for them and tie them to their database or
+00:00:47.000 --> 00:00:51.023
+So that was getting tedious. I'm
+not very interested in programming.
 
-00:01:26.360 --> 00:01:30.840
- whatever they needed. And every client had slightly different requirements, so I kept
+00:00:51.023 --> 00:00:53.000
+It's kind of tedious and boring.
 
-00:01:30.840 --> 00:01:36.600
- extending my tool. Then other people started asking me about this stuff. They asked me
+00:00:53.000 --> 00:00:57.450
+So if I could reduce the amount of
+time I had to spend programming and
 
-00:01:36.600 --> 00:01:40.160
- how I built these things, and I said, "Well, I'm using this little tool I built," and they
+00:00:57.450 --> 00:01:02.000
+maximize the output and get
+to the solution quicker.
 
-00:01:40.160 --> 00:01:43.200
- asked if they could have it, and I said, "Sure, why not?" I mean, that's not what I'm selling.
+00:01:02.000 --> 00:01:07.260
+That was my goal with PHP. I put
+together all my common stuff into a C
 
-00:01:43.200 --> 00:01:47.800
- I'm selling my services of solving problems. The tool itself is irrelevant, really. It's
+00:01:07.260 --> 00:01:10.000
+library, hacked it into
+the NCSA web server,
 
-00:01:47.800 --> 00:01:54.440
- just my hammer. Anybody can use my hammer. I don't care. And then they started sending
+00:01:10.000 --> 00:01:13.560
+and then added a little templating
+system on top of that to let me
 
-00:01:54.440 --> 00:01:58.480
- patches, which I thought was really, really cool, and they found bugs in my stuff that
+00:01:13.560 --> 00:01:15.000
+easily call into it.
 
-00:01:58.480 --> 00:02:03.820
- I hadn't found yet, which meant I could also go into clients and say, "Hey, here we go.
+00:01:15.000 --> 00:01:18.580
+And that was the first version of
+PHP. It was a productivity tool for
 
-00:02:03.820 --> 00:02:08.680
- Here's a new version. It fixes this, this, and this," and they thought I was being extremely
+00:01:18.580 --> 00:01:23.520
+myself. So I could very quickly go
+to a new client and whip up a new web
 
-00:02:08.680 --> 00:02:15.200
- productive writing all this code and fixing all these things so fast. So that's when open
+00:01:23.520 --> 00:01:27.000
+application form and tie them to their
+database or whatever they needed.
 
-00:02:15.200 --> 00:02:22.420
- source really hit me. This was in 1994, '95, before the term open source existed, but it
+00:01:27.000 --> 00:01:30.710
+And every client had slightly
+different requirements, so I kept
 
-00:02:22.420 --> 00:02:28.380
- really caught on with me that I got together with a group of my peers, other people interested
+00:01:30.710 --> 00:01:32.000
+extending my tool.
 
-00:02:28.380 --> 00:02:32.280
- in the web and solving the web problem from all around the world. We all had similar problems.
+00:01:32.000 --> 00:01:36.430
+Then other people started asking me
+about this stuff. They asked me how
 
-00:02:32.280 --> 00:02:38.160
- We faced similar issues, and collaboratively, we could build a tool that solved this problem.
+00:01:36.430 --> 00:01:37.000
+I built these things.
 
-00:02:38.160 --> 00:02:45.640
- That was really how PHP got off the ground. I learned a bit along the way that in order
+00:01:37.000 --> 00:01:39.690
+I said obviously this little tool I
+built. And they asked if they could
 
-00:02:45.640 --> 00:02:51.360
- for this to grow, I had to give up control of PHP. I had to let other people have some
+00:01:39.690 --> 00:01:41.000
+have it. I said sure, why not?
 
-00:02:51.360 --> 00:02:55.080
- control. I couldn't rewrite everybody's patches, both because I'm pretty lazy and it's a lot
+00:01:41.000 --> 00:01:44.270
+I mean, that's not what I'm selling.
+I'm selling my services of solving
 
-00:02:55.080 --> 00:03:00.960
- of work, but also to give people some ownership in the project. Once they have some ownership,
+00:01:44.270 --> 00:01:45.000
+problems.
 
-00:03:00.960 --> 00:03:05.440
- once they have full control over their part of it, then they become much more invested
+00:01:45.000 --> 00:01:49.830
+The tool itself is irrelevant really.
+It's just my hammer. Anybody can
 
-00:03:05.440 --> 00:03:09.920
- in it, and they become passionate, and it becomes theirs, not just them contributing
+00:01:49.830 --> 00:01:52.000
+use my hammer, I don't care.
 
-00:03:09.920 --> 00:03:17.720
- to my project, it becomes our project. That really changed the nature of PHP. That happened
+00:01:52.000 --> 00:01:55.200
+And then they started sending me
+patches, which I thought was really,
 
-00:03:17.720 --> 00:03:22.800
- around 1997 or so, where I really delegated it out and gave people full access to the
+00:01:55.200 --> 00:01:56.000
+really cool.
 
-00:03:22.800 --> 00:03:29.080
- CBS repository that I was using to develop this stuff in. It grew like crazy after that,
+00:01:56.000 --> 00:02:00.660
+And they found bugs in my stuff that
+I hadn't found yet, which meant I
 
-00:03:29.080 --> 00:03:33.860
- both because the web grew, and PHP was sort of in the right time, the right place, but
+00:02:00.660 --> 00:02:02.000
+could also go into clients and say,
 
-00:03:33.860 --> 00:03:40.320
- also because it was very, very easy to get in and get started. Contributing to PHP and
+00:02:02.000 --> 00:02:06.000
+hey, here we go, here's a new version
+that fixes this, this, and this.
 
-00:03:40.320 --> 00:03:45.800
- using PHP as well, obviously, has a very low barrier of entry. Both on the using PHP side
+00:02:06.000 --> 00:02:10.510
+And they thought I was being extremely
+productive writing all this code
 
-00:03:45.800 --> 00:03:50.800
- and also contributing to PHP side, I try to keep the barrier of entry really low. It does
+00:02:10.510 --> 00:02:13.000
+and fixing all these things so fast.
 
-00:03:50.800 --> 00:03:56.140
- not take much, even today, to get a CBS account in the PHP project. Source provision control
+00:02:13.000 --> 00:02:19.540
+So that's when open source really
+hit me. This was in 1994, '95, before
 
-00:03:56.140 --> 00:04:01.400
- is a wonderful thing. It doesn't really matter how bad the initial patch is from some contributor.
+00:02:19.540 --> 00:02:22.000
+the term open source existed.
 
-00:04:01.400 --> 00:04:06.240
- We can always fix it. Much rather welcome new contributors and guide them along and
+00:02:22.000 --> 00:02:26.400
+But it really caught on with me that
+I got together with a group of my
 
-00:04:06.240 --> 00:04:13.600
- get them to be productive and useful, then yell at them for having a bad initial patch.
+00:02:26.400 --> 00:02:29.000
+peers, other people
+interested in the web
 
-00:04:13.600 --> 00:04:20.920
- From the outside, you look like a well-oiled machine. It's a well-oiled machine that accomplishes
+00:02:29.000 --> 00:02:31.290
+and solving the web problem from
+all around the world. We all had
 
-00:04:20.920 --> 00:04:27.840
- things more effectively than a commercial organization, but at the same time it's a
+00:02:31.290 --> 00:02:32.000
+similar problems.
 
-00:04:27.840 --> 00:04:29.400
- band of brothers to some degree.
+00:02:32.000 --> 00:02:36.600
+We faced similar issues. And
+collaboratively we could build a tool that
 
-00:04:29.400 --> 00:04:35.200
- We have close to 1,400 people with CBS accounts, which means those people can all commit to
+00:02:36.600 --> 00:02:38.000
+solved this problem.
 
-00:04:35.200 --> 00:04:42.000
- some part of the repository, either PHP, Pear, Peckle, the documentation tree, anywhere in
+00:02:38.000 --> 00:02:44.450
+And that was really how PHP got off
+the ground. I learned a bit along
 
-00:04:42.000 --> 00:04:47.200
- there. Now, they're not all active, obviously. We probably have maybe slightly over half
+00:02:44.450 --> 00:02:47.000
+the way that in order
+for this to grow,
 
-00:04:47.200 --> 00:04:53.760
- the people have committed something in the last year and a half. There's no management
+00:02:47.000 --> 00:02:51.160
+I had to give up control of PHP.
+I had to let other people have some
 
-00:04:53.760 --> 00:04:58.880
- of these people, really. They sort of self-organize into smaller groups. It's impossible to manage
+00:02:51.160 --> 00:02:52.000
+control.
 
-00:04:58.880 --> 00:05:05.120
- 1,400 people, obviously, especially when they're volunteers and they're not actually going
+00:02:52.000 --> 00:02:55.070
+I couldn't rewrite everybody's
+patches, both because I'm pretty lazy
 
-00:05:05.120 --> 00:05:11.400
- to show up to a meeting or to read their email or whatever, but they self-organize around
+00:02:55.070 --> 00:02:56.000
+and it's a lot of work,
 
-00:05:11.400 --> 00:05:12.920
- what they're interested in.
+00:02:56.000 --> 00:03:00.000
+but also to give people some
+ownership in the project.
 
-00:05:12.920 --> 00:05:16.480
- We have documentation teams for the various languages. There's a big French documentation
+00:03:00.000 --> 00:03:03.120
+And once they have some ownership,
+once they have full control over
 
-00:05:16.480 --> 00:05:20.760
- team that just worry about the French translation of the documentation. There's a Japanese translation
+00:03:03.120 --> 00:03:04.000
+their part of it,
 
-00:05:20.760 --> 00:05:30.920
- team, a big group of core documenters. Those guys organize themselves. There's no big chief
+00:03:04.000 --> 00:03:06.970
+then they become much more invested
+in it and they become passionate
 
-00:05:30.920 --> 00:05:34.120
- of this whole thing. I don't tell people what to do. I can't. They're not going to listen
+00:03:06.970 --> 00:03:08.000
+and it becomes theirs,
 
-00:05:34.120 --> 00:05:37.600
- to me. Why would they listen to me? They do what they're interested in. That's the only
+00:03:08.000 --> 00:03:12.000
+not just them contributing to my
+project, it becomes our project.
 
-00:05:37.600 --> 00:05:43.720
- way volunteers work. Then there's the Peckle guys that build Peckle extensions. Generally,
+00:03:12.000 --> 00:03:18.860
+And that really changed the nature
+of PHP. That happened around 1997 or
 
-00:05:43.720 --> 00:05:49.800
- that's where we test out new extensions and bring in certain ones. Like in PHP 5.1, we
+00:03:18.860 --> 00:03:19.000
+so,
 
-00:05:49.800 --> 00:05:55.960
- brought in the JSON extension, which started its life in Peckle. Next may be OAuth or some
+00:03:19.000 --> 00:03:22.870
+where I really delegated it out and
+gave people full access to the CVS
 
-00:05:55.960 --> 00:06:04.080
- of the others that are big right now. That's how new features and new things eventually
+00:03:22.870 --> 00:03:26.000
+repository that I was using
+to develop this stuff in.
 
-00:06:04.080 --> 00:06:09.120
- creep in. They live outside of the core tree and they get enough penetration. There are
+00:03:26.000 --> 00:03:30.380
+And it grew like crazy after that,
+both because the web grew and PHP
 
-00:06:09.120 --> 00:06:12.880
- enough people to install them. We see Linux distros pulling them in. In their core version
+00:03:30.380 --> 00:03:33.000
+was sort of in the right time,
+the right place,
 
-00:06:12.880 --> 00:06:16.120
- of PHP, they pull in some of these things. We sort of look at what's happening out there
+00:03:33.000 --> 00:03:38.000
+but also because it was very,
+very easy to get in and get started.
 
-00:06:16.120 --> 00:06:23.760
- and that happens, but there's no real management of that either. It's a meritocracy. Code speaks.
+00:03:38.000 --> 00:03:41.800
+Contributing to PHP and using PHP
+as well, obviously, has a very low
 
-00:06:23.760 --> 00:06:27.720
- If you write a patch or you write a piece of code to implement a feature, that says
+00:03:41.800 --> 00:03:43.000
+barrier of entry.
 
-00:06:27.720 --> 00:06:32.340
- a lot. If someone wants to disagree with that way of doing things, if they can offer an
+00:03:43.000 --> 00:03:47.060
+So both on the using PHP side and
+also contributing to PHP side, I
 
-00:06:32.340 --> 00:06:36.400
- alternate implementation, that's a really good argument. If all they do is whine about
+00:03:47.060 --> 00:03:50.000
+tried to keep the barrier
+of entry really low.
 
-00:06:36.400 --> 00:06:40.880
- it, that's a really bad argument and chances are that the implementation will win, even
+00:03:50.000 --> 00:03:53.300
+It does not take much, even today,
+to get a CVS account in the PHP
 
-00:06:40.880 --> 00:06:45.800
- though it may not be the best way of doing things. There's code. It sort of works. That's
+00:03:53.300 --> 00:03:54.000
+project.
 
-00:06:45.800 --> 00:06:53.080
- what we go with. That's always been the default. It doesn't always lead to consistency, but
+00:03:54.000 --> 00:03:58.000
+Source provision control is a wonderful
+thing. It doesn't really matter
 
-00:06:53.080 --> 00:06:58.600
- it does lead to getting the features and actually being able to do something, being able to
+00:03:58.000 --> 00:04:01.000
+how bad the initial patch
+is from some contributor.
 
-00:06:58.600 --> 00:07:03.800
- connect to this type of database, even though it may not be the best way of doing it, at
+00:04:01.000 --> 00:04:05.460
+We can always fix it. Much rather
+welcome new contributors and guide
 
-00:07:03.800 --> 00:07:09.200
- least it gets you there. That's always been what PHP is about, is solving the problem.
+00:04:05.460 --> 00:04:09.000
+them along and get them to
+be productive and useful.
 
-00:07:09.200 --> 00:07:12.720
- We'd rather have an ugly feature than not having the feature at all.
+00:04:09.000 --> 00:04:13.000
+Then yell at them for
+having a bad initial patch.
 
+00:04:13.000 --> 00:04:17.000
+From the outside,
+you look like a well-oiled machine.
+
+00:04:17.000 --> 00:04:21.740
+It's a well-oiled machine that
+accomplishes things more effectively
+
+00:04:21.740 --> 00:04:24.000
+than a commercial organization.
+
+00:04:24.000 --> 00:04:29.000
+But at the same time, it's a
+band of brothers to some degree.
+
+00:04:29.000 --> 00:04:32.000
+We have close to 1,400
+people with CVS accounts,
+
+00:04:32.000 --> 00:04:37.000
+which means those people can all
+commit to some part of the repository,
+
+00:04:37.000 --> 00:04:42.000
+either PHP, Pear, Pecl, the
+documentation tree, anywhere in there.
+
+00:04:42.000 --> 00:04:44.000
+Now, they're not all
+active, obviously.
+
+00:04:44.000 --> 00:04:48.400
+We probably have maybe slightly
+over half the people have committed
+
+00:04:48.400 --> 00:04:52.000
+something in the
+last year and a half.
+
+00:04:52.000 --> 00:04:54.909
+There's no management of these
+people, really. They sort of
+
+00:04:54.909 --> 00:04:57.000
+self-organize into smaller groups.
+
+00:04:57.000 --> 00:05:00.914
+It's impossible to manage 1,400
+people, obviously, especially when
+
+00:05:00.914 --> 00:05:02.000
+they're volunteers
+
+00:05:02.000 --> 00:05:06.880
+and they're not actually going to
+show up to a meeting or to read their
+
+00:05:06.880 --> 00:05:08.000
+email or whatever.
+
+00:05:08.000 --> 00:05:12.000
+But they self-organize around
+what they're interested in.
+
+00:05:12.000 --> 00:05:15.000
+We have documentation teams
+for the various languages.
+
+00:05:15.000 --> 00:05:17.680
+There's a big French documentation
+team that just worry about the
+
+00:05:17.680 --> 00:05:19.000
+French translation
+of the documentation.
+
+00:05:19.000 --> 00:05:24.000
+There's a Japanese translation team,
+a big group of core documenters.
+
+00:05:24.000 --> 00:05:28.000
+And those guys organize themselves.
+
+00:05:28.000 --> 00:05:31.780
+There's no big chief of this whole
+thing. I don't tell people what to
+
+00:05:31.780 --> 00:05:33.000
+do. I can't.
+
+00:05:33.000 --> 00:05:35.000
+They're not going to listen to me.
+Why would they listen to me?
+
+00:05:35.000 --> 00:05:40.000
+They do what they're interested in.
+That's the only way volunteers work.
+
+00:05:40.000 --> 00:05:43.000
+Then there's the Pecl guys
+that build Pecl extensions.
+
+00:05:43.000 --> 00:05:47.400
+Generally, that's sort of where we
+test out new extensions and bring in
+
+00:05:47.400 --> 00:05:48.000
+certain ones.
+
+00:05:48.000 --> 00:05:52.780
+Like in PHP 5.1, we brought in the
+JSON extension, which started its
+
+00:05:52.780 --> 00:05:54.000
+life in Pecl.
+
+00:05:54.000 --> 00:06:00.000
+Next may be OAuth or some of the
+others that are big right now.
+
+00:06:00.000 --> 00:06:05.000
+That's sort of how new features
+and new things eventually creep in.
+
+00:06:05.000 --> 00:06:09.000
+They live outside of the core tree
+and they get enough penetration.
+
+00:06:09.000 --> 00:06:10.000
+There are enough
+people to install them.
+
+00:06:10.000 --> 00:06:12.990
+We see Linux distros pulling them
+in. In their core version of PHP,
+
+00:06:12.990 --> 00:06:14.000
+they pull in some of these things.
+
+00:06:14.000 --> 00:06:17.490
+We sort of look at what's happening
+out there and that happens, but
+
+00:06:17.490 --> 00:06:20.000
+there's no real
+management of that either.
+
+00:06:20.000 --> 00:06:24.770
+It's a meritocracy. Code speaks.
+If you write a patch or you write a
+
+00:06:24.770 --> 00:06:28.000
+piece of code to implement
+a feature, that says a lot.
+
+00:06:28.000 --> 00:06:31.640
+If someone wants to disagree with
+that way of doing things, if they can
+
+00:06:31.640 --> 00:06:35.000
+offer an alternate implementation,
+that's a really good argument.
+
+00:06:35.000 --> 00:06:38.000
+If all they do is whine about it,
+that's a really bad argument.
+
+00:06:38.000 --> 00:06:41.420
+Chances are that the implementation
+will win, even though it may not be
+
+00:06:41.420 --> 00:06:43.000
+the best way of doing things.
+
+00:06:43.000 --> 00:06:48.230
+There's code. It sort of works.
+That's what we go with. That's always
+
+00:06:48.230 --> 00:06:50.000
+been the default.
+
+00:06:50.000 --> 00:06:55.250
+It doesn't always lead to consistency,
+but it does lead to getting the
+
+00:06:55.250 --> 00:06:58.000
+features and actually
+being able to do something.
+
+00:06:58.000 --> 00:07:01.510
+Being able to connect to this type
+of database, even though it may not
+
+00:07:01.510 --> 00:07:05.000
+be the best way of doing it,
+at least it gets you there.
+
+00:07:05.000 --> 00:07:09.000
+That's always been what PHP is
+about, is solving the problem.
+
+00:07:09.000 --> 00:07:12.840
+we'd rather have an ugly feature
+than not having the feature at all.
