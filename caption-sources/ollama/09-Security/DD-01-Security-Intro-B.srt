@@ -1,0 +1,865 @@
+1
+00:00:00,000 --> 00:00:04,020
+So it's always fun to talk about
+security, because the question is, is
+
+2
+00:00:04,020 --> 00:00:10,000
+you, and what does security mean to
+you, and what does it mean to me?
+
+3
+00:00:10,000 --> 00:00:13,070
+And whenever you're thinking about
+security, you've got to figure out
+
+4
+00:00:13,070 --> 00:00:18,480
+sort of who is out to get you,
+and why are they out to get you.
+
+5
+00:00:18,480 --> 00:00:23,360
+And for us average people, we are so
+boring, that literally pretty much
+
+6
+00:00:23,360 --> 00:00:24,400
+the only thing
+
+7
+00:00:24,400 --> 00:00:30,140
+the world wants from us, is they want
+to steal our credit card numbers,
+
+8
+00:00:30,140 --> 00:00:31,600
+and then buy stuff
+
+9
+00:00:31,600 --> 00:00:34,910
+with them for just a couple of
+days before the credit card company
+
+10
+00:00:34,910 --> 00:00:35,840
+shuts them down.
+
+11
+00:00:35,840 --> 00:00:39,210
+Now if you're running for public
+office, there's a whole bunch of your
+
+12
+00:00:39,210 --> 00:00:40,320
+opponents that are going
+
+13
+00:00:40,320 --> 00:00:44,400
+to want to break into your email,
+and that happens, right?
+
+14
+00:00:44,400 --> 00:00:45,760
+Those kind of shenanigans happen.
+
+15
+00:00:45,760 --> 00:00:48,710
+So if you're interesting, or influential,
+or running for public office,
+
+16
+00:00:48,710 --> 00:00:49,560
+you have a different
+
+17
+00:00:49,560 --> 00:00:54,000
+problem than if you're just
+kind of a mere civilian like us.
+
+18
+00:00:54,000 --> 00:00:58,840
+And so at the end of the day, you
+can worry about security, and you can
+
+19
+00:00:58,840 --> 00:01:00,360
+kind of wear tinfoil
+
+20
+00:01:00,360 --> 00:01:04,050
+clothing, or something, but at the
+end of the day, you and I are so
+
+21
+00:01:04,050 --> 00:01:05,160
+boring that nobody
+
+22
+00:01:05,160 --> 00:01:06,640
+really cares.
+
+23
+00:01:06,640 --> 00:01:11,200
+But it's good to assume that
+they're out to get you, right?
+
+24
+00:01:11,200 --> 00:01:14,100
+That you try to be as secure as
+you can, and be aware of your
+
+25
+00:01:14,100 --> 00:01:15,680
+environment, and be as secure
+
+26
+00:01:15,680 --> 00:01:21,540
+as you possibly can with your information,
+and with your communications.
+
+27
+00:01:21,540 --> 00:01:24,240
+So who is out to get us?
+
+28
+00:01:24,240 --> 00:01:26,860
+Well, the government.
+
+29
+00:01:26,860 --> 00:01:29,480
+So now we're going to actually
+turn the tables, right?
+
+30
+00:01:29,480 --> 00:01:32,720
+In the very first lecture,
+we were the good guys.
+
+31
+00:01:32,720 --> 00:01:36,030
+The good guys were the ones who were
+trying to break the cartel free,
+
+32
+00:01:36,030 --> 00:01:36,880
+and the bad guys
+
+33
+00:01:36,880 --> 00:01:39,910
+were the ones who were trying to
+hide their bad messages, and the
+
+34
+00:01:39,910 --> 00:01:40,960
+government were the
+
+35
+00:01:40,960 --> 00:01:45,500
+good guys in Bletchley Park, and
+they broke the codes, and they saved
+
+36
+00:01:45,500 --> 00:01:47,320
+Western civilization.
+
+37
+00:01:47,320 --> 00:01:48,920
+Yay, good guys.
+
+38
+00:01:48,920 --> 00:01:54,750
+Well now, we're the Germans,
+we're the Japanese, we're trying to
+
+39
+00:01:54,750 --> 00:01:58,600
+communicate, people are watching,
+
+40
+00:01:58,600 --> 00:01:59,600
+and guess what?
+
+41
+00:01:59,600 --> 00:02:00,960
+It's the same people.
+
+42
+00:02:00,960 --> 00:02:04,960
+The government's most likely
+interested in what you're doing.
+
+43
+00:02:04,960 --> 00:02:08,600
+Again, most of us are so boring the
+government doesn't really care at
+
+44
+00:02:08,600 --> 00:02:10,080
+all, but the government
+
+45
+00:02:10,080 --> 00:02:13,660
+has probably the best security
+breaking equipment on the planet right
+
+46
+00:02:13,660 --> 00:02:15,840
+now, better than the criminals,
+
+47
+00:02:15,840 --> 00:02:19,160
+and so it's just an interesting
+flip of the model, right?
+
+48
+00:02:19,160 --> 00:02:23,720
+Where now we are trying to communicate,
+and the government with all of
+
+49
+00:02:23,720 --> 00:02:24,920
+their bombas and
+
+50
+00:02:24,920 --> 00:02:30,242
+little rotating devices sitting in
+some warehouse somewhere that we
+
+51
+00:02:30,242 --> 00:02:30,640
+don't
+
+52
+00:02:30,640 --> 00:02:32,080
+know is taking our
+
+53
+00:02:32,080 --> 00:02:37,670
+private communications, and they're
+trying to break them, and we are in
+
+54
+00:02:37,670 --> 00:02:38,660
+a war trying
+
+55
+00:02:38,660 --> 00:02:42,110
+to make our communications more and
+more secure, while the government
+
+56
+00:02:42,110 --> 00:02:43,080
+says, "Whoa, we have
+
+57
+00:02:43,080 --> 00:02:47,840
+to invent like electronic computers,
+because we have to have bigger
+
+58
+00:02:47,840 --> 00:02:49,320
+computers, because
+
+59
+00:02:49,320 --> 00:02:52,350
+the people, us good guys now who
+are doing the encrypting, we are
+
+60
+00:02:52,350 --> 00:02:53,440
+trying to come up with
+
+61
+00:02:53,440 --> 00:02:57,320
+more and more clever ways to encrypt,
+and the government has to keep
+
+62
+00:02:57,320 --> 00:03:00,280
+coming up with ways to decrypt."
+
+63
+00:03:00,280 --> 00:03:04,510
+And you could cast this as criminals
+versus good folks, you could cast
+
+64
+00:03:04,510 --> 00:03:05,680
+it as governments
+
+65
+00:03:05,680 --> 00:03:07,080
+versus governments.
+
+66
+00:03:07,080 --> 00:03:11,160
+At the end of the day, it's an arms
+race, and it's rather symmetric as
+
+67
+00:03:11,160 --> 00:03:13,200
+to which side you're on, right?
+
+68
+00:03:13,200 --> 00:03:16,530
+We started out with the people
+trying to hide the information, we're
+
+69
+00:03:16,530 --> 00:03:17,840
+the bad guys, and now
+
+70
+00:03:17,840 --> 00:03:19,120
+we're the good guys.
+
+71
+00:03:19,120 --> 00:03:20,120
+Why are we the good guys?
+
+72
+00:03:20,120 --> 00:03:21,120
+Because it's us.
+
+73
+00:03:21,120 --> 00:03:24,320
+As soon as we decide it's us,
+we're the good guys.
+
+74
+00:03:24,320 --> 00:03:29,697
+Here's a little picture I took a
+couple of years ago when I visited
+
+75
+00:03:29,697 --> 00:03:30,420
+Bletchley
+
+76
+00:03:30,420 --> 00:03:31,220
+Park.
+
+77
+00:03:31,220 --> 00:03:37,330
+This actually led to the video a year
+and a half later, and in this, my
+
+78
+00:03:37,330 --> 00:03:38,880
+friend who works
+
+79
+00:03:38,880 --> 00:03:43,110
+at the Open University, who also
+does massively open online courses,
+
+80
+00:03:43,110 --> 00:03:45,100
+that's Joel. He's now retired.
+
+81
+00:03:45,100 --> 00:03:50,040
+He's the tour guide there, and a
+dear and personal friend, and another
+
+82
+00:03:50,040 --> 00:03:51,040
+of my dear and
+
+83
+00:03:51,040 --> 00:03:54,620
+personal friends whose face
+you can't see is right here.
+
+84
+00:03:54,620 --> 00:03:55,960
+His name is Chuck.
+
+85
+00:03:55,960 --> 00:04:00,850
+He currently works at Shazam in
+London, and he and I just got away for
+
+86
+00:04:00,850 --> 00:04:02,060
+the weekend and
+
+87
+00:04:02,060 --> 00:04:05,870
+went up to Bletchley Park and took
+a tour, just a little interesting
+
+88
+00:04:05,870 --> 00:04:06,920
+connection I sort
+
+89
+00:04:06,920 --> 00:04:09,900
+of mentioned in a previous
+lecture about The Matrix.
+
+90
+00:04:09,900 --> 00:04:14,520
+So you notice that Chuck here is
+wearing a jacket from the movie Matrix.
+
+91
+00:04:14,520 --> 00:04:19,960
+I mentioned he was the one that
+wrote the hacking scene with Trinity.
+
+92
+00:04:19,960 --> 00:04:20,960
+So here we all are together.
+
+93
+00:04:20,960 --> 00:04:24,400
+We're at Bletchley Park,
+Alan Turing had an office in this.
+
+94
+00:04:24,400 --> 00:04:27,480
+This is one of Alan Turing's
+offices at Bletchley Park.
+
+95
+00:04:27,480 --> 00:04:30,200
+Here's Joel,
+open teaching and learning.
+
+96
+00:04:30,200 --> 00:04:35,640
+Here is Chuck, worked on The Matrix,
+and here's Trinity, right?
+
+97
+00:04:35,640 --> 00:04:38,810
+Except that now Trinity's our enemy
+instead of our friend, although in
+
+98
+00:04:38,810 --> 00:04:39,600
+the movie we are
+
+99
+00:04:39,600 --> 00:04:43,940
+rooting for Trinity, but we are the
+ones trying to protect what we're
+
+100
+00:04:43,940 --> 00:04:45,640
+doing from the Trinities
+
+101
+00:04:45,640 --> 00:04:46,640
+of the world.
+
+102
+00:04:46,640 --> 00:04:49,880
+We're the good guys now,
+and Trinity is the bad gal, okay?
+
+103
+00:04:49,880 --> 00:04:53,250
+She's the bad lady trying to break
+into our stuff, and we're protecting
+
+104
+00:04:53,250 --> 00:04:55,240
+ourselves against Trinity.
+
+105
+00:04:55,240 --> 00:04:59,400
+So tables have
+completely turned, okay?
+
+106
+00:04:59,400 --> 00:05:04,160
+So before we go too far, you know,
+you'll run into your organizations
+
+107
+00:05:04,160 --> 00:05:05,360
+with lots of people
+
+108
+00:05:05,360 --> 00:05:07,320
+who are like security experts.
+
+109
+00:05:07,320 --> 00:05:13,430
+And I find security experts generally
+very annoying, because they like
+
+110
+00:05:13,430 --> 00:05:14,640
+think they're
+
+111
+00:05:14,640 --> 00:05:18,000
+smarter than they are.
+
+112
+00:05:18,000 --> 00:05:22,090
+Security experts have this theory
+that more security is better, and the
+
+113
+00:05:22,090 --> 00:05:25,440
+reality is that perfect
+security is unachievable.
+
+114
+00:05:25,440 --> 00:05:29,970
+If you want perfect security, like
+lock yourself in a room and whisper
+
+115
+00:05:29,970 --> 00:05:31,680
+to somebody, "Oh, wait
+
+116
+00:05:31,680 --> 00:05:35,375
+a sec," and then the guard will
+come in and hear you or whatever,
+
+117
+00:05:35,375 --> 00:05:35,830
+there'll
+
+118
+00:05:35,830 --> 00:05:37,040
+be a microphone.
+
+119
+00:05:37,040 --> 00:05:40,350
+So the notion that perfect security
+and that your company can spend
+
+120
+00:05:40,350 --> 00:05:41,400
+more and more and more
+
+121
+00:05:41,400 --> 00:05:45,280
+money of its budget on security just
+because the security expert thinks
+
+122
+00:05:45,280 --> 00:05:48,920
+that you should is
+really kind of a fallacy.
+
+123
+00:05:48,920 --> 00:05:52,610
+Security is a cost-benefit analysis,
+and so if you think of credit card
+
+124
+00:05:52,610 --> 00:05:55,440
+companies, you know,
+"What's the security of this number?
+
+125
+00:05:55,440 --> 00:05:59,440
+I won't show you the number,
+but what if I lose this number?
+
+126
+00:05:59,440 --> 00:06:00,720
+What's the consequences?"
+
+127
+00:06:00,720 --> 00:06:03,360
+I've had many credit cards
+that got compromised.
+
+128
+00:06:03,360 --> 00:06:05,520
+I don't exactly know how.
+
+129
+00:06:05,520 --> 00:06:08,590
+They've got software inside of the
+computer companies that catches,
+
+130
+00:06:08,590 --> 00:06:09,400
+like when all of a
+
+131
+00:06:09,400 --> 00:06:12,300
+sudden I live in Michigan and a
+bunch of charges at the New Jersey
+
+132
+00:06:12,300 --> 00:06:13,560
+Walmart are showing up and
+
+133
+00:06:13,560 --> 00:06:15,320
+I never got on a plane.
+
+134
+00:06:15,320 --> 00:06:19,940
+I'm amazed at how rare it is that
+your identity actually gets lost
+
+135
+00:06:19,940 --> 00:06:21,120
+permanently.
+
+136
+00:06:21,120 --> 00:06:25,000
+So I'm really impressed with
+how the banks are capable.
+
+137
+00:06:25,000 --> 00:06:27,520
+And so they have this number that
+makes it real convenient for us to
+
+138
+00:06:27,520 --> 00:06:27,880
+buy.
+
+139
+00:06:27,880 --> 00:06:31,930
+We can type it into a web form, we
+can do all these things, and one in
+
+140
+00:06:31,930 --> 00:06:33,000
+a zillion times
+
+141
+00:06:33,000 --> 00:06:36,960
+it gets compromised,
+and so they lose 50 bucks.
+
+142
+00:06:36,960 --> 00:06:39,320
+But billions of dollars
+of commerce happen.
+
+143
+00:06:39,320 --> 00:06:42,080
+So there is always a
+security versus cost.
+
+144
+00:06:42,080 --> 00:06:46,690
+If basically for me to use this
+credit card, I had to have sort of a
+
+145
+00:06:46,690 --> 00:06:48,240
+personal guard from
+
+146
+00:06:48,240 --> 00:06:53,130
+the company with me all the time,
+it'd be very expensive for me to buy
+
+147
+00:06:53,130 --> 00:06:54,320
+stuff on Amazon
+
+148
+00:06:54,320 --> 00:06:55,440
+and have it shipped to my house.
+
+149
+00:06:55,440 --> 00:07:01,970
+And so understand that when you
+start getting into conversations with
+
+150
+00:07:01,970 --> 00:07:04,880
+security, professionals,
+
+151
+00:07:04,880 --> 00:07:07,910
+sometimes they're the kind that
+understand that security is naturally
+
+152
+00:07:07,910 --> 00:07:09,040
+imperfect and everything
+
+153
+00:07:09,040 --> 00:07:13,320
+is a cost-benefit analysis, rather
+than more security is always better.
+
+154
+00:07:13,320 --> 00:07:15,360
+So more is not always better.
+
+155
+00:07:15,360 --> 00:07:18,470
+That's just my little speech about
+security in case you get stuck in a
+
+156
+00:07:18,470 --> 00:07:22,280
+conversation with some
+pompous security expert.
+
+157
+00:07:22,280 --> 00:07:23,900
+They're mostly pompous.
+
+158
+00:07:23,900 --> 00:07:28,130
+So database administrator pompous
+too, but hope you're not a database
+
+159
+00:07:28,130 --> 00:07:29,520
+administrator security
+
+160
+00:07:29,520 --> 00:07:30,840
+expert.
+
+161
+00:07:30,840 --> 00:07:35,600
+But the best security experts that
+I've ever met are the ones that
+
+162
+00:07:35,600 --> 00:07:37,360
+understand this, and
+
+163
+00:07:37,360 --> 00:07:42,660
+they can characterize every issue
+in terms of a cost-benefit analysis,
+
+164
+00:07:42,660 --> 00:07:43,880
+and then you know
+
+165
+00:07:43,880 --> 00:07:46,780
+that you've run into one
+that's really smart and bright.
+
+166
+00:07:46,780 --> 00:07:50,690
+So the terminology that we're going
+to use for the rest of the segments
+
+167
+00:07:50,690 --> 00:07:51,880
+of this lecture,
+
+168
+00:07:51,880 --> 00:07:55,320
+you're going to be solving
+two basic problems.
+
+169
+00:07:55,320 --> 00:08:01,590
+One is confidentiality, and the
+confidentiality is the leakage of
+
+170
+00:08:01,590 --> 00:08:03,160
+information.
+
+171
+00:08:03,160 --> 00:08:08,270
+So if I was to want to send this
+credit card number to one of you
+
+172
+00:08:08,270 --> 00:08:10,760
+watching right now without
+
+173
+00:08:10,760 --> 00:08:15,520
+the rest of you seeing my credit
+card number, the mere revealing of
+
+174
+00:08:15,520 --> 00:08:17,000
+that information is
+
+175
+00:08:17,000 --> 00:08:18,220
+the problem.
+
+176
+00:08:18,220 --> 00:08:22,460
+So I want to come up with a way to
+send it to you so that no one except
+
+177
+00:08:22,460 --> 00:08:23,500
+the one person
+
+178
+00:08:23,500 --> 00:08:25,600
+that I want to see it gets it.
+
+179
+00:08:25,600 --> 00:08:27,640
+That's confidentiality.
+
+180
+00:08:27,640 --> 00:08:34,480
+The other problem is one of integrity,
+and that is in a sense knowing
+
+181
+00:08:34,480 --> 00:08:36,200
+that A, that the
+
+182
+00:08:36,200 --> 00:08:40,810
+information that you've got comes
+from who you thought it came from,
+
+183
+00:08:40,810 --> 00:08:42,280
+and B, that it wasn't
+
+184
+00:08:42,280 --> 00:08:44,560
+modified on the way.
+
+185
+00:08:44,560 --> 00:08:48,800
+So there are things like digital
+signatures that sort of fall into this
+
+186
+00:08:48,800 --> 00:08:49,800
+category, and
+
+187
+00:08:49,800 --> 00:08:51,560
+other mechanisms that
+we'll talk about.
+
+188
+00:08:51,560 --> 00:08:56,660
+So these two themes of confidentiality
+and integrity will run through
+
+189
+00:08:56,660 --> 00:08:57,760
+the rest of the
+
+190
+00:08:57,760 --> 00:09:00,580
+lectures that we have
+on security, okay?
+
+191
+00:09:00,580 --> 00:09:03,660
+So coming up next, we're going
+to start diving right in.

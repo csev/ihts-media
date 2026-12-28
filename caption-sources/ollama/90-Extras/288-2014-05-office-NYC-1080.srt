@@ -1,0 +1,217 @@
+1
+00:00:00,000 --> 00:00:04,060
+Hello everybody, this is Dr. Chuck.
+We are in New York City. We are at
+
+2
+00:00:04,060 --> 00:00:10,040
+the largest ever office hours on
+like 7th Street and 38th, right?
+
+3
+00:00:10,040 --> 00:00:12,670
+Oh yeah, you can take a picture.
+That's okay, you can take a picture
+
+4
+00:00:12,670 --> 00:00:16,140
+too. Oh, that's right, I keep thinking
+I should have you guys film it
+
+5
+00:00:16,140 --> 00:00:17,040
+yourselves.
+
+6
+00:00:17,040 --> 00:00:21,040
+We need a camera people, but okay,
+here we go. So, so we'll just say hi.
+
+7
+00:00:21,040 --> 00:00:24,620
+Hi, I'm Dustin. It's my first
+Coursera course and I'm here to just
+
+8
+00:00:24,620 --> 00:00:26,040
+learn something new.
+
+9
+00:00:26,040 --> 00:00:29,770
+Cool. Hi, I'm Carmen. It's my first
+Coursera course and I'm here to
+
+10
+00:00:29,770 --> 00:00:31,040
+learn the program.
+
+11
+00:00:31,040 --> 00:00:36,340
+Okay. Hi, I'm Katie. I'm taking a
+couple Coursera classes and thrilled
+
+12
+00:00:36,340 --> 00:00:37,040
+to be here.
+
+13
+00:00:37,040 --> 00:00:41,040
+Hi, I'm Marc and this is the first
+one that I really hope to complete.
+
+14
+00:00:41,040 --> 00:00:43,040
+Good, I hope you complete as well.
+
+15
+00:00:43,040 --> 00:00:45,980
+Right, and I do look forward to
+working with Chuck and collaborating
+
+16
+00:00:45,980 --> 00:00:47,040
+with my colleagues.
+
+17
+00:00:47,040 --> 00:00:50,680
+Cool. Hi, I'm Benesh. I've lost count
+of how many Coursera classes I've
+
+18
+00:00:50,680 --> 00:00:54,040
+taken, but it's been fun to
+have the instructor here.
+
+19
+00:00:54,040 --> 00:00:59,200
+Cool. Hi, my name is Anna. Hello
+from Russia and thanks Dr. Chuck for
+
+20
+00:00:59,200 --> 00:01:00,040
+everything.
+
+21
+00:01:00,040 --> 00:01:04,350
+We've had many people from Russia
+in the course. Hi, I'm Hamid. I will
+
+22
+00:01:04,350 --> 00:01:06,040
+be a future Coursera student.
+
+23
+00:01:06,040 --> 00:01:09,040
+Okay, welcome to the class.
+Good luck. In the future.
+
+24
+00:01:09,040 --> 00:01:12,340
+Hi, I'm Rodney. This is my first
+Coursera course. I'm trying to master
+
+25
+00:01:12,340 --> 00:01:13,040
+in Python.
+
+26
+00:01:13,040 --> 00:01:16,880
+Okay. Hi, I'm Shannon. It's also
+my first Coursera course and I'm
+
+27
+00:01:16,880 --> 00:01:18,040
+excited to start it.
+
+28
+00:01:18,040 --> 00:01:22,520
+Okay. Hi, I'm Brian. I just want
+to learn some coding. Okay, Brian,
+
+29
+00:01:22,520 --> 00:01:24,040
+welcome to the class.
+
+30
+00:01:24,040 --> 00:01:27,920
+Hi, I'm Alitra and I've been with
+Coursera for two years. Yeah, yeah,
+
+31
+00:01:27,920 --> 00:01:30,040
+you were in my very first class.
+
+32
+00:01:30,040 --> 00:01:32,040
+Yes. Yeah, welcome.
+
+33
+00:01:32,040 --> 00:01:37,010
+Yes, I am Michael. It's my first
+Coursera course and I hope that this
+
+34
+00:01:37,010 --> 00:01:39,040
+is going to be a lot of fun.
+
+35
+00:01:39,040 --> 00:01:42,120
+But you're also a teacher, right?
+I'm a teacher. What do you teach? I
+
+36
+00:01:42,120 --> 00:01:43,040
+teach biology.
+
+37
+00:01:43,040 --> 00:01:46,820
+You like high school? High school,
+middle school. Okay, so you got to
+
+38
+00:01:46,820 --> 00:01:48,040
+find like the football coach
+
+39
+00:01:48,040 --> 00:01:52,040
+and get your football coach to
+teach Python. Right. Of course.
+
+40
+00:01:52,040 --> 00:01:57,040
+Hi, I'm Chris. This is my 14th
+or 15th MOOC. Holy mackerel.
+
+41
+00:01:57,040 --> 00:02:01,040
+I just wanted to do a meetup because
+the professor is so cool. Thanks.
+
+42
+00:02:01,040 --> 00:02:07,290
+Hi, I'm Shem. This is my first
+Coursera course. I work in IT and after
+
+43
+00:02:07,290 --> 00:02:09,040
+speaking with all these
+beautiful people here,
+
+44
+00:02:09,040 --> 00:02:13,040
+I'm so excited.
+Here I come programming.
+
+45
+00:02:13,040 --> 00:02:21,040
+Okay, so thanks everybody. Okay,
+well, we'll see everybody online.
+
+46
+00:02:21,040 --> 00:02:25,330
+Next week we'll be in Miami, Miami
+Beach, Florida. So we'll see you in
+
+47
+00:02:25,330 --> 00:02:26,040
+Miami.

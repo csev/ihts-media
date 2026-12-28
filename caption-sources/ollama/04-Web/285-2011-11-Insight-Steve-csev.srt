@@ -1,0 +1,889 @@
+1
+00:00:00,000 --> 00:00:03,600
+Hello, and welcome to
+Conversations with Computing.
+
+2
+00:00:03,600 --> 00:00:06,270
+In this column, I take a look at
+some of the second-order effects of
+
+3
+00:00:06,270 --> 00:00:09,800
+the technology that Steve Jobs
+produced throughout his career,
+
+4
+00:00:09,800 --> 00:00:13,690
+and how those technologies from
+Apple and Next often served as an
+
+5
+00:00:13,690 --> 00:00:17,860
+inspiration to many of the early
+innovators in the internet and World
+
+6
+00:00:17,860 --> 00:00:19,100
+Wide Web.
+
+7
+00:00:19,100 --> 00:00:22,920
+I found out that we'd lost Steve
+Jobs on the evening of October 5th,
+
+8
+00:00:22,920 --> 00:00:26,900
+right in the middle of a lecture on
+using regular expressions in Python.
+
+9
+00:00:26,900 --> 00:00:30,700
+I was recording the lecture
+for a later podcast.
+
+10
+00:00:30,700 --> 00:00:33,180
+Because you might want to go down the
+nerd rabbit hole later, and that's
+
+11
+00:00:33,180 --> 00:00:36,200
+okay. There's nothing wrong with
+avoiding the nerd rabbit hole.
+
+12
+00:00:36,200 --> 00:00:41,100
+But this is a nerdy thing.
+It's extremely nerdy.
+
+13
+00:00:41,100 --> 00:00:44,900
+I think it's awesome.
+
+14
+00:00:44,900 --> 00:01:01,200
+A nerdy announcement?
+
+15
+00:01:01,200 --> 00:01:04,840
+The very next week, in the same
+classroom, I was giving my lecture on
+
+16
+00:01:04,840 --> 00:01:08,700
+the inside story of the history of
+the internet and the World Wide Web,
+
+17
+00:01:08,700 --> 00:01:11,900
+sharing some of my interviews
+with early pioneers.
+
+18
+00:01:11,900 --> 00:01:15,620
+As I gave the lecture and watched
+my video interviews thinking about
+
+19
+00:01:15,620 --> 00:01:16,400
+Steve Jobs,
+
+20
+00:01:16,400 --> 00:01:20,990
+I began to realize how important
+Apple and Next technology was to those
+
+21
+00:01:20,990 --> 00:01:22,500
+early innovators.
+
+22
+00:01:22,500 --> 00:01:26,740
+In some ways, the very existence
+of those technologies helped propel
+
+23
+00:01:26,740 --> 00:01:29,500
+the internet and web
+revolution forward.
+
+24
+00:01:29,500 --> 00:01:33,690
+In my 1999 interview with Robert Cailliau, the co-inventor of the World
+
+25
+00:01:33,690 --> 00:01:34,400
+Wide Web,
+
+26
+00:01:34,400 --> 00:01:38,410
+we are sitting in his office by the
+Next cube that ran the very first
+
+27
+00:01:38,410 --> 00:01:39,400
+web server.
+
+28
+00:01:39,400 --> 00:01:42,590
+As Robert describes how the next-step
+development environment allowed
+
+29
+00:01:42,590 --> 00:01:47,500
+them to quickly build prototype
+versions of a web browser in 1990,
+
+30
+00:01:47,500 --> 00:01:51,530
+you get the sense that their next
+hardware and software was very much
+
+31
+00:01:51,530 --> 00:01:54,800
+an equal partner in their
+early visions of the web.
+
+32
+00:01:54,800 --> 00:01:58,410
+Obviously, the whole of high-energy
+physics has been a sort of
+
+33
+00:01:58,410 --> 00:02:02,800
+miniature information
+society since way back when,
+
+34
+00:02:02,800 --> 00:02:08,080
+as soon as there were networks,
+essentially. Because we have this need
+
+35
+00:02:08,080 --> 00:02:10,800
+for spreading documentation around,
+
+36
+00:02:10,800 --> 00:02:14,800
+we built these things like centralized
+databases. There was CERN, DOC.
+
+37
+00:02:14,800 --> 00:02:17,300
+You could use it, but whatever.
+
+38
+00:02:17,300 --> 00:02:25,140
+We still have a large database of
+high-energy physics articles kept by
+
+39
+00:02:25,140 --> 00:02:26,300
+Stanford,
+
+40
+00:02:26,300 --> 00:02:29,900
+and you could get at it before the
+web by knowing exactly what computer
+
+41
+00:02:29,900 --> 00:02:32,300
+to log into over the network,
+blah, blah, blah, blah.
+
+42
+00:02:32,300 --> 00:02:37,150
+But it was all very difficult.
+When Tim invented the web, I had a
+
+43
+00:02:37,150 --> 00:02:38,800
+separate proposal.
+
+44
+00:02:38,800 --> 00:02:42,850
+I dropped it because Tim's proposal
+ran over the Internet, and that was
+
+45
+00:02:42,850 --> 00:02:44,800
+clearly much more efficient.
+
+46
+00:02:44,800 --> 00:02:50,350
+When the web came, all that necessity
+of knowing which computer to go
+
+47
+00:02:50,350 --> 00:02:53,800
+to, what to say to that computer,
+and so forth, just disappeared.
+
+48
+00:02:53,800 --> 00:02:57,420
+People put up these pages with their
+links, and you could just follow
+
+49
+00:02:57,420 --> 00:03:00,800
+links and get to places where you
+wanted to be and find everything.
+
+50
+00:03:00,800 --> 00:03:04,800
+It was also all in the same format,
+so that was very important, too,
+
+51
+00:03:04,800 --> 00:03:09,800
+that we broke this proprietary
+commercial system of vertical markets,
+
+52
+00:03:09,800 --> 00:03:13,440
+which don't let you get at anything
+except if you stay with this
+
+53
+00:03:13,440 --> 00:03:16,800
+particular company or with
+that particular company.
+
+54
+00:03:16,800 --> 00:03:21,740
+That horizontal split, that cut
+that we made between the browsers on
+
+55
+00:03:21,740 --> 00:03:24,300
+top and the databases at the bottom,
+
+56
+00:03:24,300 --> 00:03:30,140
+was, I think, essential to make it
+useful for us, but also to make it
+
+57
+00:03:30,140 --> 00:03:32,800
+useful for everybody else.
+
+58
+00:03:32,800 --> 00:03:38,270
+That was what it was like in the
+beginning. Tim and I did this all on
+
+59
+00:03:38,270 --> 00:03:43,300
+this next machine
+here in about 1990.
+
+60
+00:03:43,300 --> 00:03:50,910
+The first server was about 1990,
+the end of 1990. The first server in
+
+61
+00:03:50,910 --> 00:03:56,300
+the United States came out
+about a year later at Stanford
+
+62
+00:03:56,300 --> 00:03:59,300
+because of that database that
+I was talking about before.
+
+63
+00:03:59,300 --> 00:04:05,910
+The real problem was that this
+development system is so much better
+
+64
+00:04:05,910 --> 00:04:07,800
+than anything else
+
+65
+00:04:07,800 --> 00:04:14,410
+that porting what we had here to
+any other platform took an order of
+
+66
+00:04:14,410 --> 00:04:16,800
+magnitude more time.
+
+67
+00:04:16,800 --> 00:04:21,040
+For example, every time you clicked
+here, you had another window. Every
+
+68
+00:04:21,040 --> 00:04:24,300
+time you clicked on a diagram,
+you had a diagram in another window.
+
+69
+00:04:24,300 --> 00:04:28,050
+When you clicked on a map, you got
+the map in PostScript, scalable,
+
+70
+00:04:28,050 --> 00:04:30,800
+perfectly printable,
+and so on and so forth.
+
+71
+00:04:30,800 --> 00:04:35,180
+You tried to port that to another
+system, you got berserk. There is a
+
+72
+00:04:35,180 --> 00:04:38,570
+big difference between making an
+editor and something that just puts up
+
+73
+00:04:38,570 --> 00:04:42,300
+a page and you can't
+do anything with it.
+
+74
+00:04:42,300 --> 00:04:49,110
+Our system from 1990 was also the
+editor. It's only after Next stopped
+
+75
+00:04:49,110 --> 00:04:56,920
+making hardware and I had to go back
+from Next to Macintosh that I had
+
+76
+00:04:56,920 --> 00:04:58,300
+to learn HTML.
+
+77
+00:04:58,300 --> 00:05:03,160
+Before, we produced all the
+documentation and the stuff, but we never
+
+78
+00:05:03,160 --> 00:05:10,210
+saw any HTML. We never saw any URLs
+because you linked by saying, "Link
+
+79
+00:05:10,210 --> 00:05:13,300
+this to that,"
+not by typing in a URL.
+
+80
+00:05:13,300 --> 00:05:17,070
+There was a special window you could
+call up in which you could type a
+
+81
+00:05:17,070 --> 00:05:20,300
+URL if you needed to,
+but it wasn't the usual thing.
+
+82
+00:05:20,300 --> 00:05:24,120
+I mean, this navigation bar which
+says HTTP, dah, dah, dah, dah. I
+
+83
+00:05:24,120 --> 00:05:27,690
+learned all that. The hard way
+afterwards that you had to use that
+
+84
+00:05:27,690 --> 00:05:30,300
+because you've lost
+that system, right?
+
+85
+00:05:30,300 --> 00:05:33,910
+Steve Jobs' Next workstations were
+essential to the creation of the
+
+86
+00:05:33,910 --> 00:05:35,300
+earliest web software.
+
+87
+00:05:35,300 --> 00:05:39,970
+Their advanced development environment
+and rich display capabilities
+
+88
+00:05:39,970 --> 00:05:44,190
+led early innovators to think of
+the Internet less as a text only and
+
+89
+00:05:44,190 --> 00:05:47,300
+more as an engaging
+multimedia experience.
+
+90
+00:05:47,300 --> 00:05:51,250
+In my 2007 interview with Paul Kunz who brought up the first web
+
+91
+00:05:51,250 --> 00:05:55,000
+server in the United States on an
+IBM mainframe at the Stanford Linear
+
+92
+00:05:55,000 --> 00:06:00,280
+Accelerator in December 1991, we
+can see that he still has a working
+
+93
+00:06:00,280 --> 00:06:03,300
+color Next workstation
+in his office.
+
+94
+00:06:03,300 --> 00:06:06,910
+When Paul was developing software
+for the IBM mainframe, there were
+
+95
+00:06:06,910 --> 00:06:09,300
+around 20 web servers
+in the entire world.
+
+96
+00:06:09,300 --> 00:06:13,351
+If you wanted a web browser to
+test your server, having a Next
+
+97
+00:06:13,351 --> 00:06:14,070
+workstation
+
+98
+00:06:14,070 --> 00:06:15,300
+was essential.
+
+99
+00:06:15,300 --> 00:06:22,730
+So when I was at CERN in September
+1991, and Tim DeMarnes-Lee dragged
+
+100
+00:06:22,730 --> 00:06:26,300
+me into his office to
+give me a demo of the web.
+
+101
+00:06:26,300 --> 00:06:31,530
+At first I wasn't very interested,
+but when he demonstrated doing a
+
+102
+00:06:31,530 --> 00:06:36,150
+query to a help system database on
+a mainframe, I immediately put two
+
+103
+00:06:36,150 --> 00:06:39,350
+and two together and said, "Well,
+if you can query a help system on a
+
+104
+00:06:39,350 --> 00:06:42,300
+mainframe, you can query a
+database on a mainframe."
+
+105
+00:06:42,300 --> 00:06:46,300
+The database itself had
+about 300,000 entries.
+
+106
+00:06:46,300 --> 00:06:49,810
+And was it heavily used? Was it
+heavily used before you put it on the
+
+107
+00:06:49,810 --> 00:06:51,300
+web and then continued
+to be heavily used?
+
+108
+00:06:51,300 --> 00:06:56,510
+Oh yeah, it was heavily used. People
+had signed up for having computer
+
+109
+00:06:56,510 --> 00:07:01,620
+accounts on the mainframe so they
+could do their queries from all
+
+110
+00:07:01,620 --> 00:07:06,300
+around the world. I think there
+were some 4,000 registered users.
+
+111
+00:07:06,300 --> 00:07:09,320
+So did you have to write it all from
+scratch? I mean, did you write it
+
+112
+00:07:09,320 --> 00:07:12,260
+from the protocol or was there
+software that you reused to make your
+
+113
+00:07:12,260 --> 00:07:13,300
+first web server?
+
+114
+00:07:13,300 --> 00:07:18,300
+Well, I used the CERN server
+software, which was written in C.
+
+115
+00:07:18,300 --> 00:07:22,300
+Unfortunately, we had a C compiler
+on the mainframe at that time.
+
+116
+00:07:22,300 --> 00:07:27,980
+It wasn't very long that we had a
+mainframe of the C compiler, but we
+
+117
+00:07:27,980 --> 00:07:33,490
+had one. So all I had to do was to
+write some extra C code to get the
+
+118
+00:07:33,490 --> 00:07:39,300
+query that the user had made and
+turn it into the database query.
+
+119
+00:07:39,300 --> 00:07:43,300
+Now, wasn't the original
+web server on a Next?
+
+120
+00:07:43,300 --> 00:07:51,691
+All the web software was originally
+developed on the Next computer at
+
+121
+00:07:51,691 --> 00:07:52,300
+CERN.
+
+122
+00:07:52,300 --> 00:07:53,140
+While the web and web technologies
+were gaining traction in the
+
+123
+00:07:53,140 --> 00:07:56,360
+academic and research communities
+who often had access to powerful Unix
+
+124
+00:07:56,360 --> 00:07:59,990
+workstations on their desks, the
+rest of the world was browsing the
+
+125
+00:07:59,990 --> 00:08:03,300
+Internet using the text-oriented
+Gopher clients and servers.
+
+126
+00:08:03,300 --> 00:08:08,500
+In 1993, the National Center for
+Supercomputing Applications at the
+
+127
+00:08:08,500 --> 00:08:13,660
+University of Illinois at Urbana-Champaign
+released NCSA Mosaic. Mosaic
+
+128
+00:08:13,660 --> 00:08:17,390
+was the first graphically rich web
+browser that ran on Unix, Macintosh,
+
+129
+00:08:17,390 --> 00:08:18,300
+and Windows.
+
+130
+00:08:18,300 --> 00:08:22,970
+In my 1997 interview with Larry
+Smarr, he points out that the success
+
+131
+00:08:22,970 --> 00:08:26,870
+of the NCSA Mosaic browser occurred
+in part because of earlier work
+
+132
+00:08:26,870 --> 00:08:30,890
+developing the NCSA Image Library
+to take advantage of the graphics
+
+133
+00:08:30,890 --> 00:08:34,300
+capabilities of early
+Apple Macintosh computers.
+
+134
+00:08:34,300 --> 00:08:40,330
+What we basically did during that
+late East period was to make the
+
+135
+00:08:40,330 --> 00:08:46,810
+world safe for images. What NCSA
+Image did was basically we said we
+
+136
+00:08:46,810 --> 00:08:53,560
+want to build a world of infrastructure
+in which it's as easy to move
+
+137
+00:08:53,560 --> 00:08:58,300
+an image around as
+it is to move a word.
+
+138
+00:08:58,300 --> 00:09:03,290
+That was our design parameters, and
+that's the way we talked about it
+
+139
+00:09:03,290 --> 00:09:07,530
+back then. So that meant we had to
+scale the network, scale the disk
+
+140
+00:09:07,530 --> 00:09:11,300
+drives, scale the compute power,
+we had to go to full color.
+
+141
+00:09:11,300 --> 00:09:16,830
+When the Mac II first came out,
+256 color levels, we got 50 of them.
+
+142
+00:09:16,830 --> 00:09:21,800
+Apple gave us 50 Mac IIs, which
+was like stunning in those days. We
+
+143
+00:09:21,800 --> 00:09:26,460
+were in fact the largest funded
+academic group in the country for the
+
+144
+00:09:26,460 --> 00:09:29,300
+Apple Advanced Technology Group.
+
+145
+00:09:29,300 --> 00:09:33,892
+IBM at that time was telling their
+customers, "You don't need color.
+
+146
+00:09:33,892 --> 00:09:34,230
+We've
+
+147
+00:09:34,230 --> 00:09:39,130
+already provided it, as I said.
+You have four of them, black, white,
+
+148
+00:09:39,130 --> 00:09:42,300
+cyan, and magenta.
+Why would you need more?"
+
+149
+00:09:42,300 --> 00:09:46,520
+So what we did was we took things
+that were on $100,000 computer
+
+150
+00:09:46,520 --> 00:09:50,490
+graphics workstations of image
+processing that medical imaging people
+
+151
+00:09:50,490 --> 00:09:54,800
+used, satellite reconnaissance people
+used, and we took all that, put
+
+152
+00:09:54,800 --> 00:09:58,300
+it into software and
+NCSA Image on the Mac.
+
+153
+00:09:58,300 --> 00:10:01,150
+And so you could just move the
+mouse and do what it would take you,
+
+154
+00:10:01,150 --> 00:10:04,960
+what would have otherwise cost you
+$100,000 to do, and you'd have to be
+
+155
+00:10:04,960 --> 00:10:06,300
+an elite specialist.
+
+156
+00:10:06,300 --> 00:10:09,910
+But again, taking things that elite
+people knew how to do, could afford
+
+157
+00:10:09,910 --> 00:10:12,300
+to do, and making it
+available to the masses.
+
+158
+00:10:12,300 --> 00:10:15,910
+The day after I found out that Steve
+was no longer with us, I happened
+
+159
+00:10:15,910 --> 00:10:18,300
+to have a morning
+meeting in New York City.
+
+160
+00:10:18,300 --> 00:10:21,910
+So I went to the Apple Store in
+Manhattan to get a sense of our
+
+161
+00:10:21,910 --> 00:10:25,400
+collective reaction to the loss of
+such a brilliant visionary who's
+
+162
+00:10:25,400 --> 00:10:27,300
+affected us in so many ways.
+
+163
+00:10:27,300 --> 00:10:31,260
+Hello everybody, this is Chuck.
+I'm here at the Apple Store in
+
+164
+00:10:31,260 --> 00:10:34,300
+Manhattan. I'll show you
+kind of what we're seeing.
+
+165
+00:10:34,300 --> 00:10:39,960
+We're seeing press, we're seeing an
+impromptu memorial for Steve Jobs
+
+166
+00:10:39,960 --> 00:10:45,490
+that's got apples, it's got flowers,
+it's got all kinds of really,
+
+167
+00:10:45,490 --> 00:10:47,300
+really cool stuff.
+
+168
+00:10:47,300 --> 00:10:51,420
+But the crowd seems really quiet.
+There's a media that's interviewing
+
+169
+00:10:51,420 --> 00:10:55,320
+all the people. You can see the
+media there grabbing people off the
+
+170
+00:10:55,320 --> 00:10:57,300
+street and interviewing them.
+
+171
+00:10:57,300 --> 00:11:02,340
+I'm sure they're capturing their
+thoughts. So here we are sort of one
+
+172
+00:11:02,340 --> 00:11:07,300
+day after the passing of Steve Jobs.
+
+173
+00:11:07,300 --> 00:11:11,760
+Throughout his career at Apple and
+next, and then again at Apple, Steve
+
+174
+00:11:11,760 --> 00:11:15,500
+Jobs was never interested in
+the least expensive nor the most
+
+175
+00:11:15,500 --> 00:11:17,300
+profitable technology.
+
+176
+00:11:17,300 --> 00:11:21,090
+He pursued the best and most
+advanced technology. In many of his
+
+177
+00:11:21,090 --> 00:11:25,420
+designs and decisions, he provided
+a roadmap for the entire consumer
+
+178
+00:11:25,420 --> 00:11:27,300
+technology marketplace.
+
+179
+00:11:27,300 --> 00:11:31,630
+It's no wonder that many of us would
+wait with breathless anticipation
+
+180
+00:11:31,630 --> 00:11:34,300
+for each and every
+Apple announcement.
+
+181
+00:11:34,300 --> 00:11:38,300
+They were always an exciting glimpse
+into the future of technology.
+
+182
+00:11:38,300 --> 00:11:42,630
+Over the past 30 years, the products
+that came from Jobs companies were
+
+183
+00:11:42,630 --> 00:11:43,300
+a joy to use.
+
+184
+00:11:43,300 --> 00:11:47,190
+And perhaps more importantly, they
+inspired many innovators to keep
+
+185
+00:11:47,190 --> 00:11:50,300
+their focus on the exciting
+and unexplored future.

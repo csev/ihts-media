@@ -1,0 +1,1253 @@
+1
+00:00:00,000 --> 00:00:03,170
+I think you can see that Tim
+Berners-Lee is a real bright guy with a
+
+2
+00:00:03,170 --> 00:00:03,900
+real strong vision
+
+3
+00:00:03,900 --> 00:00:09,470
+of the future and a real deep
+commitment to the web and the Internet
+
+4
+00:00:09,470 --> 00:00:11,040
+being an agent of
+
+5
+00:00:11,040 --> 00:00:16,570
+change in the world. And I think that
+it's going to continue to be that
+
+6
+00:00:16,570 --> 00:00:19,360
+unless proprietary
+
+7
+00:00:19,360 --> 00:00:24,000
+companies can get an upper hand. So
+it's really incumbent on all of us
+
+8
+00:00:24,000 --> 00:00:25,840
+to protect the freedom
+
+9
+00:00:25,840 --> 00:00:30,210
+of the Internet. Believe me, there
+are organizations that think they
+
+10
+00:00:30,210 --> 00:00:31,940
+should run the Internet and
+
+11
+00:00:31,940 --> 00:00:38,270
+the web. They just are. They never
+have stopped. So we're at the point
+
+12
+00:00:38,270 --> 00:00:40,080
+where the web is all
+
+13
+00:00:40,080 --> 00:00:44,810
+here. It's quite amazing. And before
+we move on, I want to characterize
+
+14
+00:00:44,810 --> 00:00:45,800
+just a little bit
+
+15
+00:00:45,800 --> 00:00:51,990
+about the people you've met so far
+and talk about some of the common
+
+16
+00:00:51,990 --> 00:00:53,640
+things that they
+
+17
+00:00:53,640 --> 00:00:56,540
+have between them. And in a way this,
+I've got the book The Wisdom of
+
+18
+00:00:56,540 --> 00:00:57,320
+Crowds here, one
+
+19
+00:00:57,320 --> 00:01:02,740
+of my favorite books. Each one of
+these people, when you listen to them
+
+20
+00:01:02,740 --> 00:01:03,640
+talk, they would quite
+
+21
+00:01:03,640 --> 00:01:07,070
+often talk about all the other
+people doing all the other work. And
+
+22
+00:01:07,070 --> 00:01:08,280
+they rarely consider
+
+23
+00:01:08,280 --> 00:01:12,190
+themselves in any way heroes. They
+rarely consider themselves as the
+
+24
+00:01:12,190 --> 00:01:13,460
+great innovators.
+
+25
+00:01:13,460 --> 00:01:17,270
+They always see themselves as part
+of a collective curiosity. And there
+
+26
+00:01:17,270 --> 00:01:18,480
+were many things that
+
+27
+00:01:18,480 --> 00:01:24,300
+I haven't told you about that were
+curious explorations that helped
+
+28
+00:01:24,300 --> 00:01:25,600
+inform it. And this
+
+29
+00:01:25,600 --> 00:01:30,610
+was really research. Until sort of
+the late 90s, it was just a question
+
+30
+00:01:30,610 --> 00:01:32,040
+of how to do it.
+
+31
+00:01:32,040 --> 00:01:38,710
+And at some point after the late 90s,
+it switched to what to do with it.
+
+32
+00:01:38,710 --> 00:01:40,440
+And at that point,
+
+33
+00:01:40,440 --> 00:01:45,810
+we have a whole different group of
+people that start really entering
+
+34
+00:01:45,810 --> 00:01:46,920
+the world. And
+
+35
+00:01:46,920 --> 00:01:50,920
+the one that's one of the earlier
+ones and has benefited greatly from
+
+36
+00:01:50,920 --> 00:01:52,120
+it is Jeff Bezos.
+
+37
+00:01:52,120 --> 00:01:57,660
+And he's the founder of Amazon.com.
+And if you listen to Jeff, you will
+
+38
+00:01:57,660 --> 00:01:58,400
+hear that he
+
+39
+00:01:58,400 --> 00:02:01,980
+talks very differently. He comes at
+it from a business perspective. He's
+
+40
+00:02:01,980 --> 00:02:02,840
+not necessarily
+
+41
+00:02:02,840 --> 00:02:04,960
+trying to make the world a worse
+place. He's trying to make the world a
+
+42
+00:02:04,960 --> 00:02:05,600
+better place. The
+
+43
+00:02:05,600 --> 00:02:10,030
+fact that you can get all these
+books like The Next Morning, that's
+
+44
+00:02:10,030 --> 00:02:11,120
+kind of cool. So
+
+45
+00:02:11,120 --> 00:02:14,640
+what Amazon does is really wonderful.
+It's more efficient for society.
+
+46
+00:02:14,640 --> 00:02:15,600
+It's economically
+
+47
+00:02:15,600 --> 00:02:21,280
+beneficial. But he has a profit in
+mind. He is saying this web exists.
+
+48
+00:02:21,280 --> 00:02:22,800
+Browsers exist.
+
+49
+00:02:22,800 --> 00:02:27,950
+Protocols exist. How can I take best
+advantage of it? Richard Wiggins
+
+50
+00:02:27,950 --> 00:02:29,520
+caught up with Jeff
+
+51
+00:02:29,520 --> 00:02:38,600
+in 1997. So just look at how smart
+this guy was in 1997. Everyone else
+
+52
+00:02:38,600 --> 00:02:39,040
+figured this out
+
+53
+00:02:39,040 --> 00:02:44,430
+much later. But Jeff Bezos is a really,
+really bright person. So here's
+
+54
+00:02:44,430 --> 00:02:45,920
+Jeff Bezos. Hi there.
+
+55
+00:02:45,920 --> 00:02:50,210
+Who are you? I'm Jeff Bezos. And
+what is your claim to fame? I'm the
+
+56
+00:02:50,210 --> 00:02:51,600
+founder of Amazon.com.
+
+57
+00:02:51,600 --> 00:02:56,550
+Where did you get an idea for
+Amazon.com? Well, three years ago, I was
+
+58
+00:02:56,550 --> 00:02:57,840
+in New York City
+
+59
+00:02:57,840 --> 00:03:01,340
+working for a quantitative hedge
+fund when I came across the startling
+
+60
+00:03:01,340 --> 00:03:02,160
+statistic that
+
+61
+00:03:02,160 --> 00:03:06,750
+web usage was growing at 2300% a
+year. So I decided I would try and
+
+62
+00:03:06,750 --> 00:03:08,240
+find a business plan
+
+63
+00:03:08,240 --> 00:03:11,660
+that made sense in the context of
+that growth. And I picked books as
+
+64
+00:03:11,660 --> 00:03:12,840
+the first best product
+
+65
+00:03:12,840 --> 00:03:15,640
+to sell online, which are making a
+list of like 20 different products
+
+66
+00:03:15,640 --> 00:03:16,280
+that you might
+
+67
+00:03:16,280 --> 00:03:20,180
+be able to sell. And books were
+great as the first best because books
+
+68
+00:03:20,180 --> 00:03:21,600
+are incredibly unusual
+
+69
+00:03:21,600 --> 00:03:25,000
+in one respect. And that is that
+there are more items in the book
+
+70
+00:03:25,000 --> 00:03:26,120
+category and there
+
+71
+00:03:26,120 --> 00:03:29,560
+are items in any other category by
+far. Music is number two. There are
+
+72
+00:03:29,560 --> 00:03:31,440
+about 200,000 active
+
+73
+00:03:31,440 --> 00:03:34,840
+music CDs at any given time. But in
+the book space, there are more than
+
+74
+00:03:34,840 --> 00:03:36,120
+three million different
+
+75
+00:03:36,120 --> 00:03:39,330
+books worldwide active and in
+print at any given time across all
+
+76
+00:03:39,330 --> 00:03:40,640
+languages. More than
+
+77
+00:03:40,640 --> 00:03:44,240
+one and a half million in English
+alone. So when you have that many
+
+78
+00:03:44,240 --> 00:03:45,720
+items, you can literally
+
+79
+00:03:45,720 --> 00:03:49,710
+build a store online that couldn't
+exist any other way. And that's
+
+80
+00:03:49,710 --> 00:03:50,800
+important right now
+
+81
+00:03:50,800 --> 00:03:55,130
+because the web is still an infant
+technology. Basically, right now, if
+
+82
+00:03:55,130 --> 00:03:56,160
+you can do things
+
+83
+00:03:56,160 --> 00:03:58,580
+using a more traditional method, you
+probably should do them using the
+
+84
+00:03:58,580 --> 00:03:59,280
+more traditional
+
+85
+00:03:59,280 --> 00:04:04,650
+method. What kind of inventory do
+you keep? We inventory the best
+
+86
+00:04:04,650 --> 00:04:05,840
+selling books at any
+
+87
+00:04:05,840 --> 00:04:09,970
+given time. We're inventorying in
+our own warehouse only a couple of
+
+88
+00:04:09,970 --> 00:04:10,960
+thousand titles.
+
+89
+00:04:10,960 --> 00:04:14,760
+And then we have, we do almost in
+time inventory for another 400,000
+
+90
+00:04:14,760 --> 00:04:16,080
+titles or so. We get those
+
+91
+00:04:16,080 --> 00:04:20,170
+from a network of electronic, we
+order electronically from a network of
+
+92
+00:04:20,170 --> 00:04:22,440
+wholesalers and distributors.
+
+93
+00:04:22,440 --> 00:04:27,240
+We order those today. They're on
+our loading dock the next morning.
+
+94
+00:04:27,240 --> 00:04:29,120
+Then for another 1.1
+
+95
+00:04:29,120 --> 00:04:32,770
+million titles, we get those directly
+from 20,000 different publishers
+
+96
+00:04:32,770 --> 00:04:33,760
+and those can take
+
+97
+00:04:33,760 --> 00:04:38,360
+a couple of weeks to get. And then
+there are a million out of print
+
+98
+00:04:38,360 --> 00:04:40,120
+books in our catalog.
+
+99
+00:04:40,120 --> 00:04:43,070
+We have a catalog of two and a half
+million books altogether. Those
+
+100
+00:04:43,070 --> 00:04:44,040
+million out of print
+
+101
+00:04:44,040 --> 00:04:48,090
+books, some of them we can get and
+some of them we can't. But we find
+
+102
+00:04:48,090 --> 00:04:49,160
+them if we can
+
+103
+00:04:49,160 --> 00:04:53,310
+and then we ship them to our customers.
+We do kind of a search on those.
+
+104
+00:04:53,310 --> 00:04:53,680
+What's almost
+
+105
+00:04:53,680 --> 00:04:57,380
+in time inventory? Almost in time
+inventory is the phrase we use to
+
+106
+00:04:57,380 --> 00:04:58,960
+describe a whole selection
+
+107
+00:04:58,960 --> 00:05:03,611
+of books that we offer. It's basically
+the things that are below the
+
+108
+00:05:03,611 --> 00:05:04,090
+2,000th
+
+109
+00:05:04,090 --> 00:05:04,920
+best selling
+
+110
+00:05:04,920 --> 00:05:08,980
+book up to the 400,000th best selling
+book. Those are titles that we
+
+111
+00:05:08,980 --> 00:05:10,160
+can get from a network
+
+112
+00:05:10,160 --> 00:05:13,860
+of more than a dozen different
+wholesalers. So if a customer orders a
+
+113
+00:05:13,860 --> 00:05:15,000
+book from us today,
+
+114
+00:05:15,000 --> 00:05:18,570
+we order that book from our wholesalers
+today and that book shows up on
+
+115
+00:05:18,570 --> 00:05:19,520
+our loading dock
+
+116
+00:05:19,520 --> 00:05:23,970
+the next morning. And then we can
+ship it to the customer. They say one
+
+117
+00:05:23,970 --> 00:05:24,480
+of the toughest
+
+118
+00:05:24,480 --> 00:05:27,330
+things to do on the internet is to
+capture mind share. What was your
+
+119
+00:05:27,330 --> 00:05:28,320
+secret? How did you
+
+120
+00:05:28,320 --> 00:05:33,220
+do that? Even more generally,
+I agree with you that capturing mind
+
+121
+00:05:33,220 --> 00:05:34,040
+share on the internet
+
+122
+00:05:34,040 --> 00:05:37,850
+is extremely difficult. Even more
+generally, it's the late 20th century,
+
+123
+00:05:37,850 --> 00:05:39,680
+not just the internet.
+
+124
+00:05:39,680 --> 00:05:44,300
+Capturing attention, attention is
+the scarce commodity of the late 20th
+
+125
+00:05:44,300 --> 00:05:45,440
+century. And one
+
+126
+00:05:45,440 --> 00:05:48,140
+of the ways that you can do that and
+it's the way that we did it was by
+
+127
+00:05:48,140 --> 00:05:48,960
+doing something
+
+128
+00:05:48,960 --> 00:05:53,610
+new and innovative for the first
+time that actually has real value for
+
+129
+00:05:53,610 --> 00:05:54,800
+the customer.
+
+130
+00:05:54,800 --> 00:05:58,260
+It's a hard thing to do, but if you
+do do that, then newspapers will
+
+131
+00:05:58,260 --> 00:05:59,280
+write about what
+
+132
+00:05:59,280 --> 00:06:03,630
+you're doing. Customers will tell
+other customers and you'll get a huge
+
+133
+00:06:03,630 --> 00:06:05,280
+word of mouth fan out.
+
+134
+00:06:05,280 --> 00:06:07,770
+And that can really drive and
+accelerate businesses. And that's what
+
+135
+00:06:07,770 --> 00:06:09,280
+happened with us. In the first
+
+136
+00:06:09,280 --> 00:06:12,860
+year of opening amazon.com to
+the public, we didn't do any paid
+
+137
+00:06:12,860 --> 00:06:14,080
+advertising and all
+
+138
+00:06:14,080 --> 00:06:19,000
+of our growth was fueled by word
+of mouth and media exposure. I saw
+
+139
+00:06:19,000 --> 00:06:20,160
+little ads at the
+
+140
+00:06:20,160 --> 00:06:23,370
+bottom of the column of the New
+York Times. That was our very first
+
+141
+00:06:23,370 --> 00:06:24,720
+advertising. We don't
+
+142
+00:06:24,720 --> 00:06:28,900
+do that anymore, but at the very
+beginning, we did little tiny ads at
+
+143
+00:06:28,900 --> 00:06:30,000
+the bottom of the
+
+144
+00:06:30,000 --> 00:06:33,010
+front page of the New York Times.
+I thought that was very clever. It's
+
+145
+00:06:33,010 --> 00:06:33,600
+sort of using a
+
+146
+00:06:33,600 --> 00:06:38,120
+URL as a macro because I read...
+That it expands. We're a bookstore.
+
+147
+00:06:38,120 --> 00:06:39,640
+Click here. Right. That's
+
+148
+00:06:39,640 --> 00:06:43,850
+a great way to think of it. And it
+worked very well, apparently. I don't
+
+149
+00:06:43,850 --> 00:06:45,000
+know. The problem
+
+150
+00:06:45,000 --> 00:06:49,730
+with that kind of advertising is it's
+extremely difficult to track. Put
+
+151
+00:06:49,730 --> 00:06:51,000
+a different URL for
+
+152
+00:06:51,000 --> 00:06:54,760
+every... That's the problem. You want
+people to start to learn your URL
+
+153
+00:06:54,760 --> 00:06:55,640
+so you don't want
+
+154
+00:06:55,640 --> 00:07:00,200
+to actually use a different one.
+And it's very easy. One of the great
+
+155
+00:07:00,200 --> 00:07:01,600
+things about online
+
+156
+00:07:01,600 --> 00:07:07,980
+ads, we do advertising today and
+maybe 40 different websites. We do
+
+157
+00:07:07,980 --> 00:07:09,600
+banner ads. And
+
+158
+00:07:09,600 --> 00:07:13,040
+that advertising is very easy
+to track in terms of knowing how
+
+159
+00:07:13,040 --> 00:07:14,480
+effective it is. So we
+
+160
+00:07:14,480 --> 00:07:18,530
+know for each piece of creative in
+each venue, not only how many click
+
+161
+00:07:18,530 --> 00:07:19,840
+throughs we get, but
+
+162
+00:07:19,840 --> 00:07:24,990
+how many sell throughs we get. How
+many dollars of revenue it generates
+
+163
+00:07:24,990 --> 00:07:26,440
+per ad dollar spent
+
+164
+00:07:26,440 --> 00:07:31,611
+on that creative in that venue.
+And that is a sort of a marketer's
+
+165
+00:07:31,611 --> 00:07:32,160
+nirvana
+
+166
+00:07:32,160 --> 00:07:33,240
+in a certain
+
+167
+00:07:33,240 --> 00:07:36,980
+sense. Well, it's an exciting place
+to be on the web right now. Oh, it
+
+168
+00:07:36,980 --> 00:07:37,760
+absolutely is.
+
+169
+00:07:37,760 --> 00:07:40,820
+I mean, it's just incredible. This
+is... What's really incredible about
+
+170
+00:07:40,820 --> 00:07:41,480
+this is that this
+
+171
+00:07:41,480 --> 00:07:45,500
+is day one. This is the very beginning.
+This is the Kitty Hawk stage of
+
+172
+00:07:45,500 --> 00:07:46,960
+electronic commerce.
+
+173
+00:07:46,960 --> 00:07:49,910
+We're moving forward in so many
+different areas and lots of different
+
+174
+00:07:49,910 --> 00:07:50,600
+companies are
+
+175
+00:07:50,600 --> 00:07:55,006
+as well. And the late 20th century
+is just a great time to be alive.
+
+176
+00:07:55,006 --> 00:07:55,330
+We're
+
+177
+00:07:55,330 --> 00:07:56,200
+going to find
+
+178
+00:07:56,200 --> 00:07:59,470
+out that... I think a millennia from
+now, people are going to look back
+
+179
+00:07:59,470 --> 00:08:00,280
+and say, "Wow,
+
+180
+00:08:00,280 --> 00:08:05,450
+the late 20th century was really
+a great time to be alive on this
+
+181
+00:08:05,450 --> 00:08:07,640
+planet." So if you're
+
+182
+00:08:07,640 --> 00:08:11,080
+a stockholder of Amazon, I think
+you're in good shape because he's a
+
+183
+00:08:11,080 --> 00:08:12,120
+bright fella and
+
+184
+00:08:12,120 --> 00:08:16,300
+he's always looking for how to
+really do the right thing and give us
+
+185
+00:08:16,300 --> 00:08:17,680
+products that we really
+
+186
+00:08:17,680 --> 00:08:23,090
+like. Now, in this, we sort of
+evolved the modern internet. And much
+
+187
+00:08:23,090 --> 00:08:24,080
+like Jeff, Jeff
+
+188
+00:08:24,080 --> 00:08:30,160
+said that investment was growing at
+3000% a year or something like that.
+
+189
+00:08:30,160 --> 00:08:30,520
+There was this
+
+190
+00:08:30,520 --> 00:08:35,680
+mania in '96, '97, '98 where people
+just bought and bought and bought.
+
+191
+00:08:35,680 --> 00:08:36,100
+And the notion
+
+192
+00:08:36,100 --> 00:08:40,230
+that communications was going to be
+so valuable led to, in a sense, an
+
+193
+00:08:40,230 --> 00:08:41,480
+overbuilding of the
+
+194
+00:08:41,480 --> 00:08:46,280
+fiber optic plan. We have a massive
+amount of fiber optic in the ground
+
+195
+00:08:46,280 --> 00:08:47,300
+right now. And
+
+196
+00:08:47,300 --> 00:08:50,540
+our ability to send more data
+through the existing fibers by just
+
+197
+00:08:50,540 --> 00:08:51,880
+upgrading the equipment
+
+198
+00:08:51,880 --> 00:08:56,020
+at the two ends, that's growing very
+rapidly as well. And so we're in
+
+199
+00:08:56,020 --> 00:08:56,720
+this really weird
+
+200
+00:08:56,720 --> 00:09:03,250
+world now where a fiber optic between
+Ann Arbor and Chicago, 180 miles,
+
+201
+00:09:03,250 --> 00:09:04,520
+is not that much
+
+202
+00:09:04,520 --> 00:09:13,120
+more expensive than a piece of copper
+wire that goes 30 miles in 1960.
+
+203
+00:09:13,120 --> 00:09:16,120
+And so distance
+
+204
+00:09:16,120 --> 00:09:19,360
+is less and less important in the
+internet. It's why long distance
+
+205
+00:09:19,360 --> 00:09:20,560
+phone calls don't cost
+
+206
+00:09:20,560 --> 00:09:23,200
+any money anymore because long
+distance and local are not that
+
+207
+00:09:23,200 --> 00:09:24,320
+different because there's
+
+208
+00:09:24,320 --> 00:09:27,490
+so much fiber in the ground. But
+just one thing I want you to think
+
+209
+00:09:27,490 --> 00:09:28,280
+about and wonder
+
+210
+00:09:28,280 --> 00:09:35,520
+about is, will we run out? We're
+living off of the overbuilding that
+
+211
+00:09:35,520 --> 00:09:37,280
+happened in the late
+
+212
+00:09:37,280 --> 00:09:41,020
+'90s when they put so much in and
+they've been able to upgrade it so
+
+213
+00:09:41,020 --> 00:09:42,120
+effectively. But
+
+214
+00:09:42,120 --> 00:09:45,550
+we might run out. And where will
+the money come from to dig the next
+
+215
+00:09:45,550 --> 00:09:46,440
+set of trenches
+
+216
+00:09:46,440 --> 00:09:51,810
+to put the next round of fiber in?
+We'll have to see. So if we take a
+
+217
+00:09:51,810 --> 00:09:53,240
+quick look at-- this
+
+218
+00:09:53,240 --> 00:09:59,440
+is a graph of the growth of the
+servers on the World Wide Web. And if
+
+219
+00:09:59,440 --> 00:10:00,400
+you take a look,
+
+220
+00:10:00,400 --> 00:10:05,593
+we start in 1990 with one web
+server, December 1990, with Tim
+
+221
+00:10:05,593 --> 00:10:06,530
+Berners-Lee
+
+222
+00:10:06,530 --> 00:10:07,640
+having one web
+
+223
+00:10:07,640 --> 00:10:11,210
+server. And then it sort of doesn't
+grow. And then you sort of see kind
+
+224
+00:10:11,210 --> 00:10:11,720
+of like this
+
+225
+00:10:11,720 --> 00:10:16,450
+take off in the last two years, last
+late two years of the 1990s, where
+
+226
+00:10:16,450 --> 00:10:17,160
+you go up to
+
+227
+00:10:17,160 --> 00:10:24,260
+about 20 to 30 million from what,
+I don't know, 1996 is less than a
+
+228
+00:10:24,260 --> 00:10:26,000
+quarter of a million
+
+229
+00:10:26,000 --> 00:10:30,700
+dollars and less than a quarter of
+a million hosts. You see kind of the
+
+230
+00:10:30,700 --> 00:10:32,520
+crash, the boom,
+
+231
+00:10:32,520 --> 00:10:36,320
+and the crash where it wasn't growing.
+And then you sort of see another
+
+232
+00:10:36,320 --> 00:10:37,200
+new graph, which
+
+233
+00:10:37,200 --> 00:10:40,700
+is really-- this is when everybody
+had to be on the internet. Every
+
+234
+00:10:40,700 --> 00:10:41,920
+little store started
+
+235
+00:10:41,920 --> 00:10:45,890
+being on the internet. Everyone had
+to have a web server. This was kind
+
+236
+00:10:45,890 --> 00:10:46,380
+of the big ones
+
+237
+00:10:46,380 --> 00:10:50,820
+coming on. And this was sort of
+like the flame out of the exuberant
+
+238
+00:10:50,820 --> 00:10:52,840
+growth of the late '90s.
+
+239
+00:10:52,840 --> 00:10:57,400
+And this exuberant growth gets so
+exuberant that it really changes the
+
+240
+00:10:57,400 --> 00:10:58,560
+stock market in
+
+241
+00:10:58,560 --> 00:11:02,970
+the United States and the rest of
+the world to the point where from the
+
+242
+00:11:02,970 --> 00:11:04,240
+early '90s to
+
+243
+00:11:04,240 --> 00:11:09,700
+2000 was the longest period of
+expansion. And there's a lot of factors
+
+244
+00:11:09,700 --> 00:11:10,440
+for this. But
+
+245
+00:11:10,440 --> 00:11:16,160
+one of the factors is as we began
+to use communication and computation
+
+246
+00:11:16,160 --> 00:11:18,920
+to make commerce more efficient,
+
+247
+00:11:18,920 --> 00:11:22,755
+that triggered a great deal
+of growth. It also triggered
+
+248
+00:11:22,755 --> 00:11:23,920
+over-speculation,
+
+249
+00:11:23,920 --> 00:11:24,560
+right? And
+
+250
+00:11:24,560 --> 00:11:30,020
+so the kind of-- this part here,
+the crash, the dot-com crash, was a
+
+251
+00:11:30,020 --> 00:11:32,400
+bit of the over-speculation
+
+252
+00:11:32,400 --> 00:11:35,800
+working its way out. Probably if
+they hadn't over-speculated, it would
+
+253
+00:11:35,800 --> 00:11:37,440
+go like this instead.
+
+254
+00:11:37,440 --> 00:11:40,850
+It can't be like that. You go crazy,
+crazy, crazy, crazy, crazy, oops,
+
+255
+00:11:40,850 --> 00:11:41,960
+oops, oops, oops,
+
+256
+00:11:41,960 --> 00:11:46,030
+oops. And then we sort of had a
+crappy economy for a while after that.
+
+257
+00:11:46,030 --> 00:11:47,600
+But again, the web,
+
+258
+00:11:47,600 --> 00:11:51,720
+the internet, and all the technology
+that I just talked about really
+
+259
+00:11:51,720 --> 00:11:57,360
+put a stamp on the entire
+world's economy in the 1990s.
+
+260
+00:11:57,360 --> 00:12:03,350
+So I could go on and on and on and
+on about this stuff. Open source is
+
+261
+00:12:03,350 --> 00:12:05,360
+a big part of this.
+
+262
+00:12:05,360 --> 00:12:10,260
+I will put links up for these videos
+that I've got. These are three
+
+263
+00:12:10,260 --> 00:12:12,160
+open source luminaries
+
+264
+00:12:12,160 --> 00:12:18,630
+that I've interviewed. Richard Stallman
+is the Free Software Foundation.
+
+265
+00:12:18,630 --> 00:12:19,400
+The GNU, which
+
+266
+00:12:19,400 --> 00:12:23,460
+is much of Unix's utilities are
+written this way. The compilers are
+
+267
+00:12:23,460 --> 00:12:24,720
+written this way. He
+
+268
+00:12:24,720 --> 00:12:30,610
+is a tremendous advocate for open
+source software. Also, we meet Brian
+
+269
+00:12:30,610 --> 00:12:32,000
+Bellendorf from the Apache
+
+270
+00:12:32,000 --> 00:12:36,340
+Foundation, and the Apache Foundation
+was formed based on the web
+
+271
+00:12:36,340 --> 00:12:37,960
+server that was created
+
+272
+00:12:37,960 --> 00:12:42,580
+at NCSA, became the first web server
+that was the Apache web server. So
+
+273
+00:12:42,580 --> 00:12:42,960
+that lineage
+
+274
+00:12:42,960 --> 00:12:46,943
+goes all the way back to Joseph
+Harden and the team at NCSA. And then
+
+275
+00:12:46,943 --> 00:12:47,290
+Rasmus
+
+276
+00:12:47,290 --> 00:12:47,720
+Lierdorf
+
+277
+00:12:47,720 --> 00:12:51,770
+is the inventor of PHP and one of
+the many very popular web programming
+
+278
+00:12:51,770 --> 00:12:54,080
+languages for building websites.
+
+279
+00:12:54,080 --> 00:12:57,240
+And so I'll put the links up for these,
+and you can take a look at them.

@@ -1,0 +1,872 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.010
+When you walk into the back entrance
+of Boelter Hall on the UCLA campus,
+
+00:00:11.010 --> 00:00:11.880
+you may notice a
+
+00:00:11.880 --> 00:00:16.840
+seemingly random pattern of floor
+tiles in the entrance. If you spend a
+
+00:00:16.840 --> 00:00:17.820
+little time looking
+
+00:00:17.820 --> 00:00:22.390
+at the pattern, it might dawn on you
+that the tiles represent zeros and
+
+00:00:22.390 --> 00:00:23.600
+ones. And then
+
+00:00:23.600 --> 00:00:28.480
+you might even figure out that the
+tiles represent ASCII characters.
+
+00:00:28.480 --> 00:00:29.600
+The characters in the floor
+
+00:00:29.600 --> 00:00:35.630
+tiles spell out "Low" and "Behold"
+to commemorate the building where
+
+00:00:35.630 --> 00:00:37.520
+the L and the O were the
+
+00:00:37.520 --> 00:00:42.830
+first two packets ever sent on
+the ARPANET from UCLA to Stanford
+
+00:00:42.830 --> 00:00:44.840
+Research Institute on
+
+00:00:44.840 --> 00:00:50.600
+October 29, 1969. ARPA wanted a
+network so that they could share the
+
+00:00:50.600 --> 00:00:51.560
+large computing
+
+00:00:51.560 --> 00:00:57.480
+resources they had given to their
+researchers across the country.
+
+00:00:57.480 --> 00:00:58.340
+University of Utah had
+
+00:00:58.340 --> 00:01:02.510
+a terrific graphics operating
+system. SRI had database, we had
+
+00:01:02.510 --> 00:01:04.280
+simulation. University
+
+00:01:04.280 --> 00:01:08.590
+of Illinois had high performance
+computing. And every time ARPA brought
+
+00:01:08.590 --> 00:01:09.920
+on a new researcher,
+
+00:01:09.920 --> 00:01:12.850
+they'd offer to buy them a computer,
+fine, but the researcher would say,
+
+00:01:12.850 --> 00:01:13.360
+"I want the
+
+00:01:13.360 --> 00:01:16.310
+same capability all those other
+guys have. I want the graphics, the
+
+00:01:16.310 --> 00:01:17.080
+database and all
+
+00:01:17.080 --> 00:01:20.590
+the rest." And ARPA said, "We can't
+afford that." If you want to do
+
+00:01:20.590 --> 00:01:22.160
+graphics, you log
+
+00:01:22.160 --> 00:01:26.080
+onto the machine at Utah through a
+network that we think we're going to
+
+00:01:26.080 --> 00:01:26.800
+make. So the
+
+00:01:26.800 --> 00:01:30.260
+need for the network was to do
+resource sharing and not to protect the
+
+00:01:30.260 --> 00:01:31.520
+United States against
+
+00:01:31.520 --> 00:01:36.400
+a nuclear holocaust. When Bob Taylor
+came in as a neck director, and he
+
+00:01:36.400 --> 00:01:36.840
+recognized his
+
+00:01:36.840 --> 00:01:40.500
+need for sharing resources, by the
+way, notice the phrase I'm using.
+
+00:01:40.500 --> 00:01:41.680
+Sharing resources is
+
+00:01:41.680 --> 00:01:45.580
+exactly what I built into the network
+design. Now they wanted to share
+
+00:01:45.580 --> 00:01:47.360
+the external resources.
+
+00:01:47.360 --> 00:01:51.110
+Same idea. You have it, you're not
+using it somebody else should be
+
+00:01:51.110 --> 00:01:52.360
+able to. So they
+
+00:01:52.360 --> 00:01:57.040
+brought in Larry Roberts, another
+classmate of mine, in fact an officer
+
+00:01:57.040 --> 00:01:57.920
+of mine at MIT,
+
+00:01:57.920 --> 00:02:00.830
+to manage this project. He came
+to me because he knew my work. He
+
+00:02:00.830 --> 00:02:02.400
+watched me do the simulation.
+
+00:02:02.400 --> 00:02:07.000
+In fact, I used his compiler on
+the TX2 computer and said, "Len, we
+
+00:02:07.000 --> 00:02:08.720
+need to know if this thing
+
+00:02:08.720 --> 00:02:12.370
+is going to work." He knew that I
+had the theory so I could show it to
+
+00:02:12.370 --> 00:02:13.080
+him it's going
+
+00:02:13.080 --> 00:02:17.080
+to work. In fact, he even says he
+would never have decided to spend
+
+00:02:17.080 --> 00:02:18.400
+millions of dollars
+
+00:02:18.400 --> 00:02:23.330
+of the U.S. government's money if he
+wasn't sure this thing would work.
+
+00:02:23.330 --> 00:02:24.120
+So the design
+
+00:02:24.120 --> 00:02:29.190
+began to be laid out by a few of
+us in 1967. In '68, they sent out a
+
+00:02:29.190 --> 00:02:31.020
+request for proposal.
+
+00:02:31.020 --> 00:02:34.860
+The end of '68, both Baranek and
+Newman, a Cambridge, Massachusetts
+
+00:02:34.860 --> 00:02:36.680
+firm, won the contract
+
+00:02:36.680 --> 00:02:40.860
+to produce the first switch of the
+Oppener. And we became the network
+
+00:02:40.860 --> 00:02:42.180
+measurement center
+
+00:02:42.180 --> 00:02:46.970
+early on so we could test it out.
+During the design phase, some great
+
+00:02:46.970 --> 00:02:47.880
+people were there
+
+00:02:47.880 --> 00:02:53.320
+throwing their ideas out. Herb Baskin
+was there, a time-sharing expert.
+
+00:02:53.320 --> 00:02:54.280
+And he said,
+
+00:02:54.280 --> 00:02:58.480
+"If this network can't deliver short
+messages within a half a second, I
+
+00:02:58.480 --> 00:02:59.360
+can't use it for
+
+00:02:59.360 --> 00:03:06.480
+time-sharing." Specifications, half
+a second. By the way, we got 200
+
+00:03:06.480 --> 00:03:09.560
+milliseconds. And
+
+00:03:09.560 --> 00:03:15.440
+Wes Clark said, "Circuit computer
+from communications." I said, "Look,
+
+00:03:15.440 --> 00:03:16.880
+this is going to be an experiment."
+
+00:03:16.880 --> 00:03:19.830
+And I was also interested in the
+research and the experimentation. We
+
+00:03:19.830 --> 00:03:20.240
+have to build
+
+00:03:20.240 --> 00:03:25.280
+software in so we can run experiments.
+Artificial traffic generators,
+
+00:03:25.280 --> 00:03:27.040
+measurement hooks, a place
+
+00:03:27.040 --> 00:03:31.220
+where the measurements can be evaluated,
+put the software in. So Howie
+
+00:03:31.220 --> 00:03:33.000
+Frank began to talk
+
+00:03:33.000 --> 00:03:39.400
+about network reliability. He said,
+"If anything fails, the network
+
+00:03:39.400 --> 00:03:41.760
+shouldn't collapse." So
+
+00:03:41.760 --> 00:03:45.550
+we didn't say there should be five
+nines of uptime. We went much more
+
+00:03:45.550 --> 00:03:47.000
+pragmatic. We said,
+
+00:03:47.000 --> 00:03:51.410
+"If any single thing fails, everybody
+else can still talk." So to do
+
+00:03:51.410 --> 00:03:52.120
+that, you need something
+
+00:03:52.120 --> 00:03:56.390
+called a two-connected topology,
+two independent pairs between every
+
+00:03:56.390 --> 00:03:57.720
+pair of nodes built in
+
+00:03:57.720 --> 00:04:01.890
+it. So all those specs went to BBN.
+They built the darn thing. They
+
+00:04:01.890 --> 00:04:03.200
+delivered the switch
+
+00:04:03.200 --> 00:04:07.280
+here at UCLA on schedule. Eight
+months after they got the contract,
+
+00:04:07.280 --> 00:04:08.160
+they were to deliver
+
+00:04:08.160 --> 00:04:14.960
+this new technology, new applications,
+new device. They did it on time,
+
+00:04:14.960 --> 00:04:16.280
+on budget. It
+
+00:04:16.280 --> 00:04:20.080
+came here. We plugged it in, and
+bits began to move back and forth
+
+00:04:20.080 --> 00:04:21.520
+between our timeshare
+
+00:04:21.520 --> 00:04:28.640
+machine and that switch on the day
+after Labor Day, September 2, 1969.
+
+00:04:28.640 --> 00:04:29.040
+But that was just
+
+00:04:29.040 --> 00:04:33.660
+a one-node network. The schedule was
+that another one of these switches
+
+00:04:33.660 --> 00:04:34.600
+would be delivered
+
+00:04:34.600 --> 00:04:38.500
+at Stanford Research Institute 400
+miles to the north, and they would
+
+00:04:38.500 --> 00:04:39.360
+connect that to
+
+00:04:39.360 --> 00:04:44.990
+their machine. And that happened
+in October. So in October, we had a
+
+00:04:44.990 --> 00:04:47.040
+two-node network.
+
+00:04:47.040 --> 00:04:54.710
+My machine, my switch, another switch
+400 miles away, and the SRI host.
+
+00:04:54.710 --> 00:04:55.040
+And it wasn't
+
+00:04:55.040 --> 00:04:59.600
+one single line. It was a gang of
+4.8 kilobit per second lines. So now
+
+00:04:59.600 --> 00:05:00.600
+what do you do? You
+
+00:05:00.600 --> 00:05:05.040
+have a two-node network. Well, now
+you can do something. So we decided
+
+00:05:05.040 --> 00:05:06.040
+one night, one
+
+00:05:06.040 --> 00:05:10.970
+night late in October, programmer
+Charlie Klein and I were in the room
+
+00:05:10.970 --> 00:05:12.320
+and said, look,
+
+00:05:12.320 --> 00:05:16.720
+let's communicate between these two
+machines. So we got a hold of Bill
+
+00:05:16.720 --> 00:05:18.200
+Duvall, their programmer
+
+00:05:18.200 --> 00:05:23.700
+there, and we said, let's simply
+log in from a terminal connected to
+
+00:05:23.700 --> 00:05:25.240
+our host to that machine.
+
+00:05:25.240 --> 00:05:29.610
+The idea is these are both time-sharing
+systems. They expect terminals
+
+00:05:29.610 --> 00:05:30.920
+to connect in and use
+
+00:05:30.920 --> 00:05:34.680
+the services of the machine. The big
+thing was, sit at a terminal here,
+
+00:05:34.680 --> 00:05:35.480
+log onto your
+
+00:05:35.480 --> 00:05:41.010
+machine here, and through this
+wonderful network, log on here as if you
+
+00:05:41.010 --> 00:05:42.680
+were a local user. That's
+
+00:05:42.680 --> 00:05:49.350
+easy enough. So we got all set. Got
+Charlie down at the terminal over
+
+00:05:49.350 --> 00:05:50.560
+here. And just to
+
+00:05:50.560 --> 00:05:54.160
+be sure this worked, we had a
+telephone handset. In fact, I actually
+
+00:05:54.160 --> 00:05:55.480
+think I've got the -- here
+
+00:05:55.480 --> 00:05:59.480
+it is. I'm just happy to have it.
+That was a telephone set. That was
+
+00:05:59.480 --> 00:06:00.680
+the telephone. We
+
+00:06:00.680 --> 00:06:08.046
+plugged it in. We derived a --
+You weren't using Skype. Very not.
+
+00:06:08.046 --> 00:06:08.840
+Plugged
+
+00:06:08.840 --> 00:06:09.600
+it in. We used
+
+00:06:09.600 --> 00:06:12.720
+a piece of the high-speed line
+for the phone connection. But the
+
+00:06:12.720 --> 00:06:13.920
+interesting thing is,
+
+00:06:13.920 --> 00:06:19.200
+we were using the defunct circuit
+switching technology to prove out the
+
+00:06:19.200 --> 00:06:20.920
+new packet switching
+
+00:06:20.920 --> 00:06:24.480
+technology, and it really helped
+us so we could understand what was
+
+00:06:24.480 --> 00:06:26.000
+going on. So Charlie
+
+00:06:26.000 --> 00:06:30.280
+typed the L and we said, you get the
+L? Bill said, yep, got the L. You
+
+00:06:30.280 --> 00:06:31.160
+get the O? We're
+
+00:06:31.160 --> 00:06:37.460
+trying to do LOG for login. Get the
+O, got the O. Type the G, get the G,
+
+00:06:37.460 --> 00:06:38.360
+crash. So the
+
+00:06:38.360 --> 00:06:44.813
+first message ever on the network
+was LO, as in lo and behold. Now
+
+00:06:44.813 --> 00:06:45.400
+that's
+
+00:06:45.400 --> 00:06:46.240
+especially
+
+00:06:46.240 --> 00:06:49.630
+interesting because if you go outside
+this hallway here down under the
+
+00:06:49.630 --> 00:06:50.400
+alley and come
+
+00:06:50.400 --> 00:06:55.940
+into another entrance to this
+building, and I just discovered this
+
+00:06:55.940 --> 00:06:57.760
+about a week ago, you
+
+00:06:57.760 --> 00:07:03.490
+walk on a platform and there's a
+mosaic of tiles down there, and they're
+
+00:07:03.490 --> 00:07:05.920
+a strange pattern.
+
+00:07:05.920 --> 00:07:11.400
+It turns out it's the ASCII code for
+lo and behold. I have no idea who
+
+00:07:11.400 --> 00:07:12.840
+did that. You know,
+
+00:07:12.840 --> 00:07:16.720
+it's about a year and a half now.
+Some very clever person put that in.
+
+00:07:16.720 --> 00:07:17.320
+That was the first
+
+00:07:17.320 --> 00:07:27.180
+message. October 29, 1969, at 1030
+at night. You're entering 1969 right
+
+00:07:27.180 --> 00:07:28.400
+now. We reproduced
+
+00:07:28.400 --> 00:07:36.350
+this room to look as it did and smell
+and feel like it did some 40 odd
+
+00:07:36.350 --> 00:07:38.120
+years ago. And
+
+00:07:38.120 --> 00:07:43.190
+if you look over here, you're looking
+at the first piece of equipment
+
+00:07:43.190 --> 00:07:45.120
+ever on the internet.
+
+00:07:45.120 --> 00:07:52.500
+This is that first interface message
+processor, imp number one at UCLA,
+
+00:07:52.500 --> 00:07:55.200
+a Honeywell minicomputer
+
+00:07:55.200 --> 00:08:00.290
+adapted by both Baranek and Newman,
+BB&N, to operate as a switch which
+
+00:08:00.290 --> 00:08:01.600
+handles all this
+
+00:08:01.600 --> 00:08:08.490
+functionality. And this is the same
+physical four square feet where it
+
+00:08:08.490 --> 00:08:10.680
+served as the opening
+
+00:08:10.680 --> 00:08:15.440
+note of the internet, the first piece
+of equipment ever on the internet.
+
+00:08:15.440 --> 00:08:16.960
+And that's the actual one?
+
+00:08:16.960 --> 00:08:20.320
+That's it. I kept it for years. They
+tried to throw it away many times.
+
+00:08:20.320 --> 00:08:21.240
+Most of the people
+
+00:08:21.240 --> 00:08:24.670
+had Emser toss them. This was the
+one or two left of our coral. But
+
+00:08:24.670 --> 00:08:25.920
+this is number one.
+
+00:08:25.920 --> 00:08:32.880
+This is the first piece. If you open
+this machine, you'll be privileged
+
+00:08:32.880 --> 00:08:34.560
+to smell it.
+
+00:08:34.560 --> 00:08:39.008
+It's got an unusual odor and just
+brings you right back. Emotionally
+
+00:08:39.008 --> 00:08:39.270
+it's
+
+00:08:39.270 --> 00:08:40.520
+great. You can't
+
+00:08:40.520 --> 00:08:45.530
+smell it. This is a military
+hardware machine. This machine was
+
+00:08:45.530 --> 00:08:47.800
+essentially a state of the
+
+00:08:47.800 --> 00:08:54.170
+art minicomputer which was adapted
+by BB&N. And I first saw it in 1968
+
+00:08:54.170 --> 00:08:55.800
+at one of the joint
+
+00:08:55.800 --> 00:08:59.800
+computer conference shows. Thousands
+of people on the big exhibit floor.
+
+00:08:59.800 --> 00:09:00.480
+And you see these
+
+00:09:00.480 --> 00:09:05.520
+skyhooks up here? They had one of
+these machines hanging from the
+
+00:09:05.520 --> 00:09:08.400
+ceiling, swinging in the air,
+
+00:09:08.400 --> 00:09:14.180
+running. And there's a guy, big guy,
+stripped to the waist, oiled skin
+
+00:09:14.180 --> 00:09:15.880
+with a sledgehammer.
+
+00:09:15.880 --> 00:09:21.580
+And he was going, whack, whack, to
+show that it was a military. And it
+
+00:09:21.580 --> 00:09:22.720
+was. But the most
+
+00:09:22.720 --> 00:09:29.250
+important document of the internet,
+most important document of the
+
+00:09:29.250 --> 00:09:32.480
+entire internet is right here.
+
+00:09:32.480 --> 00:09:35.620
+You took out who was working
+with me. Well, one of my software
+
+00:09:35.620 --> 00:09:37.280
+programmers was John Postel.
+
+00:09:37.280 --> 00:09:44.090
+In fact, here's his picture. And
+he was not a hippie, even though he
+
+00:09:44.090 --> 00:09:46.040
+appears to be. He
+
+00:09:46.040 --> 00:09:50.040
+was the one who basically disciplined
+my staff to do things properly,
+
+00:09:50.040 --> 00:09:51.840
+keep records. He said,
+
+00:09:51.840 --> 00:09:55.940
+we have to keep a record of what's
+going on. So beginning in October,
+
+00:09:55.940 --> 00:09:57.160
+basically a month
+
+00:09:57.160 --> 00:10:00.410
+after the imp arrived, we started
+keeping an imp log. This is an
+
+00:10:00.410 --> 00:10:01.600
+engineer's log. This
+
+00:10:01.600 --> 00:10:06.560
+is not, you know, Madison Avenue
+piece of data. Just scribble, we use
+
+00:10:06.560 --> 00:10:07.720
+an old STS log.
+
+00:10:07.720 --> 00:10:12.200
+And in here, we kept a record
+of what's going on. And the most
+
+00:10:12.200 --> 00:10:13.080
+important entry happened
+
+00:10:13.080 --> 00:10:20.430
+to be right here. On October 29th,
+1969, at 10.30 at night, Charlie
+
+00:10:20.430 --> 00:10:21.960
+Klein, the programmer
+
+00:10:21.960 --> 00:10:27.720
+who was in the room with me, made
+this entry. Talk to SRI, host to host.
+
+00:10:27.720 --> 00:10:28.400
+This is the only
+
+00:10:28.400 --> 00:10:35.280
+record of the very first message
+ever on the internet, right here.
+
+00:10:35.280 --> 00:10:38.160
+You know, we had the technology.
+We started making measurements. We
+
+00:10:38.160 --> 00:10:39.360
+were the first experimental
+
+00:10:39.360 --> 00:10:44.100
+node. So we saw things happening.
+How come we have a 50 kilobit per
+
+00:10:44.100 --> 00:10:45.440
+second line? The
+
+00:10:45.440 --> 00:10:49.000
+routing procedure either goes one
+way or the other, one at a time. So
+
+00:10:49.000 --> 00:10:50.040
+how can you get more
+
+00:10:50.040 --> 00:10:54.690
+than 50 kilobits per second between
+two nodes? If there's only one path
+
+00:10:54.690 --> 00:10:55.720
+at any time? And
+
+00:10:55.720 --> 00:11:01.240
+we say, oh, it's obvious. That path
+is on now. When it gets backed up,
+
+00:11:01.240 --> 00:11:02.160
+you change paths.
+
+00:11:02.160 --> 00:11:05.440
+So this guy's empty and it's back
+up while you're sending this way.
+
+00:11:05.440 --> 00:11:06.360
+They go close to
+
+00:11:06.360 --> 00:11:10.080
+100 kilobits per second, right?
+But we could break it as well, as I
+
+00:11:10.080 --> 00:11:10.920
+said. And every time
+
+00:11:10.920 --> 00:11:15.470
+we did, we would call BPN and say,
+fix it. We did this, fix it. Because
+
+00:11:15.470 --> 00:11:16.480
+they wouldn't
+
+00:11:16.480 --> 00:11:21.120
+give us the code. They kept it
+proprietary until the office said, we
+
+00:11:21.120 --> 00:11:22.240
+paid for that code.
+
+00:11:22.240 --> 00:11:26.420
+We have to open it. They did. We
+saw it. Every time we got it. And it
+
+00:11:26.420 --> 00:11:26.880
+would take them six
+
+00:11:26.880 --> 00:11:30.720
+months to fix anything. Right. We'd
+discover a fault this time we had
+
+00:11:30.720 --> 00:11:31.600
+the code. We'd show
+
+00:11:31.600 --> 00:11:36.530
+them how to fix it. Still took six
+months. One of the things I was very
+
+00:11:36.530 --> 00:11:37.080
+much interested
+
+00:11:37.080 --> 00:11:41.840
+in with design was distributed control.
+Why? Right. I was a student of
+
+00:11:41.840 --> 00:11:43.280
+Shannon. And Shannon's
+
+00:11:43.280 --> 00:11:47.030
+great work came when you had a lot
+of things interacting. Long code
+
+00:11:47.030 --> 00:11:48.440
+words, for example.
+
+00:11:48.440 --> 00:11:51.970
+That's when these emerging properties
+arise. So I said, I want to
+
+00:11:51.970 --> 00:11:53.440
+design large networks.
+
+00:11:53.440 --> 00:11:57.390
+Design a large network. You can't
+have a single point of control. You
+
+00:11:57.390 --> 00:11:59.160
+have to distribute it.
+
+00:11:59.160 --> 00:12:04.590
+So what does it mean to distribute
+control? You're delegating authority
+
+00:12:04.590 --> 00:12:05.820
+to all the peers.
+
+00:12:05.820 --> 00:12:08.990
+When office started funding the
+principal investigators, they had the
+
+00:12:08.990 --> 00:12:09.880
+same philosophy.
+
+00:12:09.880 --> 00:12:13.890
+They said, look, you're a smart guy.
+Here's some money. Go do the thing
+
+00:12:13.890 --> 00:12:14.800
+you do best. We're
+
+00:12:14.800 --> 00:12:19.280
+not going to sit on top of you. Make
+good things happen. So here we are.
+
+00:12:19.280 --> 00:12:20.080
+I'm a recipient
+
+00:12:20.080 --> 00:12:22.830
+of that kind of money. What do I
+do with it? I've got my graduate
+
+00:12:22.830 --> 00:12:24.040
+students. They're building
+
+00:12:24.040 --> 00:12:28.680
+kids. Look, we need a host host
+protocol. Here. I'm not going to sit on
+
+00:12:28.680 --> 00:12:29.640
+top of you.
+
+00:12:29.640 --> 00:12:34.060
+I'm going to run with it. That is
+not a product mentality. Right. That
+
+00:12:34.060 --> 00:12:35.600
+is a research and development
+
+00:12:35.600 --> 00:12:37.560
+to creative design.
+And it worked so well.

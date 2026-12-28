@@ -1,0 +1,150 @@
+So, now we just finished talking about basic confidentiality using
+simple CSER Cipher and we'll get better before. We'll be more
+sophisticated than that because CSER Ciphers are trivially breakable,
+obviously.
+But now we're going to switch from confidentiality to integrity. And
+we're
+worried about the message, just to review, that confidentiality means
+we're hiding information.
+We just don't want Eve to see it because Eve sees the ciphertext and we
+want her to never be able to extract the plaintext.
+And as we saw in the last lecture, you, if I'm just using a CSER Cipher,
+I mean there was little or nothing I could do to stop you from doing it.
+All you'd do is enough work and you would figure out the shift and then
+you'd have everything.
+So it would take you, you know, you'd write a program and it would take
+you like a thousandth of a second to check all possible things and you're
+done.
+So that's confidentiality. Now we're going to talk about integrity,
+right?
+And we're going to kind of assume confidentiality or perhaps assume it's
+not necessary because we're transporting it in a locked box or in a
+whatever.
+But let's just say I had some piece of paper, right, and you'd wanted
+to know if this piece of paper really came from you.
+Well, we would use things like a signature, right, or we would use a
+bit of wax where we would push our seal on it and the seal only
+belonged to us.
+But really signatures can be forged, you know, people can steal the wax
+imprint thing.
+I mean in Roman times they would wear it around their neck to make sure
+that no one stole it.
+But you could also just create a fake one so you could seal your letter
+with the wax.
+But, and you break the wax seal. But in the computer world we need
+something, right?
+We need a situation where perhaps, I mean, my wife had to get a
+prescription and they sent her an email with a prescription in it.
+And this prescription had on the end of it a digital signature. It was
+just a bunch of numbers.
+And you think to yourself, wow, you know, here's this prescription and
+at the end it just has a bunch of numbers and that's the digital
+signature from the doctor.
+And how does that work? Well, it works surprisingly well. And that
+message can be forwarded.
+She can print it out. She can scan it. She can send it to a pharmacist
+via email.
+And as long as that signature is in there, we can know that the data
+originally came from the doctor.
+And that you didn't know and modified it to be a different kind of
+prescription, like a different amount or a different drug.
+And that would invalidate the signature. And how exactly is that done?
+Well, it's done using a technique called cryptographic hashing.
+And it is a bit of computer software, a bit of code that takes a large
+amount of text and reduces it down to some small set of numbers, a
+large block of data to a fixed length set of numbers.
+And the message is the big thing and the digest is the little thing.
+It's sort of like it digests it and sort of gives you this little tiny
+thing. Now, the key is there are many different techniques to map from a
+message to the hash or the digest.
+And some are better than others.
+And it turns out that there is a long-term whole field of mathematics
+and computer science that's dedicated to understanding what a good
+cryptographic hash might be.
+And so there are these well-known cryptographic hashes that you may
+have heard of, like SHA-1 or MD5.
+Each of those is the result of many, many years of research of thinking
+through what a good cryptographic hash is.
+So, for example, one cryptographic hash might be, like, sign it with a
+number of characters in the message.
+That would be something that says, like, well, at least they didn't
+expand or contract the number of characters in the message.
+But then at some point, that would be such an obvious thing that you
+would change the signature as well.
+So you want to make it so you can't change the message and change the
+signature because then you're sort of properly forging a signature.
+So the hash function that takes the message to create the digest, that's
+something that is a scientific mathematical research effort to get the
+thing right, OK?
+So here is an example of a hash function.
+Now, this hash function takes as message input on one side, right?
+It takes message input of, and this can be short, medium, or extremely
+long messages, and the digest is always a fixed size.
+It's always a fixed size, right?
+Some get longer than others, different message hashing functions give
+different length, but they're all fixed.
+And they're fixed even if the input is megabytes.
+It can be megabytes, hundreds of megabytes, and you can still run all
+that through the hash function and get a digest, OK?
+And so the key thing is to make it so that for any change in the input,
+the digest also changes, OK?
+And so here we have the red fox jumps over the blue dog, right?
+And that's the hash that comes out.
+And if we change one letter, you know, the V to a U, the hash changes
+dramatically.
+So this hash changes dramatically.
+So this suggests this is a good cryptographic hash function, right?
+The length didn't change.
+All the characters are the same, but one character changed, and the
+hash function changes completely, OK?
+And here is another flipping of characters, right?
+Where from here to here-- excuse me, better color here.
+Which color is that?
+Yeah, from here to here, the V and the E were just toggled.
+And yet, from here to here, the hash function is completely different.
+And so the hash function needs to generate quite different hashes, even
+with tiny perturbations of the input.
+You're not even allowed to change one character or add or remove
+character.
+And they know when a cryptographic hash function is bad if they can
+take two different messages and send it through and get the same digest.
+And so there's a lot of research to try to-- as soon as they come up
+with one of these things,
+there is a massive amount of research to try to disprove it, to say
+that's a bad one.
+And the bad one is, if two different messages come in and they come out
+with the same hash function, then that's bad.
+Because it means that it's provable-- provably that the signature could
+use-- the same signature could be used to sign two different input
+messages, OK?
+So this hash function is a bit of computer code, right?
+And SHA-1, you can go look on Wikipedia for SHA-1 or MD5. These are
+kind of classic hash functions.
+And when you read the SHA-1 or MD5 Wikipedia, they'll talk about the
+fact that it's been decided it's kind of flawed.
+And so there's like SHA-1, don't use it. It's not cool.
+Now you can use it for less critical things. You just have to be aware
+of what its limitations are.
+So like SHA-256 is better than SHA-1. So what happens is there's
+continuous research and there's continuous improvement in the
+mathematics of these hashing functions.
+And they're getting really good at it because we've been using these
+things for a very, very, very long time.
+Now, if you want to play-- whoa, let me clear this up.
+So I've got a simple SHA-1 calculator. And you'll be using this in the
+homework.
+The SHA-1 calculator takes as input some kind of a plain text and it
+produces output when you hit the thing.
+So you put in Pony or Fluffy or whatever, or even a whole bunch of
+stuff, and it produces a SHA-1.
+So basically, get ready to use this because the next upcoming exercises
+are going to use this.
+And you can read SHA-1 about SHA-1 on Wikipedia. And you can find out
+that scene is less than perfect and you should use SHA-256 or whatever.
+But actually, lots of applications in less than critical situations
+know that for short and reasonably length strings, the flaws are
+mathematically found, but they're not commonly run into.
+So SHA-1 is not horrible. It's just been proven sort of less than ideal.
+And so for highly sensitive information, you would never use SHA-1. But
+for simple things, SHA-1 and even things like MD5 are commonly used,
+like for hashing passwords.

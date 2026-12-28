@@ -1,0 +1,185 @@
+There were lots of campus Ethernets because they were really easy to
+deploy and you could
+put them in a department and then you could run a wire between two
+departments and you
+had a bigger network.
+We'd grown up networks sort of by agglomeration in lots of different
+university campuses and
+NSF came up with some money and said, "Oh, we've got a little bit in
+our budget where
+we could get some 56 kilobit lines and tie those campuses together."
+They did that, made the NSFNet phase one, but now you're tying together
+10 megabit
+campus infrastructure with 56 kilobit wires and it was wildly popular
+because people that
+couldn't talk could suddenly talk and they're sending emails and moving
+huge files and everybody's
+really excited about this technology but any one of those campuses
+could over-subscribe
+the net by a factor of a thousand so we had a lot of packets piling up
+and getting dropped.
+At the time I was a researcher at Lawrence Berkeley Lab which is in the
+hills up above
+the Berkeley campus and I was also teaching on the Berkeley campus.
+Even back in those days, which was mid-80s, we had for every class
+there was a messages
+group like a little news group that was set up, all the assignments
+would be put online
+and I was trying to get course materials from my office in LBL down to
+a machine in Evans
+Hall at Berkeley and there was like zero throughput in the net, it was
+one packet every 10 minutes
+or so and it seemed unbelievably bad and I went down and talked to Mike
+Carols who was
+heading the BSD group, the people that develop Berkeley Unix and he's
+getting reports of
+these problems from all over the country.
+In those days the easiest way to start running TCP/IP was to bring up
+Berkeley Unix because
+there was an ARPA funded very nice implementation and everybody was
+seeing poor performance.
+We talked for a long time that day and on succeeding days about what's
+going wrong.
+Is there some mistake in the protocol implementation, is there some
+mistake in the protocol?
+This thing was working on smaller scale tests and then it suddenly fell
+apart.
+I think we struggled for 3 or 4 months just going through the code,
+writing tools to capture
+packet traces and looking at the packet traces and trying to sort out
+what was breaking and
+I remember the two of us were sitting in Mike's office after we'd been
+pounding our head
+against the wall for literally months and one of us, I can't remember
+which one, said
+the reason I can't figure out why it's breaking is I don't understand
+how it ever worked.
+We're sending these bits out at 10 megabits, they're zipping across
+campus, they're running
+into this 56 kilobit wire, we expect them to go through that wire, pop
+out on the other
+side, go through.
+How could that function?
+That turned out to be the crucial starting point.
+At that point we started saying, well, what is there about this
+protocol that makes it
+work, how does it deal with all of those bandwidth changes, how does it
+deal with the multiple
+hops?
+This picture, that direction is time, this direction is bandwidth, so
+that's a fat pipe
+and that's a skinny pipe.
+The scale at the time is, this is a 10 megabit pipe and this is a 56
+kilobit pipe, so here
+the difference is about 3 to 1, it was really closer to 100 to 1.
+Time seconds times bits per second equals bits, so each of these little
+boxes in there
+is a packet, it's the number of bits in a packet and if you scrunch it
+down in bandwidth,
+it's got to spread out in time because the number of bits doesn't
+change.
+See the burst of packets, the windows worth of packets gets launched,
+it's going to fly
+through the net until it hits this fast to slow transition and then
+because the packets
+have to stretch out in time, they all have to sit there and wait as
+they're fed into
+the slower wire and they pop out the other side, they get spread out by
+this bottleneck,
+by this slower wire, once they're spread out they stay spread out,
+there's nothing to push
+them back together again.
+They hit a receiver, it turns every data packet into an ACK, so you've
+got a bunch of ACKs
+that are going back towards the sender and they remember what's the
+right spacing for
+that bottleneck, so the ACKs get back to the sender and every ACK gets
+turned into a data
+packet, so we can see the data packets flowing back and this is after
+one round trip time,
+now the packets are coming out perfectly spaced so they go by, a new
+one goes into the net
+in exactly the time it takes a packet to exit from the bottleneck, so
+these ACKs are sort
+of acting as a clock that tells you, tells the sender when it's safe to
+inject every
+new packet and they're always going to be spaced by whatever is the
+slowest point in
+the net.
+The key thing is how can you get to steady state sort of most quickly
+without wasting?
+The issue of the failure we saw was this works perfectly after you've
+exchanged a round trip
+time worth of packets, but when you're starting up, when you're here,
+there's no clock and
+so the hard part on TCP is not getting it running, it's getting it
+started because once
+you've got it running you've got a clock that tells you exactly what to
+do, so if you turn
+them on suddenly you get in this repetitive failure mode where you
+saturate the buffering
+that was available at some gateway and then when you retransmit you do
+the same thing
+again so you're always losing packets, but if you turned it on more
+gradually then you
+wouldn't overload the buffering and you'd get enough of a clock going
+so that you control
+the amount of backlog to fit the available buffer but you'd still be
+growing the number
+of packets in flight so that you'd eventually get a, you'd start with a
+kind of sporadic
+clock but you'd eventually fill in the details and get a per packet
+clock. How did you get it to the point where it was in all the TCP/IP
+implementations on the planet
+because they kind of have to cooperate in a way.
+So remember it was a much simpler time when you're talking about all
+the TCP/IP implementations
+on the planet, at that time there were like four, so there was the
+Berkeley Unix one,
+there was the MIT PCTCP, there was a BBN one that was used in
+butterflies and imps, and
+there was a Multics one.
+I took the couple of TCP kernel modules that we'd been working on,
+packaged them up in
+a tar, I had this horrible driver hack that would let us snarf packets
+from the kernel,
+I mean it was really a horrible driver hack, it was the way you said
+what you wanted to
+snarf was by ADB in the kernel you wrote in binary some new values,
+these are the ports
+that I want to look at and the driver would capture those into a
+circular buffer and you'd
+read kernel memory to pull that buffer out.
+Craig Laris and Chris Tork, who were working in my group at LBL and
+were both long time
+kernel hackers, were just embarrassed at this and they put together a
+really nice clean
+driver thing called BPF, the Berkeley Packet Filter, that would let you
+pull packets out
+of the kernel via a very efficient I/O control interface, and so we
+bundled all of that up
+and on the TCP/IP mailing list, which in those days was, TCP/IP was
+very experimental, it
+was very leading edge and pretty much everybody who was playing with it
+was on that mailing
+list to announce that this stuff was available, a bunch of people FTPed
+it, tried it, it blew
+up, sent kernel core dumps and bug reports and fixed the bug reports
+and put new versions
+out and somebody would immediately come back and say panicked here, do
+you want the K core
+and they'd go oh no, embarrassed, put out a new version, go out,
+somebody else would
+come back and say panicked here and fix that and just cycled like that
+and after about
+a day we got a version that didn't immediately panic and then started
+working on the actual
+algorithms and a little bit of tuning to make sure that it actually did
+good all the time
+and didn't do any harm, just completely a community effort and sort of
+when the community
+was saying this mostly does good and never seems to do harm, that's
+pretty much what
+Mike needed to put it into the kernel so he took the community
+developed modules and rolled
+them into the BSD release.

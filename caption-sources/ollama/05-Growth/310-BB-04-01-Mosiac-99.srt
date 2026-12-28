@@ -1,0 +1,295 @@
+1
+00:00:00,000 --> 00:00:05,610
+So we started our journey at University
+of Illinois Urbana-Champaign.
+
+2
+00:00:05,610 --> 00:00:06,000
+We got the
+
+3
+00:00:06,000 --> 00:00:09,830
+NSF, created University of Michigan,
+we created the web, we created the
+
+4
+00:00:09,830 --> 00:00:10,400
+first web
+
+5
+00:00:10,400 --> 00:00:13,870
+server, and now we're going to come
+back to where we started. We're
+
+6
+00:00:13,870 --> 00:00:14,680
+going to go
+
+7
+00:00:14,680 --> 00:00:18,340
+back to the University of Illinois
+at Urbana-Champaign. These are the
+
+8
+00:00:18,340 --> 00:00:18,800
+folks
+
+9
+00:00:18,800 --> 00:00:25,040
+that basically exploded the web,
+moved the web from the academic space
+
+10
+00:00:25,040 --> 00:00:25,560
+to the
+
+11
+00:00:25,560 --> 00:00:29,550
+commercial and end user space.
+And there's all kinds of things. The
+
+12
+00:00:29,550 --> 00:00:33,560
+network was growing, things were
+getting faster, personal computers were
+
+13
+00:00:33,560 --> 00:00:34,360
+getting better
+
+14
+00:00:34,360 --> 00:00:39,640
+at a very rapid pace because the IBM
+PC is almost 10 years old, and many
+
+15
+00:00:39,640 --> 00:00:43,360
+computers, they were getting quite
+fast in the in the 90s. So the 1990s
+
+16
+00:00:43,360 --> 00:00:47,840
+our computing and their display
+capabilities were getting better very
+
+17
+00:00:47,840 --> 00:00:51,240
+rapidly. And in
+
+18
+00:00:51,240 --> 00:00:55,533
+this environment, NCSA at
+Urbana-Champaign, University of Illinois
+
+19
+00:00:55,533 --> 00:00:56,640
+Urbana-Champaign,
+
+20
+00:00:56,640 --> 00:01:03,100
+built an open-source web browser that
+worked on Mac, Windows, and Unix.
+
+21
+00:01:03,100 --> 00:01:04,360
+It was
+
+22
+00:01:04,360 --> 00:01:09,190
+the first web browser that did this,
+and it it was the thing that
+
+23
+00:01:09,190 --> 00:01:10,160
+really made it
+
+24
+00:01:10,160 --> 00:01:14,520
+so average people who had PCs or Macs
+in their home could get a network
+
+25
+00:01:14,520 --> 00:01:17,730
+connection and start enjoying all
+of this new content that was coming
+
+26
+00:01:17,730 --> 00:01:22,360
+up on the world wide web. Hello, my
+name is Charles Severance, and I am
+
+27
+00:01:22,360 --> 00:01:22,880
+showing you
+
+28
+00:01:22,880 --> 00:01:29,200
+right now a desktop application that
+works on my Macintosh called NCSA X
+
+29
+00:01:29,200 --> 00:01:35,320
+Mosaic. This was software released
+in 1993, and it was the first Mosaic.
+
+30
+00:01:35,320 --> 00:01:35,480
+It was
+
+31
+00:01:35,480 --> 00:01:39,190
+the X Windows Mosaic. And I'm running
+it on my Macintosh, and you can
+
+32
+00:01:39,190 --> 00:01:40,120
+download it
+
+33
+00:01:40,120 --> 00:01:46,320
+from my github account. CSEV is my
+github handle, and it's the X Mosaic
+
+34
+00:01:46,320 --> 00:01:47,280
+- 1.2.
+
+35
+00:01:47,280 --> 00:01:52,040
+So what we're looking at here is the
+original default home page at the
+
+36
+00:01:52,040 --> 00:01:54,840
+National Center for Supercomputing
+Applications at the University of
+
+37
+00:01:54,840 --> 00:02:00,600
+Illinois, and we see it as we saw it
+circa 1993. We can scroll through,
+
+38
+00:02:00,600 --> 00:02:00,920
+we can
+
+39
+00:02:00,920 --> 00:02:06,200
+see the old good old days, the
+visited links in purple, and so if we
+
+40
+00:02:06,200 --> 00:02:06,520
+scroll
+
+41
+00:02:06,520 --> 00:02:13,530
+down, you'll see some neat pictures,
+and the wonderful gray background,
+
+42
+00:02:13,530 --> 00:02:21,700
+list tags were real back then. You
+know, we can go see something about
+
+43
+00:02:21,700 --> 00:02:21,920
+visualization
+
+44
+00:02:21,920 --> 00:02:27,600
+at NCSA. I've done a little tiny bit
+to this to teach it a few things.
+
+45
+00:02:27,600 --> 00:02:34,840
+You can see all that I've done on
+HTTP on my github site. You can see
+
+46
+00:02:34,840 --> 00:02:35,200
+everything I've
+
+47
+00:02:35,200 --> 00:02:38,470
+done on my github site. I try to
+stay as - I just made a few more
+
+48
+00:02:38,470 --> 00:02:39,560
+things work like
+
+49
+00:02:39,560 --> 00:02:47,120
+PNG images and HTTP 1.1,
+seek to visit more pages. Another
+
+50
+00:02:47,120 --> 00:02:54,800
+wonderful page to take a look at
+is the original first page on the
+
+51
+00:02:54,800 --> 00:02:59,600
+World Wide Web, the info.cern.ch,
+and again we're experiencing it now
+
+52
+00:02:59,600 --> 00:03:00,320
+circa
+
+53
+00:03:00,320 --> 00:03:06,320
+1993 to see what's out there. Take
+a look at the people involved in the
+
+54
+00:03:06,320 --> 00:03:07,480
+project. So
+
+55
+00:03:07,480 --> 00:03:12,200
+here's some of those pages, Tim Berners-Lee of course, Robert Cailliau of
+
+56
+00:03:12,200 --> 00:03:18,000
+course, and here's some of the other
+people that were working at CERN.
+
+57
+00:03:18,000 --> 00:03:19,440
+So there
+
+58
+00:03:19,440 --> 00:03:27,160
+you go. That is a quick experience
+in how we surf the web in 1993.
+
+59
+00:03:27,160 --> 00:03:28,280
+After this,
+
+60
+00:03:28,280 --> 00:03:33,400
+the NCSA staff, student programmers,
+software developers, all formed the
+
+61
+00:03:33,400 --> 00:03:37,720
+company Netscape in order to
+commercialize all this. Joseph Hardin was
+
+62
+00:03:37,720 --> 00:03:41,640
+the supervisor of the software
+development group at NCSA that was
+
+63
+00:03:41,640 --> 00:03:47,250
+responsible for building and releasing
+both the Mosaic web browser and
+
+64
+00:03:47,250 --> 00:03:54,040
+the HTTP web server as open
+source and gave them away free.

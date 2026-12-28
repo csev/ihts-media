@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.600
+So here is an example problem to
+solve. Now, none of the mailbox, run
+
+00:00:05.600 --> 00:00:06.240
+of the routers,
+
+00:00:06.240 --> 00:00:10.320
+none of the post office offices know
+exactly where the thing is going
+
+00:00:10.320 --> 00:00:11.280
+and they don't transport it to
+
+00:00:11.280 --> 00:00:15.110
+the final destination. All they do
+is they transport it to the future,
+
+00:00:15.110 --> 00:00:17.040
+to a further down destination.
+
+00:00:17.040 --> 00:00:22.250
+But what if they get it wrong? What
+if one, this is like Michigan, this
+
+00:00:22.250 --> 00:00:23.760
+is Chicago, this is Dallas,
+
+00:00:23.760 --> 00:00:26.760
+and what if Michigan thinks sending
+to Chicago is a good idea, Chicago
+
+00:00:26.760 --> 00:00:28.080
+thinks sending to Dallas is a
+
+00:00:28.080 --> 00:00:31.700
+good idea, and then Dallas thinks
+sending to Michigan is a good idea?
+
+00:00:31.700 --> 00:00:32.960
+Well, then Michigan is
+
+00:00:32.960 --> 00:00:35.990
+going to get it again and send it
+back to Chicago. And so then what you
+
+00:00:35.990 --> 00:00:37.600
+end up with is this situation
+
+00:00:37.600 --> 00:00:41.710
+where your packet, your data, is
+in a loop, right? This wouldn't be
+
+00:00:41.710 --> 00:00:43.680
+good for the post office and it's
+
+00:00:43.680 --> 00:00:47.710
+not good for the internet. So you
+have to say, how do we solve this
+
+00:00:47.710 --> 00:00:49.840
+problem when something's wrong,
+
+00:00:49.840 --> 00:00:55.060
+right? You wish it were perfect, but
+it's not. And so this is the kind
+
+00:00:55.060 --> 00:00:56.560
+of research question as
+
+00:00:56.560 --> 00:00:59.760
+to how to solve this kind of problem.
+And we'll talk more about this in
+
+00:00:59.760 --> 00:01:01.440
+a bit when we get into a
+
+00:01:01.440 --> 00:01:04.390
+little more technical detail. But
+I just wanted to sort of say that's
+
+00:01:04.390 --> 00:01:05.360
+the kind of research and
+
+00:01:05.360 --> 00:01:09.660
+engineering that took literally 20
+years and four different versions of
+
+00:01:09.660 --> 00:01:11.280
+the ARPANET to get right.

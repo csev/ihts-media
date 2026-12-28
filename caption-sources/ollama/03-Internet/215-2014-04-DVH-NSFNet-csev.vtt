@@ -1,0 +1,522 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.090
+Back in the mid '80s, the National
+Science Foundation decided to
+
+00:00:07.090 --> 00:00:10.000
+establish supercomputing centers.
+
+00:00:10.000 --> 00:00:15.510
+And the University of Michigan was
+one of the organizations that made a
+
+00:00:15.510 --> 00:00:19.000
+proposal for a national
+supercomputing center.
+
+00:00:19.000 --> 00:00:25.730
+The Michigan proposal had as its
+primary hardware artifact a machine
+
+00:00:25.730 --> 00:00:28.000
+that was built in Japan.
+
+00:00:28.000 --> 00:00:32.880
+And I explained to my colleagues,
+my new colleagues, the University of
+
+00:00:32.880 --> 00:00:36.430
+Michigan having just arrived,
+that it was highly unlikely that the
+
+00:00:36.430 --> 00:00:38.000
+proposal would be funded.
+
+00:00:38.000 --> 00:00:42.170
+A short while later, I was visiting
+the National Science Foundation,
+
+00:00:42.170 --> 00:00:46.150
+and I had gotten to know, not well,
+but had gotten to know Eric Block,
+
+00:00:46.150 --> 00:00:50.000
+who was then director of the
+National Science Foundation.
+
+00:00:50.000 --> 00:00:57.000
+And Eric and I had a conversation
+about Michigan's proposal.
+
+00:00:57.000 --> 00:01:02.420
+And it was clear to me from my
+conversation with Eric that there was no
+
+00:01:02.420 --> 00:01:07.000
+prospect that the Michigan
+proposal would be funded.
+
+00:01:07.000 --> 00:01:11.370
+I said to Eric, I said, well, it
+occurs to me that what might be even
+
+00:01:11.370 --> 00:01:16.880
+better for the University of
+Michigan than having a supercomputing
+
+00:01:16.880 --> 00:01:19.410
+center is to run the network that
+connects all of the supercomputing
+
+00:01:19.410 --> 00:01:20.000
+centers.
+
+00:01:20.000 --> 00:01:28.000
+I had an old friend who worked for
+IBM Research by the name of Al Weiss,
+
+00:01:28.000 --> 00:01:32.000
+who's in charge of all of IBM
+Research's computing facilities.
+
+00:01:32.000 --> 00:01:39.690
+And I called Al and I said, Al, this
+is a great opportunity, but IBM is
+
+00:01:39.690 --> 00:01:46.000
+not going to be successful here,
+and I need your help.
+
+00:01:46.000 --> 00:01:50.400
+So Al sort of rallied some folks from
+IBM Research where there actually
+
+00:01:50.400 --> 00:01:53.000
+was work going on
+in TCP/IP protocols.
+
+00:01:53.000 --> 00:01:58.700
+We got tentatively an agreement from
+IBM that they would contribute the
+
+00:01:58.700 --> 00:02:03.910
+hardware and the software to create
+the routing structure for the
+
+00:02:03.910 --> 00:02:05.000
+network.
+
+00:02:05.000 --> 00:02:17.070
+But we still needed the communications
+facilities. And at that time,
+
+00:02:17.070 --> 00:02:23.960
+the CFO at IBM was a gentleman, I
+think I remember the name correctly,
+
+00:02:23.960 --> 00:02:27.000
+his last name was Crow.
+
+00:02:27.000 --> 00:02:34.340
+So through IBM, we went to him and
+he had contacts with a former IBM
+
+00:02:34.340 --> 00:02:41.530
+employee who was now the Chief
+Technical Officer and essentially the
+
+00:02:41.530 --> 00:02:45.000
+Chief Network Operations
+Officer for MCI.
+
+00:02:45.000 --> 00:02:50.590
+His name was Dick Liebhaber. So IBM
+approached Dick Liebhaber and asked
+
+00:02:50.590 --> 00:02:55.400
+him if MCI would be interested
+in providing the communications
+
+00:02:55.400 --> 00:02:58.000
+facilities for this network.
+
+00:02:58.000 --> 00:03:02.870
+Well, as you may recall,
+at that time, MCI was this fledgling
+
+00:03:02.870 --> 00:03:07.950
+organization. Some people had
+described it really as a law office
+
+00:03:07.950 --> 00:03:12.793
+trying to create an environment
+where they could actually offer
+
+00:03:12.793 --> 00:03:14.100
+telecommunication
+
+00:03:14.100 --> 00:03:17.000
+services up against
+AT&T's lobbying efforts.
+
+00:03:17.000 --> 00:03:22.780
+They had just been successful
+in that. They were establishing
+
+00:03:22.780 --> 00:03:29.280
+facilities across the United States.
+And Dick Liebhaber saw this as an
+
+00:03:29.280 --> 00:03:35.350
+opportunity to sort of move MCI into
+the big time to be part of this NSF
+
+00:03:35.350 --> 00:03:37.000
+net proposal.
+
+00:03:37.000 --> 00:03:42.850
+And so we wound up with an
+agreement that we would file a joint
+
+00:03:42.850 --> 00:03:49.820
+proposal with Merit as the principal
+organization in partnership with
+
+00:03:49.820 --> 00:03:55.550
+IBM who would build all the routing
+hardware and software and with MCI
+
+00:03:55.550 --> 00:03:59.000
+who would provide the nationwide
+communications facilities.
+
+00:03:59.000 --> 00:04:04.880
+And while we were, and then we
+got Governor Blanchard to commit a
+
+00:04:04.880 --> 00:04:10.000
+million dollars a year from
+state funds in addition.
+
+00:04:10.000 --> 00:04:14.020
+So we wound up being able to
+submit a proposal with the National
+
+00:04:14.020 --> 00:04:18.520
+Science Foundation, I think for
+something like 14.7 million dollars
+
+00:04:18.520 --> 00:04:21.000
+because we knew the ceiling was 15.
+
+00:04:21.000 --> 00:04:26.830
+But in fact, by including all this
+in kind activity, it was actually
+
+00:04:26.830 --> 00:04:31.000
+more like a 55 million
+dollar proposals.
+
+00:04:31.000 --> 00:04:39.770
+It was designed to start at T1 or
+1.5 megabits with planned upgrades
+
+00:04:39.770 --> 00:04:46.000
+over the over the period of
+the network networks live.
+
+00:04:46.000 --> 00:04:50.350
+We've subsequently learned that
+the proposal was received with
+
+00:04:50.350 --> 00:04:54.860
+considerable skepticism by the
+reviewers at the National Science
+
+00:04:54.860 --> 00:04:56.000
+Foundation.
+
+00:04:56.000 --> 00:05:07.010
+People really wondered about our
+technical ability to pull this off,
+
+00:05:07.010 --> 00:05:18.180
+but that review was conducted without
+reference to the actual funding
+
+00:05:18.180 --> 00:05:20.560
+pattern. And then when the wraps
+got pulled off of the amount of
+
+00:05:20.560 --> 00:05:21.330
+resource that was being committed
+by the partners to this proposal, it
+
+00:05:21.330 --> 00:05:22.000
+immediately went to the
+top of the list at the NSF.
+
+00:05:22.000 --> 00:05:27.000
+And a short period later, we received
+informal word that they wanted to
+
+00:05:27.000 --> 00:05:31.000
+negotiate with us about sort
+of working this all out.
+
+00:05:31.000 --> 00:05:35.440
+But we had to do a lot of innovation.
+The border gateway protocols had
+
+00:05:35.440 --> 00:05:41.000
+to be developed to allow multiple
+networks to interact with one another.
+
+00:05:41.000 --> 00:05:48.000
+And we had to build increasingly
+more capable routing and
+
+00:05:48.000 --> 00:05:55.390
+communications facilities. When
+we started the network, we had T1
+
+00:05:55.390 --> 00:06:02.640
+circuits, but there were no cards
+for computers that would go at one
+
+00:06:02.640 --> 00:06:05.000
+and a half megabits.
+
+00:06:05.000 --> 00:06:10.710
+We used the T1 circuits, we subdivided
+and built a mesh network among
+
+00:06:10.710 --> 00:06:16.190
+all of the routers that we put in
+place. It wasn't for about a year,
+
+00:06:16.190 --> 00:06:21.480
+IBM was actually to build prototype
+cards that would go at one and a
+
+00:06:21.480 --> 00:06:23.000
+half megabits.
+
+00:06:23.000 --> 00:06:28.170
+When we put those cards in our test
+network, we discovered they worked
+
+00:06:28.170 --> 00:06:33.770
+just fine. We put them in the
+production network, the network started
+
+00:06:33.770 --> 00:06:41.370
+failing on us. And we discovered
+after a very tough period that the
+
+00:06:41.370 --> 00:06:47.000
+folks who had built
+the T1 hardware for MCI
+
+00:06:47.000 --> 00:06:51.020
+had planned on using certain bit
+patterns to do diagnosis on the
+
+00:06:51.020 --> 00:06:54.940
+network. And it never anticipated
+the notion that anybody would ever
+
+00:06:54.940 --> 00:06:58.000
+use a full one and a half
+megabits as a single channel.
+
+00:06:58.000 --> 00:07:02.020
+They had always thought that it would
+be broken up into a set of voice
+
+00:07:02.020 --> 00:07:05.680
+circuits at 64 kilobits each. And
+so they didn't have any worry about
+
+00:07:05.680 --> 00:07:08.000
+these patterns ever
+appearing on their network.
+
+00:07:08.000 --> 00:07:13.250
+Well, it turned out that that happened
+with some frequency on the NSF
+
+00:07:13.250 --> 00:07:18.810
+net, and it took the communications
+line down when it did. So they had
+
+00:07:18.810 --> 00:07:24.000
+to re-engineer their
+hardware to undertake this.
+
+00:07:24.000 --> 00:07:28.020
+We actually had, for a short period
+of time, put some translation
+
+00:07:28.020 --> 00:07:31.680
+circuits in our routers that actually
+looked for these bit patterns,
+
+00:07:31.680 --> 00:07:35.850
+took them out and replaced them with
+something else, and then reinserted
+
+00:07:35.850 --> 00:07:40.000
+them at the other end to make
+it work over these T1 circuits.
+
+00:07:40.000 --> 00:07:48.620
+So we had a lot of adventure. Finally,
+I think it was around 1990, this
+
+00:07:48.620 --> 00:07:55.880
+network was growing so fast that
+it was clear that these T1 circuits
+
+00:07:55.880 --> 00:08:01.000
+were not going to enable
+what we needed to do.
+
+00:08:01.000 --> 00:08:05.870
+So we had to go to the next step,
+which was DS3, from one and a half
+
+00:08:05.870 --> 00:08:10.970
+megabits to 45 megabits, which
+was a very large step, a 30-fold
+
+00:08:10.970 --> 00:08:13.000
+increase in capacity.
+
+00:08:13.000 --> 00:08:18.300
+And in order to do that, we wound
+up creating another not-for-profit
+
+00:08:18.300 --> 00:08:24.080
+organization called Advanced Network
+and Services. Merit was still the
+
+00:08:24.080 --> 00:08:29.020
+principal investigator on the grant,
+but it subcontracted the
+
+00:08:29.020 --> 00:08:35.530
+development of this new network,
+this 45 megabit network, to Advanced
+
+00:08:35.530 --> 00:08:39.000
+Network and Services,
+which was headquartered in Armonk.
+
+00:08:39.000 --> 00:08:53.080
+And IBM, MCI, and Nortel all contributed
+$3 million to the founding of
+
+00:08:53.080 --> 00:09:02.330
+this new organization, so it had the
+staff and the facilities to do the
+
+00:09:02.330 --> 00:09:08.000
+innovation that required
+us to go up to 45 megabits.
+
+00:09:08.000 --> 00:09:16.990
+That did accommodate our capacity
+needs over the life of the NSFNET.
+
+00:09:16.990 --> 00:09:26.000
+The NSFNET was the fastest
+Internet network to the end.
+
+00:09:26.000 --> 00:09:34.080
+It finally was decommissioned in
+1995, when the Congress decided that
+
+00:09:34.080 --> 00:09:40.780
+the federal government should not
+be in the business of supporting
+
+00:09:40.780 --> 00:09:47.300
+something that by that time,
+in their view, should have become a
+
+00:09:47.300 --> 00:09:50.000
+commercial facility.
+
+00:09:50.000 --> 00:10:03.190
+I'll not ever forget sitting in a
+house hearing room in the Capitol,
+
+00:10:03.190 --> 00:10:15.660
+and next to Mitch Kapoor and some
+Internet, some small Internet company
+
+00:10:15.660 --> 00:10:16.000
+start-up CEO,
+
+00:10:16.000 --> 00:10:24.470
+who were complaining to the Congress
+that it was inappropriate for the
+
+00:10:24.470 --> 00:10:32.950
+NSFNET to be funded by the National
+Science Foundation when they could
+
+00:10:32.950 --> 00:10:39.000
+provide this service as
+a commercial service.
+
+00:10:39.000 --> 00:10:45.300
+At the very same time they were
+making that complaint, they were using
+
+00:10:45.300 --> 00:10:51.430
+NSFNET as their backup network to
+carry traffic when their much less
+
+00:10:51.430 --> 00:10:56.000
+reliable networks failed
+on a national scale.
+
+00:10:56.000 --> 00:11:04.630
+MCI, of course, turned out to be
+a major Internet service provider,
+
+00:11:04.630 --> 00:11:11.000
+also using the same technology. In
+a classic innovator's curse moment,
+
+00:11:11.000 --> 00:11:21.000
+IBM, who was at that time the leader
+in routing technology for Internet
+
+00:11:21.000 --> 00:11:23.000
+backbones,
+
+00:11:23.000 --> 00:11:28.320
+managed to decide that they should
+kill all of the work they had done
+
+00:11:28.320 --> 00:11:34.230
+in developing these routers because
+it would threaten their proprietary
+
+00:11:34.230 --> 00:11:36.000
+network efforts.
+
+00:11:36.000 --> 00:11:46.400
+They were probably almost single-handedly
+responsible for the fact that
+
+00:11:46.400 --> 00:11:56.200
+Cisco became the dominant router
+company in the United States rather
+
+00:11:56.200 --> 00:11:58.000
+than IBM.

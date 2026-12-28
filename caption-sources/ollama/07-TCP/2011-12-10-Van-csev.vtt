@@ -1,0 +1,648 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:24.490
+There were lots of campus Ethernets
+because they were really easy to
+
+00:00:24.490 --> 00:00:25.560
+deploy and you could
+
+00:00:25.560 --> 00:00:29.820
+put them in a department and then
+you could run a wire between two
+
+00:00:29.820 --> 00:00:31.000
+departments and you
+
+00:00:31.000 --> 00:00:34.000
+had a bigger network.
+
+00:00:34.000 --> 00:00:39.800
+We'd grown up networks sort of by
+agglomeration in lots of different
+
+00:00:39.800 --> 00:00:42.080
+university campuses and
+
+00:00:42.080 --> 00:00:48.350
+NSF came up with some money and
+said, "Oh, we've got a little bit in
+
+00:00:48.350 --> 00:00:49.680
+our budget where
+
+00:00:49.680 --> 00:00:56.440
+we could get some 56 kilobit lines
+and tie those campuses together."
+
+00:00:56.440 --> 00:01:02.060
+They did that, made the NSFNet phase
+one, but now you're tying together
+
+00:01:02.060 --> 00:01:03.360
+10 megabit
+
+00:01:03.360 --> 00:01:11.090
+campus infrastructure with 56 kilobit
+wires and it was wildly popular
+
+00:01:11.090 --> 00:01:13.240
+because people that
+
+00:01:13.240 --> 00:01:19.160
+couldn't talk could suddenly talk
+and they're sending emails and moving
+
+00:01:19.160 --> 00:01:21.160
+huge files and everybody's
+
+00:01:21.160 --> 00:01:28.780
+really excited about this technology
+but any one of those campuses
+
+00:01:28.780 --> 00:01:31.440
+could over-subscribe
+
+00:01:31.440 --> 00:01:37.490
+the net by a factor of a thousand
+so we had a lot of packets piling up
+
+00:01:37.490 --> 00:01:39.840
+and getting dropped.
+
+00:01:39.840 --> 00:01:45.340
+At the time I was a researcher at
+Lawrence Berkeley Lab which is in the
+
+00:01:45.340 --> 00:01:46.580
+hills up above
+
+00:01:46.580 --> 00:01:53.820
+the Berkeley campus and I was also
+teaching on the Berkeley campus.
+
+00:01:53.820 --> 00:02:01.870
+Even back in those days, which was
+mid-80s, we had for every class
+
+00:02:01.870 --> 00:02:04.240
+there was a messages
+
+00:02:04.240 --> 00:02:08.570
+group like a little news group that
+was set up, all the assignments
+
+00:02:08.570 --> 00:02:09.920
+would be put online
+
+00:02:09.920 --> 00:02:15.710
+and I was trying to get course
+materials from my office in LBL down to
+
+00:02:15.710 --> 00:02:17.360
+a machine in Evans
+
+00:02:17.360 --> 00:02:23.590
+Hall at Berkeley and there was like
+zero throughput in the net, it was
+
+00:02:23.590 --> 00:02:26.680
+one packet every 10 minutes
+
+00:02:26.680 --> 00:02:36.060
+or so and it seemed unbelievably bad
+and I went down and talked to Mike
+
+00:02:36.060 --> 00:02:37.760
+Carols who was
+
+00:02:37.760 --> 00:02:44.060
+heading the BSD group, the people
+that develop Berkeley Unix and he's
+
+00:02:44.060 --> 00:02:46.320
+getting reports of
+
+00:02:46.320 --> 00:02:51.520
+these problems from
+all over the country.
+
+00:02:51.520 --> 00:02:54.720
+In those days the easiest way to
+start running TCP/IP was to bring up
+
+00:02:54.720 --> 00:02:55.920
+Berkeley Unix because
+
+00:02:55.920 --> 00:03:02.810
+there was an ARPA funded very nice
+implementation and everybody was
+
+00:03:02.810 --> 00:03:08.000
+seeing poor performance.
+
+00:03:08.000 --> 00:03:13.700
+We talked for a long time that day
+and on succeeding days about what's
+
+00:03:13.700 --> 00:03:15.400
+going wrong.
+
+00:03:15.400 --> 00:03:20.080
+Is there some mistake in the protocol
+implementation, is there some
+
+00:03:20.080 --> 00:03:22.040
+mistake in the protocol?
+
+00:03:22.040 --> 00:03:28.270
+This thing was working on smaller
+scale tests and then it suddenly fell
+
+00:03:28.270 --> 00:03:29.200
+apart.
+
+00:03:29.200 --> 00:03:37.040
+I think we struggled for 3 or 4
+months just going through the code,
+
+00:03:37.040 --> 00:03:39.960
+writing tools to capture
+
+00:03:39.960 --> 00:03:46.300
+packet traces and looking at the
+packet traces and trying to sort out
+
+00:03:46.300 --> 00:03:48.400
+what was breaking and
+
+00:03:48.400 --> 00:03:53.900
+I remember the two of us were sitting
+in Mike's office after we'd been
+
+00:03:53.900 --> 00:03:55.040
+pounding our head
+
+00:03:55.040 --> 00:03:59.190
+against the wall for literally months
+and one of us, I can't remember
+
+00:03:59.190 --> 00:04:01.520
+which one, said
+
+00:04:01.520 --> 00:04:04.490
+the reason I can't figure out why
+it's breaking is I don't understand
+
+00:04:04.490 --> 00:04:07.460
+how it ever worked.
+
+00:04:07.460 --> 00:04:12.830
+We're sending these bits out at 10
+megabits, they're zipping across
+
+00:04:12.830 --> 00:04:14.400
+campus, they're running
+
+00:04:14.400 --> 00:04:19.260
+into this 56 kilobit wire, we expect
+them to go through that wire, pop
+
+00:04:19.260 --> 00:04:20.400
+out on the other
+
+00:04:20.400 --> 00:04:23.760
+side, go through.
+
+00:04:23.760 --> 00:04:25.560
+How could that function?
+
+00:04:25.560 --> 00:04:30.480
+That turned out to be the
+crucial starting point.
+
+00:04:30.480 --> 00:04:36.650
+At that point we started saying,
+well, what is there about this
+
+00:04:36.650 --> 00:04:38.880
+protocol that makes it
+
+00:04:38.880 --> 00:04:42.480
+work, how does it deal with all of
+those bandwidth changes, how does it
+
+00:04:42.480 --> 00:04:43.640
+deal with the multiple
+
+00:04:43.640 --> 00:04:47.400
+hops?
+
+00:04:47.400 --> 00:04:52.070
+This picture, that direction is time,
+this direction is bandwidth, so
+
+00:04:52.070 --> 00:04:53.160
+that's a fat pipe
+
+00:04:53.160 --> 00:04:57.160
+and that's a skinny pipe.
+
+00:04:57.160 --> 00:05:03.060
+The scale at the time is, this is
+a 10 megabit pipe and this is a 56
+
+00:05:03.060 --> 00:05:05.060
+kilobit pipe, so here
+
+00:05:05.060 --> 00:05:13.080
+the difference is about 3 to 1,
+it was really closer to 100 to 1.
+
+00:05:13.080 --> 00:05:19.500
+Time seconds times bits per second
+equals bits, so each of these little
+
+00:05:19.500 --> 00:05:20.880
+boxes in there
+
+00:05:20.880 --> 00:05:27.080
+is a packet, it's the number of bits
+in a packet and if you scrunch it
+
+00:05:27.080 --> 00:05:29.000
+down in bandwidth,
+
+00:05:29.000 --> 00:05:35.360
+it's got to spread out in time
+because the number of bits doesn't
+
+00:05:35.360 --> 00:05:36.500
+change.
+
+00:05:36.500 --> 00:05:40.810
+See the burst of packets, the windows
+worth of packets gets launched,
+
+00:05:40.810 --> 00:05:41.840
+it's going to fly
+
+00:05:41.840 --> 00:05:46.080
+through the net until it hits this
+fast to slow transition and then
+
+00:05:46.080 --> 00:05:47.440
+because the packets
+
+00:05:47.440 --> 00:05:51.480
+have to stretch out in time, they
+all have to sit there and wait as
+
+00:05:51.480 --> 00:05:52.640
+they're fed into
+
+00:05:52.640 --> 00:06:01.520
+the slower wire and they pop out the
+other side, they get spread out by
+
+00:06:01.520 --> 00:06:03.800
+this bottleneck,
+
+00:06:03.800 --> 00:06:07.790
+by this slower wire, once they're
+spread out they stay spread out,
+
+00:06:07.790 --> 00:06:09.140
+there's nothing to push
+
+00:06:09.140 --> 00:06:11.800
+them back together again.
+
+00:06:11.800 --> 00:06:16.670
+They hit a receiver, it turns every
+data packet into an ACK, so you've
+
+00:06:16.670 --> 00:06:18.040
+got a bunch of ACKs
+
+00:06:18.040 --> 00:06:21.800
+that are going back towards the
+sender and they remember what's the
+
+00:06:21.800 --> 00:06:22.900
+right spacing for
+
+00:06:22.900 --> 00:06:29.080
+that bottleneck, so the ACKs get
+back to the sender and every ACK gets
+
+00:06:29.080 --> 00:06:30.900
+turned into a data
+
+00:06:30.900 --> 00:06:37.450
+packet, so we can see the data
+packets flowing back and this is after
+
+00:06:37.450 --> 00:06:39.400
+one round trip time,
+
+00:06:39.400 --> 00:06:45.390
+now the packets are coming out
+perfectly spaced so they go by, a new
+
+00:06:45.390 --> 00:06:47.320
+one goes into the net
+
+00:06:47.320 --> 00:06:51.480
+in exactly the time it takes a packet
+to exit from the bottleneck, so
+
+00:06:51.480 --> 00:06:52.760
+these ACKs are sort
+
+00:06:52.760 --> 00:06:57.720
+of acting as a clock that tells you,
+tells the sender when it's safe to
+
+00:06:57.720 --> 00:06:58.780
+inject every
+
+00:06:58.780 --> 00:07:02.630
+new packet and they're always going
+to be spaced by whatever is the
+
+00:07:02.630 --> 00:07:03.640
+slowest point in
+
+00:07:03.640 --> 00:07:04.640
+the net.
+
+00:07:04.640 --> 00:07:08.490
+The key thing is how can you get to
+steady state sort of most quickly
+
+00:07:08.490 --> 00:07:12.000
+without wasting?
+
+00:07:12.000 --> 00:07:17.550
+The issue of the failure we saw was
+this works perfectly after you've
+
+00:07:17.550 --> 00:07:19.280
+exchanged a round trip
+
+00:07:19.280 --> 00:07:26.180
+time worth of packets, but when
+you're starting up, when you're here,
+
+00:07:26.180 --> 00:07:28.000
+there's no clock and
+
+00:07:28.000 --> 00:07:32.590
+so the hard part on TCP is not
+getting it running, it's getting it
+
+00:07:32.590 --> 00:07:34.120
+started because once
+
+00:07:34.120 --> 00:07:37.250
+you've got it running you've got a
+clock that tells you exactly what to
+
+00:07:37.250 --> 00:07:38.800
+do, so if you turn
+
+00:07:38.800 --> 00:07:43.520
+them on suddenly you get in this
+repetitive failure mode where you
+
+00:07:43.520 --> 00:07:45.320
+saturate the buffering
+
+00:07:45.320 --> 00:07:48.490
+that was available at some gateway
+and then when you retransmit you do
+
+00:07:48.490 --> 00:07:49.240
+the same thing
+
+00:07:49.240 --> 00:07:53.930
+again so you're always losing
+packets, but if you turned it on more
+
+00:07:53.930 --> 00:07:55.360
+gradually then you
+
+00:07:55.360 --> 00:07:59.650
+wouldn't overload the buffering and
+you'd get enough of a clock going
+
+00:07:59.650 --> 00:08:00.920
+so that you control
+
+00:08:00.920 --> 00:08:05.400
+the amount of backlog to fit the
+available buffer but you'd still be
+
+00:08:05.400 --> 00:08:06.720
+growing the number
+
+00:08:06.720 --> 00:08:10.660
+of packets in flight so that you'd
+eventually get a, you'd start with a
+
+00:08:10.660 --> 00:08:11.720
+kind of sporadic
+
+00:08:11.720 --> 00:08:15.340
+clock but you'd eventually fill in
+the details and get a per packet
+
+00:08:15.340 --> 00:08:18.980
+clock. How did you get it to the
+point where it was in all the TCP/IP
+
+00:08:18.980 --> 00:08:20.760
+implementations on the planet
+
+00:08:20.760 --> 00:08:23.200
+because they kind of have
+to cooperate in a way.
+
+00:08:23.200 --> 00:08:26.980
+So remember it was a much simpler
+time when you're talking about all
+
+00:08:26.980 --> 00:08:28.740
+the TCP/IP implementations
+
+00:08:28.740 --> 00:08:33.140
+on the planet, at that time there
+were like four, so there was the
+
+00:08:33.140 --> 00:08:34.520
+Berkeley Unix one,
+
+00:08:34.520 --> 00:08:40.400
+there was the MIT PCTCP,
+there was a BBN one that was used in
+
+00:08:40.400 --> 00:08:42.960
+butterflies and imps, and
+
+00:08:42.960 --> 00:08:44.600
+there was a Multics one.
+
+00:08:44.600 --> 00:08:50.960
+I took the couple of TCP kernel
+modules that we'd been working on,
+
+00:08:50.960 --> 00:08:52.840
+packaged them up in
+
+00:08:52.840 --> 00:08:58.710
+a tar, I had this horrible driver
+hack that would let us snarf packets
+
+00:08:58.710 --> 00:09:00.120
+from the kernel,
+
+00:09:00.120 --> 00:09:03.780
+I mean it was really a horrible
+driver hack, it was the way you said
+
+00:09:03.780 --> 00:09:04.880
+what you wanted to
+
+00:09:04.880 --> 00:09:10.620
+snarf was by ADB in the kernel you
+wrote in binary some new values,
+
+00:09:10.620 --> 00:09:12.360
+these are the ports
+
+00:09:12.360 --> 00:09:14.760
+that I want to look at and the
+driver would capture those into a
+
+00:09:14.760 --> 00:09:15.840
+circular buffer and you'd
+
+00:09:15.840 --> 00:09:22.120
+read kernel memory to
+pull that buffer out.
+
+00:09:22.120 --> 00:09:29.530
+Craig Laris and Chris Tork, who
+were working in my group at LBL and
+
+00:09:29.530 --> 00:09:31.800
+were both long time
+
+00:09:31.800 --> 00:09:38.110
+kernel hackers, were just embarrassed
+at this and they put together a
+
+00:09:38.110 --> 00:09:39.800
+really nice clean
+
+00:09:39.800 --> 00:09:44.910
+driver thing called BPF, the Berkeley
+Packet Filter, that would let you
+
+00:09:44.910 --> 00:09:46.160
+pull packets out
+
+00:09:46.160 --> 00:09:51.990
+of the kernel via a very efficient
+I/O control interface, and so we
+
+00:09:51.990 --> 00:09:54.000
+bundled all of that up
+
+00:09:54.000 --> 00:10:02.900
+and on the TCP/IP mailing list,
+which in those days was, TCP/IP was
+
+00:10:02.900 --> 00:10:05.920
+very experimental, it
+
+00:10:05.920 --> 00:10:09.330
+was very leading edge and pretty much
+everybody who was playing with it
+
+00:10:09.330 --> 00:10:10.360
+was on that mailing
+
+00:10:10.360 --> 00:10:16.700
+list to announce that this stuff was
+available, a bunch of people FTPed
+
+00:10:16.700 --> 00:10:18.840
+it, tried it, it blew
+
+00:10:18.840 --> 00:10:24.200
+up, sent kernel core dumps and bug
+reports and fixed the bug reports
+
+00:10:24.200 --> 00:10:25.760
+and put new versions
+
+00:10:25.760 --> 00:10:30.750
+out and somebody would immediately
+come back and say panicked here, do
+
+00:10:30.750 --> 00:10:32.080
+you want the K core
+
+00:10:32.080 --> 00:10:36.670
+and they'd go oh no, embarrassed,
+put out a new version, go out,
+
+00:10:36.670 --> 00:10:38.160
+somebody else would
+
+00:10:38.160 --> 00:10:43.040
+come back and say panicked here and
+fix that and just cycled like that
+
+00:10:43.040 --> 00:10:44.240
+and after about
+
+00:10:44.240 --> 00:10:49.220
+a day we got a version that didn't
+immediately panic and then started
+
+00:10:49.220 --> 00:10:50.920
+working on the actual
+
+00:10:50.920 --> 00:10:55.690
+algorithms and a little bit of tuning
+to make sure that it actually did
+
+00:10:55.690 --> 00:10:56.920
+good all the time
+
+00:10:56.920 --> 00:11:05.630
+and didn't do any harm, just completely
+a community effort and sort of
+
+00:11:05.630 --> 00:11:08.120
+when the community
+
+00:11:08.120 --> 00:11:15.420
+was saying this mostly does good
+and never seems to do harm, that's
+
+00:11:15.420 --> 00:11:17.360
+pretty much what
+
+00:11:17.360 --> 00:11:21.690
+Mike needed to put it into the
+kernel so he took the community
+
+00:11:21.690 --> 00:11:23.600
+developed modules and rolled
+
+00:11:23.600 --> 00:11:24.920
+them into the BSD release.

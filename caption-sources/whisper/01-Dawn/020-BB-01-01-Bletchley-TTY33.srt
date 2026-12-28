@@ -1,0 +1,652 @@
+1
+00:00:00,000 --> 00:00:03,280
+Hello, and welcome to our first
+real lecture of Internet History,
+
+2
+00:00:03,280 --> 00:00:04,440
+Technology, and Security.
+
+3
+00:00:04,440 --> 00:00:07,380
+We're going to start, of course, with
+Internet History, and I'm Charles
+
+4
+00:00:07,380 --> 00:00:09,340
+Severance, and I'm your instructor.
+
+5
+00:00:09,340 --> 00:00:12,480
+We're going to start at the
+dawn of electronic computing.
+
+6
+00:00:12,480 --> 00:00:16,020
+Computing started early with abacuses
+and humans, but we're going to
+
+7
+00:00:16,020 --> 00:00:16,840
+start with the
+
+8
+00:00:16,840 --> 00:00:21,890
+moment of electronic computing, in
+particular because it was the moment
+
+9
+00:00:21,890 --> 00:00:23,120
+where computing
+
+10
+00:00:23,120 --> 00:00:27,920
+and communications were sort
+of co-born at the same time.
+
+11
+00:00:27,920 --> 00:00:32,930
+Then communication before the
+Internet became normal, then early
+
+12
+00:00:32,930 --> 00:00:34,840
+Internet research, and
+
+13
+00:00:34,840 --> 00:00:39,520
+then the Internet itself that was
+academia, and then, of course, went
+
+14
+00:00:39,520 --> 00:00:40,700
+out into the real
+
+15
+00:00:40,700 --> 00:00:43,980
+world, and then the web, which
+really took all this connectivity and
+
+16
+00:00:43,980 --> 00:00:45,680
+made it easy to use for everybody.
+
+17
+00:00:45,680 --> 00:00:49,860
+That's really what our view now of
+this network is very much through
+
+18
+00:00:49,860 --> 00:00:50,580
+the web.
+
+19
+00:00:50,580 --> 00:00:53,970
+And then from that point forward,
+we look at sort of the
+
+20
+00:00:53,970 --> 00:00:55,000
+commercialization
+
+21
+00:00:55,000 --> 00:01:00,920
+of it and the ubiquity of it
+and the widespread use of it.
+
+22
+00:01:00,920 --> 00:01:03,980
+So the first video that I want to
+show you, it's a little longer than
+
+23
+00:01:03,980 --> 00:01:05,800
+most of the other videos.
+
+24
+00:01:05,800 --> 00:01:12,880
+It is about Bletchley Park, and there
+are many heroes at Bletchley Park.
+
+25
+00:01:12,880 --> 00:01:16,480
+Of course, this was a top-secret
+code-breaking effort by the British
+
+26
+00:01:16,480 --> 00:01:17,880
+government during World
+
+27
+00:01:17,880 --> 00:01:20,240
+War II.
+
+28
+00:01:20,240 --> 00:01:23,660
+World War II, I mean, if you think
+about it in history, perhaps there's
+
+29
+00:01:23,660 --> 00:01:25,400
+no time in history
+
+30
+00:01:25,400 --> 00:01:26,760
+quite like World War II.
+
+31
+00:01:26,760 --> 00:01:31,870
+If you go back to what kind of
+technologies were using in 1910 and 1920
+
+32
+00:01:31,870 --> 00:01:33,080
+to the technologies
+
+33
+00:01:33,080 --> 00:01:36,800
+we were using in 1940,
+it's an amazing difference.
+
+34
+00:01:36,800 --> 00:01:42,250
+Jet airplanes, radio, radar, so
+many things were invented and made
+
+35
+00:01:42,250 --> 00:01:44,480
+usable and made production
+
+36
+00:01:44,480 --> 00:01:47,040
+quality during that period of time.
+
+37
+00:01:47,040 --> 00:01:52,590
+War of course is terrible, but it
+does cause governments to fear for
+
+38
+00:01:52,590 --> 00:01:54,560
+their lives and invest
+
+39
+00:01:54,560 --> 00:01:57,360
+heavily, very heavily in research.
+
+40
+00:01:57,360 --> 00:02:01,800
+And so we, in some sense, even though
+the war is a terrible thing, we
+
+41
+00:02:01,800 --> 00:02:02,920
+sort of benefit
+
+42
+00:02:02,920 --> 00:02:04,520
+from the extensive research.
+
+43
+00:02:04,520 --> 00:02:08,200
+They were trying to solve wartime
+problems, but they ultimately solved
+
+44
+00:02:08,200 --> 00:02:09,240
+problems that have
+
+45
+00:02:09,240 --> 00:02:12,440
+changed our peacetime
+world in wonderful ways.
+
+46
+00:02:12,440 --> 00:02:19,060
+So Bletchley Park is north of London
+between Oxford and Cambridge in
+
+47
+00:02:19,060 --> 00:02:21,120
+England, and it was
+
+48
+00:02:21,120 --> 00:02:24,890
+a code-breaking effort, and at one
+point there were over 10,000 people
+
+49
+00:02:24,890 --> 00:02:26,040
+working on top-secret
+
+50
+00:02:26,040 --> 00:02:32,090
+efforts to decode encrypted messages
+initially from Germans as they
+
+51
+00:02:32,090 --> 00:02:33,940
+were using radio.
+
+52
+00:02:33,940 --> 00:02:39,050
+So they call World War II a World
+War, mostly because it touched
+
+53
+00:02:39,050 --> 00:02:41,280
+geographically more than
+
+54
+00:02:41,280 --> 00:02:47,560
+any other war had ever touched
+since, before or since, really.
+
+55
+00:02:47,560 --> 00:02:55,010
+You know, Alaska, United States,
+Italy, Africa, Russia, Japan,
+
+56
+00:02:55,010 --> 00:02:58,640
+Philippines, you know, it just,
+
+57
+00:02:58,640 --> 00:03:03,050
+it truly was geographically
+distributed, and it was necessary to do
+
+58
+00:03:03,050 --> 00:03:05,160
+unprecedented communications
+
+59
+00:03:05,160 --> 00:03:08,560
+just to effectively pursue the war.
+
+60
+00:03:08,560 --> 00:03:12,430
+And this meant that communications
+had to be wireless, and the problem
+
+61
+00:03:12,430 --> 00:03:13,280
+with wireless
+
+62
+00:03:13,280 --> 00:03:17,120
+is anyone can put up an antenna
+and listen to the wireless signal.
+
+63
+00:03:17,120 --> 00:03:20,790
+There's no way to hide the wireless
+signal, unlike a wire that you
+
+64
+00:03:20,790 --> 00:03:21,840
+could hide it, and
+
+65
+00:03:21,840 --> 00:03:24,840
+if no one had access to the wire,
+you can't see what's in it.
+
+66
+00:03:24,840 --> 00:03:29,190
+But if you're using wireless and
+fast-moving armies and long distances,
+
+67
+00:03:29,190 --> 00:03:30,520
+then someone can
+
+68
+00:03:30,520 --> 00:03:32,940
+intercept the wireless signal,
+and they can.
+
+69
+00:03:32,940 --> 00:03:35,410
+So the trick, of course, was to
+create an encrypted wireless signal so
+
+70
+00:03:35,410 --> 00:03:36,000
+they could see
+
+71
+00:03:36,000 --> 00:03:38,960
+everything you sent, but it
+didn't make any sense to them.
+
+72
+00:03:38,960 --> 00:03:42,720
+It all sounded like gibberish,
+unless you, of course, know the code.
+
+73
+00:03:42,720 --> 00:03:46,550
+And so this was a key technology,
+was building codes and code-making
+
+74
+00:03:46,550 --> 00:03:47,360
+machines.
+
+75
+00:03:47,360 --> 00:03:51,720
+A good example, this was the Enigma,
+made by Germany, which is, we'll
+
+76
+00:03:51,720 --> 00:03:52,840
+talk about these
+
+77
+00:03:52,840 --> 00:03:56,070
+in this last part, very last part of
+the class, in the security part of
+
+78
+00:03:56,070 --> 00:03:56,880
+the class, how these
+
+79
+00:03:56,880 --> 00:04:01,210
+codes and cipers work, but they
+scramble material in a way that's
+
+80
+00:04:01,210 --> 00:04:03,280
+generally unintelligible.
+
+81
+00:04:03,280 --> 00:04:06,780
+And of course, the really bright
+folks at Bletchley Park, Alan Turing,
+
+82
+00:04:06,780 --> 00:04:07,600
+one of many really
+
+83
+00:04:07,600 --> 00:04:13,470
+bright people at Bletchley Park,
+used mathematics to say, you know,
+
+84
+00:04:13,470 --> 00:04:15,480
+these codes may be more
+
+85
+00:04:15,480 --> 00:04:17,680
+crackable than we think.
+
+86
+00:04:17,680 --> 00:04:22,750
+There was folks from Poland who also
+informed them to say, look, let's
+
+87
+00:04:22,750 --> 00:04:23,960
+show what we did
+
+88
+00:04:23,960 --> 00:04:24,960
+to crack it.
+
+89
+00:04:24,960 --> 00:04:28,100
+Right before Poland was involved,
+they were working heavily on the
+
+90
+00:04:28,100 --> 00:04:29,500
+mathematics of cracking.
+
+91
+00:04:29,500 --> 00:04:32,440
+And so then they
+built these machines.
+
+92
+00:04:32,440 --> 00:04:36,060
+And so in this video that I'm about
+to show you, it's really, what I
+
+93
+00:04:36,060 --> 00:04:36,960
+try to do is I try
+
+94
+00:04:36,960 --> 00:04:42,060
+to contrast the two machines, and
+one is an extremely fast mechanical
+
+95
+00:04:42,060 --> 00:04:43,700
+computer with relays
+
+96
+00:04:43,700 --> 00:04:49,260
+and switches and things that spin
+and gears that move back and forth.
+
+97
+00:04:49,260 --> 00:04:52,900
+It's a very physical computer that's
+looking for patterns, and as it's
+
+98
+00:04:52,900 --> 00:04:54,160
+spinning, it's checking
+
+99
+00:04:54,160 --> 00:04:59,230
+for possible encoding combinations
+to try to just do brute force
+
+100
+00:04:59,230 --> 00:05:00,800
+checking of lots of
+
+101
+00:05:00,800 --> 00:05:01,800
+different possibilities.
+
+102
+00:05:01,800 --> 00:05:05,900
+And so it was a mechanical computer,
+the Bomba was a mechanical
+
+103
+00:05:05,900 --> 00:05:07,720
+computer, and then as the
+
+104
+00:05:07,720 --> 00:05:10,720
+German encryption improved and they
+used different techniques with more
+
+105
+00:05:10,720 --> 00:05:12,000
+sophisticated encryption,
+
+106
+00:05:12,000 --> 00:05:15,720
+they just couldn't decrypt it with
+a mechanical computer anymore.
+
+107
+00:05:15,720 --> 00:05:20,280
+So they just were forced to build
+something faster, and that faster
+
+108
+00:05:20,280 --> 00:05:21,640
+thing was the first
+
+109
+00:05:21,640 --> 00:05:25,440
+truly powerful general purpose
+electronic computer in the world.
+
+110
+00:05:25,440 --> 00:05:28,860
+Of course, it was kept secret until
+the, certainly kept secret until
+
+111
+00:05:28,860 --> 00:05:30,600
+the 60s and the 70s, and
+
+112
+00:05:30,600 --> 00:05:33,640
+much of it was still kept
+secret until even the 90s.
+
+113
+00:05:33,640 --> 00:05:38,880
+And so its place in history is kind
+of a recent, recent understanding.
+
+114
+00:05:38,880 --> 00:05:41,630
+You can look at early history texts
+that talk about the first computer,
+
+115
+00:05:41,630 --> 00:05:43,560
+and they don't mention this one.
+
+116
+00:05:43,560 --> 00:05:46,100
+Well, that's because it was
+a secret until a long time.
+
+117
+00:05:46,100 --> 00:05:50,090
+So the Bomba was a powerful mechanical
+computer, the Colossus was a
+
+118
+00:05:50,090 --> 00:05:52,200
+powerful electronic computer.
+
+119
+00:05:52,200 --> 00:05:57,400
+But I had this picture that was
+drawn by an artist for me, and in
+
+120
+00:05:57,400 --> 00:05:59,440
+addition to showcasing
+
+121
+00:05:59,440 --> 00:06:02,390
+sort of the moment where a mechanical
+computer, no matter how hard you
+
+122
+00:06:02,390 --> 00:06:03,400
+tried, wouldn't work
+
+123
+00:06:03,400 --> 00:06:08,410
+fast enough, and the electronic
+computer was sort of forcefully created
+
+124
+00:06:08,410 --> 00:06:09,800
+out of a tremendous
+
+125
+00:06:09,800 --> 00:06:10,800
+need.
+
+126
+00:06:10,800 --> 00:06:14,510
+What's also really interesting is
+the fact that Bletchley Park during
+
+127
+00:06:14,510 --> 00:06:15,400
+this time with
+
+128
+00:06:15,400 --> 00:06:23,530
+10,000 people had all kinds of people,
+language experts, mathematicians,
+
+129
+00:06:23,530 --> 00:06:25,520
+engineers, welders,
+
+130
+00:06:25,520 --> 00:06:30,580
+and it's a really cross disciplinary
+activity, and they were solving a
+
+131
+00:06:30,580 --> 00:06:32,280
+problem of decrypting
+
+132
+00:06:32,280 --> 00:06:37,670
+German transmissions, but they
+ultimately solved the problem in the
+
+133
+00:06:37,670 --> 00:06:39,040
+pursuit of that,
+
+134
+00:06:39,040 --> 00:06:42,480
+of electronic communications
+and computation.
+
+135
+00:06:42,480 --> 00:06:47,270
+And so this picture is really trying
+to show how Alan Turing was really
+
+136
+00:06:47,270 --> 00:06:48,520
+very critical,
+
+137
+00:06:48,520 --> 00:06:52,160
+but there were other people like
+Gordon Welshman and Doc Keene and the
+
+138
+00:06:52,160 --> 00:06:53,440
+folks from Poland that
+
+139
+00:06:53,440 --> 00:06:58,040
+informed all of this, university
+colleagues, and this whole thing was
+
+140
+00:06:58,040 --> 00:06:59,520
+very much a connected,
+
+141
+00:06:59,520 --> 00:07:04,980
+collective group of really bright
+people, highly motivated, well funded,
+
+142
+00:07:04,980 --> 00:07:06,200
+and they created
+
+143
+00:07:06,200 --> 00:07:08,600
+this.
+
+144
+00:07:08,600 --> 00:07:14,600
+So let me go ahead and pause now and
+let you take a look at this film.

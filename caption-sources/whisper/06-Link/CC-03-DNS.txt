@@ -1,0 +1,143 @@
+The domain name system doesn't have a great place to fit in this
+architecture. It is the thing that
+converts user-friendly names like www.umich.edu to a network-friendly
+address. These network numbers
+and IP addresses are important because they encode the geography of the
+connections of the internet.
+But we humans really don't care about the geography of the
+interconnections
+of the internet.
+www.umich.edu or www.facebook.com is what we want to remember. So I
+like to kind of think of the
+the the domain name system is kind of like sort of somewhere either
+between the internet and the
+transport or between the internet and the link or somewhere like in
+this area you know somewhere
+here and it's certainly not in the application layer it's not the link
+layer it uses the link
+layer but basically it's kind of a little add-on to the side so the
+domain name system is for
+user-friendly names okay so let's talk a little bit about just how it
+works because domain names
+are what we use all the time and IP addresses are what computers use
+all the time and the routers
+use routers really have no knowledge of the domain names they simply
+move data based on the IP
+addresses numeric addresses are tough for people to remember I remember
+in the old days we would
+have little post-it notes on our computers and that's how I would keep
+track oh there's a new
+Minnesota just put up a server let's put that number on my little post-it
+note so the fact that
+they were numbers didn't bother us at all because there was only 40 of
+them but quickly there was
+more than 40 and each campus even in the early days only would have one
+network number but now
+campuses have 20 or even 40 network numbers multiple groups of
+addresses they're groups of
+addresses but there are many of them they get reorganized you move a
+server from one place
+on campus to another like the the Michigan web server it was on our
+north campus it would have
+one address it was on our main campus it would have another address and
+so you don't want people
+to know what these IP addresses are so they invented this notion of a
+domain name system
+the name the the the visible name that we could switch the mapping from
+the name to the IP address
+transparently and so the domain name system is like the internet's
+address book and it's a big
+distributed database that's fast it uses caching so that it's locally
+fast even if the network is
+partially down IP addresses reflect the technical geography and they
+read right to left at least to
+the point where the network number is kind of the physical attachment
+point for the campus or
+business and then this part is the attachment point within that campus
+or business and so the
+most specific the least specific to most specific goes from left to
+right domain names on the other
+hand are like organizational structure the least specific is on the far
+right and then it goes more
+specific as we go left so edu means educational institutions umich.edu
+means the particular
+educational institution university of michigan si.umich.edu means a
+school of information at
+the university of michigan not all schools are just a particular one
+and then dub dub dub is a
+particular server at that school and it reads like a postal address so
+if you think of where i teach
+24 55 north quad it's kind of on earth and it's on the country usa and
+it's in a zip code it's in
+the state of michigan it's in an arbor and then this is the building
+and then this is the room
+number in the building so we go from very general to very specific so
+domain names read in a sense
+right to left phone numbers and ip addresses read left to right the
+other thing that's interesting
+about domain names is that they're owned they're owned from right to
+left and so there are sort of
+there's a hierarchy and basically an organization owns edu the
+organization's name is edu cause it
+has conferences and other things but one of the things that it does is
+it owns in the public trust
+the name edu so university of michigan could go to edu and say hey
+could i have umich.edu and they
+would say let me think about that and then maybe they would give it and
+they did because university
+of michigan nobody else had it and it seemed like a good name and
+university of michigan was like a
+credited institution of higher education so they would give it to them
+if i wanted to say like hey
+i'm dr chuck and i want to create dr chuck university i could have dr
+chuck.edu and they
+would go like no you can't you're not a university you're not you're
+not an educational institution
+so they might say yes they might say no things like dot com and dot org
+they're kind of a
+catch as catch can and so the first one who gets there tends to win
+there's there's some situations
+where if if i got coca cola dot com and had no particular use for it
+and coca cola owned the
+trademark coca cola they could take it away from me unless i had a
+legitimate purpose for it
+um it's harder for me to imagine a legitimate purpose coca cola but
+target.com might be a club
+for target shooting and it would be difficult for target to say sorry i
+gotta take your your
+your target shooting club away because that's even though it's not as
+big as target's company it uh
+it's a legitimate use so at each level once the university of michigan
+is awarded the university
+of michigan it creates a mechanism to award sub domains within that and
+so there is actually a
+committee at the university of michigan and if we want like our
+learning management system is
+called ctools.umich.edu if we want that we have to go to the committee
+and convince them to give it
+to us a top level domain within the university of michigan we got one
+the school of information
+where i'm a faculty member is si.umich.edu and they gave us that one i
+could go to that committee
+and i could say hey i want to be dr chuck.umich.edu and they would say
+no you can't so then the school
+of information where i teach has si.umich.edu and they have a committee
+and they can give out
+sub domains within that so you get the picture right so i could go
+there and say hey can i have
+dr chuck.umich.edu si.umich.edu dr chuck.si.umich.edu and they would
+say no but you can have csev.people.si.umich.edu
+so once you own one of these things you can give out sub domains i do
+own dr chuck.com dr chuck.com
+and if there was high desire for something underneath dr chuck.com then
+i could have my
+own little business selling domains under drchuck.com nobody seems to
+want any of those things but you
+know some people have mail.com and other things and so each one of
+these is a new potential for
+expansion and so that's kind of how the domain name works right it is
+this mapping between these
+names there is sort of this right to left ownership of these names and
+uh and you have to ask people
+to get those names.
+And so that's a real quick overview of the Domain Name System.

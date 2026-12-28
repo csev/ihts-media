@@ -1,0 +1,1491 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.960
+So now we're going to talk about
+the application layer. And up to now
+
+00:00:04.960 --> 00:00:07.690
+we've been talking about these
+bottom layers and we've been sort of
+
+00:00:07.690 --> 00:00:11.410
+working our way up. We talked about
+the link layer, the IP layer, and
+
+00:00:11.410 --> 00:00:13.000
+the TCP layer.
+
+00:00:13.000 --> 00:00:17.710
+And each of these layers works with
+the other. The IP layer depends on
+
+00:00:17.710 --> 00:00:23.000
+the link layer, the TCP layer depends
+on and adds value to the IP layer.
+
+00:00:23.000 --> 00:00:26.650
+And now we're going to talk about
+the application layer that is going
+
+00:00:26.650 --> 00:00:29.000
+to make use of the
+services of the TCP layer.
+
+00:00:29.000 --> 00:00:34.430
+And the services of the TCP layer
+are basically to give us a reliable
+
+00:00:34.430 --> 00:00:39.440
+sequenced end-to-end stream that
+can start in one application in one
+
+00:00:39.440 --> 00:00:42.620
+computer and end in an application
+in a different computer and have a
+
+00:00:42.620 --> 00:00:44.000
+two-way communication.
+
+00:00:44.000 --> 00:00:49.750
+So I can send the word "Hello" from
+one application and then all kinds
+
+00:00:49.750 --> 00:00:56.090
+of billions of dollars of hardware,
+hundreds of thousands of engineers,
+
+00:00:56.090 --> 00:01:03.000
+40 years of engineering design, and
+out comes "Hello" on the other end.
+
+00:01:03.000 --> 00:01:08.990
+And what's beautiful, and this
+is the beauty of the four-layer
+
+00:01:08.990 --> 00:01:15.300
+architecture, is we just pretend
+this is magic. This is magic. We send
+
+00:01:15.300 --> 00:01:17.000
+something and out it comes.
+
+00:01:17.000 --> 00:01:21.600
+With that magic available, with that
+billions of dollars and 40 years
+
+00:01:21.600 --> 00:01:26.760
+of research magic available, now what
+would we do? Now what would we do
+
+00:01:26.760 --> 00:01:31.000
+with that magic if we
+had it available to us?
+
+00:01:31.000 --> 00:01:36.130
+So TCP is giving us this reliable
+pipe. We're going to think about now,
+
+00:01:36.130 --> 00:01:39.660
+we're going to ignore all the rest
+of it, right? We're going to ignore
+
+00:01:39.660 --> 00:01:41.000
+all this part.
+
+00:01:41.000 --> 00:01:43.450
+All we're going to say is we have
+an application on this end of our
+
+00:01:43.450 --> 00:01:47.680
+computer. Now remember, this is
+your computer and say this is the
+
+00:01:47.680 --> 00:01:49.000
+server, right?
+
+00:01:49.000 --> 00:01:53.890
+So this is you and this is the server.
+And all the software runs in it,
+
+00:01:53.890 --> 00:01:57.740
+in every, all the software is
+running in your computer and all the
+
+00:01:57.740 --> 00:02:00.000
+software is running in the server.
+
+00:02:00.000 --> 00:02:04.300
+So the question is what are we going
+to do between these two things?
+
+00:02:04.300 --> 00:02:09.150
+How are we going to ask for data?
+And this application is the client
+
+00:02:09.150 --> 00:02:13.000
+application and this application
+is the server application.
+
+00:02:13.000 --> 00:02:16.946
+Client and server are not necessarily
+the same, very much the same.
+
+00:02:16.946 --> 00:02:17.300
+Client
+
+00:02:17.300 --> 00:02:19.000
+and server are likely very
+different applications.
+
+00:02:19.000 --> 00:02:22.800
+The client is like give me information
+and the server is responsible
+
+00:02:22.800 --> 00:02:26.760
+for giving, giving the information
+to the client. So the client is
+
+00:02:26.760 --> 00:02:31.000
+often making a request and then the
+server is making a response back.
+
+00:02:31.000 --> 00:02:35.310
+And so this client server mechanism,
+this application to application
+
+00:02:35.310 --> 00:02:39.110
+communication, we can build a mail
+system with it, World Wide Web, or
+
+00:02:39.110 --> 00:02:42.430
+we can stream videos much like we'd
+be streaming this lecture back and
+
+00:02:42.430 --> 00:02:43.000
+forth.
+
+00:02:43.000 --> 00:02:46.390
+But we're going to focus on the
+World Wide Web because it's really
+
+00:02:46.390 --> 00:02:49.660
+simple and really elegant and
+it's probably the easiest one to
+
+00:02:49.660 --> 00:02:52.000
+understand and it's
+the most popular.
+
+00:02:52.000 --> 00:02:57.490
+But there are many other protocols
+going on, file transfer and others,
+
+00:02:57.490 --> 00:03:02.620
+but the World Wide Web protocol,
+HTTPD, is the protocol that is the
+
+00:03:02.620 --> 00:03:04.000
+most popular.
+
+00:03:04.000 --> 00:03:10.110
+So there are two basic questions
+that the application layer has to
+
+00:03:10.110 --> 00:03:15.000
+solve. One is which
+application gets the data?
+
+00:03:15.000 --> 00:03:19.970
+And this is done using a mechanism
+called ports and ports allow a IP
+
+00:03:19.970 --> 00:03:25.070
+address or a single computer or a
+single server to serve up multiple
+
+00:03:25.070 --> 00:03:29.590
+services and then for a client
+to be able to dial up much like a
+
+00:03:29.590 --> 00:03:35.000
+telephone extension and pick the
+service that they're interested in.
+
+00:03:35.000 --> 00:03:38.670
+Once you've connected to the service
+that you're interested in, like
+
+00:03:38.670 --> 00:03:42.320
+the World Wide Web service, then you
+have to know the protocol to talk
+
+00:03:42.320 --> 00:03:43.000
+to that.
+
+00:03:43.000 --> 00:03:48.020
+Ports in TCP are like a telephone
+extension number. Again, like I said,
+
+00:03:48.020 --> 00:03:51.160
+you can connect to an IP address,
+but then you can connect to a port
+
+00:03:51.160 --> 00:03:52.000
+within it.
+
+00:03:52.000 --> 00:03:56.250
+And so if you think about a telephone
+number and an extension, it's
+
+00:03:56.250 --> 00:03:58.000
+sort of a further refinement.
+
+00:03:58.000 --> 00:04:01.370
+An IP address gives us a particular
+server, a piece of hardware
+
+00:04:01.370 --> 00:04:05.990
+connected to the Internet, and then
+a port within that tells us what
+
+00:04:05.990 --> 00:04:09.000
+application we're going to talk to.
+
+00:04:09.000 --> 00:04:14.000
+So let's talk about
+ports and connections.
+
+00:04:14.000 --> 00:04:25.020
+So if I have a server, and this is
+kind of an arbitrary server, here is
+
+00:04:25.020 --> 00:04:37.400
+a single server, www.umich.edu,
+and it has one IP address connected
+
+00:04:37.400 --> 00:04:40.210
+into the cloud. We can have many
+clients talking to it, and we have
+
+00:04:40.210 --> 00:04:40.510
+many services running on this server,
+like sending email or logging
+
+00:04:40.510 --> 00:04:40.780
+into that server or retrieving web
+pages or retrieving my mail from
+
+00:04:40.780 --> 00:04:41.000
+that server.
+
+00:04:41.000 --> 00:04:46.000
+And there are ports. So incoming
+email is done generally on port 25.
+
+00:04:46.000 --> 00:04:50.980
+Remote login is 22 or 23. Web
+servers, depending on whether they're
+
+00:04:50.980 --> 00:04:53.000
+secure or not, are 80 or 443.
+
+00:04:53.000 --> 00:05:00.650
+And the personal mailbox is on ports
+109 or 110. And so these computers
+
+00:05:00.650 --> 00:05:05.660
+don't just connect to an IP address,
+but they connect to a port within
+
+00:05:05.660 --> 00:05:07.000
+an IP address.
+
+00:05:07.000 --> 00:05:11.600
+So some common TCP ports that we
+have are the ones I just mentioned,
+
+00:05:11.600 --> 00:05:16.290
+and you can take a look at these
+on the Internet, the various ports,
+
+00:05:16.290 --> 00:05:17.000
+okay?
+
+00:05:17.000 --> 00:05:21.630
+Now, once we have a connection to
+the web server or to the mail server
+
+00:05:21.630 --> 00:05:26.230
+or to the post office server, we
+have to know how to talk to it, and
+
+00:05:26.230 --> 00:05:30.300
+that's what's called an application
+protocol, and that is the rules for
+
+00:05:30.300 --> 00:05:33.000
+conversation,
+the rules for conversing.
+
+00:05:33.000 --> 00:05:38.530
+So TCP gives us this reliable
+connection. We now can connect to the
+
+00:05:38.530 --> 00:05:43.420
+server that we desire to connect to
+by using ports. And the question is,
+
+00:05:43.420 --> 00:05:46.000
+what are we going to say
+across that connection?
+
+00:05:46.000 --> 00:05:54.260
+And what we say across that connection,
+who talks first, what do you
+
+00:05:54.260 --> 00:06:02.090
+send, what comes back, depends
+on the kind of server that you're
+
+00:06:02.090 --> 00:06:03.457
+talking to. We're going to play mostly
+with the World Wide Web. Oops, I
+
+00:06:03.457 --> 00:06:04.825
+clicked the wrong button there. The
+World Wide Web server, because it's
+
+00:06:04.825 --> 00:06:06.000
+the simplest and it's the most
+obvious as to what's going on.
+
+00:06:06.000 --> 00:06:10.310
+So the World Wide Web clients and
+the World Wide, which are otherwise
+
+00:06:10.310 --> 00:06:14.500
+known as browsers, the World Wide
+Web clients and the World Wide Web
+
+00:06:14.500 --> 00:06:18.000
+servers communicate using
+a protocol called HTTP.
+
+00:06:18.000 --> 00:06:22.300
+As a matter of fact, if you look
+at the top of your URL, it's HTTP
+
+00:06:22.300 --> 00:06:26.940
+colon slash slash something, da da
+da, right? And so basically, there
+
+00:06:26.940 --> 00:06:31.610
+is a specification for how this is
+done. So when they wrote down, I'm
+
+00:06:31.610 --> 00:06:36.180
+going to write the first web browser
+and the first web server, they
+
+00:06:36.180 --> 00:06:39.540
+also wrote a document about how
+that piece of software would talk to
+
+00:06:39.540 --> 00:06:41.000
+this other piece of software.
+
+00:06:41.000 --> 00:06:45.200
+And it's a very simple concept.
+HTTP has a protocol where you make a
+
+00:06:45.200 --> 00:06:48.150
+connection from the client to the
+server, the client requests the
+
+00:06:48.150 --> 00:06:52.080
+document, the server feeds out the
+document, and then the connection is
+
+00:06:52.080 --> 00:06:53.000
+dropped.
+
+00:06:53.000 --> 00:06:58.080
+OK, so it's very simple. We'll
+actually simulate this. This is called
+
+00:06:58.080 --> 00:07:02.920
+the HTTP request response cycle. OK,
+and so the way it works is you're
+
+00:07:02.920 --> 00:07:07.727
+in a browser and you click on a
+link. The browser is an application.
+
+00:07:07.727 --> 00:07:08.010
+It's
+
+00:07:08.010 --> 00:07:12.000
+the client running on your computer.
+So so this is kind of your
+
+00:07:12.000 --> 00:07:14.000
+computer down here.
+
+00:07:14.000 --> 00:07:19.990
+OK, you click on a link, then the
+browser makes a connection to the web
+
+00:07:19.990 --> 00:07:25.390
+server and sends a request for the
+document. The web server looks up,
+
+00:07:25.390 --> 00:07:29.360
+does whatever and sends the document
+back. And then the document is
+
+00:07:29.360 --> 00:07:31.000
+displayed on your screen.
+
+00:07:31.000 --> 00:07:36.420
+OK, so let me show you sort of how
+this works with a web browser. So
+
+00:07:36.420 --> 00:07:42.340
+here is a canonical web page. So
+here's a browser. Here's the URL that
+
+00:07:42.340 --> 00:07:46.330
+I went and got. You can get this URL
+as well. You can even look at the
+
+00:07:46.330 --> 00:07:47.000
+source.
+
+00:07:47.000 --> 00:07:53.240
+So if you look at this source, there
+is my HTML. But one of the things
+
+00:07:53.240 --> 00:07:59.280
+that's in the source is a link. And
+if I hover over top of this link,
+
+00:07:59.280 --> 00:08:03.750
+you can see at the bottom of my
+screen, you can see it's going to tell
+
+00:08:03.750 --> 00:08:08.000
+you that we're about to
+go retrieve page 2.htm.
+
+00:08:08.000 --> 00:08:15.340
+Now, this browser is running on my
+laptop. It is a web client. It is an
+
+00:08:15.340 --> 00:08:20.710
+HTTP client. And I'm about to click
+on this piece of software running
+
+00:08:20.710 --> 00:08:25.110
+on my computer. And then it is going
+to make a connection out the back
+
+00:08:25.110 --> 00:08:29.000
+of it, retrieve a document,
+and then show me the other document.
+
+00:08:29.000 --> 00:08:32.700
+So it's going to happen real fast.
+I click on second page. It requested
+
+00:08:32.700 --> 00:08:36.030
+and got a document back and showed
+me the document. So that's the
+
+00:08:36.030 --> 00:08:42.150
+contents of the second document.
+OK, and so that is the request
+
+00:08:42.150 --> 00:08:46.000
+response cycle that is triggered.
+
+00:08:46.000 --> 00:08:49.630
+That is triggered by me making a
+click somewhere in my browser. The
+
+00:08:49.630 --> 00:08:53.400
+browser sees the click. It opens
+a connection. This is sort of the
+
+00:08:53.400 --> 00:08:57.340
+internet over here. It makes a
+connection, requests a document, the
+
+00:08:57.340 --> 00:09:01.000
+document comes back, and then
+the new document is displayed.
+
+00:09:01.000 --> 00:09:06.490
+The request response cycle. Click
+request response display. Click
+
+00:09:06.490 --> 00:09:11.800
+request response display. So let's
+take a look in some more detail as
+
+00:09:11.800 --> 00:09:17.110
+to what's really going on here. So
+the command that is being sent up to
+
+00:09:17.110 --> 00:09:21.030
+the server across this connection,
+remember this part here is the
+
+00:09:21.030 --> 00:09:22.000
+internet right there.
+
+00:09:22.000 --> 00:09:26.390
+The command is a get command and
+the document is based on the URL I
+
+00:09:26.390 --> 00:09:31.230
+clicked on that the browser knows
+about and says get slash page two dot
+
+00:09:31.230 --> 00:09:35.650
+html and then comes back is html
+and that is a markup language that
+
+00:09:35.650 --> 00:09:41.000
+describes how this doc this
+page is supposed to be shown.
+
+00:09:41.000 --> 00:09:45.480
+So let's say that we wanted some more
+detail on how this really worked.
+
+00:09:45.480 --> 00:09:49.480
+Right. Let's say we want to write
+a web browser and we want to be a
+
+00:09:49.480 --> 00:09:53.000
+good citizen and we want to
+talk properly to the web.
+
+00:09:53.000 --> 00:09:58.830
+Well, we would go back to the IETF,
+the Internet Engineering Task Force,
+
+00:09:58.830 --> 00:10:04.200
+and we would go grab the document
+that says, hey, if you want to write
+
+00:10:04.200 --> 00:10:09.170
+a browser, this is what you do.
+This is what you do if you want to
+
+00:10:09.170 --> 00:10:13.030
+write a browser. Go grab RFC 1945,
+which is the hypertext transport
+
+00:10:13.030 --> 00:10:14.000
+protocol version 1.0.
+
+00:10:14.000 --> 00:10:18.310
+Now, I'm sure there's more complex
+superseded versions of it. But if we
+
+00:10:18.310 --> 00:10:22.260
+read it and read it and read it, we
+spent a lot of time. We get down to
+
+00:10:22.260 --> 00:10:26.550
+section 5.1.2 and I would say,
+if you are making a request for a
+
+00:10:26.550 --> 00:10:29.000
+document, this is the request line.
+
+00:10:29.000 --> 00:10:33.640
+It has the letters get followed by
+a space, followed by the URL you're
+
+00:10:33.640 --> 00:10:38.600
+looking for, followed by a space,
+followed by the version. Okay. So
+
+00:10:38.600 --> 00:10:42.970
+that is the rule. That is what
+you're supposed to send down this
+
+00:10:42.970 --> 00:10:44.000
+connection.
+
+00:10:44.000 --> 00:10:48.400
+I'm going to give us some more
+examples on page 24. And so we could
+
+00:10:48.400 --> 00:10:52.770
+read all this and we could write a
+web browser. But what we're going to
+
+00:10:52.770 --> 00:10:57.287
+do is we're going to fake being a
+web browser. We're going to cheat.
+
+00:10:57.287 --> 00:10:57.620
+We're
+
+00:10:57.620 --> 00:11:00.970
+going to hack it. We're going to
+pretend to be a web browser. We're
+
+00:11:00.970 --> 00:11:03.000
+going to send the commands
+to the web browser.
+
+00:11:03.000 --> 00:11:06.480
+Now, I'm going to do this on a
+Macintosh. You could also do it on
+
+00:11:06.480 --> 00:11:10.540
+Windows if you install a Telnet client.
+Okay. So the key is you install
+
+00:11:10.540 --> 00:11:14.340
+a Telnet client. Now, most people
+would say Telnet is insecure and it
+
+00:11:14.340 --> 00:11:19.050
+is. It's a very old protocol because
+all it does is it opens a TCP
+
+00:11:19.050 --> 00:11:24.060
+connection to a host on a port that
+I specify and whatever I type goes
+
+00:11:24.060 --> 00:11:26.000
+across that TCP connection.
+
+00:11:26.000 --> 00:11:30.220
+So it's a great way to hack, especially
+older, less secure protocols.
+
+00:11:30.220 --> 00:11:34.050
+So because HTTP is generally a public
+protocol, it's not really highly
+
+00:11:34.050 --> 00:11:38.200
+protected. So it's much simpler to
+hack it. Hacking secure protocols
+
+00:11:38.200 --> 00:11:41.000
+requires writing software
+rather than typing commands.
+
+00:11:41.000 --> 00:11:46.360
+So if you're on Windows, you have
+to install Telnet. T-E-L-N-E-T. So
+
+00:11:46.360 --> 00:11:51.030
+what I'm going to show you in a second
+is I'm going to show you hacking
+
+00:11:51.030 --> 00:11:57.050
+and I'm going to Telnet to www.drchuck.com
+port 80. What I'm saying is
+
+00:11:57.050 --> 00:12:01.030
+connect me to this server on the
+internet and connect me to port 80
+
+00:12:01.030 --> 00:12:04.000
+because I want to
+do HTTP connections.
+
+00:12:04.000 --> 00:12:08.590
+And then I will send one command.
+I'm going to send that command and
+
+00:12:08.590 --> 00:12:13.980
+then the web server will give me
+back the page. Okay. It's probably
+
+00:12:13.980 --> 00:12:19.000
+easier for me to just do it.
+So let's take a look.
+
+00:12:19.000 --> 00:12:24.570
+I am going to simulate what the web
+browser does when it's requesting.
+
+00:12:24.570 --> 00:12:30.030
+Well, actually, we'll go to the
+second page and when it's requesting
+
+00:12:30.030 --> 00:12:35.901
+the first page, it's doing a GET
+for page one. Okay. So that's what
+
+00:12:35.901 --> 00:12:36.340
+we're
+
+00:12:36.340 --> 00:12:42.000
+going to do, except now we are
+going to do it in a terminal.
+
+00:12:42.000 --> 00:12:55.150
+So I'm going to type Telnet. Oops. I
+always type this wrong. T-E-L-N-E-T
+
+00:12:55.150 --> 00:12:59.000
+www.dr-chuck.com port 80. Okay.
+
+00:12:59.000 --> 00:13:08.460
+So now I am connected to the web
+server on www.dr-chuck.com. I could,
+
+00:13:08.460 --> 00:13:19.000
+for example, type,
+yo, what is up, dude.
+
+00:13:19.000 --> 00:13:23.520
+Now that would suggest I have not
+read the protocol specification for
+
+00:13:23.520 --> 00:13:27.980
+the HTTP protocol. So I do not know
+that I'm supposed to type the word
+
+00:13:27.980 --> 00:13:32.000
+get here. I'm going to type,
+yo, what is up, dude.
+
+00:13:32.000 --> 00:13:38.080
+And it goes, you are not from my
+country. You are not from my planet. I
+
+00:13:38.080 --> 00:13:41.670
+do not know what you said. Of
+course, that the way web servers are
+
+00:13:41.670 --> 00:13:45.000
+saying this is they're
+saying bad request.
+
+00:13:45.000 --> 00:13:49.080
+Your browser sent a request that
+this server could not understand. It
+
+00:13:49.080 --> 00:13:53.000
+is the request header is missing a
+colon separator. You do not comply.
+
+00:13:53.000 --> 00:13:55.000
+Go away.
+
+00:13:55.000 --> 00:13:59.760
+Well, we did talk. It just told
+us that whatever we were saying is
+
+00:13:59.760 --> 00:14:00.410
+gibberish
+
+00:14:00.410 --> 00:14:05.440
+to it. And that's okay because we
+have read the document and so we can
+
+00:14:05.440 --> 00:14:08.000
+do it. So let's do it.
+
+00:14:08.000 --> 00:14:13.261
+So now I'm going to do a telnet
+to dr-chuck.com on port 80. Go to
+
+00:14:13.261 --> 00:14:13.990
+dr-chuck,
+
+00:14:13.990 --> 00:14:18.000
+hook on to port 80 so we
+can talk to the web server.
+
+00:14:18.000 --> 00:14:24.900
+And now I am going to behave. I
+read the specification. I'm going to
+
+00:14:24.900 --> 00:14:31.150
+type GT get space one space HTTP
+colon slash slash dub dub dub dub
+
+00:14:31.150 --> 00:14:38.030
+doctor chuck dot com slash page one
+dot htm HTTP space one dot I think
+
+00:14:38.030 --> 00:14:39.000
+there's a slash there.
+
+00:14:39.000 --> 00:14:43.490
+Oh, no, no, no. Get it right. You're
+right. Slash one dot zero. I think
+
+00:14:43.490 --> 00:14:47.130
+I got that right. So that is what
+I'm supposed to type if I am a real
+
+00:14:47.130 --> 00:14:48.000
+browser.
+
+00:14:48.000 --> 00:14:52.450
+Now I have to actually type another
+new line. So I'll type another new
+
+00:14:52.450 --> 00:14:58.930
+line. And now. Whoa. Oh, I gave it
+the wrong page. Look, look, look,
+
+00:14:58.930 --> 00:15:00.000
+look, look, look.
+
+00:15:00.000 --> 00:15:04.270
+I wanted to do. I told it to get
+paid shut each time. So let's do it
+
+00:15:04.270 --> 00:15:07.980
+again. Do it again. I'm not very
+good at this. My browser is much
+
+00:15:07.980 --> 00:15:09.000
+better at it.
+
+00:15:09.000 --> 00:15:16.050
+So I type get HTTP colon slash slash
+dub dub dub dub doctor dash chuck
+
+00:15:16.050 --> 00:15:23.470
+dot chuck dot com slash page one dot
+htm space HTTP slash one dot zero.
+
+00:15:23.470 --> 00:15:27.867
+I believe that's it. Let's hope I
+got it right this time. And then
+
+00:15:27.867 --> 00:15:30.000
+another enter and another enter.
+
+00:15:30.000 --> 00:15:37.960
+Yay. I got it. So this time I type,
+you know, I type this and I type
+
+00:15:37.960 --> 00:15:43.700
+this. Now it gave me some header
+information saying things like 200. OK,
+
+00:15:43.700 --> 00:15:46.000
+means I like you.
+
+00:15:46.000 --> 00:15:50.300
+What the time is when this file was
+last modified. It's an HTML file
+
+00:15:50.300 --> 00:15:53.000
+and it actually shows
+me the HTML text.
+
+00:15:53.000 --> 00:15:58.990
+And so we have just hacked a web
+server. You can do this to like
+
+00:15:58.990 --> 00:16:02.000
+Facebook dot com and do a gap.
+
+00:16:02.000 --> 00:16:04.450
+If you get the right thing, it'll
+give you stuff. You could go to
+
+00:16:04.450 --> 00:16:08.600
+various sites. You can fake browsers.
+Now you're only going to get so
+
+00:16:08.600 --> 00:16:12.000
+far because at some point these
+servers know that you're not a browser
+
+00:16:12.000 --> 00:16:14.560
+because the browser actually sends
+a little more stuff than what we
+
+00:16:14.560 --> 00:16:15.000
+just sent.
+
+00:16:15.000 --> 00:16:20.250
+But you get the picture. OK, it's
+a protocol where we have rules. And
+
+00:16:20.250 --> 00:16:25.020
+if we type the right thing, if we
+type the right thing, we know what
+
+00:16:25.020 --> 00:16:28.000
+the specification tells us to type.
+
+00:16:28.000 --> 00:16:34.050
+We are rewarded with the information
+on that server. If we comply with
+
+00:16:34.050 --> 00:16:40.070
+the server's request, we can talk
+to it. We know how to talk. We know
+
+00:16:40.070 --> 00:16:46.040
+what port to talk to and we know what
+protocol to talk to that port. We
+
+00:16:46.040 --> 00:16:48.290
+can write a client that meets the
+needs of that server and extract the
+
+00:16:48.290 --> 00:16:49.000
+data.
+
+00:16:49.000 --> 00:16:54.990
+So this is I like I like command
+lines. I like sort of old school user
+
+00:16:54.990 --> 00:17:00.880
+interfaces. And this is a scene from
+one of the Matrix movies that you
+
+00:17:00.880 --> 00:17:02.000
+may recall.
+
+00:17:02.000 --> 00:17:05.390
+I can't put it in here because of
+copyright requirements. I might have
+
+00:17:05.390 --> 00:17:08.570
+the URL or maybe students will come
+up with the URL. You can probably
+
+00:17:08.570 --> 00:17:10.000
+search for the
+Trinity hacking scene.
+
+00:17:10.000 --> 00:17:13.130
+People put it up and it gets taken
+down and someone else puts it up. So
+
+00:17:13.130 --> 00:17:16.000
+let me tell you a little
+story about this scene.
+
+00:17:16.000 --> 00:17:19.780
+This scene was actually written by
+a former student of mine who worked
+
+00:17:19.780 --> 00:17:23.000
+on all three Matrix movies
+doing IT work on the movies.
+
+00:17:23.000 --> 00:17:27.310
+And they were in Australia shooting
+the three the second set of three
+
+00:17:27.310 --> 00:17:32.510
+movies. And he saw this scene and
+the scene was supposed to use a
+
+00:17:32.510 --> 00:17:37.260
+minority report style way for her
+to hack into the power grid and shut
+
+00:17:37.260 --> 00:17:38.000
+it down.
+
+00:17:38.000 --> 00:17:42.960
+He said, that's not the way that
+you hack into computers. All good
+
+00:17:42.960 --> 00:17:48.088
+hackers use a text based interface,
+some old thing, and that's a
+
+00:17:48.088 --> 00:17:48.810
+throwback
+
+00:17:48.810 --> 00:17:50.000
+interface.
+
+00:17:50.000 --> 00:17:54.310
+So the Wachowski brothers told
+him rewrite it. So we actually
+
+00:17:54.310 --> 00:17:57.980
+downloaded the exact hacking
+software. It's called end map, which
+
+00:17:57.980 --> 00:17:59.000
+stands for network map.
+
+00:17:59.000 --> 00:18:03.380
+It is mapping the ports. It probes
+the ports and sees what's on the
+
+00:18:03.380 --> 00:18:07.000
+ports. See what version of the
+software is on each of the ports.
+
+00:18:07.000 --> 00:18:11.310
+Figures out what the what the
+weaknesses of those things are and even
+
+00:18:11.310 --> 00:18:14.000
+automatically exploits
+the weaknesses.
+
+00:18:14.000 --> 00:18:17.490
+So he wrote a script that downloaded
+this thing that automatically
+
+00:18:17.490 --> 00:18:19.000
+breaks into computers.
+
+00:18:19.000 --> 00:18:23.000
+By the way, the good guys use this
+and the bad guys use this same thing.
+
+00:18:23.000 --> 00:18:25.870
+The good guys use it to test all the
+computers on their campus and make
+
+00:18:25.870 --> 00:18:27.000
+sure that they're OK.
+
+00:18:27.000 --> 00:18:30.670
+And the bad guys use to break into
+the ones that the good guys aren't
+
+00:18:30.670 --> 00:18:32.000
+smart enough to fix.
+
+00:18:32.000 --> 00:18:35.450
+And so this was kind of cool. And
+the people who wrote end map were
+
+00:18:35.450 --> 00:18:38.000
+really quite amazed
+when they saw the movie.
+
+00:18:38.000 --> 00:18:41.000
+They even figured out what version
+it was and things like that.
+
+00:18:41.000 --> 00:18:46.220
+And so it actually triggered a
+series of follow on scenes that used
+
+00:18:46.220 --> 00:18:51.000
+actual real hacking software
+and map hacking software.
+
+00:18:51.000 --> 00:18:54.000
+So I don't know if we've
+got a URL for this or not.
+
+00:18:54.000 --> 00:18:58.300
+Whatever I URL I come up with, even
+the one the end map people come up
+
+00:18:58.300 --> 00:19:02.000
+with, whatever it is,
+it goes away because of copyright.
+
+00:19:02.000 --> 00:19:05.000
+But you can find it because
+someone always puts it back up. So.
+
+00:19:24.000 --> 00:19:26.260
+Still no sign of them. I don't know
+what they're doing, but they only
+
+00:19:26.260 --> 00:19:42.000
+got two minutes left. One minute.
+
+00:19:42.000 --> 00:19:46.000
+Come on.
+
+00:19:46.000 --> 00:19:48.000
+Come on.
+
+00:19:48.000 --> 00:19:50.000
+Please.
+
+00:19:53.000 --> 00:19:55.000
+Trinity, I got some serious
+activity headed your way.
+
+00:19:55.000 --> 00:20:01.440
+So basically the application layer
+is a rich place and there's lots of
+
+00:20:01.440 --> 00:20:06.000
+things that happen in
+the application layer.
+
+00:20:06.000 --> 00:20:10.300
+We have this pipe abstraction. It's
+kind of like a string with two tin
+
+00:20:10.300 --> 00:20:14.000
+cans and we can shout into one end
+and stuff comes out the other end.
+
+00:20:14.000 --> 00:20:17.000
+Later, we'll talk about
+adding security to that.
+
+00:20:17.000 --> 00:20:21.300
+And we use these port numbers to
+allow multiple different servers or
+
+00:20:21.300 --> 00:20:24.000
+services on a computer
+that we can connect to.
+
+00:20:24.000 --> 00:20:29.660
+So we've kind of now reached the
+top of the architecture of the
+
+00:20:29.660 --> 00:20:31.000
+Internet.
+
+00:20:31.000 --> 00:20:34.360
+We've talked about Ethernet,
+the link layer and fiber and all the
+
+00:20:34.360 --> 00:20:38.000
+diverse wireless, all the
+wonderful things that happen there.
+
+00:20:38.000 --> 00:20:42.310
+The Internet work layer, which is
+this kind of geographical hopping
+
+00:20:42.310 --> 00:20:44.000
+thing that's unreliable.
+
+00:20:44.000 --> 00:20:47.000
+The TCP layer that retransmits
+automatically if necessary.
+
+00:20:47.000 --> 00:20:51.310
+And then the application layer,
+which is what we do with all this
+
+00:20:51.310 --> 00:20:52.000
+networks.
+
+00:20:52.000 --> 00:20:56.310
+It's really impressive that this
+came out of research work from the
+
+00:20:56.310 --> 00:21:01.250
+1970s and that most of the architectures
+that were really present, most
+
+00:21:01.250 --> 00:21:04.310
+of the ideas, the architecture from
+the 70s are really still present
+
+00:21:04.310 --> 00:21:05.000
+with us today.
+
+00:21:10.000 --> 00:21:14.300
+As the NSF net came out, these
+architectures evolved a little bit the
+
+00:21:14.300 --> 00:21:18.000
+last few tweaks and there have
+been tweaks going on ever since.
+
+00:21:18.000 --> 00:21:23.000
+But really, the last few critical
+tweaks happened in the late 1980s.
+
+00:21:23.000 --> 00:21:29.480
+The number of web hosts or the
+number of hosts on the Internet goes
+
+00:21:29.480 --> 00:21:36.000
+from six in 1969 to sort
+of a billion in 2011.
+
+00:21:36.000 --> 00:21:40.510
+And it's pretty impressive that
+roughly the same architecture that was
+
+00:21:40.510 --> 00:21:44.950
+designed with six computers is still
+mostly functioning in mostly the
+
+00:21:44.950 --> 00:21:50.000
+same patterns all these years later
+with the billions of computers.
+
+00:21:50.000 --> 00:21:54.800
+And so if you start looking at the
+network now, it almost looks like a
+
+00:21:54.800 --> 00:21:59.600
+live creature with veins and nerves
+and and it sort of almost pulses
+
+00:21:59.600 --> 00:22:04.170
+and you'd see things like you can
+search on the Internet for how the
+
+00:22:04.170 --> 00:22:07.000
+Internet reacted to Hurricane Sandy.
+
+00:22:07.000 --> 00:22:11.360
+When like New York City was just like
+shut off for three days, you know,
+
+00:22:11.360 --> 00:22:14.000
+not just kind of like
+routed around it.
+
+00:22:14.000 --> 00:22:18.000
+Yeah, a lot of stuff went across the
+Atlantic Ocean from New York City.
+
+00:22:18.000 --> 00:22:21.530
+And yeah, I found different paths
+and, you know, yeah, New York was
+
+00:22:21.530 --> 00:22:27.000
+down. But the rest of it wasn't
+in many ways pretty amazing.
+
+00:22:27.000 --> 00:22:31.300
+And we certainly see other situations
+where governments try to shut the
+
+00:22:31.300 --> 00:22:35.000
+Internet down by going into the server
+rooms and shutting off what they
+
+00:22:35.000 --> 00:22:37.000
+think is the only connections.
+
+00:22:37.000 --> 00:22:39.000
+But then more connections pop up.
+
+00:22:39.000 --> 00:22:44.000
+And so it's it's very much
+a almost a living thing.
+
+00:22:44.000 --> 00:22:48.310
+It's billions of computers and hundreds
+of thousands of routers and and
+
+00:22:48.310 --> 00:22:52.480
+it's hundreds of millions of
+simultaneous connections going on all the
+
+00:22:52.480 --> 00:22:56.000
+time, including the one we're
+doing right now, probably.
+
+00:22:56.000 --> 00:23:01.000
+And it's trillions of bytes
+of data moving across.
+
+00:23:01.000 --> 00:23:06.000
+And it's it's it's not perfect,
+but it kind of works.
+
+00:23:06.000 --> 00:23:10.710
+You can think of it as like the
+largest and you collective engineering
+
+00:23:10.710 --> 00:23:14.000
+thing that we've done
+together is humanity.
+
+00:23:14.000 --> 00:23:15.000
+We built this.
+
+00:23:15.000 --> 00:23:16.000
+It's all one thing.
+
+00:23:16.000 --> 00:23:19.700
+And yet it's so many different pieces
+and we just kind of keep gluing
+
+00:23:19.700 --> 00:23:23.000
+them together and gluing
+more things on more things.
+
+00:23:23.000 --> 00:23:26.000
+And it was it really was
+created almost like life itself.
+
+00:23:26.000 --> 00:23:27.000
+It's very organic.
+
+00:23:27.000 --> 00:23:30.800
+It's designed to heal itself rather
+than be perfect because things that
+
+00:23:30.800 --> 00:23:34.000
+try to be perfect are fragile
+and they break too easily.
+
+00:23:34.000 --> 00:23:37.570
+But things that are designed to
+heal can heal and you're never
+
+00:23:37.570 --> 00:23:39.000
+perfectly correct.
+
+00:23:39.000 --> 00:23:42.000
+You're never all the way up and
+you're never all the way down.
+
+00:23:42.000 --> 00:23:45.000
+And so that's what's
+interesting about the Internet.
+
+00:23:45.000 --> 00:23:47.000
+Oops, put the wrong way.
+
+00:23:47.000 --> 00:23:51.310
+And so we kind of come to the end
+of this where we started out with
+
+00:23:51.310 --> 00:23:56.180
+like machines and pulleys and gears
+and spraying oil at Bletchley Park
+
+00:23:56.180 --> 00:24:00.970
+and typing a few characters on a
+keyboard to this thing where we sort
+
+00:24:00.970 --> 00:24:05.170
+of just take for granted that we
+can watch basketball anywhere on the
+
+00:24:05.170 --> 00:24:08.000
+planet just with a couple
+of swipes of the key.
+
+00:24:08.000 --> 00:24:13.750
+And in a sense, it's just that
+same human urge to communicate at a
+
+00:24:13.750 --> 00:24:15.000
+distance.
+
+00:24:15.000 --> 00:24:18.300
+And so the last thing that I'll
+close with is another video from Van
+
+00:24:18.300 --> 00:24:19.000
+Jacobson.
+
+00:24:19.000 --> 00:24:25.000
+Now, this is about a technique he
+calls content centric networking.
+
+00:24:25.000 --> 00:24:29.000
+And not everybody agrees
+with Van Jacobson on this.
+
+00:24:29.000 --> 00:24:33.300
+You can ask people and they'll say
+that's a good idea that I don't
+
+00:24:33.300 --> 00:24:35.000
+present this as the future.
+
+00:24:35.000 --> 00:24:40.240
+I present this more to get you
+thinking that there is a future that
+
+00:24:40.240 --> 00:24:45.490
+might be different than the present
+that what I just told you that
+
+00:24:45.490 --> 00:24:49.000
+seems seems like, oh, it's perfect.
+
+00:24:49.000 --> 00:25:02.150
+And when in this surf in 1969,
+he figured this out and it was the
+
+00:25:02.150 --> 00:25:05.200
+perfect thing. Right. And the
+answer is it might not be. And we as
+
+00:25:05.200 --> 00:25:05.510
+engineers and we as the people of
+the Internet, we must understand that
+
+00:25:05.510 --> 00:25:05.937
+in 20 years it might be all different
+because 20 years ago it was all
+
+00:25:05.937 --> 00:25:06.000
+different.
+
+00:25:06.000 --> 00:25:09.000
+And 30 years before that,
+it was different yet again.
+
+00:25:09.000 --> 00:25:13.770
+And so nothing's perfect. And so
+we should never be complacent and
+
+00:25:13.770 --> 00:25:17.322
+assume that what we have is trivial
+or perfect or even the right answer.
+
+00:25:17.322 --> 00:25:19.000
+So we should continue to question.
+
+00:25:19.000 --> 00:25:22.450
+And so it's really interesting to
+hear again from Van Jacobson, who
+
+00:25:22.450 --> 00:25:26.000
+sort of did this great
+innovation in 1987 that saved us.
+
+00:25:26.000 --> 00:25:29.910
+And yet he thinks that these are
+issues and they're issues that need to
+
+00:25:29.910 --> 00:25:31.000
+be saved again.
+
+00:25:31.000 --> 00:25:34.630
+And I think in many ways, he's
+right. The question is not so much
+
+00:25:34.630 --> 00:25:38.690
+whether he's right or wrong. The
+question is, what will the ultimate
+
+00:25:38.690 --> 00:25:41.000
+solution that we pick be produced?
+
+00:25:41.000 --> 00:25:49.080
+So take a look at Van Jacobson and
+what he is thinking about as terms
+
+00:25:49.080 --> 00:25:57.170
+of the issues in the future that
+we're going to need to solve when he
+
+00:25:57.170 --> 00:26:03.000
+talks about content
+centered networking.

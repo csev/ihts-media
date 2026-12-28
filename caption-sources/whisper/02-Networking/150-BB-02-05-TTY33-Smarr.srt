@@ -1,0 +1,1067 @@
+1
+00:00:00,000 --> 00:00:07,000
+Well, I am a trained relativistic
+astrophysicist, and I got my PhDs
+
+2
+00:00:07,000 --> 00:00:08,440
+always in physics departments
+
+3
+00:00:08,440 --> 00:00:12,690
+working on astrophysics problems
+involving general relativity, gas
+
+4
+00:00:12,690 --> 00:00:14,320
+dynamics, and so forth.
+
+5
+00:00:14,320 --> 00:00:19,200
+And so in the 70s, when I was
+developing what is now called numerical
+
+6
+00:00:19,200 --> 00:00:20,760
+general relativity,
+
+7
+00:00:20,760 --> 00:00:23,860
+which is the way to solve Einstein's
+equations for dynamics of black
+
+8
+00:00:23,860 --> 00:00:25,080
+holes, colliding black
+
+9
+00:00:25,080 --> 00:00:29,390
+holes, or in astrophysics that require
+general relativity like supernova
+
+10
+00:00:29,390 --> 00:00:31,840
+events and so on,
+
+11
+00:00:31,840 --> 00:00:37,080
+I had to go and get a top secret
+nuclear weapons clearance to get
+
+12
+00:00:37,080 --> 00:00:39,440
+access to supercomputers
+
+13
+00:00:39,440 --> 00:00:44,950
+because in the mid-70s the only place
+to get a supercomputer was either
+
+14
+00:00:44,950 --> 00:00:46,200
+at Livermore in
+
+15
+00:00:46,200 --> 00:00:51,530
+Los Alamos or in one area, which was
+weather. Now, astronomy has always
+
+16
+00:00:51,530 --> 00:00:52,280
+been a driver of
+
+17
+00:00:52,280 --> 00:00:57,680
+supercomputing, and in fact, on
+Johnny von Neumann's computer that was
+
+18
+00:00:57,680 --> 00:00:58,680
+built by the
+
+19
+00:00:58,680 --> 00:01:03,990
+Institute, half of that went to
+Aberdeen. Half of that was used, of
+
+20
+00:01:03,990 --> 00:01:05,280
+course, for the
+
+21
+00:01:05,280 --> 00:01:09,780
+Army for trajectory calculations,
+but the other half was used for
+
+22
+00:01:09,780 --> 00:01:11,400
+stellar evolution.
+
+23
+00:01:11,400 --> 00:01:16,220
+So astronomy and von Neumann's interest
+in weather meant that astronomy
+
+24
+00:01:16,220 --> 00:01:17,440
+and weather for
+
+25
+00:01:17,440 --> 00:01:25,570
+50 years basically have been dominant
+drivers of supercomputing usage,
+
+26
+00:01:25,570 --> 00:01:27,380
+and yet to do pure
+
+27
+00:01:27,380 --> 00:01:29,500
+astrophysics you're having to
+get a top secret nuclear weapons
+
+28
+00:01:29,500 --> 00:01:31,180
+clearance. Now, nobody seemed
+
+29
+00:01:31,180 --> 00:01:35,210
+to think there was anything unusual
+about this, and so I just went
+
+30
+00:01:35,210 --> 00:01:36,360
+ahead as a post-doc
+
+31
+00:01:36,360 --> 00:01:39,940
+and I would get a few months in the
+summer, work 100 hours a week, and
+
+32
+00:01:39,940 --> 00:01:40,800
+then the rest of
+
+33
+00:01:40,800 --> 00:01:43,100
+the year I'd have to live off that.
+I'd go back to Harvard where I was
+
+34
+00:01:43,100 --> 00:01:44,560
+a junior fellow,
+
+35
+00:01:44,560 --> 00:01:48,800
+try to explain to them about, you
+know, one could solve the laws of
+
+36
+00:01:48,800 --> 00:01:50,080
+physics that we had
+
+37
+00:01:50,080 --> 00:01:54,710
+been laying down for 300 years in
+incredible detail for engineering
+
+38
+00:01:54,710 --> 00:01:56,120
+devices like nuclear
+
+39
+00:01:56,120 --> 00:02:00,680
+weapons that put on earth
+temperatures of the center of the sun,
+
+40
+00:02:00,680 --> 00:02:02,600
+stresses beyond anything
+
+41
+00:02:02,600 --> 00:02:06,260
+that we could imagine in academic
+problems that we were trying to solve
+
+42
+00:02:06,260 --> 00:02:07,640
+in lots of disciplines.
+
+43
+00:02:07,640 --> 00:02:11,630
+So this thing could revolutionize
+academic research. Well, nobody got
+
+44
+00:02:11,630 --> 00:02:12,840
+it. It was like,
+
+45
+00:02:12,840 --> 00:02:17,290
+I really felt like I was transitioning
+in a flying saucer between this
+
+46
+00:02:17,290 --> 00:02:18,920
+advanced civilization
+
+47
+00:02:18,920 --> 00:02:22,950
+at Livermore and this Stone Age
+culture at Harvard, and Harvard was as
+
+48
+00:02:22,950 --> 00:02:23,820
+advanced as any
+
+49
+00:02:23,820 --> 00:02:28,970
+place in thinking about this. So
+it was a, I didn't figure this out
+
+50
+00:02:28,970 --> 00:02:31,280
+until it was in the
+
+51
+00:02:31,280 --> 00:02:34,940
+early '80s, and by then the first
+Cray had gone into the continent of
+
+52
+00:02:34,940 --> 00:02:35,800
+Europe in an open
+
+53
+00:02:35,800 --> 00:02:38,428
+scientific institute, the Max
+Planck Institute for Physics and
+
+54
+00:02:38,428 --> 00:02:38,980
+Astrophysics.
+
+55
+00:02:38,980 --> 00:02:39,320
+So I'm over
+
+56
+00:02:39,320 --> 00:02:42,940
+there in the summer along with people
+like Dave Arnett, who was one of
+
+57
+00:02:42,940 --> 00:02:44,160
+the great supernova
+
+58
+00:02:44,160 --> 00:02:47,970
+super computer guys in our country
+and people in chemistry, and it was
+
+59
+00:02:47,970 --> 00:02:48,960
+like Paris in the
+
+60
+00:02:48,960 --> 00:02:52,020
+'20s with all these ex-patriots
+sitting over there, and we're like
+
+61
+00:02:52,020 --> 00:02:52,960
+trying to figure this
+
+62
+00:02:52,960 --> 00:02:56,450
+out, like it's an American built
+super computer, right? Why are we in
+
+63
+00:02:56,450 --> 00:02:58,920
+Munich? Right? I mean,
+
+64
+00:02:58,920 --> 00:03:05,920
+this is very strange. So, but you
+know, in America we don't question
+
+65
+00:03:05,920 --> 00:03:06,960
+the infrastructure
+
+66
+00:03:06,960 --> 00:03:09,500
+somehow. I mean, it's just like
+it's either there or it isn't there,
+
+67
+00:03:09,500 --> 00:03:10,340
+that's just the way
+
+68
+00:03:10,340 --> 00:03:16,290
+it is. But I was having a mass of
+beer late one night, actually I think
+
+69
+00:03:16,290 --> 00:03:17,320
+it was the second
+
+70
+00:03:17,320 --> 00:03:22,560
+mass of beer, with my German host
+who had also been born like I was
+
+71
+00:03:22,560 --> 00:03:24,200
+post-war, and he
+
+72
+00:03:24,200 --> 00:03:28,570
+finally turns to me and he says,
+"Aren't you ashamed of yourself? You
+
+73
+00:03:28,570 --> 00:03:30,160
+big, rich, occupying
+
+74
+00:03:30,160 --> 00:03:34,350
+country. You come over here in our
+little country and we finally get
+
+75
+00:03:34,350 --> 00:03:35,560
+enough money scraped
+
+76
+00:03:35,560 --> 00:03:38,510
+together after World War II to buy
+one of these super computers and you
+
+77
+00:03:38,510 --> 00:03:39,240
+Americans come
+
+78
+00:03:39,240 --> 00:03:43,790
+over here and use up our time." He
+says, "How did you guys ever win the
+
+79
+00:03:43,790 --> 00:03:45,040
+war? What is going
+
+80
+00:03:45,040 --> 00:03:49,870
+on here?" And so this finally sort
+of just stimulated me into saying,
+
+81
+00:03:49,870 --> 00:03:50,220
+"What
+
+82
+00:03:50,220 --> 00:03:50,720
+is going
+
+83
+00:03:50,720 --> 00:03:54,930
+on here? This is nuts." And I went
+back and I found out, for instance,
+
+84
+00:03:54,930 --> 00:03:55,660
+that after the
+
+85
+00:03:55,660 --> 00:03:59,850
+Sputnik program, the federal
+government had funded the universities,
+
+86
+00:03:59,850 --> 00:04:00,880
+built the science
+
+87
+00:04:00,880 --> 00:04:04,690
+buildings, started the supercomputer
+centers, IBM would go around and
+
+88
+00:04:04,690 --> 00:04:05,720
+give away almost the
+
+89
+00:04:05,720 --> 00:04:09,990
+mainframes and so the scientists in
+the '60s took it for granted that
+
+90
+00:04:09,990 --> 00:04:11,240
+they had the fastest
+
+91
+00:04:11,240 --> 00:04:15,800
+computers in the world in academia.
+But about 1970, with the starting
+
+92
+00:04:15,800 --> 00:04:16,680
+of the Vietnam War
+
+93
+00:04:16,680 --> 00:04:21,500
+and with all kinds of guns and butters
+issues and everything else, that
+
+94
+00:04:21,500 --> 00:04:22,360
+stopped. And in
+
+95
+00:04:22,360 --> 00:04:26,690
+fact, to give you an example,
+by '78, half the number of PhDs in
+
+96
+00:04:26,690 --> 00:04:28,240
+engineering was being
+
+97
+00:04:28,240 --> 00:04:33,390
+generated in our country as there
+were in 1970. So, there was this
+
+98
+00:04:33,390 --> 00:04:34,720
+complete severing
+
+99
+00:04:34,720 --> 00:04:38,910
+of the Sputnik era partnership with
+the federal government and it was
+
+100
+00:04:38,910 --> 00:04:40,000
+particularly bad in
+
+101
+00:04:40,000 --> 00:04:45,120
+computing. To give you an example,
+when I was at Livermore in the '70s,
+
+102
+00:04:45,120 --> 00:04:45,920
+there were
+
+103
+00:04:45,920 --> 00:04:51,270
+four CDC 7600s which were just one
+of the finest supercomputers ever
+
+104
+00:04:51,270 --> 00:04:52,840
+built. No American
+
+105
+00:04:52,840 --> 00:04:57,030
+university ever took delivery of
+a single CDC 7600. In fact, the
+
+106
+00:04:57,030 --> 00:04:58,560
+University of Illinois,
+
+107
+00:04:58,560 --> 00:05:04,590
+when I first got here, had the Cyber
+175 which was a retread, a second
+
+108
+00:05:04,590 --> 00:05:06,520
+design manufacturing
+
+109
+00:05:06,520 --> 00:05:10,010
+of this thing and we were one of the
+first universities that had it and
+
+110
+00:05:10,010 --> 00:05:11,080
+people all thought
+
+111
+00:05:11,080 --> 00:05:14,920
+that Illinois naturally was way ahead
+of everybody else. So, it's like
+
+112
+00:05:14,920 --> 00:05:16,900
+we were just completely
+
+113
+00:05:16,900 --> 00:05:20,470
+divorced from the private sector
+that was generating these wonderful
+
+114
+00:05:20,470 --> 00:05:21,460
+machines because
+
+115
+00:05:21,460 --> 00:05:25,650
+of federal policy, which was to
+say these things are only, are so
+
+116
+00:05:25,650 --> 00:05:27,000
+valuable that we can
+
+117
+00:05:27,000 --> 00:05:35,000
+only afford to put them into war
+environments. So, after this German
+
+118
+00:05:35,000 --> 00:05:36,920
+encounter, I came back
+
+119
+00:05:36,920 --> 00:05:40,060
+and I said, "Well, gee, I wonder how
+many other scientists like me are
+
+120
+00:05:40,060 --> 00:05:41,240
+there?" So, at
+
+121
+00:05:41,240 --> 00:05:46,280
+the University of Illinois, I started
+cold calling my colleagues and
+
+122
+00:05:46,280 --> 00:05:47,480
+saying, "Hi, you
+
+123
+00:05:47,480 --> 00:05:51,150
+don't know me. I'm a little assistant
+professor but I bet you that your
+
+124
+00:05:51,150 --> 00:05:52,480
+research is blocked
+
+125
+00:05:52,480 --> 00:05:56,449
+by lack of access to supercomputers."
+And they'd sort of say like,
+
+126
+00:05:56,449 --> 00:05:56,810
+"Who?"
+
+127
+00:05:56,810 --> 00:05:57,400
+Crank,
+
+128
+00:05:57,400 --> 00:06:02,280
+crank. "Who is this?" You know, crank
+call. And, but we'd start talking
+
+129
+00:06:02,280 --> 00:06:03,140
+in chemistry
+
+130
+00:06:03,140 --> 00:06:08,430
+and biology and agriculture and so
+on and sure enough, it turns out
+
+131
+00:06:08,430 --> 00:06:10,240
+that that was true.
+
+132
+00:06:10,240 --> 00:06:12,980
+They knew how to do the science,
+they just didn't have access. So, I
+
+133
+00:06:12,980 --> 00:06:13,760
+said, "Well, send
+
+134
+00:06:13,760 --> 00:06:16,660
+me a little perspectives of what
+science you could do if you had a
+
+135
+00:06:16,660 --> 00:06:18,680
+supercomputer." Well,
+
+136
+00:06:18,680 --> 00:06:23,970
+I ended up with 65 faculty and 15
+departments on one campus and I
+
+137
+00:06:23,970 --> 00:06:25,680
+thought, "This has got
+
+138
+00:06:25,680 --> 00:06:30,720
+to be this way all over the country."
+So, it was, I really said, saying,
+
+139
+00:06:30,720 --> 00:06:31,920
+"Well, gee,
+
+140
+00:06:31,920 --> 00:06:35,950
+somebody's got to raise this issue."
+And about that time, there had
+
+141
+00:06:35,950 --> 00:06:38,000
+been a Lacks report that
+
+142
+00:06:38,000 --> 00:06:40,740
+had, the federal government had
+done to begin to undercover some of
+
+143
+00:06:40,740 --> 00:06:41,640
+this stuff but they
+
+144
+00:06:41,640 --> 00:06:44,820
+still weren't, I remember Peter
+Lacks, he was one of the greatest
+
+145
+00:06:44,820 --> 00:06:46,080
+mathematicians, head
+
+146
+00:06:46,080 --> 00:06:50,900
+of, one of the top people in the
+Kron Institute, a long time advocate
+
+147
+00:06:50,900 --> 00:06:53,080
+of things computational.
+
+148
+00:06:53,080 --> 00:06:59,330
+And I had this long, long battle with
+Peter because in the draft report,
+
+149
+00:06:59,330 --> 00:07:00,920
+the Lacks report,
+
+150
+00:07:00,920 --> 00:07:02,690
+it was not, it was going to say,
+"Well, yeah, we've got to get one of
+
+151
+00:07:02,690 --> 00:07:03,480
+these supercomputers
+
+152
+00:07:03,480 --> 00:07:06,260
+and make it available to the
+universities but, you know, let's put it
+
+153
+00:07:06,260 --> 00:07:07,200
+at Livermore,
+
+154
+00:07:07,200 --> 00:07:10,320
+put it somewhere that people
+know how to do this stuff." And a
+
+155
+00:07:10,320 --> 00:07:11,600
+university was not on the
+
+156
+00:07:11,600 --> 00:07:16,570
+list of what the Lacks report
+considered to be appropriate sites for a
+
+157
+00:07:16,570 --> 00:07:18,040
+supercomputer.
+
+158
+00:07:18,040 --> 00:07:22,221
+So I had this long battle over the
+telephone, I remember, with Peter
+
+159
+00:07:22,221 --> 00:07:22,590
+Lacks,
+
+160
+00:07:22,590 --> 00:07:23,440
+sort of David
+
+161
+00:07:23,440 --> 00:07:27,920
+and Goliath because, I mean, he was
+this giant of the field, I'm nobody.
+
+162
+00:07:27,920 --> 00:07:30,080
+And I finally convinced
+
+163
+00:07:30,080 --> 00:07:35,240
+him not to exclude universities as
+a possibility even though he felt
+
+164
+00:07:35,240 --> 00:07:37,400
+that it was fairly unlikely
+
+165
+00:07:37,400 --> 00:07:42,330
+that any of them would be able to
+play with sharp instruments and not
+
+166
+00:07:42,330 --> 00:07:43,960
+hurt themselves.
+
+167
+00:07:43,960 --> 00:07:48,150
+So I mean, you've got to understand,
+the world was totally different
+
+168
+00:07:48,150 --> 00:07:49,520
+when the Supercomputer
+
+169
+00:07:49,520 --> 00:07:52,590
+Center's program was coming into
+being. And people, it's so hard for
+
+170
+00:07:52,590 --> 00:07:53,400
+people now on the
+
+171
+00:07:53,400 --> 00:07:57,780
+web and everything to go back to
+that time. There was no internet, you
+
+172
+00:07:57,780 --> 00:07:59,160
+know. There was
+
+173
+00:07:59,160 --> 00:08:02,520
+these wonderful people, Vint Cerf
+and Bob Kahn and all these people,
+
+174
+00:08:02,520 --> 00:08:03,480
+Bill Joy, who had
+
+175
+00:08:03,480 --> 00:08:08,850
+developed TCP/IP and embodied it
+in the ARPANET. This was a few
+
+176
+00:08:08,850 --> 00:08:10,680
+computer science departments
+
+177
+00:08:10,680 --> 00:08:14,360
+and military, okay. Nobody in a
+physics department or chemistry
+
+178
+00:08:14,360 --> 00:08:16,000
+department ever heard of the
+
+179
+00:08:16,000 --> 00:08:21,420
+ARPANET, much less had any access to
+it. But it was obviously the right
+
+180
+00:08:21,420 --> 00:08:22,600
+idea. And so once
+
+181
+00:08:22,600 --> 00:08:26,790
+we got the Congress to put through
+money for a national supercomputer
+
+182
+00:08:26,790 --> 00:08:27,960
+program, then there
+
+183
+00:08:27,960 --> 00:08:32,150
+was a national competition and
+so on, and the five centers were
+
+184
+00:08:32,150 --> 00:08:33,800
+selected. The first thing
+
+185
+00:08:33,800 --> 00:08:37,480
+then that NSF realized, well, okay,
+now we put these in place to be
+
+186
+00:08:37,480 --> 00:08:38,520
+providing access
+
+187
+00:08:38,520 --> 00:08:42,681
+to academic scientists and yet,
+like, they have to fly to
+
+188
+00:08:42,681 --> 00:08:43,850
+Champaign-Urbana
+
+189
+00:08:43,850 --> 00:08:44,600
+like I had
+
+190
+00:08:44,600 --> 00:08:49,660
+to fly to Livermore, okay. This
+isn't right. So there were a lot of
+
+191
+00:08:49,660 --> 00:08:51,160
+discussions then, but
+
+192
+00:08:51,160 --> 00:08:56,400
+the trouble was that the telecom
+lobbyist in Washington would block any
+
+193
+00:08:56,400 --> 00:08:57,560
+discussion of
+
+194
+00:08:57,560 --> 00:09:01,050
+the federal government putting in
+the kind of network we have today,
+
+195
+00:09:01,050 --> 00:09:02,080
+which is what people
+
+196
+00:09:02,080 --> 00:09:05,230
+wanted. I mean, everybody knew that
+they wanted to have a ubiquitous
+
+197
+00:09:05,230 --> 00:09:06,560
+email, person-to-person
+
+198
+00:09:06,560 --> 00:09:09,530
+network, but as soon as they'd start
+talking about that, the telecom
+
+199
+00:09:09,530 --> 00:09:10,500
+lobbyist would come
+
+200
+00:09:10,500 --> 00:09:14,170
+up and say, "No way, guys. That's
+private sector. Don't get the federal
+
+201
+00:09:14,170 --> 00:09:14,880
+government
+
+202
+00:09:14,880 --> 00:09:19,710
+involved in that. Stay out of it."
+So what we learned early on is real
+
+203
+00:09:19,710 --> 00:09:20,440
+interesting. It's
+
+204
+00:09:20,440 --> 00:09:23,240
+like if we had argued instead of
+the supercomputer program, let's get
+
+205
+00:09:23,240 --> 00:09:24,320
+the federal government
+
+206
+00:09:24,320 --> 00:09:28,250
+to buy everybody a personal computer,
+which was IBM personal computer,
+
+207
+00:09:28,250 --> 00:09:29,160
+it was two years
+
+208
+00:09:29,160 --> 00:09:34,280
+old in 1985, and put on people's
+desks, okay. Again, this would be an
+
+209
+00:09:34,280 --> 00:09:35,600
+interference with
+
+210
+00:09:35,600 --> 00:09:39,610
+the private sector. So, but we said,
+"Oh, we'll just take a few of
+
+211
+00:09:39,610 --> 00:09:41,200
+these esoteric supercomputers."
+
+212
+00:09:41,200 --> 00:09:43,720
+And they said, "Okay, that's right.
+There's no market there. That's
+
+213
+00:09:43,720 --> 00:09:44,480
+okay. The federal
+
+214
+00:09:44,480 --> 00:09:47,530
+government has a role." Well, it
+was the same thing with networking.
+
+215
+00:09:47,530 --> 00:09:48,520
+What we said is we
+
+216
+00:09:48,520 --> 00:09:52,760
+just want to put a high-speed
+backbone across the country to connect
+
+217
+00:09:52,760 --> 00:09:54,120
+the five centers and
+
+218
+00:09:54,120 --> 00:09:57,870
+the telecom people said, "Okay, that's
+cool." You know, 56 kilobits was
+
+219
+00:09:57,870 --> 00:09:59,160
+the national high-speed
+
+220
+00:09:59,160 --> 00:10:06,010
+backbone, less than ISDN today. Yeah,
+that's not a market, okay. And we
+
+221
+00:10:06,010 --> 00:10:06,520
+said, "We got a
+
+222
+00:10:06,520 --> 00:10:09,490
+few of these weird supercomputer
+types who are out in universities who
+
+223
+00:10:09,490 --> 00:10:10,240
+want to hook into
+
+224
+00:10:10,240 --> 00:10:13,190
+that." They said, "Yeah, that's okay.
+That's not a market. You can do
+
+225
+00:10:13,190 --> 00:10:14,680
+that." Well, that
+
+226
+00:10:14,680 --> 00:10:18,980
+was the NSF net backbone. Then the
+regionals got funded. And then the
+
+227
+00:10:18,980 --> 00:10:20,400
+campuses were afraid
+
+228
+00:10:20,400 --> 00:10:24,710
+that if they didn't dig up their
+quad and put in some fiber, then the
+
+229
+00:10:24,710 --> 00:10:25,800
+professors who
+
+230
+00:10:25,800 --> 00:10:29,830
+wanted to get access to supercomputers
+would go to a university that
+
+231
+00:10:29,830 --> 00:10:31,840
+would do that. So,
+
+232
+00:10:31,840 --> 00:10:40,630
+gradually, the whole internet emerged
+out of the sort of policy vice
+
+233
+00:10:40,630 --> 00:10:43,760
+you get into Washington
+
+234
+00:10:43,760 --> 00:10:48,390
+where you can't do the right thing.
+You have to do something that seems
+
+235
+00:10:48,390 --> 00:10:50,200
+irrelevant, but
+
+236
+00:10:50,200 --> 00:10:54,850
+has a logic to it that will gradually
+bring the market forces into play
+
+237
+00:10:54,850 --> 00:10:55,920
+that will spin
+
+238
+00:10:55,920 --> 00:10:57,800
+out, ultimately, a whole industry.

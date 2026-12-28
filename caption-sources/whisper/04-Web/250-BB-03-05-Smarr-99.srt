@@ -1,0 +1,534 @@
+1
+00:00:00,000 --> 00:00:04,680
+So, like I said, you should go visit
+CERN. I have had the great fortune
+
+2
+00:00:04,680 --> 00:00:05,760
+to visit CERN.
+
+3
+00:00:05,760 --> 00:00:11,680
+I have visited CERN in a professional
+role. I helped them record
+
+4
+00:00:11,680 --> 00:00:13,060
+lectures with my Synch-O-Matic
+
+5
+00:00:13,060 --> 00:00:19,540
+software that you may have heard me
+talk about. I have visited sort of
+
+6
+00:00:19,540 --> 00:00:21,240
+in helping other technology
+
+7
+00:00:21,240 --> 00:00:25,680
+things and teaching and learning
+with technology and things like that.
+
+8
+00:00:25,680 --> 00:00:26,760
+And so they've got a
+
+9
+00:00:26,760 --> 00:00:30,710
+wonderful cafe and if you are working
+with people you get to go in the
+
+10
+00:00:30,710 --> 00:00:31,580
+back and hang
+
+11
+00:00:31,580 --> 00:00:36,360
+out. That's pretty cool. They also
+have a wonderful museum that you can
+
+12
+00:00:36,360 --> 00:00:37,360
+go see the first
+
+13
+00:00:37,360 --> 00:00:43,470
+web server and all kinds of other
+cool stuff. And in 2006, '06, I was
+
+14
+00:00:43,470 --> 00:00:45,000
+lucky enough to have
+
+15
+00:00:45,000 --> 00:00:48,630
+an invited talk at CERN where I
+talked about Sakai and how they might
+
+16
+00:00:48,630 --> 00:00:50,360
+use Sakai to do collaborative
+
+17
+00:00:50,360 --> 00:00:55,150
+work and I brought my family with
+me. And so my wife Teresa and my
+
+18
+00:00:55,150 --> 00:00:56,660
+daughter Mandy and
+
+19
+00:00:56,660 --> 00:01:01,820
+my son Brent and there is me, we
+are in the pit. And this pit is like
+
+20
+00:01:01,820 --> 00:01:03,600
+eight or nine stories
+
+21
+00:01:03,600 --> 00:01:08,410
+underground. It is six stories tall.
+This is where the beam comes in
+
+22
+00:01:08,410 --> 00:01:09,640
+right here. It's
+
+23
+00:01:09,640 --> 00:01:14,160
+three stories from the bottom of the
+pit. The pit is six stories tall.
+
+24
+00:01:14,160 --> 00:01:15,520
+At this point
+
+25
+00:01:15,520 --> 00:01:19,930
+it was only less than one third
+complete. And so we could go on a tour.
+
+26
+00:01:19,930 --> 00:01:20,600
+And so I have
+
+27
+00:01:20,600 --> 00:01:26,520
+a family photo with hard hats in the
+CERN pit. And that's pretty cool.
+
+28
+00:01:26,520 --> 00:01:26,800
+Another time
+
+29
+00:01:26,800 --> 00:01:30,460
+I visited, I went and sang with
+one of our University of Michigan
+
+30
+00:01:30,460 --> 00:01:31,960
+physicists. And that
+
+31
+00:01:31,960 --> 00:01:35,270
+would be this guy right here. His
+name is Steven Goldfarb. And he is a
+
+32
+00:01:35,270 --> 00:01:36,100
+physicist that
+
+33
+00:01:36,100 --> 00:01:41,037
+works on the Atlas project.
+But he also is the band leader of an
+
+34
+00:01:41,037 --> 00:01:42,040
+all-physicist
+
+35
+00:01:42,040 --> 00:01:43,000
+band called
+
+36
+00:01:43,000 --> 00:01:50,460
+the CERNETS blues band. And he let
+me sing a song. I was coming to do
+
+37
+00:01:50,460 --> 00:01:51,320
+some video work
+
+38
+00:01:51,320 --> 00:01:55,780
+for him. I happened to be in the
+area and I just stopped by on one of
+
+39
+00:01:55,780 --> 00:01:56,900
+my trips and me
+
+40
+00:01:56,900 --> 00:02:00,370
+and another Michigan staffer, we
+grabbed a couple of cameras and we
+
+41
+00:02:00,370 --> 00:02:01,600
+made some music videos
+
+42
+00:02:01,600 --> 00:02:05,050
+for him and put some of the CERNETS
+music videos up on the web. And
+
+43
+00:02:05,050 --> 00:02:06,000
+then they let me
+
+44
+00:02:06,000 --> 00:02:10,600
+sing one song called "Got My Mojo
+Workin'" and so I've got to share
+
+45
+00:02:10,600 --> 00:02:11,800
+with you the video
+
+46
+00:02:11,800 --> 00:02:17,650
+of "Got My Mojo Workin'." Everybody
+in this band is a physicist, and
+
+47
+00:02:17,650 --> 00:02:18,720
+pretty much everybody
+
+48
+00:02:18,720 --> 00:02:22,280
+dancing is a physicist too. Now the
+reason I'm showing you all this is
+
+49
+00:02:22,280 --> 00:02:22,960
+to give you a
+
+50
+00:02:22,960 --> 00:02:27,760
+sense of the energy and joy in
+addition to the hard work that goes on
+
+51
+00:02:27,760 --> 00:02:28,680
+at CERN.
+
+52
+00:02:41,800 --> 00:02:45,850
+We're going to make them come up here.
+We're going to have Dr. Chuck, a
+
+53
+00:02:45,850 --> 00:02:46,720
+southern Michigan
+
+54
+00:02:46,720 --> 00:02:53,140
+blues band. We're going to do a
+mojo song. You want a mojo song? You
+
+55
+00:02:53,140 --> 00:02:54,320
+can do the mojo
+
+56
+00:02:54,320 --> 00:02:59,600
+song. We're going to get them up here.
+Dr. Chuck's going to do it. Let's
+
+57
+00:02:59,600 --> 00:03:00,320
+go, let's do this.
+
+58
+00:03:11,800 --> 00:03:29,320
+, "Got My Mojo Workin'"
+by Chuck Perkins.
+
+59
+00:03:42,320 --> 00:03:44,910
+Let me tell you, Chuck. I'll tell
+you my burden. I'm down with media,
+
+60
+00:03:44,910 --> 00:03:48,320
+got me a mojo.
+
+61
+00:03:48,320 --> 00:03:52,320
+I'm going to teach my
+woman how to do it.
+
+62
+00:03:52,320 --> 00:03:58,320
+I got my mojo workin'
+but it's just one word.
+
+63
+00:03:58,320 --> 00:04:02,320
+I want to learn it some day.
+
+64
+00:04:02,320 --> 00:04:06,320
+You're not going to do it.
+
+65
+00:04:06,320 --> 00:04:12,320
+I got my damn mojo workin'
+but it's just one word.
+
+66
+00:04:12,320 --> 00:04:18,320
+I got my mojo workin'
+but it's just one word.
+
+67
+00:04:18,320 --> 00:04:24,320
+I want to learn it some day.
+
+68
+00:04:24,320 --> 00:04:28,320
+You're not going to do it.
+
+69
+00:04:36,320 --> 00:04:40,320
+I got my mojo workin'
+but it's just one word.
+
+70
+00:04:40,320 --> 00:04:44,320
+I want to learn it some day.
+
+71
+00:04:44,320 --> 00:04:48,320
+You're not going to do it.
+
+72
+00:04:48,320 --> 00:04:52,320
+I got my damn mojo workin'
+but it's just one word.
+
+73
+00:04:52,320 --> 00:04:56,320
+I got my damn mojo workin'
+but it's just one word.
+
+74
+00:04:56,320 --> 00:05:00,320
+I got my damn mojo workin'
+but it's just one word.
+
+75
+00:05:00,320 --> 00:05:04,320
+I got my damn mojo workin'
+but it's just one word.
+
+76
+00:05:04,320 --> 00:05:08,320
+I want to learn it some day.
+
+77
+00:05:08,320 --> 00:05:12,320
+You're not going to do it.
+
+78
+00:05:12,320 --> 00:05:16,320
+I got my damn mojo workin'
+but it's just one word.
+
+79
+00:05:16,320 --> 00:05:20,320
+I got my damn mojo workin'
+but it's just one word.
+
+80
+00:05:20,320 --> 00:05:24,320
+I got my damn mojo workin'
+but it's just one word.
+
+81
+00:05:24,320 --> 00:05:28,320
+I want to learn it some day.
+
+82
+00:05:28,320 --> 00:05:34,320
+You're not going to do it.
+
+83
+00:05:54,320 --> 00:05:58,320
+I got my mojo workin'
+but it's just one word.
+
+84
+00:05:58,320 --> 00:06:02,320
+I got my mojo workin'
+but it's just one word.
+
+85
+00:06:02,320 --> 00:06:06,320
+I got my mojo workin'
+but it's just one word.
+
+86
+00:06:06,320 --> 00:06:10,320
+I got my mojo workin'
+but it's just one word.
+
+87
+00:06:10,320 --> 00:06:14,320
+I got my mojo workin'
+but it's just one word.
+
+88
+00:06:14,320 --> 00:06:18,320
+I got my mojo workin'
+but it's just one word.
+
+89
+00:06:18,320 --> 00:06:22,320
+I got my mojo workin'
+but it's just one word.
+
+90
+00:06:22,320 --> 00:06:26,320
+I got my mojo workin'
+but it's just one word.
+
+91
+00:06:26,320 --> 00:06:30,320
+I got my mojo workin'
+but it's just one word.
+
+92
+00:06:30,320 --> 00:06:34,320
+I got my mojo workin'
+but it's just one word.
+
+93
+00:06:34,320 --> 00:06:38,320
+I got my mojo workin'
+but it's just one word.
+
+94
+00:06:38,320 --> 00:06:42,320
+I got my mojo workin'
+but it's just one word.
+
+95
+00:06:42,320 --> 00:06:46,320
+I got my mojo workin'
+but it's just one word.
+
+96
+00:06:46,320 --> 00:06:50,320
+I got my mojo workin'
+but it's just one word.
+
+97
+00:06:50,320 --> 00:06:54,320
+I got my mojo workin'
+but it's just one word.
+
+98
+00:06:54,320 --> 00:06:58,320
+I got my mojo workin'
+but it's just one word.
+
+99
+00:06:58,320 --> 00:07:02,320
+I got my mojo workin'
+but it's just one word.
+
+100
+00:07:02,320 --> 00:07:06,320
+I got my mojo workin'
+but it's just one word.
+
+101
+00:07:06,320 --> 00:07:10,320
+I got my mojo workin'
+but it's just one word.
+
+102
+00:07:10,320 --> 00:07:14,320
+I got my mojo workin'
+but it's just one word.
+
+103
+00:07:14,320 --> 00:07:18,320
+I got my mojo workin'
+but it's just one word.
+
+104
+00:07:18,320 --> 00:07:22,320
+I got my mojo workin'
+but it's just one word.
+
+105
+00:07:22,320 --> 00:07:26,320
+I got my mojo workin'
+but it's just one word.
+
+106
+00:07:26,320 --> 00:07:30,320
+I got my mojo workin'
+but it's just one word.
+
+107
+00:07:30,320 --> 00:07:34,320
+I got my mojo workin'
+but it's just one word.
+
+108
+00:07:34,320 --> 00:07:38,320
+I got my mojo workin'
+but it's just one word.
+
+109
+00:07:38,320 --> 00:07:42,320
+I got my mojo workin'
+but it's just one word.
+
+110
+00:07:42,320 --> 00:07:46,320
+I got my mojo workin'
+but it's just one word.
+
+111
+00:07:46,320 --> 00:07:50,320
+I got my mojo workin'
+but it's just one word.
+
+112
+00:07:50,320 --> 00:07:54,320
+I got my mojo workin'
+but it's just one word.
+
+113
+00:07:54,320 --> 00:07:58,320
+I got my mojo workin'
+but it's just one word.
+
+114
+00:07:58,320 --> 00:08:02,320
+I got my mojo workin'
+but it's just one word.
+
+115
+00:08:02,320 --> 00:08:06,320
+I got my mojo workin'
+but it's just one word.

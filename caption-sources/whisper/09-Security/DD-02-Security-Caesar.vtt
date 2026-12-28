@@ -1,0 +1,1039 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:20.000
+Confidentiality, Encryption and
+Decryption, Plain Text and Cipher Text
+
+00:00:20.000 --> 00:00:44.130
+Cipher Text is the information
+that we actually want to transmit,
+
+00:00:44.130 --> 00:00:44.790
+whether it's a credit card number
+or something else. And then there is
+
+00:00:44.790 --> 00:00:45.450
+the encrypted version of that, and
+we'll call that the cipher text. And
+
+00:00:45.450 --> 00:00:46.100
+the cipher text is what we assume
+is revealed to intermediate parties,
+
+00:00:46.100 --> 00:00:46.750
+whether they are stopping it and
+changing it, or they're just watching
+
+00:00:46.750 --> 00:00:47.370
+it. It's still, the cipher text is
+the stuff that we are, just by the
+
+00:00:47.370 --> 00:00:48.030
+nature of the communication, we are
+forced to reveal it, or there is a
+
+00:00:48.030 --> 00:00:49.000
+probability that we'll reveal it.
+
+00:00:49.000 --> 00:00:53.750
+So it is hopefully unintelligible,
+and hopefully it is difficult to go
+
+00:00:53.750 --> 00:00:58.190
+from the cipher text to the plain
+text, except if you are the actual
+
+00:00:58.190 --> 00:01:01.000
+intended recipient, or impossible.
+
+00:01:01.000 --> 00:01:05.410
+Encryption is the act of going
+from plain text to cipher text, and
+
+00:01:05.410 --> 00:01:10.040
+returning the cipher text back to
+the plain text is decryption. And
+
+00:01:10.040 --> 00:01:14.520
+there is a key, some kind of a key,
+which is really sort of some data
+
+00:01:14.520 --> 00:01:19.000
+plus a technique, plus an
+algorithm that goes back and forth.
+
+00:01:19.000 --> 00:01:24.590
+So there are two kinds of systems
+that we'll talk about in the upcoming
+
+00:01:24.590 --> 00:01:30.300
+lectures. One is called a secret key,
+and the other is called a public
+
+00:01:30.300 --> 00:01:32.000
+key. The secret key is the one we
+talked about at the very beginning.
+
+00:01:32.000 --> 00:01:37.630
+The secret key was really used
+from the Romans and Caesar on up to
+
+00:01:37.630 --> 00:01:43.900
+World War II. The public key encryption
+really is much more recent in
+
+00:01:43.900 --> 00:01:50.170
+the 60s and the 70s, and we'll talk
+about that later on. So the first
+
+00:01:50.170 --> 00:01:51.000
+thing we'll talk about is the
+shared secret, or secret key.
+
+00:01:51.000 --> 00:01:55.290
+The secret key is also called
+symmetric key, which means that both
+
+00:01:55.290 --> 00:02:00.050
+parties have to be in possession of
+the same information. You basically
+
+00:02:00.050 --> 00:02:04.000
+use the same key material to
+encrypt as you do to decrypt.
+
+00:02:04.000 --> 00:02:08.910
+The public key is asymmetric, which
+means you use one key to encrypt
+
+00:02:08.910 --> 00:02:14.010
+and a different key to decrypt.
+We'll get to that later. And so the
+
+00:02:14.010 --> 00:02:18.850
+problem that secret key has that led
+to the need to invent a public key
+
+00:02:18.850 --> 00:02:23.000
+is the fact that you need to at some
+point have a secure communication,
+
+00:02:23.000 --> 00:02:26.480
+whether you're sitting in a room
+together and you hand each other code
+
+00:02:26.480 --> 00:02:29.960
+books, whatever it is, you have to
+have a way to distribute the key in
+
+00:02:29.960 --> 00:02:31.000
+a secure manner.
+
+00:02:31.000 --> 00:02:35.850
+The public key, which we'll get to
+later, has a way of distributing the
+
+00:02:35.850 --> 00:02:40.520
+key using insecure medium. And you'll
+see when we get there, it's like
+
+00:02:40.520 --> 00:02:44.510
+so obvious and clever you wonder
+why nobody thought of it until, you
+
+00:02:44.510 --> 00:02:47.000
+know, very recently.
+
+00:02:47.000 --> 00:02:52.310
+So here is the path, right? You
+have some plain text. You have, say,
+
+00:02:52.310 --> 00:02:57.190
+the word candy that you want to
+send. You're going to encrypt with a
+
+00:02:57.190 --> 00:03:02.090
+shift where you just go to the next
+later letter. So C becomes D, A
+
+00:03:02.090 --> 00:03:04.000
+becomes B, N becomes O.
+
+00:03:04.000 --> 00:03:10.270
+And so now we have the D, B, O, E,
+Z. That is the plain text coming
+
+00:03:10.270 --> 00:03:16.870
+from Alice. Alice sends it in the
+dangerous, dangerous, nasty wide
+
+00:03:16.870 --> 00:03:23.360
+world of, you know, routers or radio
+with Morse code or whatever it is
+
+00:03:23.360 --> 00:03:25.000
+we're going to do.
+
+00:03:25.000 --> 00:03:27.950
+Whatever it is we're going to do
+where the message might be intercepted
+
+00:03:27.950 --> 00:03:31.050
+by somebody like Eve. Now they're
+not intercepting the plain text. We
+
+00:03:31.050 --> 00:03:34.220
+assume that this part here is secure
+and this part here is secure. It's
+
+00:03:34.220 --> 00:03:38.000
+only dangerous while it's in
+flight somehow in the middle.
+
+00:03:38.000 --> 00:03:43.590
+And we only worry about Eve getting
+it. And then at some point, because
+
+00:03:43.590 --> 00:03:48.950
+Bob has the key, which is subtract
+one, Bob goes from each of the cyber
+
+00:03:48.950 --> 00:03:54.160
+text letters back to the plain text
+letters and voila, out comes the
+
+00:03:54.160 --> 00:03:56.000
+plain text again.
+
+00:03:56.000 --> 00:04:02.240
+And so Eve's problem is Eve is only
+handed, well no, sorry, Eve is not
+
+00:04:02.240 --> 00:04:08.400
+given the key. Eve is given the
+cipher text and nothing else. And she
+
+00:04:08.400 --> 00:04:12.600
+must, like Bletchley Park, must
+derive whatever it is, derive the key,
+
+00:04:12.600 --> 00:04:19.000
+derive the plain text,
+whatever it is, that's Eve's goal.
+
+00:04:19.000 --> 00:04:24.670
+The Caesar cipher is the, kind of
+the oldest, most widely used forms of
+
+00:04:24.670 --> 00:04:32.140
+encryption. It uses the notion of a
+shift. The shift number is just, as
+
+00:04:32.140 --> 00:04:38.950
+I've shown, a shift of one means
+A becomes B and X becomes Y and L
+
+00:04:38.950 --> 00:04:42.000
+becomes L becomes M.
+
+00:04:42.000 --> 00:04:46.410
+So you just take and move a fixed
+position down L. This was used for a
+
+00:04:46.410 --> 00:04:50.690
+surprisingly long period of time.
+And there's some pretty good YouTube
+
+00:04:50.690 --> 00:04:53.680
+videos that kind of, if you want
+to see more about sort of how this
+
+00:04:53.680 --> 00:04:57.140
+works and the math behind it and
+how you break it, it's pretty
+
+00:04:57.140 --> 00:04:58.000
+fascinating.
+
+00:04:58.000 --> 00:05:03.140
+I mean, finally, it's just,
+it's completely breakable and we're
+
+00:05:03.140 --> 00:05:08.598
+actually going to break it here
+pretty soon ourselves. So the Caesar
+
+00:05:08.598 --> 00:05:09.160
+cipher.
+
+00:05:09.160 --> 00:05:14.230
+So I want to pause and let you see
+a YouTube video here from a beloved
+
+00:05:14.230 --> 00:05:19.500
+movie called The Christmas Story,
+where little Ralphie gets his little
+
+00:05:19.500 --> 00:05:21.000
+orphan Annie secret decoder ring.
+
+00:05:21.000 --> 00:05:27.110
+And Little Orphan Annie sends a decoded
+message, an encoded cipher text,
+
+00:05:27.110 --> 00:05:31.450
+through the radio. Everyone can hear
+it, but only those people who have
+
+00:05:31.450 --> 00:05:34.000
+the secret decoder ring
+can decrypt the message.
+
+00:05:34.000 --> 00:05:39.650
+And you can see that it is a Caesar
+cipher. It has a shift. You'll note
+
+00:05:39.650 --> 00:05:45.150
+that the first thing they say before
+they say the encrypted message in
+
+00:05:45.150 --> 00:05:50.970
+the radio is that you're supposed to
+connect B and 13 or something like
+
+00:05:50.970 --> 00:05:52.870
+that. And then you rotate the two
+wheels of the secret decoder ring to
+
+00:05:52.870 --> 00:05:58.390
+the B13 and then you can read across
+the secret decoder ring and decrypt
+
+00:05:58.390 --> 00:06:00.000
+the message as it's decrypted.
+
+00:06:00.000 --> 00:06:05.180
+And then he slowly decrypts it.
+And then, of course, there is the
+
+00:06:05.180 --> 00:06:11.040
+delightful moment where he realizes
+the crash-crass commercialism that,
+
+00:06:11.040 --> 00:06:16.000
+or the complete lack of
+interesting meaning in all of this.
+
+00:06:16.000 --> 00:06:20.340
+So, without further ado, let's take
+a look at Ralphie and Christmas
+
+00:06:20.340 --> 00:06:26.000
+Story. We'll be right back.
+
+00:06:26.000 --> 00:06:32.300
+So, I hope you like that. I hope you
+like that. And so, off we go. We're
+
+00:06:32.300 --> 00:06:36.410
+going to have a secret decoder ring
+for this class. I would love to be
+
+00:06:36.410 --> 00:06:42.660
+able to send you all a little
+mechanical wheel to move the stuff back
+
+00:06:42.660 --> 00:06:44.000
+and forth.
+
+00:06:44.000 --> 00:06:49.340
+But instead, I use the internet and
+I'm going to send you a PDF. And at
+
+00:06:49.340 --> 00:06:54.960
+this point, you might want to pause
+the video and grab this PDF. Okay.
+
+00:06:54.960 --> 00:07:01.840
+Grab it. secretdecoder.pdf,
+drtruck.com/secret-decoder.pdf and download
+
+00:07:01.840 --> 00:07:02.000
+it.
+
+00:07:02.000 --> 00:07:06.970
+And you might even want to print it
+out because we're going to, at this
+
+00:07:06.970 --> 00:07:11.000
+moment, do a code
+breaking exercise. Okay.
+
+00:07:11.000 --> 00:07:15.780
+And so, let me tell you how to use
+this secret decoder ring. So, the
+
+00:07:15.780 --> 00:07:21.860
+top line here is the plain text. And
+if you recall, Caesar Shift has a
+
+00:07:21.860 --> 00:07:23.000
+shift number.
+
+00:07:23.000 --> 00:07:29.030
+And so, to encode, you go from a
+plain text. Let's say I want to do
+
+00:07:29.030 --> 00:07:35.480
+Chuck. Right. I want to encode Chuck.
+And I want to encode it with a
+
+00:07:35.480 --> 00:07:41.000
+shift of two. So,
+a shift of two means we select this.
+
+00:07:41.000 --> 00:07:49.030
+And we basically go C is our plain
+text. And then down, we go E. So,
+
+00:07:49.030 --> 00:07:57.000
+then we go E is our first letter.
+And then H is our second letter.
+
+00:07:57.000 --> 00:08:05.590
+So, we go down. And that means H
+becomes J. Yeah. And so, U becomes W.
+
+00:08:05.590 --> 00:08:14.000
+So, now I'm doing my encryption. So,
+EHW is the encrypted cipher text.
+
+00:08:14.000 --> 00:08:20.240
+So, let me clear that and write back
+down here. Let me get a different
+
+00:08:20.240 --> 00:08:27.220
+color. EHW. Now, to decrypt, remember
+you need to know the shift. So,
+
+00:08:27.220 --> 00:08:30.000
+we somehow communicated separately
+and securely what the shift was.
+
+00:08:30.000 --> 00:08:35.570
+And so, now we want, we have received
+our cipher text. We received our
+
+00:08:35.570 --> 00:08:41.290
+cipher text. And we need to decrypt
+it. Okay. And so, we know that the
+
+00:08:41.290 --> 00:08:45.000
+shift is two. So, we go to E.
+We go in the shift row.
+
+00:08:45.000 --> 00:08:49.560
+And then we go up to the plain text
+row. And that says the first one is
+
+00:08:49.560 --> 00:08:55.010
+C. Then we go to H. We go to the
+encoded text row. And we go back up to
+
+00:08:55.010 --> 00:08:56.000
+the plain text row.
+
+00:08:56.000 --> 00:09:03.380
+And so, that's an H. Oh, wait,
+wait, wait. It's not HW. What am I
+
+00:09:03.380 --> 00:09:07.000
+thinking? This should have been a J.
+I got this wrong. Sorry about that.
+
+00:09:07.000 --> 00:09:12.340
+So, that's wrong. Here's a J. Moves
+up to the H. Then the W. Let's see
+
+00:09:12.340 --> 00:09:17.270
+if I got W right. Yeah. So, W is my
+last cipher text. And it goes up to
+
+00:09:17.270 --> 00:09:23.800
+the U. Okay. Dot, dot, dot, dot,
+dot. So, you see the pattern that our
+
+00:09:23.800 --> 00:09:29.160
+encoding is plain text down to
+shift position. And our decoding is
+
+00:09:29.160 --> 00:09:32.000
+shift position back
+up to plain text.
+
+00:09:32.000 --> 00:09:37.170
+Okay. And so, this is our secret
+decoder ring. So, go grab it and
+
+00:09:37.170 --> 00:09:42.000
+download it so that you can
+participate in the next exercise.
+
+00:09:42.000 --> 00:09:50.000
+So, now you are going to be cast in
+the role of Bletchley Park. Okay.
+
+00:09:50.000 --> 00:09:55.000
+Ready? So, here is your
+first code breaking exercise.
+
+00:09:55.000 --> 00:10:03.950
+Okay. So, here we go. So, you're
+Bletchley Park, right? You just
+
+00:10:03.950 --> 00:10:12.750
+intercepted this cipher text. U,
+B. Oh, U, P, B, T, U. Whoa. It's
+
+00:10:12.750 --> 00:10:14.000
+encrypted. It's clearly meaningless.
+
+00:10:14.000 --> 00:10:20.290
+So, how are you going to decrypt it?
+Well, the technique is take a look
+
+00:10:20.290 --> 00:10:25.510
+and decrypt it with all the shift
+numbers, right? You're going to do
+
+00:10:25.510 --> 00:10:28.000
+this by hand. You're going
+to be a computer yourself.
+
+00:10:28.000 --> 00:10:33.380
+You're going to do all the shift
+decrypting. And just like in Bletchley
+
+00:10:33.380 --> 00:10:38.860
+Park, you know you succeeded when
+the plain text makes sense, right?
+
+00:10:38.860 --> 00:10:44.230
+When the plain text makes no sense,
+then you haven't succeeded. But at
+
+00:10:44.230 --> 00:10:46.000
+some point, the plain
+text makes sense.
+
+00:10:46.000 --> 00:10:49.740
+So, what you need to do is take your
+secret decoder ring and you need
+
+00:10:49.740 --> 00:10:53.890
+to decrypt it with a shift of 1, a
+shift of 2, a shift of 3, a shift of
+
+00:10:53.890 --> 00:10:57.890
+4. And if you have your family
+members around, you can print out
+
+00:10:57.890 --> 00:11:01.580
+multiple copies of the secret decoder
+ring and you can assign different
+
+00:11:01.580 --> 00:11:03.000
+shifts to different family members.
+
+00:11:03.000 --> 00:11:08.790
+So, you have to decrypt this 26 times.
+You have to decrypt it 26 times
+
+00:11:08.790 --> 00:11:13.860
+and then you look at all the 26
+decryptions and then you decide which
+
+00:11:13.860 --> 00:11:16.000
+one makes the most sense.
+
+00:11:16.000 --> 00:11:22.640
+Okay? So, don't peek. Decrypt this
+one. I made it easy on you. Okay? So,
+
+00:11:22.640 --> 00:11:28.070
+we'll stop now and give you a little
+bit of time to decrypt this one.
+
+00:11:28.070 --> 00:11:41.000
+Don't start pause until you
+actually have decrypted it. Okay?
+
+00:11:41.000 --> 00:11:44.680
+This is your last chance for spoiler
+alert. So, here we are. We're
+
+00:11:44.680 --> 00:11:51.260
+about to decrypt it. Here we go.
+I did make it easy on you. It was a
+
+00:11:51.260 --> 00:11:57.940
+shift of 1. It was a shift of 1.
+If you started at 12, you're kind of
+
+00:11:57.940 --> 00:11:59.000
+foolish, right?
+
+00:11:59.000 --> 00:12:03.340
+So, you started at 1 and you go like,
+oh, great. So, now I'm going to
+
+00:12:03.340 --> 00:12:08.030
+decrypt it. I'll start at 1. Here's
+the plain text. This should be PP.
+
+00:12:08.030 --> 00:12:12.890
+That's the plain text. So, I'll
+start with U. If it's 1, then I go up
+
+00:12:12.890 --> 00:12:14.000
+and it's T.
+
+00:12:14.000 --> 00:12:21.070
+And then the second one is P. So,
+I go up and it's O. T-O. Keep going.
+
+00:12:21.070 --> 00:12:28.000
+It says toast. So, you say to yourself,
+well, that's a word so it must
+
+00:12:28.000 --> 00:12:32.000
+be it. Well, hello.
+What are you doing here?
+
+00:12:32.000 --> 00:12:38.810
+Do you want to say hi to my students?
+This is a cat. This is an Eddie
+
+00:12:38.810 --> 00:12:45.640
+cat. He likes to come up into my
+office and look. So, do you know
+
+00:12:45.640 --> 00:12:49.000
+anything about encryption?
+
+00:12:49.000 --> 00:12:56.100
+Do you know anything about encryption?
+So, you use a shift of 1 and
+
+00:12:56.100 --> 00:13:03.070
+then you go from the encryption
+text up to the plain text. Okay. You
+
+00:13:03.070 --> 00:13:04.000
+are clearly not
+interested in my lecture.
+
+00:13:04.000 --> 00:13:09.430
+So, that was my cat. Hello. Sorry.
+Can't open the window for you
+
+00:13:09.430 --> 00:13:15.120
+because I'm doing a lecture. Okay.
+So, you're going to like just keep
+
+00:13:15.120 --> 00:13:21.000
+bugging that window until I kick you
+out of the other room, aren't you?
+
+00:13:21.000 --> 00:13:28.930
+So, you're going to have to get kicked
+out. Out you go. He was going to
+
+00:13:28.930 --> 00:13:36.970
+keep hitting that until I opened
+it for him. Okay. So, now you've
+
+00:13:36.970 --> 00:13:38.000
+broken this code.
+
+00:13:38.000 --> 00:13:42.240
+And again, just like in Bletchley
+Park, you only knew that you broke it
+
+00:13:42.240 --> 00:13:46.450
+if it made sense. And so, luckily
+in Bletchley Park the messages were
+
+00:13:46.450 --> 00:13:50.700
+longer and they were often looking
+for canonical things that they would
+
+00:13:50.700 --> 00:13:52.000
+say every day.
+
+00:13:52.000 --> 00:13:59.850
+So, here we go. And so, that's the
+breaking of that one. And it turns
+
+00:13:59.850 --> 00:14:07.050
+out that shift of 1 was the thing
+that we did. So, here is your second
+
+00:14:07.050 --> 00:14:12.000
+task. This one's longer
+and it's not a shift of 1.
+
+00:14:12.000 --> 00:14:16.240
+And so, this is a situation where
+you really would have to get your
+
+00:14:16.240 --> 00:14:21.140
+whole family going on this, right?
+Where you've got to do 26 decryptions
+
+00:14:21.140 --> 00:14:22.000
+of this.
+
+00:14:22.000 --> 00:14:28.600
+And it will make sense to you. You
+decrypt it 26 times, right? And so,
+
+00:14:28.600 --> 00:14:33.130
+this one's going to be harder. I
+guess you could just decrypt one word,
+
+00:14:33.130 --> 00:14:35.000
+but it's just not a shift of 1.
+
+00:14:35.000 --> 00:14:41.320
+But now we're going to do another
+trick, okay? So, I don't want you to
+
+00:14:41.320 --> 00:14:47.790
+try all 26 because there's a mistake
+in this. There is a leakage of
+
+00:14:47.790 --> 00:14:52.079
+information that makes it so that
+you can figure out what the right
+
+00:14:52.079 --> 00:14:52.720
+decryption
+
+00:14:52.720 --> 00:14:54.000
+to try might be.
+
+00:14:54.000 --> 00:15:00.080
+So, this is English. This is an
+English sentence. So, stare at it for a
+
+00:15:00.080 --> 00:15:05.890
+while and find a more optimal way
+to decrypt it than trying all 26
+
+00:15:05.890 --> 00:15:08.000
+shift patterns, okay?
+
+00:15:08.000 --> 00:15:14.060
+So, there's a way to optimize this,
+a way to cleverly figure out what
+
+00:15:14.060 --> 00:15:19.890
+might be the best shift or how
+not to have to decrypt the entire
+
+00:15:19.890 --> 00:15:24.430
+message 26 times to reduce the
+complexity. And that's because we've
+
+00:15:24.430 --> 00:15:27.000
+leaked some information here that
+should be pretty obvious to you.
+
+00:15:27.000 --> 00:15:32.230
+Okay? So, let me give you a moment
+to break this one. It shouldn't take
+
+00:15:32.230 --> 00:15:36.780
+you too long and you shouldn't
+have to force your whole family to
+
+00:15:36.780 --> 00:15:37.270
+decrypt
+
+00:15:37.270 --> 00:15:46.000
+this stuff, okay? So, here we go.
+Give you a chance to decrypt it.
+
+00:15:46.000 --> 00:15:57.000
+Okay, this is your last chance before
+the reveal. You ready? Here we go.
+
+00:15:57.000 --> 00:16:03.790
+So, here is the decrypted text.
+The shift turns out to be 13. It's a
+
+00:16:03.790 --> 00:16:05.000
+shift of 13.
+
+00:16:05.000 --> 00:16:09.800
+And the weakness of this whole
+thing is this, right here. In the
+
+00:16:09.800 --> 00:16:15.010
+English language, what is a single
+character -- we're not encrypting
+
+00:16:15.010 --> 00:16:20.000
+the spaces, you'll notice,
+because the spaces come across.
+
+00:16:20.000 --> 00:16:27.900
+So, what is the one single character
+word that we have in the English
+
+00:16:27.900 --> 00:16:35.970
+language that's capitalized? Well,
+that's usually "I." I need a jet,
+
+00:16:35.970 --> 00:16:37.000
+money and a jet.
+
+00:16:37.000 --> 00:16:42.020
+What is the one thing that we do
+in the English language that is a
+
+00:16:42.020 --> 00:16:47.620
+single character word that's
+lowercase, typically, unless at the
+
+00:16:47.620 --> 00:16:52.000
+beginning of a sentence?
+And that is the letter "A."
+
+00:16:52.000 --> 00:16:56.680
+So, basically, you didn't have to
+decrypt the whole message. You see
+
+00:16:56.680 --> 00:17:01.210
+some weird pattern and you go like
+this, "I just have to figure out."
+
+00:17:01.210 --> 00:17:05.890
+And then you go look, and you look
+in the row 13, the plain text, and
+
+00:17:05.890 --> 00:17:07.000
+you go like, "Oh."
+
+00:17:07.000 --> 00:17:11.270
+Whereas you go look at the "I,"
+because you guessed at the plain text,
+
+00:17:11.270 --> 00:17:15.630
+and then you just look down until
+you see the "V." And within seconds,
+
+00:17:15.630 --> 00:17:20.260
+literally, within seconds, if you do
+it right, within seconds, you know
+
+00:17:20.260 --> 00:17:24.000
+it's a shift of 13. And then it's
+a trivial matter to convert it.
+
+00:17:24.000 --> 00:17:27.970
+So, you could figure out the shift
+code within seconds. And this was
+
+00:17:27.970 --> 00:17:31.660
+how Bletchley Park figured it out.
+And this is why the known plain text
+
+00:17:31.660 --> 00:17:35.360
+was so important, because you'd
+only have to figure out, like, one
+
+00:17:35.360 --> 00:17:38.000
+letter if you knew what
+the plain text was.
+
+00:17:38.000 --> 00:17:42.060
+And often they would know by length
+and certain other things, "Oh, I
+
+00:17:42.060 --> 00:17:45.890
+think we can guess what this plain
+text was that this particular
+
+00:17:45.890 --> 00:17:49.890
+operator would send." And this
+has to do with the leakage of
+
+00:17:49.890 --> 00:17:54.000
+information. It's not the mathematical
+perfection or lack of perfection
+
+00:17:54.000 --> 00:17:55.000
+in the security key.
+
+00:17:55.000 --> 00:17:59.040
+It's some other leak, some other
+thing where they're going like, "Oh,
+
+00:17:59.040 --> 00:18:02.990
+wait a sec. I can take advantage
+of something." It was just equally
+
+00:18:02.990 --> 00:18:06.890
+encrypted as any other message, but
+because I gave you this clue of an
+
+00:18:06.890 --> 00:18:11.000
+uppercase single character word and
+a lowercase single character word,
+
+00:18:11.000 --> 00:18:18.140
+lowercase single character word and
+uppercase single character word, I
+
+00:18:18.140 --> 00:18:25.130
+greatly reduced the amount of effort
+that you had to put in. Okay? Now,
+
+00:18:25.130 --> 00:18:27.490
+what's cool about this, you can go
+to this website, www.wrote13.com, is
+
+00:18:27.490 --> 00:18:31.590
+that long ago, before Facebook and
+before Twitter and before all these
+
+00:18:31.590 --> 00:18:32.000
+things,
+
+00:18:32.000 --> 00:18:36.730
+we had these things called newsgroups.
+And they were kind of this weird
+
+00:18:36.730 --> 00:18:41.643
+kind of collective email list that
+we had, and this was like in the
+
+00:18:41.643 --> 00:18:42.010
+'80s.
+
+00:18:42.010 --> 00:18:44.730
+And it was even used in store and
+forward networks, where it was kind
+
+00:18:44.730 --> 00:18:48.430
+of like Facebook and store and forward
+networks, meaning that it might
+
+00:18:48.430 --> 00:18:52.630
+take four hours for you to see the
+status update, but we kind of would
+
+00:18:52.630 --> 00:18:55.000
+subscribe to these
+collective things.
+
+00:18:55.000 --> 00:18:59.630
+And there was one that was basically
+the dirty jokes. And the thing
+
+00:18:59.630 --> 00:19:04.280
+about dirty jokes was part of what
+we were trying to do in this thing,
+
+00:19:04.280 --> 00:19:10.050
+was you weren't supposed to swear.
+And there was software that would
+
+00:19:10.050 --> 00:19:18.030
+filter out swear words from, if you
+put a swear word in to a dirty joke,
+
+00:19:18.030 --> 00:19:20.000
+it would not forward the message.
+
+00:19:20.000 --> 00:19:26.130
+And so we had to have a way to
+encrypt messages that included swear
+
+00:19:26.130 --> 00:19:29.170
+words, so that we could tell dirty
+jokes to each other for those who
+
+00:19:29.170 --> 00:19:31.000
+wanted to subscribe to
+the dirty joke list.
+
+00:19:31.000 --> 00:19:35.480
+And so they came up with this Rope
+13. So we came up with a simple
+
+00:19:35.480 --> 00:19:40.800
+Caesar cipher with a shift of 13.
+13 beautifully, of course, is 26
+
+00:19:40.800 --> 00:19:45.820
+divided by 2. So it's a symmetric
+shift. The shifting in by 13 is the
+
+00:19:45.820 --> 00:19:51.150
+same as shifting out. So of all the
+Caesar ciphers, a shift of 13, the
+
+00:19:51.150 --> 00:19:54.000
+encryption and the decryption
+are exactly the same calculation.
+
+00:19:54.000 --> 00:19:58.640
+And so we would type our dirty joke
+into Rope 13 and convert it to Rope
+
+00:19:58.640 --> 00:20:03.720
+13, and we would send it in Rope 13,
+and then we would, if we wanted to
+
+00:20:03.720 --> 00:20:09.050
+decrypt it. But what became funny
+after a while was we were so used to
+
+00:20:09.050 --> 00:20:15.000
+reading Rope 13 that it almost
+became like a second language, right?
+
+00:20:15.000 --> 00:20:20.390
+We could read second. We could start
+reading the dirty jokes in Rope 13,
+
+00:20:20.390 --> 00:20:25.000
+and we would laugh before we
+translated them up. So Rope 13 is an
+
+00:20:25.000 --> 00:20:28.830
+interesting sort of historical thing,
+and you go to Rope 13 and sort of
+
+00:20:28.830 --> 00:20:32.000
+like encrypt whatever you want to
+say, and I'll probably have some
+
+00:20:32.000 --> 00:20:38.000
+questions to ask you where you will
+have to do some Rope 13 encryption.
+
+00:20:38.000 --> 00:20:41.930
+And so that's the end of this lecture
+where we talk about Caesar ciphers
+
+00:20:41.930 --> 00:20:46.010
+and the various techniques and how
+Caesar ciphers work. And so we'll be
+
+00:20:46.010 --> 00:20:49.000
+back and talk about
+cryptographic hashes.

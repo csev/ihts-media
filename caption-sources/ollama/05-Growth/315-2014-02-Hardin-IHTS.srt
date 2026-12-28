@@ -1,0 +1,1158 @@
+1
+00:00:00,000 --> 00:00:03,840
+The NCSA Mosaic web browser was
+developed at the University of Illinois
+
+2
+00:00:03,840 --> 00:00:05,600
+starting in 1992.
+
+3
+00:00:05,600 --> 00:00:11,560
+NCSA Mosaic brought the web to
+Apple, PC, and Unix systems.
+
+4
+00:00:11,560 --> 00:00:14,700
+Joseph Hardin managed the software development group at the National
+
+5
+00:00:14,700 --> 00:00:16,000
+Center for Supercomputing
+
+6
+00:00:16,000 --> 00:00:18,560
+Applications.
+
+7
+00:00:18,560 --> 00:00:25,560
+NCSA was kind of a
+special place, right?
+
+8
+00:00:25,560 --> 00:00:29,780
+One of those things that happens
+very infrequently where there's lots
+
+9
+00:00:29,780 --> 00:00:31,600
+of energy, a large amount
+
+10
+00:00:31,600 --> 00:00:37,040
+of resources, visionary leadership,
+and a lot of free space for people
+
+11
+00:00:37,040 --> 00:00:37,960
+to play.
+
+12
+00:00:37,960 --> 00:00:41,960
+And Larry Smarr has to figure in
+any discussion of it quickly because
+
+13
+00:00:41,960 --> 00:00:43,180
+he's the person that
+
+14
+00:00:43,180 --> 00:00:45,560
+created that space.
+
+15
+00:00:45,560 --> 00:00:51,810
+And that gave a bunch of us,
+people in visualization, people in
+
+16
+00:00:51,810 --> 00:00:54,320
+computational science, people in
+
+17
+00:00:54,320 --> 00:01:00,530
+collaboration technologies, people
+in all kinds of stuff, networking in
+
+18
+00:01:00,530 --> 00:01:01,560
+the middle and
+
+19
+00:01:01,560 --> 00:01:05,570
+late eighties, a space to just figure
+out what it was that we thought
+
+20
+00:01:05,570 --> 00:01:06,600
+was fun and what
+
+21
+00:01:06,600 --> 00:01:07,600
+was interesting.
+
+22
+00:01:07,600 --> 00:01:11,460
+What I thought was interesting was
+how people were using these new
+
+23
+00:01:11,460 --> 00:01:12,800
+technologies to work
+
+24
+00:01:12,800 --> 00:01:13,800
+together.
+
+25
+00:01:13,800 --> 00:01:22,930
+And we started out working with
+tools that supported simulation and
+
+26
+00:01:22,930 --> 00:01:25,480
+computations on the
+
+27
+00:01:25,480 --> 00:01:28,840
+main supercomputing systems.
+
+28
+00:01:28,840 --> 00:01:31,320
+That's what the software
+development group did.
+
+29
+00:01:31,320 --> 00:01:37,480
+And there was a group before I joined
+it that did NCSA Telnet, right?
+
+30
+00:01:37,480 --> 00:01:41,950
+This is back when we were trying to
+convince the physicists that DECnet
+
+31
+00:01:41,950 --> 00:01:43,280
+wasn't such a great
+
+32
+00:01:43,280 --> 00:01:50,430
+idea, that we wanted this crazy,
+open, nobody-owns-it, right, IP model
+
+33
+00:01:50,430 --> 00:01:52,280
+for the network.
+
+34
+00:01:52,280 --> 00:01:57,370
+And that was kind of a bit of a
+struggle because if it was an open
+
+35
+00:01:57,370 --> 00:01:59,880
+source type thing and nobody
+
+36
+00:01:59,880 --> 00:02:04,400
+owns it, how's anybody going to have
+responsibility for it and why not
+
+37
+00:02:04,400 --> 00:02:06,160
+use DECnet, which is this
+
+38
+00:02:06,160 --> 00:02:12,020
+perfectly good proprietary,
+well-developed system, yada, yada.
+
+39
+00:02:12,020 --> 00:02:16,500
+So it took a while for us to explain
+to the physicists why we wanted an
+
+40
+00:02:16,500 --> 00:02:23,160
+open model for TCP/IP, for the
+interconnection of all these networks.
+
+41
+00:02:23,160 --> 00:02:27,095
+And I spent time for a while
+with a program at NCSA called the
+
+42
+00:02:27,095 --> 00:02:27,730
+Affiliates
+
+43
+00:02:27,730 --> 00:02:28,960
+Program, where
+
+44
+00:02:28,960 --> 00:02:36,580
+we gave people Mac SEs and told them
+about TCP and put the NCSA Telnet
+
+45
+00:02:36,580 --> 00:02:38,280
+on the machine
+
+46
+00:02:38,280 --> 00:02:41,080
+and said, "Now, here's how you
+get to the supercomputers."
+
+47
+00:02:41,080 --> 00:02:45,640
+Larry recognized from the beginning,
+and we all loved the idea, that
+
+48
+00:02:45,640 --> 00:02:46,960
+these small little
+
+49
+00:02:46,960 --> 00:02:50,510
+things on the desktop were really
+the gateways for everybody to the big
+
+50
+00:02:50,510 --> 00:02:52,000
+machines in the background.
+
+51
+00:02:52,000 --> 00:02:55,690
+And that all of this would turn into
+one cloud behind the screen that
+
+52
+00:02:55,690 --> 00:02:56,840
+we needed to figure
+
+53
+00:02:56,840 --> 00:03:00,280
+out how to get the user
+involved in as much as possible.
+
+54
+00:03:00,280 --> 00:03:04,060
+So we were interested in building
+tools for end users that worked with
+
+55
+00:03:04,060 --> 00:03:05,240
+PCs and that allowed
+
+56
+00:03:05,240 --> 00:03:09,180
+them to do their work better in the
+computational science communities
+
+57
+00:03:09,180 --> 00:03:10,440
+that they were part of
+
+58
+00:03:10,440 --> 00:03:12,920
+on the supercomputers.
+
+59
+00:03:12,920 --> 00:03:16,100
+And it's an easy extension from
+that to think about collaborative
+
+60
+00:03:16,100 --> 00:03:18,100
+technologies in the large.
+
+61
+00:03:18,100 --> 00:03:24,440
+How do people work together, not
+only with these tools, but also with
+
+62
+00:03:24,440 --> 00:03:27,520
+simple communications,
+
+63
+00:03:27,520 --> 00:03:35,180
+email, papers, data sets that they
+want to share, and how do they do
+
+64
+00:03:35,180 --> 00:03:36,200
+that?
+
+65
+00:03:36,200 --> 00:03:41,140
+Initially, our interest was in
+synchronous tools when we were thinking
+
+66
+00:03:41,140 --> 00:03:42,440
+of collaboration
+
+67
+00:03:42,440 --> 00:03:43,440
+tools.
+
+68
+00:03:43,440 --> 00:03:48,700
+So we were building something called
+NCSA Collage, which was a set of
+
+69
+00:03:48,700 --> 00:03:50,600
+tools that worked.
+
+70
+00:03:50,600 --> 00:03:54,330
+And one of the big deals was
+that they worked across the three
+
+71
+00:03:54,330 --> 00:03:56,100
+platforms, the X Windows
+
+72
+00:03:56,100 --> 00:04:02,200
+for the Unix people, the Windows
+environment, and the Mac.
+
+73
+00:04:02,200 --> 00:04:06,130
+And that was one of the things that
+was sort of part of the underlying
+
+74
+00:04:06,130 --> 00:04:07,400
+culture there, was
+
+75
+00:04:07,400 --> 00:04:10,240
+that we wanted to make them
+available to as large a community as
+
+76
+00:04:10,240 --> 00:04:10,880
+possible.
+
+77
+00:04:10,880 --> 00:04:14,880
+So we started working on collaborative
+tools, and there was a set of
+
+78
+00:04:14,880 --> 00:04:16,280
+people on each of those
+
+79
+00:04:16,280 --> 00:04:21,080
+machines that was working to make
+it possible for people to share in
+
+80
+00:04:21,080 --> 00:04:22,520
+real time images of
+
+81
+00:04:22,520 --> 00:04:28,230
+their data, the spreadsheets of
+their data, and papers that they had
+
+82
+00:04:28,230 --> 00:04:30,260
+run across interesting
+
+83
+00:04:30,260 --> 00:04:34,417
+references to with their colleagues
+who were remote from them
+
+84
+00:04:34,417 --> 00:04:35,440
+geographically.
+
+85
+00:04:35,440 --> 00:04:39,130
+So that's the context in which
+Dave Thompson, who was one of the
+
+86
+00:04:39,130 --> 00:04:40,560
+developers, one of the
+
+87
+00:04:40,560 --> 00:04:46,750
+X Windows developers, the lead X
+Windows developer, I think, for the
+
+88
+00:04:46,750 --> 00:04:48,920
+Collage tool, pulled down
+
+89
+00:04:48,920 --> 00:04:53,220
+one of the early web browsers.
+
+90
+00:04:53,220 --> 00:04:58,020
+It was the one from SLAC, and I can't remember its name, and he went
+
+91
+00:04:58,020 --> 00:05:00,200
+through the effort of
+
+92
+00:05:00,200 --> 00:05:05,430
+getting it working and brought it in and showed it to Mark Andreessen,
+
+93
+00:05:05,430 --> 00:05:08,400
+and I. And both of us
+looked at the screen.
+
+94
+00:05:08,400 --> 00:05:14,010
+Dave described what he had in front
+of us, and we said, "We can do
+
+95
+00:05:14,010 --> 00:05:15,860
+better than that.
+
+96
+00:05:15,860 --> 00:05:19,600
+That's a complicated system,
+and the interface looks terrible."
+
+97
+00:05:19,600 --> 00:05:24,590
+And Dave said that it was a real
+pain for him to get it working, for
+
+98
+00:05:24,590 --> 00:05:25,880
+him to download
+
+99
+00:05:25,880 --> 00:05:29,200
+it and install it and
+compile it and everything.
+
+100
+00:05:29,200 --> 00:05:31,680
+And it only works
+on an X Windows box.
+
+101
+00:05:31,680 --> 00:05:35,800
+And wouldn't it be cool if it worked
+across all three of the boxes, and
+
+102
+00:05:35,800 --> 00:05:37,080
+if it was something
+
+103
+00:05:37,080 --> 00:05:40,000
+that was just a plug and go
+like the rest of our tools?
+
+104
+00:05:40,000 --> 00:05:45,840
+So Mark and another developer
+there ran with the idea.
+
+105
+00:05:45,840 --> 00:05:49,250
+Dave wanted to work on it, but I said,
+"Dave, please finish up with the
+
+106
+00:05:49,250 --> 00:05:50,280
+Collage stuff."
+
+107
+00:05:50,280 --> 00:05:54,880
+And this was before we really understood
+what was meant by open source.
+
+108
+00:05:54,880 --> 00:05:58,570
+So we wanted everybody to be able
+to take the software and do whatever
+
+109
+00:05:58,570 --> 00:06:00,400
+they wanted to with it.
+
+110
+00:06:00,400 --> 00:06:02,520
+We weren't that concerned
+with commercial advantage.
+
+111
+00:06:02,520 --> 00:06:07,180
+We were more interested in it being
+open and people being able to make
+
+112
+00:06:07,180 --> 00:06:08,640
+contributions back
+
+113
+00:06:08,640 --> 00:06:12,080
+to the code and taking the code and
+doing what they wanted to with it.
+
+114
+00:06:12,080 --> 00:06:16,080
+So we just put it all in the public
+domain, which, as the folks from
+
+115
+00:06:16,080 --> 00:06:17,200
+Apache will tell
+
+116
+00:06:17,200 --> 00:06:18,920
+you, was kind of ambiguous.
+
+117
+00:06:18,920 --> 00:06:22,220
+It's not clear what that means.
+
+118
+00:06:22,220 --> 00:06:24,720
+But at least it got
+the code out there.
+
+119
+00:06:24,720 --> 00:06:28,560
+So Mark and Eric
+were working on that.
+
+120
+00:06:28,560 --> 00:06:29,560
+Working on what?
+
+121
+00:06:29,560 --> 00:06:30,560
+Mark and Eric were working on what?
+
+122
+00:06:30,560 --> 00:06:33,760
+The first generation of NCSA Mosaic.
+
+123
+00:06:33,760 --> 00:06:36,600
+And this was the next Windows app.
+
+124
+00:06:36,600 --> 00:06:41,020
+And nobody was working yet on
+the Windows or the Mac version.
+
+125
+00:06:41,020 --> 00:06:45,790
+And we saw the first version of that
+come out, when was it, early '93,
+
+126
+00:06:45,790 --> 00:06:46,960
+late '92?
+
+127
+00:06:46,960 --> 00:06:49,240
+And it was probably early '93.
+
+128
+00:06:49,240 --> 00:06:53,140
+And the response,
+of course, was fantastic.
+
+129
+00:06:53,140 --> 00:06:58,320
+It's wonderful to be able to just
+click on something and see it right
+
+130
+00:06:58,320 --> 00:07:05,940
+away. And indeed, the combination of
+hyperlinks in a document as far as
+
+131
+00:07:05,940 --> 00:07:08,800
+navigation and retrieval
+
+132
+00:07:08,800 --> 00:07:13,240
+of documents as a user
+interface is just great.
+
+133
+00:07:13,240 --> 00:07:18,720
+And a lot of people got it immediately,
+especially people that were
+
+134
+00:07:18,720 --> 00:07:20,840
+working with the tools at
+
+135
+00:07:20,840 --> 00:07:26,080
+NCSA and the companies, I remember
+an HP exec coming in one time.
+
+136
+00:07:26,080 --> 00:07:32,330
+And Mark and Eric had written
+a little filter that took Unix
+
+137
+00:07:32,330 --> 00:07:35,280
+documentation and made it into
+
+138
+00:07:35,280 --> 00:07:39,180
+HTML and made all of the
+references into links.
+
+139
+00:07:39,180 --> 00:07:40,180
+And they went to it.
+
+140
+00:07:40,180 --> 00:07:42,200
+They hit an HP site.
+
+141
+00:07:42,200 --> 00:07:44,560
+And the exec said,
+"Where's this coming from?"
+
+142
+00:07:44,560 --> 00:07:47,660
+Because he was able to see all of
+his HP documentation there in the
+
+143
+00:07:47,660 --> 00:07:49,120
+room at NCSA and navigate through
+
+144
+00:07:49,120 --> 00:07:50,120
+it really easily.
+
+145
+00:07:50,120 --> 00:07:52,810
+And he said, "Well, you've got three
+or four folks back there that have
+
+146
+00:07:52,810 --> 00:07:55,720
+put up HTTPD servers.
+
+147
+00:07:55,720 --> 00:07:57,000
+You may not know
+what those are yet."
+
+148
+00:07:57,000 --> 00:07:58,560
+And he said,
+"I've never heard of this."
+
+149
+00:07:58,560 --> 00:08:01,630
+And we said, "But this is the kind
+of thing that is probably going to
+
+150
+00:08:01,630 --> 00:08:02,440
+be really useful
+
+151
+00:08:02,440 --> 00:08:05,510
+in the future for people who are
+trying to manage documentation in a
+
+152
+00:08:05,510 --> 00:08:06,840
+distributed fashion."
+
+153
+00:08:06,840 --> 00:08:07,840
+Yada, yada, yada.
+
+154
+00:08:07,840 --> 00:08:08,840
+Right?
+
+155
+00:08:08,840 --> 00:08:10,000
+We went on with a story like that.
+
+156
+00:08:10,000 --> 00:08:11,960
+And this guy was bouncing
+up and down in his seat.
+
+157
+00:08:11,960 --> 00:08:16,560
+And this was the kind of
+response that we got with it.
+
+158
+00:08:16,560 --> 00:08:21,290
+And for a while, we tried to integrate
+the earlier work with Collage
+
+159
+00:08:21,290 --> 00:08:22,640
+with the work with
+
+160
+00:08:22,640 --> 00:08:23,640
+Mosaic.
+
+161
+00:08:23,640 --> 00:08:27,480
+And early versions of Mosaic have
+a collaborate button at the top.
+
+162
+00:08:27,480 --> 00:08:31,560
+And that was something that would
+allow you to pull in something from a
+
+163
+00:08:31,560 --> 00:08:33,120
+synchronous session.
+
+164
+00:08:33,120 --> 00:08:36,610
+The idea was that you'd be working
+with your colleagues synchronously
+
+165
+00:08:36,610 --> 00:08:37,920
+and then asynchronously
+
+166
+00:08:37,920 --> 00:08:45,040
+go off and use the browser and pull
+something into the Collage session
+
+167
+00:08:45,040 --> 00:08:46,720
+or vice versa be
+
+168
+00:08:46,720 --> 00:08:49,930
+working on something in the Collage
+session and be able to access it
+
+169
+00:08:49,930 --> 00:08:51,000
+through the browser
+
+170
+00:08:51,000 --> 00:08:55,480
+or just use the browser as
+a component in the session.
+
+171
+00:08:55,480 --> 00:08:59,800
+Well, the browser,
+of course, took off.
+
+172
+00:08:59,800 --> 00:09:09,410
+We had Tom Redmond, who was the lead
+for the Mac version, though he was
+
+173
+00:09:09,410 --> 00:09:11,480
+the person who
+
+174
+00:09:11,480 --> 00:09:17,380
+really built it was Alex Todit,
+who was an excellent developer and a
+
+175
+00:09:17,380 --> 00:09:18,800
+lot of times ran
+
+176
+00:09:18,800 --> 00:09:23,260
+ahead of the other people that were
+working on stuff, especially on the
+
+177
+00:09:23,260 --> 00:09:23,760
+Mac.
+
+178
+00:09:23,760 --> 00:09:27,520
+And Chris Wilson and John, they
+were working on the Windows version.
+
+179
+00:09:27,520 --> 00:09:36,880
+So all of a sudden in '93, late '93,
+early '94, there's this full suite
+
+180
+00:09:36,880 --> 00:09:38,280
+of Mosaics that
+
+181
+00:09:38,280 --> 00:09:43,720
+work across X Windows,
+the Mac and the Windows system.
+
+182
+00:09:43,720 --> 00:09:49,930
+And that's the point at which the
+guy who was the president at the time
+
+183
+00:09:49,930 --> 00:09:51,240
+of the Internet
+
+184
+00:09:51,240 --> 00:09:55,060
+Association said NCSA has fired a
+shot heard around the world because
+
+185
+00:09:55,060 --> 00:09:56,760
+it's available now
+
+186
+00:09:56,760 --> 00:10:00,960
+across all these platforms
+and anybody can use it.
+
+187
+00:10:00,960 --> 00:10:05,540
+We were convinced deep down inside
+that all of the new technologies and
+
+188
+00:10:05,540 --> 00:10:06,980
+the digitalization
+
+189
+00:10:06,980 --> 00:10:10,320
+of the world and everything was
+going to make a huge difference.
+
+190
+00:10:10,320 --> 00:10:11,960
+We just weren't sure exactly how.
+
+191
+00:10:11,960 --> 00:10:18,150
+At the same time, when people would
+come to us early on in the Mosaic
+
+192
+00:10:18,150 --> 00:10:19,360
+experience and say,
+
+193
+00:10:19,360 --> 00:10:23,390
+we want to commercialize this and
+do this with it or do that with it,
+
+194
+00:10:23,390 --> 00:10:24,400
+there was a lot
+
+195
+00:10:24,400 --> 00:10:25,920
+of, you know, we're not sure.
+
+196
+00:10:25,920 --> 00:10:31,410
+I remember sitting in rooms with
+commercial folks that came in and
+
+197
+00:10:31,410 --> 00:10:32,840
+pitched to us.
+
+198
+00:10:32,840 --> 00:10:37,370
+And I'd bring the whole team in, the
+whole software development group,
+
+199
+00:10:37,370 --> 00:10:38,480
+and say, listen
+
+200
+00:10:38,480 --> 00:10:43,280
+to these guys and, you know,
+tell me what you think about this.
+
+201
+00:10:43,280 --> 00:10:46,240
+And nobody was sure
+what it was going to do.
+
+202
+00:10:46,240 --> 00:10:51,180
+And there were people who started
+off building browsers and just kind
+
+203
+00:10:51,180 --> 00:10:52,640
+of never got off the
+
+204
+00:10:52,640 --> 00:10:53,640
+ground.
+
+205
+00:10:53,640 --> 00:10:59,830
+But until the Netscape effort
+started up, that there was sufficient
+
+206
+00:10:59,830 --> 00:11:01,480
+energy and sufficient
+
+207
+00:11:01,480 --> 00:11:10,910
+resources, I think, to really get
+on and ride and push and, you know,
+
+208
+00:11:10,910 --> 00:11:15,120
+crank up a group of
+
+209
+00:11:15,120 --> 00:11:19,320
+X hundred developers
+in a matter of months.
+
+210
+00:11:19,320 --> 00:11:24,120
+And then they were, you know, quickly
+overshadowed by the effort that
+
+211
+00:11:24,120 --> 00:11:25,840
+Microsoft put into it.
+
+212
+00:11:25,840 --> 00:11:30,500
+I remember one of the Netscape guys
+saying, I came back from a meeting
+
+213
+00:11:30,500 --> 00:11:31,640
+with some folks
+
+214
+00:11:31,640 --> 00:11:36,200
+up in Seattle and they said that
+Microsoft now had, this is when
+
+215
+00:11:36,200 --> 00:11:36,770
+Netscape
+
+216
+00:11:36,770 --> 00:11:39,800
+was riding at the top
+of its form, right?
+
+217
+00:11:39,800 --> 00:11:41,200
+Top of the game.
+
+218
+00:11:41,200 --> 00:11:44,800
+This guy says, Microsoft just
+told me that there's somebody from
+
+219
+00:11:44,800 --> 00:11:46,000
+Microsoft just said
+
+220
+00:11:46,000 --> 00:11:50,200
+that they've got like 2000 developers
+working on this, said, at that
+
+221
+00:11:50,200 --> 00:11:51,480
+point, I realized that
+
+222
+00:11:51,480 --> 00:11:55,200
+we were, you know,
+going to have some difficulties.
+
+223
+00:11:55,200 --> 00:12:01,450
+And we, of course, always felt
+that there should be more than one
+
+224
+00:12:01,450 --> 00:12:02,600
+browser.
+
+225
+00:12:02,600 --> 00:12:05,060
+And so we wanted this because we
+were interested in standards and
+
+226
+00:12:05,060 --> 00:12:05,960
+openness, right?
+
+227
+00:12:05,960 --> 00:12:09,480
+At the time, if there's only one
+browser, then that company gets to
+
+228
+00:12:09,480 --> 00:12:10,560
+determine what the
+
+229
+00:12:10,560 --> 00:12:11,560
+standards are.
+
+230
+00:12:11,560 --> 00:12:15,060
+We saw all kinds of hassles early
+on about putting in different
+
+231
+00:12:15,060 --> 00:12:16,640
+features and the browsers
+
+232
+00:12:16,640 --> 00:12:19,260
+driving the standards rather than
+the standards driving the browsers
+
+233
+00:12:19,260 --> 00:12:20,960
+and all this kind of stuff.
+
+234
+00:12:20,960 --> 00:12:22,740
+So we wanted some diversity.
+
+235
+00:12:22,740 --> 00:12:29,200
+There was a feeling very early on
+that this was going to be a real gas.
+
+236
+00:12:29,200 --> 00:12:32,910
+This was going to be hot, that
+this was something that was, the
+
+237
+00:12:32,910 --> 00:12:34,900
+response was just so immediate.
+
+238
+00:12:34,900 --> 00:12:41,300
+If you go back and you ask people
+who were sitting in front of machines
+
+239
+00:12:41,300 --> 00:12:44,080
+in 1993, '94,
+
+240
+00:12:44,080 --> 00:12:45,080
+'95, right?
+
+241
+00:12:45,080 --> 00:12:48,960
+And you say, do you remember the first
+time that you used Mosaic, right?
+
+242
+00:12:48,960 --> 00:12:52,840
+Or you remember the first time you
+used a browser that wasn't Mosaic?
+
+243
+00:12:52,840 --> 00:12:58,200
+And vast majority of them that I've
+run into say, yeah, I can remember.
+
+244
+00:12:58,200 --> 00:13:01,900
+And I remember one of the NSF program
+officers calling me up one day
+
+245
+00:13:01,900 --> 00:13:03,120
+just out of the blue
+
+246
+00:13:03,120 --> 00:13:07,294
+and saying, I just wanted to tell
+you, you guys, this was like after
+
+247
+00:13:07,294 --> 00:13:07,540
+we'd
+
+248
+00:13:07,540 --> 00:13:10,600
+been playing with this
+for months, right?
+
+249
+00:13:10,600 --> 00:13:12,480
+Not years, just months.
+
+250
+00:13:12,480 --> 00:13:16,750
+He said, you know, sometimes we
+just sit around and click on things
+
+251
+00:13:16,750 --> 00:13:18,360
+because it's still such
+
+252
+00:13:18,360 --> 00:13:23,720
+a surprise to have a picture or a
+whole other page of information pop
+
+253
+00:13:23,720 --> 00:13:24,940
+up, right?
+
+254
+00:13:24,940 --> 00:13:27,560
+And we don't know where it's
+coming from and we don't know who's
+
+255
+00:13:27,560 --> 00:13:28,620
+putting it up, but we
+
+256
+00:13:28,620 --> 00:13:33,200
+we still haven't gotten over
+the gee whiz aspect of this yet.

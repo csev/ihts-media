@@ -1,0 +1,241 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.910
+So at the end, Joseph is really
+talking about how Microsoft had to
+
+00:00:04.910 --> 00:00:09.320
+react to Netscape and how all of a
+sudden the market began to sort of
+
+00:00:09.320 --> 00:00:15.000
+crash together in tons of
+investment, a lot of intensity.
+
+00:00:15.000 --> 00:00:19.330
+Triggered mostly by the release of
+the Windows and the Mac version of
+
+00:00:19.330 --> 00:00:25.000
+Mosaic, 1994 was distinctly
+different than 1993.
+
+00:00:25.000 --> 00:00:30.450
+The staff at NCSA went and founded
+Netscape in April 1994. The first
+
+00:00:30.450 --> 00:00:33.000
+World Wide Web Conference
+was held in Switzerland.
+
+00:00:33.000 --> 00:00:37.120
+Shortly thereafter, the other first
+World Wide Web Conference was held
+
+00:00:37.120 --> 00:00:44.000
+in Chicago. There's some interesting
+stuff about that in Lee's books.
+
+00:00:44.000 --> 00:00:49.130
+The books Robert Caius and Tim
+Berners-Lee's book talks a little bit
+
+00:00:49.130 --> 00:00:54.980
+about that. And in October 1994,
+Tim left CERN and went to form the
+
+00:00:54.980 --> 00:00:57.000
+World Wide Web Consortium.
+
+00:00:57.000 --> 00:01:01.880
+And by the end of the year, Windows
+95 beta 2 with an internet browser
+
+00:01:01.880 --> 00:01:04.000
+was there with TCP/IP built in.
+
+00:01:04.000 --> 00:01:08.240
+And so if you really think about,
+I mean, it's not even a whole year,
+
+00:01:08.240 --> 00:01:12.000
+it's almost six months where
+the world changed forever.
+
+00:01:12.000 --> 00:01:17.130
+And so at this point, now money is
+coming into it. Up to that point, it
+
+00:01:17.130 --> 00:01:21.390
+was mostly ideas and research, but
+now money is coming in and we start
+
+00:01:21.390 --> 00:01:23.000
+seeing a transition.
+
+00:01:23.000 --> 00:01:28.380
+So Netscape was on the forefront of
+doing this and Netscape basically
+
+00:01:28.380 --> 00:01:31.000
+took the open source product.
+
+00:01:31.000 --> 00:01:35.380
+They started kind of competing
+just to build a browser, but they
+
+00:01:35.380 --> 00:01:38.630
+quickly decided that they would
+go turn the browser and their web
+
+00:01:38.630 --> 00:01:40.000
+server more proprietary
+
+00:01:40.000 --> 00:01:44.640
+and try to create distributed computing
+applications using proprietary
+
+00:01:44.640 --> 00:01:48.790
+things that Netscape would build
+unique to themselves and they would
+
+00:01:48.790 --> 00:01:50.000
+attack Microsoft.
+
+00:01:50.000 --> 00:01:54.240
+The moment it became clear that
+Netscape was going to produce a way to
+
+00:01:54.240 --> 00:01:59.000
+develop software on Mac,
+Windows and Linux portably,
+
+00:01:59.000 --> 00:02:02.650
+then Microsoft got worried because
+then the operating system wouldn't
+
+00:02:02.650 --> 00:02:03.000
+matter.
+
+00:02:03.000 --> 00:02:06.910
+And Microsoft had put so much into
+the Windows operating system that if
+
+00:02:06.910 --> 00:02:10.590
+the operating system didn't matter,
+it would really tremendously
+
+00:02:10.590 --> 00:02:12.000
+threaten Microsoft's business,
+
+00:02:12.000 --> 00:02:18.660
+hence Windows 95 with TCP/IP and a
+free web browser. So Netscape sort
+
+00:02:18.660 --> 00:02:20.000
+of scared.
+
+00:02:20.000 --> 00:02:25.230
+Well, as Microsoft tried to buy
+Netscape, Netscape refused to sell
+
+00:02:25.230 --> 00:02:30.000
+wanting more money and then
+Microsoft vowed to destroy it.
+
+00:02:30.000 --> 00:02:35.460
+And as Microsoft was coming after
+Netscape, first Netscape tried to
+
+00:02:35.460 --> 00:02:40.840
+compete by building better and
+better software like the JavaScript
+
+00:02:40.840 --> 00:02:41.000
+language,
+
+00:02:41.000 --> 00:02:44.650
+which will meet Brandon Icke in a
+moment. And then after that they
+
+00:02:44.650 --> 00:02:48.450
+tried to sort of switch from being
+the proprietary bad guys and go
+
+00:02:48.450 --> 00:02:50.000
+become more the open
+source good guys.
+
+00:02:50.000 --> 00:02:53.370
+And that kind of blew up in their
+face and they built this open source
+
+00:02:53.370 --> 00:02:56.500
+Mozilla, which eventually became
+the Mozilla Foundation, which
+
+00:02:56.500 --> 00:02:59.000
+eventually began Firefox.
+
+00:02:59.000 --> 00:03:03.100
+So now what I want to do is I want
+you to meet two people, both of whom
+
+00:03:03.100 --> 00:03:07.000
+now are the senior leadership
+at the Mozilla Foundation.
+
+00:03:07.000 --> 00:03:11.480
+Brandon Icke is the CTO of the
+Mozilla Foundation, but he'll really
+
+00:03:11.480 --> 00:03:17.247
+tell us about 1995 where he invented
+JavaScript in 10 days as part of
+
+00:03:17.247 --> 00:03:18.000
+Netscape.
+
+00:03:18.000 --> 00:03:22.730
+And then we'll meet Mitchell Baker,
+who was the founder of one of the
+
+00:03:22.730 --> 00:03:27.320
+founders of Mozilla, and she will
+talk about how Netscape kind of
+
+00:03:27.320 --> 00:03:31.000
+fortunes declined,
+got purchased by AOL,
+
+00:03:31.000 --> 00:03:35.432
+and fortunes declined even worse
+and how they basically pulled the
+
+00:03:35.432 --> 00:03:35.970
+Netscape
+
+00:03:35.970 --> 00:03:41.170
+code base out to form the Mozilla
+code base, which then became Firefox
+
+00:03:41.170 --> 00:03:42.000
+code base.
+
+00:03:42.000 --> 00:03:47.520
+And the Firefox, of course, had this
+great idea that Mitchell will tell
+
+00:03:47.520 --> 00:03:53.000
+you about of having a search box,
+and they made tons and tons of money,
+
+00:03:53.000 --> 00:03:55.000
+as Mitchell will tell you about.
+
+00:03:55.000 --> 00:04:00.730
+So up next, Brandon Icke of the
+Mozilla Foundation and Mitchell Baker
+
+00:04:00.730 --> 00:04:03.000
+of the Mozilla Foundation.

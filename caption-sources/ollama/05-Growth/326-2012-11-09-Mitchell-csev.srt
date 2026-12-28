@@ -1,0 +1,1685 @@
+1
+00:00:00,000 --> 00:00:05,100
+Netscape is of course known for its
+Netscape Navigator product, first
+
+2
+00:00:05,100 --> 00:00:05,880
+commercial browser
+
+3
+00:00:05,880 --> 00:00:10,310
+on the web, so first tool, first
+generation really used to get on the
+
+4
+00:00:10,310 --> 00:00:11,720
+web. And that was
+
+5
+00:00:11,720 --> 00:00:17,110
+successful for a while, and then
+competition became quite stiff from
+
+6
+00:00:17,110 --> 00:00:18,600
+Microsoft. The different
+
+7
+00:00:18,600 --> 00:00:22,540
+way to compete would be by building
+a shared asset, set of Netscape
+
+8
+00:00:22,540 --> 00:00:24,420
+versus Microsoft, that
+
+9
+00:00:24,420 --> 00:00:29,750
+Netscape would gather contributions
+of volunteers and other commercial
+
+10
+00:00:29,750 --> 00:00:31,280
+partners and build a
+
+11
+00:00:31,280 --> 00:00:36,030
+product that would be shared. And
+that group of people knew that to be
+
+12
+00:00:36,030 --> 00:00:37,260
+open source you
+
+13
+00:00:37,260 --> 00:00:42,060
+had to be real. You couldn't just say,
+"Oh, we're open source, love us."
+
+14
+00:00:42,060 --> 00:00:43,080
+You really had
+
+15
+00:00:43,080 --> 00:00:47,770
+to manage it differently. So at
+the time there were six or seven or
+
+16
+00:00:47,770 --> 00:00:48,380
+eight of us who were
+
+17
+00:00:48,380 --> 00:00:53,070
+employed by Netscape as Mozilla.org
+staff, and another 100 or 150
+
+18
+00:00:53,070 --> 00:00:54,160
+employed by Netscape
+
+19
+00:00:54,160 --> 00:00:59,490
+as Netscape engineers building the
+Netscape product, and contributing
+
+20
+00:00:59,490 --> 00:01:00,760
+their work to the
+
+21
+00:01:00,760 --> 00:01:05,150
+Mozilla open source project. So we
+were all in the same buildings, we
+
+22
+00:01:05,150 --> 00:01:05,960
+all went to many
+
+23
+00:01:05,960 --> 00:01:10,350
+of the same meetings, but we had
+slightly different goals. Because
+
+24
+00:01:10,350 --> 00:01:11,480
+although we call
+
+25
+00:01:11,480 --> 00:01:17,390
+it the Netscape product, Netscape
+had been purchased by AOL already.
+
+26
+00:01:17,390 --> 00:01:18,900
+And so the client
+
+27
+00:01:18,900 --> 00:01:23,780
+itself was diminishing in importance
+and the importance of the Netscape
+
+28
+00:01:23,780 --> 00:01:24,880
+client was to push
+
+29
+00:01:24,880 --> 00:01:31,090
+traffic to the AOL websites. But we,
+of course, at Mozilla.org were an
+
+30
+00:01:31,090 --> 00:01:32,560
+anomaly, because our
+
+31
+00:01:32,560 --> 00:01:36,500
+charter was to build a successful
+open source project. And so that
+
+32
+00:01:36,500 --> 00:01:38,360
+worked for quite a while.
+
+33
+00:01:38,360 --> 00:01:44,410
+There were tensions. These were the
+dark years for Mozilla. We came to
+
+34
+00:01:44,410 --> 00:01:46,200
+understand we needed
+
+35
+00:01:46,200 --> 00:01:50,560
+to rebuild our core technology.
+That took a long time. While we were
+
+36
+00:01:50,560 --> 00:01:51,920
+doing that, market
+
+37
+00:01:51,920 --> 00:01:56,130
+share continued to slide. And there
+was a set of tensions over what
+
+38
+00:01:56,130 --> 00:01:56,920
+does it mean to
+
+39
+00:01:56,920 --> 00:02:02,380
+run a real open source project?
+And as it turned out, there were two
+
+40
+00:02:02,380 --> 00:02:03,880
+competing views.
+
+41
+00:02:03,880 --> 00:02:08,310
+And one view was that open source
+is phenomenal. We're very happy that
+
+42
+00:02:08,310 --> 00:02:10,000
+the code is out there.
+
+43
+00:02:10,000 --> 00:02:14,030
+Anyone is very welcome to take that
+code and use it. We absolutely want
+
+44
+00:02:14,030 --> 00:02:15,000
+to build a large
+
+45
+00:02:15,000 --> 00:02:20,720
+and engaged contributor community.
+But all decisions and all authority
+
+46
+00:02:20,720 --> 00:02:21,880
+will be held by
+
+47
+00:02:21,880 --> 00:02:26,010
+the management group and we'll make
+those decisions as we think best,
+
+48
+00:02:26,010 --> 00:02:27,360
+which is, of course,
+
+49
+00:02:27,360 --> 00:02:31,750
+to benefit the client we're trying
+to build, which was the Netscape
+
+50
+00:02:31,750 --> 00:02:34,160
+browser. We at Mozilla.org
+
+51
+00:02:34,160 --> 00:02:41,700
+were convinced it wouldn't be
+successful, that building a product to
+
+52
+00:02:41,700 --> 00:02:43,440
+benefit AOL only
+
+53
+00:02:43,440 --> 00:02:46,950
+wouldn't generate the kind of
+interest either from individual
+
+54
+00:02:46,950 --> 00:02:48,560
+volunteers or from commercial
+
+55
+00:02:48,560 --> 00:02:52,120
+partners that we needed to be
+successful, and that we found the
+
+56
+00:02:52,120 --> 00:02:53,760
+difference in perspective
+
+57
+00:02:53,760 --> 00:02:59,220
+from the volunteers made the quality
+of the project much higher. They
+
+58
+00:02:59,220 --> 00:02:59,900
+were under immense
+
+59
+00:02:59,900 --> 00:03:05,200
+pressure to ship this product because
+the company needed it. And not
+
+60
+00:03:05,200 --> 00:03:06,320
+only was it difficult
+
+61
+00:03:06,320 --> 00:03:10,280
+technically and in an engineering
+sense, but we at Mozilla.org were
+
+62
+00:03:10,280 --> 00:03:11,560
+saying, "And there's
+
+63
+00:03:11,560 --> 00:03:14,690
+these other things. You may think
+it's good enough, but we're telling
+
+64
+00:03:14,690 --> 00:03:15,560
+you it's not because
+
+65
+00:03:15,560 --> 00:03:19,690
+this is the feedback that we're
+getting, and you need to change some of
+
+66
+00:03:19,690 --> 00:03:20,760
+the development
+
+67
+00:03:20,760 --> 00:03:26,220
+processes and management practices."
+And so they thought, well, I'm not
+
+68
+00:03:26,220 --> 00:03:27,200
+sure what they
+
+69
+00:03:27,200 --> 00:03:30,330
+thought, but we experienced it as,
+"No, we really need to keep going on
+
+70
+00:03:30,330 --> 00:03:30,800
+the way that
+
+71
+00:03:30,800 --> 00:03:36,020
+we're going until we get this product
+shipped." But unfortunately, the
+
+72
+00:03:36,020 --> 00:03:37,840
+Mozilla community was
+
+73
+00:03:37,840 --> 00:03:42,732
+correct because when that product
+shipped, it was a failure. That was
+
+74
+00:03:42,732 --> 00:03:43,300
+Netscape
+
+75
+00:03:43,300 --> 00:03:44,360
+6, universally
+
+76
+00:03:44,360 --> 00:03:48,110
+acknowledged as a bad product and
+pretty universally acknowledged as
+
+77
+00:03:48,110 --> 00:03:49,840
+the end of the Netscape product
+
+78
+00:03:49,840 --> 00:03:53,791
+line. That all those people that
+had held on and hoped through the
+
+79
+00:03:53,791 --> 00:03:54,270
+Netscape
+
+80
+00:03:54,270 --> 00:03:54,840
+four days
+
+81
+00:03:54,840 --> 00:03:59,530
+and waited and waited and waited for
+the update once they got it pretty
+
+82
+00:03:59,530 --> 00:04:00,840
+much gave up. So that's
+
+83
+00:04:00,840 --> 00:04:04,800
+what we experienced. So that
+certainly didn't help us. That was
+
+84
+00:04:04,800 --> 00:04:07,600
+unfortunate. It did reinforce
+
+85
+00:04:07,600 --> 00:04:15,960
+our view that our view of the world
+wasn't crazy. So we continued on,
+
+86
+00:04:15,960 --> 00:04:17,240
+and it was still
+
+87
+00:04:17,240 --> 00:04:23,760
+long and slow to get technology
+and products that we liked. And the
+
+88
+00:04:23,760 --> 00:04:24,520
+tensions continued.
+
+89
+00:04:24,520 --> 00:04:27,430
+The management tensions continued.
+The failure of Netscape 6 didn't
+
+90
+00:04:27,430 --> 00:04:29,160
+make anything easier.
+
+91
+00:04:29,160 --> 00:04:33,980
+And certainly for the AOL folks,
+it really didn't make things easier
+
+92
+00:04:33,980 --> 00:04:35,420
+either. And we fought
+
+93
+00:04:35,420 --> 00:04:42,040
+a lot about the UI. I think UI is a
+constant source of tension. But in
+
+94
+00:04:42,040 --> 00:04:42,600
+our case, it was
+
+95
+00:04:42,600 --> 00:04:47,560
+worse because some of these fights
+would be it makes sense to AOL to
+
+96
+00:04:47,560 --> 00:04:48,840
+put something in
+
+97
+00:04:48,840 --> 00:04:52,490
+the product, in the interface of the
+product, either a button to an AOL
+
+98
+00:04:52,490 --> 00:04:53,480
+site or something
+
+99
+00:04:53,480 --> 00:04:57,460
+that has an ad in it or some feature
+that a partner has paid for. So it
+
+100
+00:04:57,460 --> 00:04:58,920
+generates revenue.
+
+101
+00:04:58,920 --> 00:05:03,170
+We think it might send people to
+our site. Some of our users might
+
+102
+00:05:03,170 --> 00:05:04,520
+really like it. So
+
+103
+00:05:04,520 --> 00:05:07,440
+it all made sense from their point
+of view. But if you're not building
+
+104
+00:05:07,440 --> 00:05:07,920
+the AOL client
+
+105
+00:05:07,920 --> 00:05:11,920
+to benefit AOL and you're trying to
+build an open source product that
+
+106
+00:05:11,920 --> 00:05:12,920
+is used for many
+
+107
+00:05:12,920 --> 00:05:17,310
+people, then of course those features
+are a big negative. And so those
+
+108
+00:05:17,310 --> 00:05:17,960
+were very fierce
+
+109
+00:05:17,960 --> 00:05:24,630
+fights because the management of
+the client group had very clear
+
+110
+00:05:24,630 --> 00:05:27,040
+opportunities in hand
+
+111
+00:05:27,040 --> 00:05:31,880
+that they wanted to build into their
+product. And we were this small
+
+112
+00:05:31,880 --> 00:05:33,320
+group saying no.
+
+113
+00:05:33,320 --> 00:05:35,480
+And then diametrically opposed.
+
+114
+00:05:35,480 --> 00:05:38,110
+We're pretty opposed in that case.
+And we would say no, you can't put
+
+115
+00:05:38,110 --> 00:05:39,320
+it into the core
+
+116
+00:05:39,320 --> 00:05:41,980
+product. You're welcome to have a
+build system on your own and add it
+
+117
+00:05:41,980 --> 00:05:42,720
+in later. And that's
+
+118
+00:05:42,720 --> 00:05:46,160
+how we ended up doing these things.
+So we did develop a system for it.
+
+119
+00:05:46,160 --> 00:05:46,560
+But of course
+
+120
+00:05:46,560 --> 00:05:51,120
+it's awkward. And you're always
+rubbing against what should go where.
+
+121
+00:05:51,120 --> 00:05:52,160
+And it turned out even
+
+122
+00:05:52,160 --> 00:05:56,960
+in the very early days that the
+open source Mozilla versions of the
+
+123
+00:05:56,960 --> 00:05:58,260
+product got a lot
+
+124
+00:05:58,260 --> 00:06:02,950
+more testing than the Netscape
+versions. And we also tried to build in
+
+125
+00:06:02,950 --> 00:06:05,320
+some quality mechanisms
+
+126
+00:06:05,320 --> 00:06:11,560
+that again seem normal today. So you
+get hired as an employee, you don't
+
+127
+00:06:11,560 --> 00:06:12,300
+automatically get
+
+128
+00:06:12,300 --> 00:06:18,080
+the right to check your code into
+the tree. But someone has to look at
+
+129
+00:06:18,080 --> 00:06:19,180
+your qualifications
+
+130
+00:06:19,180 --> 00:06:24,490
+and say Mozilla and the way we work,
+we understand your coding level,
+
+131
+00:06:24,490 --> 00:06:26,280
+we understand you know
+
+132
+00:06:26,280 --> 00:06:28,990
+how we work, we understand if something
+goes wrong with your code, you
+
+133
+00:06:28,990 --> 00:06:29,820
+know where you need
+
+134
+00:06:29,820 --> 00:06:33,090
+to be and all of these things. And
+that's a very difficult setting for
+
+135
+00:06:33,090 --> 00:06:33,800
+a hiring manager
+
+136
+00:06:33,800 --> 00:06:37,800
+to say well I've just hired you and
+you can't be as efficient as you
+
+137
+00:06:37,800 --> 00:06:39,040
+think you can because
+
+138
+00:06:39,040 --> 00:06:42,310
+there's yet another vetting
+process by this other group. So I
+
+139
+00:06:42,310 --> 00:06:44,880
+understand why it was difficult.
+
+140
+00:06:44,880 --> 00:06:48,180
+But on the other hand as an open
+source project if you can't control
+
+141
+00:06:48,180 --> 00:06:49,400
+the quality of the code
+
+142
+00:06:49,400 --> 00:06:53,790
+and you don't have any say in it,
+you're not very real. Well client
+
+143
+00:06:53,790 --> 00:06:56,000
+fortunes declined
+
+144
+00:06:56,000 --> 00:07:01,610
+and the Netscape browser declined
+and declined precipitously after this
+
+145
+00:07:01,610 --> 00:07:03,000
+Netscape 6. And
+
+146
+00:07:03,000 --> 00:07:09,752
+so AOL was interested in laying
+off people. And in one of the big
+
+147
+00:07:09,752 --> 00:07:10,480
+layoffs
+
+148
+00:07:10,480 --> 00:07:11,960
+I was included.
+
+149
+00:07:11,960 --> 00:07:19,830
+And that was seen, that was in 2001.
+And that was seen as a power
+
+150
+00:07:19,830 --> 00:07:22,100
+struggle as well. Because
+
+151
+00:07:22,100 --> 00:07:27,330
+by that time the fights back and
+forth about what we were building and
+
+152
+00:07:27,330 --> 00:07:29,040
+who was making decisions
+
+153
+00:07:29,040 --> 00:07:32,200
+were pretty well known within the
+engineering organization. It's hard
+
+154
+00:07:32,200 --> 00:07:33,840
+for them not to be.
+
+155
+00:07:33,840 --> 00:07:36,750
+I mean it's true anywhere, right?
+But in some cases the fights and the
+
+156
+00:07:36,750 --> 00:07:37,420
+bugs are all very
+
+157
+00:07:37,420 --> 00:07:46,880
+public as well. And so I was laid
+off or fired depending on how you
+
+158
+00:07:46,880 --> 00:07:49,440
+want to describe it.
+
+159
+00:07:49,440 --> 00:07:54,660
+And as it turned out it wasn't really
+possible to take my place. And I
+
+160
+00:07:54,660 --> 00:07:56,800
+continued as a volunteer
+
+161
+00:07:56,800 --> 00:08:00,410
+and the Netscape engineering
+organization was very clear whose
+
+162
+00:08:00,410 --> 00:08:01,680
+leadership they were
+
+163
+00:08:01,680 --> 00:08:07,840
+most interested in following. And
+so we had to work out a way in which
+
+164
+00:08:07,840 --> 00:08:10,040
+the management
+
+165
+00:08:10,040 --> 00:08:15,560
+at Netscape AOL that remained and I
+worked out a sort of a way to work
+
+166
+00:08:15,560 --> 00:08:16,960
+together enough
+
+167
+00:08:16,960 --> 00:08:20,240
+so that they could ship the product
+they wanted to ship but that I
+
+168
+00:08:20,240 --> 00:08:22,000
+continued to lead the project.
+
+169
+00:08:22,000 --> 00:08:31,280
+And I think that was a surprise.
+Not so much to me I think. And so I
+
+170
+00:08:31,280 --> 00:08:32,000
+worked as a volunteer
+
+171
+00:08:32,000 --> 00:08:35,300
+on the Mozilla project for a number
+of years including the years in
+
+172
+00:08:35,300 --> 00:08:36,360
+which we shipped our
+
+173
+00:08:36,360 --> 00:08:41,180
+first product which we called Mozilla
+and which we were very proud of
+
+174
+00:08:41,180 --> 00:08:42,480
+technically. And
+
+175
+00:08:42,480 --> 00:08:46,600
+for its day many people were surprised
+at how good it was but it didn't
+
+176
+00:08:46,600 --> 00:08:47,320
+have a good
+
+177
+00:08:47,320 --> 00:08:51,320
+user experience. But eventually I
+ended up working on another open
+
+178
+00:08:51,320 --> 00:08:52,560
+source project with
+
+179
+00:08:52,560 --> 00:08:59,220
+Mitch Kapoor for a while and that
+was lucky. He had started this open
+
+180
+00:08:59,220 --> 00:09:00,040
+project and reached
+
+181
+00:09:00,040 --> 00:09:04,730
+out to talk to Brendan and I about
+it to learn something. And the day
+
+182
+00:09:04,730 --> 00:09:06,080
+that he was scheduled
+
+183
+00:09:06,080 --> 00:09:10,020
+to come down and talk with us was
+the day that I was laid off. And so
+
+184
+00:09:10,020 --> 00:09:11,320
+it was an odd
+
+185
+00:09:11,320 --> 00:09:15,490
+save of timing. Yeah that was Chandler.
+It was pre-Chandler but it was
+
+186
+00:09:15,490 --> 00:09:17,240
+that. So I worked
+
+187
+00:09:17,240 --> 00:09:20,970
+on that for a while and Mitch was
+always a supporter of Mozilla. Even
+
+188
+00:09:20,970 --> 00:09:21,920
+before Firefox
+
+189
+00:09:21,920 --> 00:09:25,930
+when he didn't like the product.
+But he recognized that we were an
+
+190
+00:09:25,930 --> 00:09:28,300
+important part of the ecosystem.
+
+191
+00:09:28,300 --> 00:09:35,840
+And that went on until 2003 when
+AOL decided to stop investing in the
+
+192
+00:09:35,840 --> 00:09:38,480
+client almost completely.
+
+193
+00:09:38,480 --> 00:09:42,420
+And fortunately they knew that just
+killing it wasn't good. They knew
+
+194
+00:09:42,420 --> 00:09:43,680
+enough about Mozilla
+
+195
+00:09:43,680 --> 00:09:51,170
+and the name and the brand to think
+it would be good to do something
+
+196
+00:09:51,170 --> 00:09:54,440
+with it. And so eventually
+
+197
+00:09:54,440 --> 00:10:00,140
+I ended up working with them and some
+of the people there knew Mitch as
+
+198
+00:10:00,140 --> 00:10:01,160
+well. And I was
+
+199
+00:10:01,160 --> 00:10:04,570
+working with Mitch and they knew
+him and so we all spent a chunk of
+
+200
+00:10:04,570 --> 00:10:05,840
+time trying to figure
+
+201
+00:10:05,840 --> 00:10:11,750
+out what was possible. And my partner
+Brendan was still at Netscape.
+
+202
+00:10:11,750 --> 00:10:13,320
+Very eager to make
+
+203
+00:10:13,320 --> 00:10:17,810
+a move. And many of the key people
+we wanted were also desperate to
+
+204
+00:10:17,810 --> 00:10:19,640
+keep working on Mozilla.
+
+205
+00:10:19,640 --> 00:10:25,580
+And so we ended up getting a two
+million dollar seed money from AOL.
+
+206
+00:10:25,580 --> 00:10:27,560
+And Mitch was helpful
+
+207
+00:10:27,560 --> 00:10:31,820
+with that. And a few other things.
+The trademark name Mozilla and the
+
+208
+00:10:31,820 --> 00:10:33,400
+four giant servers which
+
+209
+00:10:33,400 --> 00:10:37,140
+were so important to us at the time
+and which had taken us almost 18
+
+210
+00:10:37,140 --> 00:10:38,360
+months to get through
+
+211
+00:10:38,360 --> 00:10:42,500
+the purchase cycle at AOL. And so
+I think we still have those boxes
+
+212
+00:10:42,500 --> 00:10:43,900
+sitting around because
+
+213
+00:10:43,900 --> 00:10:48,150
+they were so important to us at the
+time. And so in 2003 the Mozilla
+
+214
+00:10:48,150 --> 00:10:49,040
+Foundation was
+
+215
+00:10:49,040 --> 00:10:54,840
+formed and Mitch was the first chairman
+because he had done so much and
+
+216
+00:10:54,840 --> 00:10:56,480
+had so much to offer.
+
+217
+00:10:56,480 --> 00:11:03,240
+And Brian Behlendorf and Chris Blizzard who worked on Mozilla forever
+
+218
+00:11:03,240 --> 00:11:04,840
+and Brendan and
+
+219
+00:11:04,840 --> 00:11:10,650
+I were on the board. And AOL understood
+that there were three or four
+
+220
+00:11:10,650 --> 00:11:12,280
+people that would
+
+221
+00:11:12,280 --> 00:11:16,370
+be leaving when they did some kind
+of re-org when they closed down the
+
+222
+00:11:16,370 --> 00:11:17,680
+client group. And
+
+223
+00:11:17,680 --> 00:11:20,920
+that those people would be coming
+to join us. And of all the people
+
+224
+00:11:20,920 --> 00:11:21,800
+that we thought would
+
+225
+00:11:21,800 --> 00:11:26,640
+be most helpful at Mozilla they all
+came. That was about nine or ten.
+
+226
+00:11:26,640 --> 00:11:27,600
+So we were and
+
+227
+00:11:27,600 --> 00:11:32,290
+Mitch continued to support me and one
+other person in Mozilla part time.
+
+228
+00:11:32,290 --> 00:11:32,680
+So we were maybe
+
+229
+00:11:32,680 --> 00:11:38,460
+ten or eleven people. And Brendan
+and I had always felt that we needed
+
+230
+00:11:38,460 --> 00:11:39,800
+employees. It was
+
+231
+00:11:39,800 --> 00:11:43,780
+exciting. It was a little scary
+because we knew that two million
+
+232
+00:11:43,780 --> 00:11:45,040
+dollars wouldn't go
+
+233
+00:11:45,040 --> 00:11:49,290
+that far and that we had a lot of
+work to do to make ourselves real. We
+
+234
+00:11:49,290 --> 00:11:49,920
+were still 18
+
+235
+00:11:49,920 --> 00:11:54,800
+months away from shipping, 15 months
+away from shipping Firefox. So
+
+236
+00:11:54,800 --> 00:11:56,160
+that part was scary
+
+237
+00:11:56,160 --> 00:11:59,760
+but it was immensely exciting. One
+of the friends of Mozilla showed up
+
+238
+00:11:59,760 --> 00:12:00,400
+and they had
+
+239
+00:12:00,400 --> 00:12:04,440
+a big lease and a little bit of space
+they could sublease to us. So we
+
+240
+00:12:04,440 --> 00:12:05,360
+found a funky
+
+241
+00:12:05,360 --> 00:12:10,960
+little room way in the back. Not
+even a sink. Very odd but we were
+
+242
+00:12:10,960 --> 00:12:12,920
+really happy with it.
+
+243
+00:12:12,920 --> 00:12:17,040
+And we worked away on building our
+product. At that time we made what
+
+244
+00:12:17,040 --> 00:12:17,960
+was a pretty fundamental
+
+245
+00:12:17,960 --> 00:12:23,050
+change that was critical and we
+decided unambiguously to be a consumer
+
+246
+00:12:23,050 --> 00:12:25,040
+product. That seems obvious
+
+247
+00:12:25,040 --> 00:12:27,960
+but when you're a bunch of developers
+it's not that easy. And it means
+
+248
+00:12:27,960 --> 00:12:28,520
+that you have
+
+249
+00:12:28,520 --> 00:12:32,880
+to strip out a lot of the things that
+are clunky for a general consumer.
+
+250
+00:12:32,880 --> 00:12:33,600
+You really
+
+251
+00:12:33,600 --> 00:12:37,960
+have to be determined that you're
+building for a general consumer, not
+
+252
+00:12:37,960 --> 00:12:38,840
+yourself. And
+
+253
+00:12:38,840 --> 00:12:42,200
+I think many open source projects
+probably don't want to do that and
+
+254
+00:12:42,200 --> 00:12:43,040
+shouldn't try if
+
+255
+00:12:43,040 --> 00:12:46,230
+you don't want to because you have
+to keep at it. So we started doing
+
+256
+00:12:46,230 --> 00:12:47,000
+that. Out of the
+
+257
+00:12:47,000 --> 00:12:52,310
+blue some visual designers appeared
+from Prince Edward Island in Canada
+
+258
+00:12:52,310 --> 00:12:53,600
+and so we started
+
+259
+00:12:53,600 --> 00:12:57,840
+to get nice looking logos which
+we'd never had before and visual
+
+260
+00:12:57,840 --> 00:12:59,240
+elements. And then we
+
+261
+00:12:59,240 --> 00:13:04,180
+tried to figure out what to do with
+the start page because we knew that
+
+262
+00:13:04,180 --> 00:13:05,840
+Mozilla development
+
+263
+00:13:05,840 --> 00:13:12,480
+tools weren't the right answer and
+we just took us forever. And we
+
+264
+00:13:12,480 --> 00:13:13,360
+looked at all sorts
+
+265
+00:13:13,360 --> 00:13:18,660
+of things and finally decided the
+one thing we knew that everybody did
+
+266
+00:13:18,660 --> 00:13:19,840
+was search. You
+
+267
+00:13:19,840 --> 00:13:22,500
+know we'd have people who'd say well
+it's obvious you should have the
+
+268
+00:13:22,500 --> 00:13:23,160
+BBC, at least
+
+269
+00:13:23,160 --> 00:13:26,570
+in English language versions, it's
+obvious. And then our engineering
+
+270
+00:13:26,570 --> 00:13:27,400
+guy would look up
+
+271
+00:13:27,400 --> 00:13:30,380
+and say well it's not obvious to
+my 17 year old daughter that that's
+
+272
+00:13:30,380 --> 00:13:31,280
+what she wants. It's
+
+273
+00:13:31,280 --> 00:13:36,010
+not obvious to my son either. But
+everybody used search. So we thought
+
+274
+00:13:36,010 --> 00:13:37,180
+we have the search
+
+275
+00:13:37,180 --> 00:13:41,900
+box. Maybe we should put that on
+the start page too. Make it easier.
+
+276
+00:13:41,900 --> 00:13:43,380
+Maybe be more obvious
+
+277
+00:13:43,380 --> 00:13:50,260
+to people about search. So we went
+to talk with the search providers.
+
+278
+00:13:50,260 --> 00:13:51,780
+We had a very fruitful
+
+279
+00:13:51,780 --> 00:13:57,828
+discussion with Google. I think
+they also saw the value of having a
+
+280
+00:13:57,828 --> 00:13:58,460
+Mozilla
+
+281
+00:13:58,460 --> 00:13:59,280
+browser
+
+282
+00:13:59,280 --> 00:14:03,340
+in the world. They were very explicit
+about that and I believe them.
+
+283
+00:14:03,340 --> 00:14:04,360
+And so they were
+
+284
+00:14:04,360 --> 00:14:09,100
+also open to doing a business
+arrangement. And so often people ask how
+
+285
+00:14:09,100 --> 00:14:10,360
+Mozilla gets paid
+
+286
+00:14:10,360 --> 00:14:15,640
+and we're like most businesses on
+the web. Search and ads. You do a
+
+287
+00:14:15,640 --> 00:14:17,660
+search. You'll see
+
+288
+00:14:17,660 --> 00:14:21,920
+ads. If you follow those ads, revenue
+is generated. It goes through the
+
+289
+00:14:21,920 --> 00:14:23,400
+system and we get a little
+
+290
+00:14:23,400 --> 00:14:26,760
+piece of it, as do other browser
+makers. So it's very similar to the
+
+291
+00:14:26,760 --> 00:14:27,720
+business model on
+
+292
+00:14:27,720 --> 00:14:33,050
+the web. And we did something that I
+believe had never been done before,
+
+293
+00:14:33,050 --> 00:14:34,160
+which was to make
+
+294
+00:14:34,160 --> 00:14:38,459
+sure that Google and Yahoo were
+right there next to each other. You
+
+295
+00:14:38,459 --> 00:14:38,780
+don't
+
+296
+00:14:38,780 --> 00:14:39,580
+see them next
+
+297
+00:14:39,580 --> 00:14:43,220
+to each other. You have to click on
+the arrow, but they're there. And
+
+298
+00:14:43,220 --> 00:14:43,920
+today people laugh
+
+299
+00:14:43,920 --> 00:14:48,610
+at me when I say that because you
+only see one. But I negotiated that.
+
+300
+00:14:48,610 --> 00:14:49,220
+And that was an
+
+301
+00:14:49,220 --> 00:14:54,250
+absolute utter I will walk away from
+the deal term to everyone. Because
+
+302
+00:14:54,250 --> 00:14:55,040
+I don't think I'd
+
+303
+00:14:55,040 --> 00:14:59,400
+ever seen it before. And I wasn't,
+you know, if you get on a plane and
+
+304
+00:14:59,400 --> 00:14:59,880
+you want a Diet
+
+305
+00:14:59,880 --> 00:15:03,010
+Coke but the plane only has Diet Pepsi
+because that's their deal. You're
+
+306
+00:15:03,010 --> 00:15:03,760
+angry and if you
+
+307
+00:15:03,760 --> 00:15:07,450
+want a Diet Pepsi and you want a
+Coke. And I used that example. I said
+
+308
+00:15:07,450 --> 00:15:08,200
+I'm not going
+
+309
+00:15:08,200 --> 00:15:12,460
+to have Firefox users angry at us
+because they wanted one or the other.
+
+310
+00:15:12,460 --> 00:15:15,920
+You know, you have to agree. You're
+both going to be in the product.
+
+311
+00:15:15,920 --> 00:15:20,240
+But it also is your values, right?
+It is your values front and center.
+
+312
+00:15:20,240 --> 00:15:26,990
+Yes. Because the choice is there.
+We can do it. And to not do it would
+
+313
+00:15:26,990 --> 00:15:28,480
+be to take away
+
+314
+00:15:28,480 --> 00:15:33,570
+a choice that somebody really wants
+and it matters to someone. So we
+
+315
+00:15:33,570 --> 00:15:34,900
+have that choice
+
+316
+00:15:34,900 --> 00:15:38,030
+in the search box. But we still
+didn't really know what to expect. So
+
+317
+00:15:38,030 --> 00:15:40,240
+we shipped Firefox.
+
+318
+00:15:40,240 --> 00:15:43,710
+And our sense that we were onto
+something turned out to be far more
+
+319
+00:15:43,710 --> 00:15:44,680
+true even than we
+
+320
+00:15:44,680 --> 00:15:50,010
+knew. We'd seen a rise in interest
+from 0.8 and 0.9 that was pretty
+
+321
+00:15:50,010 --> 00:15:51,200
+noticeable. But once
+
+322
+00:15:51,200 --> 00:15:55,620
+we hit the release version it just
+exploded. And part of that was it
+
+323
+00:15:55,620 --> 00:15:57,280
+was the perfect product.
+
+324
+00:15:57,280 --> 00:16:00,490
+This time we had a product at the
+right time in the market. Internet
+
+325
+00:16:00,490 --> 00:16:01,520
+capabilities had grown
+
+326
+00:16:01,520 --> 00:16:05,480
+enough. People could actually
+download a browser easily. And more
+
+327
+00:16:05,480 --> 00:16:06,480
+people had bandwidth and
+
+328
+00:16:06,480 --> 00:16:10,690
+ability to do so and a comfort level
+to try it. So that was good. We
+
+329
+00:16:10,690 --> 00:16:12,600
+had a beautiful product.
+
+330
+00:16:12,600 --> 00:16:18,430
+And it was an important product. And
+the alternative was horrendous and
+
+331
+00:16:18,430 --> 00:16:19,800
+dangerous and awful. And
+
+332
+00:16:19,800 --> 00:16:24,290
+so all of that combined to create
+this giant excitement. And so Firefox
+
+333
+00:16:24,290 --> 00:16:25,600
+market share climbed
+
+334
+00:16:25,600 --> 00:16:30,090
+by a percentage point immediately
+and started moving in these huge
+
+335
+00:16:30,090 --> 00:16:31,500
+numbers. So it was a
+
+336
+00:16:31,500 --> 00:16:35,770
+completely viral storm with nothing
+driving it other than the product
+
+337
+00:16:35,770 --> 00:16:37,240
+and the need itself.
+
+338
+00:16:37,240 --> 00:16:42,060
+And so that took everyone by surprise.
+We were hoping to be able to
+
+339
+00:16:42,060 --> 00:16:43,880
+generate a few million
+
+340
+00:16:43,880 --> 00:16:47,010
+dollars to support ourselves for
+the next year. We had 10 or 11
+
+341
+00:16:47,010 --> 00:16:48,040
+employees. You start
+
+342
+00:16:48,040 --> 00:16:52,400
+to add that up. So we were hoping
+to make enough money to do that. And
+
+343
+00:16:52,400 --> 00:16:53,440
+it turned out
+
+344
+00:16:53,440 --> 00:16:56,880
+we generated that amount of money
+before the end of the year. Six weeks
+
+345
+00:16:56,880 --> 00:16:57,680
+or eight weeks
+
+346
+00:16:57,680 --> 00:17:01,770
+or whatever it was before the end
+of the year. And so actually things
+
+347
+00:17:01,770 --> 00:17:03,760
+got even more stressful
+
+348
+00:17:03,760 --> 00:17:08,130
+and more hectic at that point.
+Because now you've kind of got the
+
+349
+00:17:08,130 --> 00:17:09,440
+proverbial tiger by
+
+350
+00:17:09,440 --> 00:17:14,830
+the tail. We're still 12 people. So
+that immediate need to grow and the
+
+351
+00:17:14,830 --> 00:17:16,280
+sense of pressure and
+
+352
+00:17:16,280 --> 00:17:21,800
+stress combined with elation and
+success is probably, I don't know,
+
+353
+00:17:21,800 --> 00:17:23,680
+maybe it's like having
+
+354
+00:17:23,680 --> 00:17:26,560
+a child. But it's that combination.
+It doesn't immediately get easier.
+
+355
+00:17:26,560 --> 00:17:30,760
+It was a little easier to be anonymous.
+Yes, yes, that's for sure. We
+
+356
+00:17:30,760 --> 00:17:32,600
+certainly see that.
+
+357
+00:17:32,600 --> 00:17:38,060
+And so by the end of Firefox shipped
+in 2004, just actually we just
+
+358
+00:17:38,060 --> 00:17:39,680
+passed the eight year
+
+359
+00:17:39,680 --> 00:17:44,370
+anniversary. And by the end of 2004,
+it was pretty clear that we were a
+
+360
+00:17:44,370 --> 00:17:46,040
+different organization.
+
+361
+00:17:46,040 --> 00:17:50,880
+We were, I would say, still struggling
+with a different set of problems.
+
+362
+00:17:50,880 --> 00:17:52,320
+But we had changed
+
+363
+00:17:52,320 --> 00:17:56,760
+the nature of the problems really
+quite fundamentally. And we'd done so
+
+364
+00:17:56,760 --> 00:17:59,840
+in a way that our users loved.
+
+365
+00:17:59,840 --> 00:18:07,570
+By 2005, we were in a really different
+world where we began to be able
+
+366
+00:18:07,570 --> 00:18:09,920
+to actually influence
+
+367
+00:18:09,920 --> 00:18:13,920
+others. And that's always been the
+goal. I mean, marketeer is nice and
+
+368
+00:18:13,920 --> 00:18:14,680
+it's nice when
+
+369
+00:18:14,680 --> 00:18:17,840
+people love your product. Marketeer
+is a validation that you produce
+
+370
+00:18:17,840 --> 00:18:19,000
+the right thing. So that's
+
+371
+00:18:19,000 --> 00:18:22,800
+awesome on its own. But the more
+important, maybe not more important,
+
+372
+00:18:22,800 --> 00:18:23,720
+equally important
+
+373
+00:18:23,720 --> 00:18:28,680
+goal is to be able to influence not
+only ourselves, but others in the
+
+374
+00:18:28,680 --> 00:18:30,640
+industry so that we start
+
+375
+00:18:30,640 --> 00:18:32,160
+to see more of the things
+that we care about.

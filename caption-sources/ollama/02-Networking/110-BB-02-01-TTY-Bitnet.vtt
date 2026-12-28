@@ -1,0 +1,644 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.800
+Hello and welcome back. I just
+wanted to give you sort of a sense of
+
+00:00:04.800 --> 00:00:08.880
+the actual physical experience of
+connecting and communicating and
+
+00:00:08.880 --> 00:00:11.000
+computing in the 60s and the 70s.
+
+00:00:11.000 --> 00:00:15.826
+The 70s was when I got my start
+and the lucky people got to use a
+
+00:00:15.826 --> 00:00:16.420
+teletype
+
+00:00:16.420 --> 00:00:21.000
+like was being used in that video
+and other people used punch cards.
+
+00:00:21.000 --> 00:00:25.330
+You also heard the squealing sound
+of the data being converted into
+
+00:00:25.330 --> 00:00:27.000
+sound and back and forth.
+
+00:00:27.000 --> 00:00:31.800
+The key goal was there would be, if
+you were lucky, one computer within
+
+00:00:31.800 --> 00:00:36.330
+a 20-mile radius of where you were
+sitting so you could use a local
+
+00:00:36.330 --> 00:00:40.000
+phone call and you could be on all
+day and do things all day long.
+
+00:00:40.000 --> 00:00:43.000
+That was really exciting
+and a lot of fun.
+
+00:00:43.000 --> 00:00:49.210
+Today you have a $2,000 laptop,
+the fancy people had these teletypes
+
+00:00:49.210 --> 00:00:54.570
+right in their office because then
+they could conveniently sort of do
+
+00:00:54.570 --> 00:01:00.000
+computation and not have to go
+somewhere to do that computation.
+
+00:01:00.000 --> 00:01:04.550
+So that's pretty exciting. So
+dial-up was kind of like the way the
+
+00:01:04.550 --> 00:01:06.000
+campus operated.
+
+00:01:06.000 --> 00:01:10.700
+But you could also do data transfer
+with leased lines and the typical
+
+00:01:10.700 --> 00:01:15.960
+thing about leased lines is that
+the phone company, if it's going
+
+00:01:15.960 --> 00:01:21.080
+between two cities, digs a hole and
+puts a cable in and has some number
+
+00:01:21.080 --> 00:01:23.000
+of copper wires in
+between those cities.
+
+00:01:23.000 --> 00:01:26.680
+This is back then, of course it's
+fiber optic now, but back then it was
+
+00:01:26.680 --> 00:01:30.340
+copper and every time you would make
+a call between those two cities it
+
+00:01:30.340 --> 00:01:33.770
+would have to find a free piece of
+wire and connect it up so that your
+
+00:01:33.770 --> 00:01:37.000
+call, the audio of your call
+would go through that wire.
+
+00:01:37.000 --> 00:01:43.770
+And if you wanted to, you could pay
+them to lease one of those pieces
+
+00:01:43.770 --> 00:01:45.000
+of wire.
+
+00:01:45.000 --> 00:01:48.660
+It meant that people couldn't use
+that wire for phone calls. You would
+
+00:01:48.660 --> 00:01:52.300
+sort of take it out of service and
+if they had 500 wires between two
+
+00:01:52.300 --> 00:01:56.000
+cities and you leased one of them,
+then they had 499 wires.
+
+00:01:56.000 --> 00:02:00.860
+And so it was rather expensive and
+really very importantly the cost was
+
+00:02:00.860 --> 00:02:03.000
+based on distance, right?
+
+00:02:03.000 --> 00:02:10.570
+A mile versus five miles versus 20
+miles versus 100 miles, the cost
+
+00:02:10.570 --> 00:02:15.800
+would kind of go up linear based on
+distance. And so that's a key thing
+
+00:02:15.800 --> 00:02:17.930
+that distance is important in these
+very limited resource copper wires
+
+00:02:17.930 --> 00:02:22.000
+where you had to dedicate a wire
+either to a phone call or to data.
+
+00:02:22.000 --> 00:02:26.350
+And so we ended up evolving in the
+academic world what we called stored
+
+00:02:26.350 --> 00:02:31.080
+and forward networking with the sole
+purpose of compromising everything
+
+00:02:31.080 --> 00:02:35.050
+so that we would keep our costs that
+we paid for our phone lines to a
+
+00:02:35.050 --> 00:02:36.000
+minimum.
+
+00:02:36.000 --> 00:02:39.780
+We wanted to communicate in academia
+with people all around the country
+
+00:02:39.780 --> 00:02:43.000
+and all around the world,
+so we had to keep the costs low.
+
+00:02:43.000 --> 00:02:48.640
+And so we would lease a leased line,
+you know, so here would be us
+
+00:02:48.640 --> 00:02:54.480
+sitting with terminals in our offices
+and we would use dial up to get
+
+00:02:54.480 --> 00:03:00.440
+connected and so this might be a
+few miles like one to two miles, one
+
+00:03:00.440 --> 00:03:02.000
+to two kilometers.
+
+00:03:02.000 --> 00:03:06.070
+And that's what you had to do. You
+had to live near a computer or have
+
+00:03:06.070 --> 00:03:09.800
+an office near a computer and then
+you would use the local telephone
+
+00:03:09.800 --> 00:03:12.000
+network to dial and to do your work.
+
+00:03:12.000 --> 00:03:16.080
+And then there would be one connection
+out the back of that computer to
+
+00:03:16.080 --> 00:03:19.950
+another computer that would also
+have users on it, and then other
+
+00:03:19.950 --> 00:03:24.000
+computers with users on it,
+other computers with users on it.
+
+00:03:24.000 --> 00:03:31.000
+So this might, for example,
+be Michigan. This might be Stanford.
+
+00:03:31.000 --> 00:03:34.150
+Stanford would have a computer,
+Michigan would have a computer. The
+
+00:03:34.150 --> 00:03:37.000
+Stanford people would be connected
+to the Stanford computer.
+
+00:03:37.000 --> 00:03:40.800
+Stanford would have one little
+connection out its back end and to the
+
+00:03:40.800 --> 00:03:47.130
+rest of the world. So you sitting
+here want to talk to somebody sitting
+
+00:03:47.130 --> 00:03:48.000
+here.
+
+00:03:48.000 --> 00:03:51.450
+So this is how it worked. You were
+sort of always connected. So your
+
+00:03:51.450 --> 00:03:55.880
+data would be inside, you know, you
+type an email into the computer and
+
+00:03:55.880 --> 00:04:02.000
+then you'd say, send that out
+to my colleague at Stanford.
+
+00:04:02.000 --> 00:04:05.920
+And so the problem is, is everyone
+else was sending. And so let's say,
+
+00:04:05.920 --> 00:04:10.170
+for example, that somebody sent a
+pretty big thing. Big purple circle
+
+00:04:10.170 --> 00:04:12.000
+is what they're sending.
+
+00:04:12.000 --> 00:04:15.080
+And then somebody next to you in the
+office down sends a kind of medium
+
+00:04:15.080 --> 00:04:18.220
+sized orange circle and they're
+sitting there being stored in the local
+
+00:04:18.220 --> 00:04:19.000
+computer.
+
+00:04:19.000 --> 00:04:22.660
+And then you finally finish typing
+your email messages and it's kind of
+
+00:04:22.660 --> 00:04:26.000
+a small green circle. And now the
+problem is, is you're in a line.
+
+00:04:26.000 --> 00:04:30.110
+The way this worked is the software
+would keep a queue or a line of
+
+00:04:30.110 --> 00:04:33.000
+those who were going
+to use the the line.
+
+00:04:33.000 --> 00:04:35.680
+And then it would sort of start
+streaming this stuff out. And once it
+
+00:04:35.680 --> 00:04:40.000
+started, it just kept doing the
+same file over and over and over.
+
+00:04:40.000 --> 00:04:42.420
+Now, if it died, it would just start
+from the beginning again. And so
+
+00:04:42.420 --> 00:04:46.000
+it takes some time for that
+thing to move across the network.
+
+00:04:46.000 --> 00:04:50.890
+And then it would move across the
+network. The next message in line
+
+00:04:50.890 --> 00:04:54.380
+would start to be sent across the
+network and it would use that link.
+
+00:04:54.380 --> 00:04:56.000
+Come on, finish up. There we go.
+
+00:04:56.000 --> 00:04:59.420
+OK, it takes a while for these things
+to move across the link. And then
+
+00:04:59.420 --> 00:05:03.000
+finally, and this could be 10 minutes
+later, finally, it was your turn.
+
+00:05:03.000 --> 00:05:06.850
+And your stuff would work its way
+through the network and get to the
+
+00:05:06.850 --> 00:05:08.000
+next computer.
+
+00:05:08.000 --> 00:05:12.070
+The problem is, is once it's in
+that computer, you face the same
+
+00:05:12.070 --> 00:05:16.000
+problem because if all these
+messages are going from Michigan.
+
+00:05:16.000 --> 00:05:21.153
+Oh, I forgot to hit the button
+thing from Michigan to Stanford and
+
+00:05:21.153 --> 00:05:21.700
+they're
+
+00:05:21.700 --> 00:05:25.080
+all on the way, they got to go
+through all these links because there
+
+00:05:25.080 --> 00:05:28.000
+wasn't a direct connection because
+the direct connection to Stanford
+
+00:05:28.000 --> 00:05:29.000
+would be very expensive.
+
+00:05:29.000 --> 00:05:34.590
+And so we find ourselves in a situation
+where you're stored, you sat on
+
+00:05:34.590 --> 00:05:41.000
+these computers and if there was an
+outage of a network or say this one,
+
+00:05:41.000 --> 00:05:42.000
+this might be ours.
+
+00:05:42.000 --> 00:05:45.440
+You might be sitting on this computer
+for hours on their disk drive,
+
+00:05:45.440 --> 00:05:47.000
+right? Not even in their memory.
+
+00:05:47.000 --> 00:05:49.860
+You'd be sitting on their disk drive
+for an hour and then finally this
+
+00:05:49.860 --> 00:05:52.000
+would come back or maybe
+this computer was down.
+
+00:05:52.000 --> 00:05:55.630
+They'd come back up and then the
+data would start flowing again. So it
+
+00:05:55.630 --> 00:05:58.000
+was haphazard.
+
+00:05:58.000 --> 00:06:02.080
+I keep telling you, it was awesome.
+It was just slow. It was awesome
+
+00:06:02.080 --> 00:06:03.000
+but slow.
+
+00:06:03.000 --> 00:06:08.130
+So don't feel sorry for us. We loved
+it. We enjoyed it. It was great
+
+00:06:08.130 --> 00:06:10.000
+talking to colleagues
+all over the world.
+
+00:06:10.000 --> 00:06:15.000
+So we ended up with a network
+architecture that encouraged more hops,
+
+00:06:15.000 --> 00:06:18.720
+which means it encouraged more latency
+and encouraged the likelihood of
+
+00:06:18.720 --> 00:06:22.280
+getting stuck behind something large
+as it worked its way through the
+
+00:06:22.280 --> 00:06:23.000
+network.
+
+00:06:23.000 --> 00:06:27.840
+So for example, we were going to
+send a message from East Lansing to
+
+00:06:27.840 --> 00:06:32.000
+say the East Coast somewhere and we
+would have two connections maybe.
+
+00:06:32.000 --> 00:06:35.813
+We would have a connection between
+Michigan State University and East
+
+00:06:35.813 --> 00:06:36.200
+Lansing
+
+00:06:36.200 --> 00:06:39.420
+and Ann Arbor and then we'd have the
+data would get stored and forward
+
+00:06:39.420 --> 00:06:43.000
+in Ann Arbor and then we'd
+get further sent to Cleveland.
+
+00:06:43.000 --> 00:06:47.890
+And if you think about it, the wire
+between Ann Arbor and Cleveland
+
+00:06:47.890 --> 00:06:50.000
+goes like this, right?
+
+00:06:50.000 --> 00:06:53.000
+They probably buried
+wires under the ground.
+
+00:06:53.000 --> 00:06:59.170
+And if we could actually convince
+Toledo, the cost of the big wire
+
+00:06:59.170 --> 00:07:04.600
+versus the cost of the two shorter
+wires, the cost of the two shorter
+
+00:07:04.600 --> 00:07:08.880
+wires is almost exactly the cost
+of the big wire because it's not
+
+00:07:08.880 --> 00:07:10.000
+really a big wire.
+
+00:07:10.000 --> 00:07:15.940
+And so if we can convince Toledo to
+join our little club, then we don't
+
+00:07:15.940 --> 00:07:21.990
+increase the cost of our communications
+because it's about the same,
+
+00:07:21.990 --> 00:07:23.000
+right?
+
+00:07:23.000 --> 00:07:26.920
+The wire length is about the same,
+but we've got one more school for
+
+00:07:26.920 --> 00:07:28.000
+the same cost.
+
+00:07:28.000 --> 00:07:31.600
+And if you keep doing that and you
+keep saying, oh, well, let's put a
+
+00:07:31.600 --> 00:07:35.130
+school here and put a school here
+and put a school here in the middle
+
+00:07:35.130 --> 00:07:38.000
+of a lake and put a school
+here in the middle of a forest,
+
+00:07:38.000 --> 00:07:42.900
+the economics said that you could
+connect more schools with effectively
+
+00:07:42.900 --> 00:07:48.000
+fixed cost by shortening the distance
+every time you made a connection.
+
+00:07:48.000 --> 00:07:51.000
+And sometimes they would
+sort of make two connections.
+
+00:07:51.000 --> 00:07:56.060
+But the way it often worked was
+from the perspective of this whole
+
+00:07:56.060 --> 00:08:01.310
+thing is the data would sort of tend
+to go up to some central location
+
+00:08:01.310 --> 00:08:06.000
+and then kind of fan back out
+from the central location.
+
+00:08:06.000 --> 00:08:11.000
+And so there wasn't a lot of redundant
+links in this whole situation.
+
+00:08:11.000 --> 00:08:15.510
+So we find ourselves in a situation
+where we can save more money saving
+
+00:08:15.510 --> 00:08:18.000
+money by just simply adding hops.
+
+00:08:18.000 --> 00:08:23.000
+So in this environment, we had a
+lot of email back in those days.
+
+00:08:23.000 --> 00:08:26.160
+We didn't have a lot of images.
+Computers barely could do upper and
+
+00:08:26.160 --> 00:08:27.000
+lower case.
+
+00:08:27.000 --> 00:08:30.810
+Sometimes it was impressive when
+we finally got to upper lower case,
+
+00:08:30.810 --> 00:08:32.000
+let alone images.
+
+00:08:32.000 --> 00:08:36.000
+And so for the longest time, everything
+we did was very text oriented.
+
+00:08:36.000 --> 00:08:39.150
+Sometimes we would send small files
+like programs to each other, but it
+
+00:08:39.150 --> 00:08:40.000
+was either text.
+
+00:08:40.000 --> 00:08:43.000
+And these days, those are tiny.
+It's almost like SMS, right?
+
+00:08:43.000 --> 00:08:46.850
+It's almost like the size of an SMS
+message was the size of a typical
+
+00:08:46.850 --> 00:08:49.000
+mail message back in those days.
+
+00:08:49.000 --> 00:08:51.550
+Images, we didn't have computers
+that could even display them. And so
+
+00:08:51.550 --> 00:08:53.000
+it hardly mattered.
+
+00:08:53.000 --> 00:08:56.990
+So you focus your life on this one
+computer within a 20 mile radius and
+
+00:08:56.990 --> 00:09:00.590
+it had this connection to like a
+snake like connection that sort of
+
+00:09:00.590 --> 00:09:03.000
+went over Hill and
+Dale and to somewhere.
+
+00:09:03.000 --> 00:09:06.000
+And it finally got to Stanford
+or wherever your mail had to go.
+
+00:09:06.000 --> 00:09:09.560
+But again, it was awesome to be able
+to sit at a keyboard and talk to
+
+00:09:09.560 --> 00:09:13.000
+people all over the world,
+even though it took four hours.
+
+00:09:13.000 --> 00:09:16.000
+We didn't we didn't send
+as much email back then.
+
+00:09:16.000 --> 00:09:20.250
+And a number of networks came up.
+One of them that would became sort of
+
+00:09:20.250 --> 00:09:22.000
+pretty widely used was
+a thing called Bitnet.
+
+00:09:22.000 --> 00:09:26.250
+And it was where everything kind of
+came back to Princeton was one of
+
+00:09:26.250 --> 00:09:28.000
+the main hubs of Bitnet.
+
+00:09:28.000 --> 00:09:30.000
+And it worked really well.
+
+00:09:30.000 --> 00:09:33.160
+And, you know, we could there was
+a way to say, oh, I need one more
+
+00:09:33.160 --> 00:09:36.020
+school and we go find the ones
+that are closest and we make the
+
+00:09:36.020 --> 00:09:37.000
+connection.
+
+00:09:37.000 --> 00:09:43.000
+And so that's pretty much how the
+average academic saw networking.
+
+00:09:43.000 --> 00:09:48.060
+One on campus computer and sort of
+this weird, slow, soaring forward
+
+00:09:48.060 --> 00:09:51.000
+networking that worked well enough.
+
+00:09:51.000 --> 00:09:56.580
+But during that exact same time,
+from the 1960s to the 1980s, the U.S.
+
+00:09:56.580 --> 00:09:59.620
+Department of Defense was investing
+in a research network called
+
+00:09:59.620 --> 00:10:00.000
+ARPANET.
