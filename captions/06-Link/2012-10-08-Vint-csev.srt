@@ -46,7 +46,7 @@ important milestone in around
 11
 00:00:36,800 --> 00:00:42,970
 1961. In '62 or thereabouts, Paul
-Baron is doing work for the RAND
+Baran is doing work for the RAND
 
 12
 00:00:42,970 --> 00:00:43,800
@@ -697,753 +697,749 @@ network working group that led to
 the host-to-host protocols. And Jon
 
 156
-00:07:51,941 --> 00:07:52,350
-Postel
+00:07:51,941 --> 00:07:53,520
+Postel eventually becomes
 
 157
-00:07:52,350 --> 00:07:53,520
-eventually becomes
-
-158
 00:07:53,520 --> 00:07:57,302
 the keeper of the documentation.
 He's the RFC editor, which Steve
 
-159
+158
 00:07:57,302 --> 00:07:58,480
 Crocker started, Request
 
-160
+159
 00:07:58,480 --> 00:08:01,720
 for Comments. He's the guy that
 becomes the numbers czar, which is
 
-161
+160
 00:08:01,720 --> 00:08:03,320
 keeping track of address
 
-162
+161
 00:08:03,320 --> 00:08:07,470
 spaces and allocations, and eventually
 becomes the domain name manager
 
-163
+162
 00:08:07,470 --> 00:08:08,960
 of the Internet Assigned
 
-164
+163
 00:08:08,960 --> 00:08:12,760
 Numbers Authority when the internet
 happens. That hasn't happened yet.
 
-165
+164
 00:08:12,760 --> 00:08:18,500
 This period of time of the ARPANET
 program brings us up to 1972. This
 
-166
+165
 00:08:18,500 --> 00:08:19,760
 is an important
 
-167
+166
 00:08:19,760 --> 00:08:23,205
 moment in this whole history, because
 the first demonstration of the
 
-168
+167
 00:08:23,205 --> 00:08:24,120
 ARPANET happens
 
-169
+168
 00:08:24,120 --> 00:08:29,320
 in the Washington Hilton Hotel
 basement in October of '72. A whole
 
-170
+169
 00:08:29,320 --> 00:08:30,840
 bunch of people from
 
-171
+170
 00:08:30,840 --> 00:08:35,800
 the interested networking community,
 packet switching community, attend,
 
-172
+171
 00:08:35,800 --> 00:08:36,760
 not only in the
 
-173
+172
 00:08:36,760 --> 00:08:41,620
 U.S., but from France and from
 England and Italy and Germany and
 
-174
+173
 00:08:41,620 --> 00:08:42,960
 elsewhere. That group
 
-175
+174
 00:08:42,960 --> 00:08:48,450
 of about 25 or 30 people convenes,
 sees the ARPANET in operation, sees
 
-176
+175
 00:08:48,450 --> 00:08:49,840
 applications that
 
-177
+176
 00:08:49,840 --> 00:08:54,910
 were being done, including Doug
 Engelbart's stuff, and then forms this
 
-178
+177
 00:08:54,910 --> 00:08:56,600
 international network
 
-179
+178
 00:08:56,600 --> 00:09:00,130
 working group modeled after the
 working group that Steve Crocker
 
-180
+179
 00:09:00,130 --> 00:09:01,700
 managed to build the ARPANET
 
-181
+180
 00:09:01,700 --> 00:09:06,040
 system. At this point, I become
 the chairman of that group, because
 
-182
+181
 00:09:06,040 --> 00:09:07,080
 Steve is busy at ARPA
 
-183
+182
 00:09:07,080 --> 00:09:11,920
 doing artificial intelligence.
 
-184
+183
 00:09:11,920 --> 00:09:16,340
 At the end of that year, Bob Kahn
 leaves Bolt, Baroneck, and Newman and
 
-185
+184
 00:09:16,340 --> 00:09:17,840
 goes to ARPA. I leave
 
-186
+185
 00:09:17,840 --> 00:09:22,190
 UCLA, where I'd been working with
 Kleinrock and Crocker and Postel, and
 
-187
+186
 00:09:22,190 --> 00:09:23,640
 they go to Stanford.
 
-188
+187
 00:09:23,640 --> 00:09:28,970
 So Bob is at ARPA. I'm at Stanford,
 and in the spring of '73, Bob comes
 
-189
+188
 00:09:28,970 --> 00:09:30,960
 out from ARPA,
 
-190
+189
 00:09:30,960 --> 00:09:33,220
 and he says, "I have a problem."
 He says, "What's your problem?" He
 
-191
+190
 00:09:33,220 --> 00:09:33,680
 says, "Well, we
 
-192
+191
 00:09:33,680 --> 00:09:38,230
 got this ARPANET." He says, "Yep,
 but we also are working on other
 
-193
+192
 00:09:38,230 --> 00:09:40,080
 networking capability
 
-194
+193
 00:09:40,080 --> 00:09:43,610
 to make command and control work
 for the military. If you're going to
 
-195
+194
 00:09:43,610 --> 00:09:44,400
 be serious about putting
 
-196
+195
 00:09:44,400 --> 00:09:48,480
 computers in command and control,
 they have to be mobile. They have to
 
-197
+196
 00:09:48,480 --> 00:09:49,920
 be in armored personnel
 
-198
+197
 00:09:49,920 --> 00:09:53,150
 vehicles and tanks and all these
 other things. They have to be seaborne
 
-199
+198
 00:09:53,150 --> 00:09:54,420
 so we can have ship-to-ship
 
-200
+199
 00:09:54,420 --> 00:09:58,520
 and ship-to-shore communications,
 which means satellite. So we need
 
-201
+200
 00:09:58,520 --> 00:09:59,480
 mobile radio. We need
 
-202
+201
 00:09:59,480 --> 00:10:04,480
 satellite in addition to the fixed-wire
 systems that are represented by
 
-203
+202
 00:10:04,480 --> 00:10:06,120
 the ARPANET. We have
 
-204
+203
 00:10:06,120 --> 00:10:08,640
 fixed installations that
 are not moving around."
 
-205
+204
 00:10:08,640 --> 00:10:12,790
 So you have all these different
 technologies, and Bob's brilliant idea
 
-206
+205
 00:10:12,790 --> 00:10:13,940
 is not to build one
 
-207
+206
 00:10:13,940 --> 00:10:18,160
 network with all those technologies
 embedded in it. Instead, he breaks
 
-208
+207
 00:10:18,160 --> 00:10:19,400
 them apart and says,
 
-209
+208
 00:10:19,400 --> 00:10:22,330
 "Let's build a packet satellite
 network, which optimizes the use of
 
-210
+209
 00:10:22,330 --> 00:10:23,440
 satellite, takes into
 
-211
+210
 00:10:23,440 --> 00:10:27,260
 account that it's got a half a
 second round trip time. Let's build a
 
-212
+211
 00:10:27,260 --> 00:10:28,720
 packet radio network,
 
-213
+212
 00:10:28,720 --> 00:10:32,410
 which optimizes a system whose
 connectivity is changing with time as
 
-214
+213
 00:10:32,410 --> 00:10:33,520
 things move around
 
-215
+214
 00:10:33,520 --> 00:10:37,800
 and as you get variable delay
 and also variable interference."
 
-216
+215
 00:10:37,800 --> 00:10:41,430
 So these were three different packet
 networks. Then the problem is how
 
-217
+216
 00:10:41,430 --> 00:10:42,680
 do you hook them together?
 
-218
+217
 00:10:42,680 --> 00:10:45,660
 You wouldn't have this problem if
 you put all the technologies into one
 
-219
+218
 00:10:45,660 --> 00:10:46,280
 net, but if
 
-220
+219
 00:10:46,280 --> 00:10:49,600
 you put them all into one net, it
 makes it really hard to do control
 
-221
+220
 00:10:49,600 --> 00:10:50,840
 over all these highly
 
-222
+221
 00:10:50,840 --> 00:10:54,240
 variable parameters. So instead,
 he says, "Break them into different
 
-223
+222
 00:10:54,240 --> 00:10:55,160
 networks and connect
 
-224
+223
 00:10:55,160 --> 00:10:59,720
 those together." So we design and
 build Gateway, which today we call a
 
-225
+224
 00:10:59,720 --> 00:11:02,560
 router, and that concept
 
-226
+225
 00:11:02,560 --> 00:11:05,830
 also introduced a whole bunch of
 other things like how do you refer to
 
-227
+226
 00:11:05,830 --> 00:11:06,900
 another network?
 
-228
+227
 00:11:06,900 --> 00:11:10,230
 Each network thinks it's the only
 network in the universe. This is true
 
-229
+228
 00:11:10,230 --> 00:11:11,160
 of the proprietary
 
-230
+229
 00:11:11,160 --> 00:11:15,730
 networks like SNA and DECnet and
 so on. You didn't have a vocabulary
 
-231
+230
 00:11:15,730 --> 00:11:17,200
 that said take this
 
-232
+231
 00:11:17,200 --> 00:11:20,630
 packet and move it to another
 computer on another network somewhere
 
-233
+232
 00:11:20,630 --> 00:11:21,680
 else that you might
 
-234
+233
 00:11:21,680 --> 00:11:25,400
 not even be connected to. So we
 have to invent an Internet address
 
-235
+234
 00:11:25,400 --> 00:11:26,720
 space in order to solve
 
-236
+235
 00:11:26,720 --> 00:11:32,380
 that problem. We have to find a way
 to allow packet losses in this path
 
-237
+236
 00:11:32,380 --> 00:11:33,320
 to be recovered,
 
-238
+237
 00:11:33,320 --> 00:11:38,300
 which is where TCP now becomes a
 manager of reliability on an end-to-end
 
-239
+238
 00:11:38,300 --> 00:11:39,400
 basis instead
 
-240
+239
 00:11:39,400 --> 00:11:42,970
 of relying on each net to be reliable.
 The ARPANET was built on the
 
-241
+240
 00:11:42,970 --> 00:11:43,680
 assumption you could
 
-242
+241
 00:11:43,680 --> 00:11:46,700
 build a reliable underlying net.
 The Internet was based on the
 
-243
+242
 00:11:46,700 --> 00:11:48,040
 assumption that no network
 
-244
+243
 00:11:48,040 --> 00:11:52,070
 was necessarily reliable and you
 had to do end-to-end retransmissions
 
-245
+244
 00:11:52,070 --> 00:11:53,040
 to recover.
 
-246
+245
 00:11:53,040 --> 00:11:59,960
 So during this 1973 period, Bob and
 I get the first paper written and
 
-247
+246
 00:11:59,960 --> 00:12:02,440
 published in IEEE
 
-248
+247
 00:12:02,440 --> 00:12:07,190
 Transactions on Communications, May
 of 1974. I think mostly nobody paid
 
-249
+248
 00:12:07,190 --> 00:12:08,200
 too much attention
 
-250
+249
 00:12:08,200 --> 00:12:12,960
 to it. Meanwhile, ARPA is funding
 us to go make this actually work. At
 
-251
+250
 00:12:12,960 --> 00:12:13,800
 Stanford, I am
 
-252
+251
 00:12:13,800 --> 00:12:19,380
 working with my graduate students,
 some who are at Xerox PARC, some are
 
-253
+252
 00:12:19,380 --> 00:12:20,680
 at Stanford, on
 
-254
+253
 00:12:20,680 --> 00:12:24,610
 the detailed specifications of TCP/IP.
 We published that in December of
 
-255
+254
 00:12:24,610 --> 00:12:25,960
 1974 and it's
 
-256
+255
 00:12:25,960 --> 00:12:29,820
 the first time the word Internet
 shows up in print anywhere. It was the
 
-257
+256
 00:12:29,820 --> 00:12:30,640
 first papers
 
-258
+257
 00:12:30,640 --> 00:12:34,860
 we talked about Internetworking.
 So Internet shows up in a complete
 
-259
+258
 00:12:34,860 --> 00:12:36,040
 spec in December of
 
-260
+259
 00:12:36,040 --> 00:12:39,810
 1974 and it's also got bugs, but we
 don't know that yet. Until we start
 
-261
+260
 00:12:39,810 --> 00:12:40,240
 implementing
 
-262
+261
 00:12:40,240 --> 00:12:45,100
 it in 1975 with two other organizations.
 So Bob Kahn says you can't
 
-263
+262
 00:12:45,100 --> 00:12:46,400
 have just one implementation.
 
-264
+263
 00:12:46,400 --> 00:12:50,120
 Bolt-Bear-Neck-Neumann becomes one
 of the implementers. University
 
-265
+264
 00:12:50,120 --> 00:12:51,120
 College London and
 
-266
+265
 00:12:51,120 --> 00:12:55,440
 Peter Kristine's group in England is
 the second or third implementation.
 
-267
+266
 00:12:55,440 --> 00:12:56,000
 So we have three
 
-268
+267
 00:12:56,000 --> 00:12:59,670
 implementations of TCP/IP. In fact,
 by this time it's only TCP. We
 
-269
+268
 00:12:59,670 --> 00:13:00,760
 haven't broken off
 
-270
+269
 00:13:00,760 --> 00:13:05,510
 the IP part. Three implementations
 are going. We instantly find
 
-271
+270
 00:13:05,510 --> 00:13:07,200
 problems with the design
 
-272
+271
 00:13:07,200 --> 00:13:12,690
 and we start evolving. So over a
 period from 1973 to 1978 we go through
 
-273
+272
 00:13:12,690 --> 00:13:13,840
 four iterations
 
-274
+273
 00:13:13,840 --> 00:13:18,030
 of the design and implementation and
 test until we have a fairly stable
 
-275
+274
 00:13:18,030 --> 00:13:18,840
 thing. And then
 
-276
+275
 00:13:18,840 --> 00:13:23,600
 we standardize. So 1978 we fix
 everything. By this time the Internet
 
-277
+276
 00:13:23,600 --> 00:13:24,720
 protocol has been
 
-278
+277
 00:13:24,720 --> 00:13:30,190
 split off because people like David
 Reed and Danny Cohen are saying we
 
-279
+278
 00:13:30,190 --> 00:13:31,920
 need to have real-time
 
-280
+279
 00:13:31,920 --> 00:13:35,370
 communications that is not
 necessarily reliable but which has low
 
-281
+280
 00:13:35,370 --> 00:13:37,560
 latency. So voice communications,
 
-282
+281
 00:13:37,560 --> 00:13:40,420
 radar tracks and all that. You
 don't care where the missile was two
 
-283
+282
 00:13:40,420 --> 00:13:41,320
 seconds ago. You
 
-284
+283
 00:13:41,320 --> 00:13:45,350
 want to know where is it now? So and
 in the case of voice if you lose a
 
-285
+284
 00:13:45,350 --> 00:13:46,400
 packet you just
 
-286
+285
 00:13:46,400 --> 00:13:51,740
 say, "Say that again. I missed
 something." So we split TCP into TCP and
 
-287
+286
 00:13:51,740 --> 00:13:53,520
 IP and we create
 
-288
+287
 00:13:53,520 --> 00:13:56,820
 something called a user data gram
 protocol which is parallel to TCP and
 
-289
+288
 00:13:56,820 --> 00:13:58,520
 it is the real-time
 
-290
+289
 00:13:58,520 --> 00:14:04,100
 low latency version of the reliable
 TCP. All of those little components,
 
-291
+290
 00:14:04,100 --> 00:14:05,000
 IP, TCP and UDP
 
-292
+291
 00:14:05,000 --> 00:14:09,490
 now go into the Internet architecture
 starting in 1978 and we start
 
-293
+292
 00:14:09,490 --> 00:14:10,680
 implementing. For the
 
-294
+293
 00:14:10,680 --> 00:14:16,400
 next five years we do everything
 we can to get TCP/IP implemented on
 
-295
+294
 00:14:16,400 --> 00:14:17,920
 every operating
 
-296
+295
 00:14:17,920 --> 00:14:22,300
 system we can find. It goes on to
 the IBM machines, it goes on to the
 
-297
+296
 00:14:22,300 --> 00:14:23,760
 digital machines,
 
-298
+297
 00:14:23,760 --> 00:14:27,500
 HP, it goes into UNIX. We have a
 UNIX version built by Bolt, Barenik
 
-299
+298
 00:14:27,500 --> 00:14:28,720
 and Newman. We send
 
-300
+299
 00:14:28,720 --> 00:14:32,480
 it out to Berkeley to the Berkeley
 BSD release guys and Bill Joyce says,
 
-301
+300
 00:14:32,480 --> 00:14:33,520
 "I don't like that
 
-302
+301
 00:14:33,520 --> 00:14:39,740
 code." He writes his own, puts it
 into BSD 4.2 and that's the version
 
-303
+302
 00:14:39,740 --> 00:14:41,240
 of UNIX that carries
 
-304
+303
 00:14:41,240 --> 00:14:44,950
 a lot of TCP/IP to the academic
 world because at the same sort of
 
-305
+304
 00:14:44,950 --> 00:14:46,880
 timeframe some micro systems
 
-306
+305
 00:14:46,880 --> 00:14:50,750
 comes along and builds these fantastic
 workstations and they want to
 
-307
+306
 00:14:50,750 --> 00:14:52,320
 use open source or at least
 
-308
+307
 00:14:52,320 --> 00:14:57,450
 open protocols and open operating
 systems so they adopt UNIX and the
 
-309
+308
 00:14:57,450 --> 00:14:58,880
 TCP/IP comes with
 
-310
+309
 00:14:58,880 --> 00:15:02,060
 it and they use Ethernet as a way
 of connecting the workstations
 
-311
+310
 00:15:02,060 --> 00:15:03,360
 together so they are the
 
-312
+311
 00:15:03,360 --> 00:15:07,050
 engine that's driving the academic
 community which are all gangbusters
 
-313
+312
 00:15:07,050 --> 00:15:08,040
 for workstations
 
-314
+313
 00:15:08,040 --> 00:15:11,640
 and high-speed local networking.
 So all of this of course places huge
 
-315
+314
 00:15:11,640 --> 00:15:12,440
 demands on the
 
-316
+315
 00:15:12,440 --> 00:15:16,620
 ARPANET backbone which is only
 running at 50 kilobits a second and
 
-317
+316
 00:15:16,620 --> 00:15:17,800
 eventually leads
 
-318
+317
 00:15:17,800 --> 00:15:21,420
 to the need for higher speed.
 NSF jumps into the fray seeing how
 
-319
+318
 00:15:21,420 --> 00:15:22,960
 valuable all this is for
 
-320
+319
 00:15:22,960 --> 00:15:26,410
 the academic community and concludes
 that it should build a network
 
-321
+320
 00:15:26,410 --> 00:15:27,560
 that runs even faster
 
-322
+321
 00:15:27,560 --> 00:15:29,560
 and it does so and
 it's called NSFnet.

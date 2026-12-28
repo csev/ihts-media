@@ -8,7 +8,7 @@ approach. His analysis, although we never used the word packet, is
 equally applicable
 to packet switching as it is to message switching. So that's one
 important milestone in around
-1961. In '62 or thereabouts, Paul Baron is doing work for the RAND
+1961. In '62 or thereabouts, Paul Baran is doing work for the RAND
 Corporation and
 is deeply concerned about the ability to preserve command and control
 in a post-nuclear environment.
@@ -153,8 +153,7 @@ So I was the principal
 programmer for that. Steve Crocker took the responsibility for managing
 and leading the
 network working group that led to the host-to-host protocols. And Jon
-Postel
-eventually becomes
+Postel eventually becomes
 the keeper of the documentation. He's the RFC editor, which Steve
 Crocker started, Request
 for Comments. He's the guy that becomes the numbers czar, which is

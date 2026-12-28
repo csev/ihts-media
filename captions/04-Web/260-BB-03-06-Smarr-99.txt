@@ -108,7 +108,7 @@ So that thing spreads, and if you want to make, you know, there's a big
 difference between making an editor and something that just puts up a
 page and you can't do anything with that.
 So our system from 1990 was also the editor.
-It's only after Next stopped making hardware and I had to go back from
+It's only after NeXT stopped making hardware and I had to go back from
 a Next to a Macintosh that I had to learn HTML.
 I mean, before, we produced all the documentation and the stuff, but we
 never saw any HTML, we never saw any URLs.

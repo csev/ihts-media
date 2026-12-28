@@ -16,7 +16,7 @@ produced throughout his career,
 4
 00:00:09,800 --> 00:00:13,690
 and how those technologies from
-Apple and Next often served as an
+Apple and NeXT often served as an
 
 5
 00:00:13,690 --> 00:00:17,860
@@ -92,7 +92,7 @@ Steve Jobs,
 20
 00:01:16,400 --> 00:01:20,990
 I began to realize how important
-Apple and Next technology was to those
+Apple and NeXT technology was to those
 
 21
 00:01:20,990 --> 00:01:22,500
@@ -120,7 +120,7 @@ Wide Web,
 26
 00:01:34,400 --> 00:01:38,410
 we are sitting in his office by the
-Next cube that ran the very first
+NeXTcube that ran the very first
 
 27
 00:01:38,410 --> 00:01:39,400
@@ -128,7 +128,7 @@ web server.
 
 28
 00:01:39,400 --> 00:01:42,590
-As Robert describes how the next-step
+As Robert describes how the NeXTSTEP
 development environment allowed
 
 29
@@ -138,7 +138,7 @@ versions of a web browser in 1990,
 
 30
 00:01:47,500 --> 00:01:51,530
-you get the sense that their next
+you get the sense that their NeXT
 hardware and software was very much
 
 31
@@ -348,536 +348,540 @@ a page and you can't
 do anything with it.
 
 74
-00:04:42,300 --> 00:04:49,110
+00:04:42,300 --> 00:04:47,908
 Our system from 1990 was also the
-editor. It's only after Next stopped
+editor. It's only after NeXT stopped
 
 75
-00:04:49,110 --> 00:04:56,920
-making hardware and I had to go back
-from Next to Macintosh that I had
+00:04:47,908 --> 00:04:49,110
+making hardware
 
 76
+00:04:49,110 --> 00:04:56,920
+and I had to go back from
+NeXT to Macintosh that I had
+
+77
 00:04:56,920 --> 00:04:58,300
 to learn HTML.
 
-77
+78
 00:04:58,300 --> 00:05:03,160
 Before, we produced all the
 documentation and the stuff, but we never
 
-78
+79
 00:05:03,160 --> 00:05:10,210
 saw any HTML. We never saw any URLs
 because you linked by saying, "Link
 
-79
+80
 00:05:10,210 --> 00:05:13,300
 this to that,"
 not by typing in a URL.
 
-80
+81
 00:05:13,300 --> 00:05:17,070
 There was a special window you could
 call up in which you could type a
 
-81
+82
 00:05:17,070 --> 00:05:20,300
 URL if you needed to,
 but it wasn't the usual thing.
 
-82
+83
 00:05:20,300 --> 00:05:24,120
 I mean, this navigation bar which
 says HTTP, dah, dah, dah, dah. I
 
-83
+84
 00:05:24,120 --> 00:05:27,690
 learned all that. The hard way
 afterwards that you had to use that
 
-84
+85
 00:05:27,690 --> 00:05:30,300
 because you've lost
 that system, right?
 
-85
+86
 00:05:30,300 --> 00:05:33,910
-Steve Jobs' Next workstations were
+Steve Jobs' NeXT workstations were
 essential to the creation of the
 
-86
+87
 00:05:33,910 --> 00:05:35,300
 earliest web software.
 
-87
+88
 00:05:35,300 --> 00:05:39,970
 Their advanced development environment
 and rich display capabilities
 
-88
+89
 00:05:39,970 --> 00:05:44,190
 led early innovators to think of
 the Internet less as a text only and
 
-89
+90
 00:05:44,190 --> 00:05:47,300
 more as an engaging
 multimedia experience.
 
-90
+91
 00:05:47,300 --> 00:05:51,250
 In my 2007 interview with Paul
 Kunz who brought up the first web
 
-91
+92
 00:05:51,250 --> 00:05:55,000
 server in the United States on an
 IBM mainframe at the Stanford Linear
 
-92
+93
 00:05:55,000 --> 00:06:00,280
 Accelerator in December 1991, we
 can see that he still has a working
 
-93
+94
 00:06:00,280 --> 00:06:03,300
-color Next workstation
+color NeXT workstation
 in his office.
 
-94
+95
 00:06:03,300 --> 00:06:06,910
 When Paul was developing software
 for the IBM mainframe, there were
 
-95
+96
 00:06:06,910 --> 00:06:09,300
 around 20 web servers
 in the entire world.
 
-96
+97
 00:06:09,300 --> 00:06:13,351
 If you wanted a web browser to
-test your server, having a Next
+test your server, having a NeXT
 
-97
+98
 00:06:13,351 --> 00:06:15,300
 workstation was essential.
 
-98
+99
 00:06:15,300 --> 00:06:22,730
 So when I was at CERN in September
-1991, and Tim DeMarnes-Lee dragged
+1991, and Tim Berners-Lee dragged
 
-99
+100
 00:06:22,730 --> 00:06:26,300
 me into his office to
 give me a demo of the web.
 
-100
+101
 00:06:26,300 --> 00:06:31,530
 At first I wasn't very interested,
 but when he demonstrated doing a
 
-101
+102
 00:06:31,530 --> 00:06:36,150
 query to a help system database on
 a mainframe, I immediately put two
 
-102
+103
 00:06:36,150 --> 00:06:39,350
 and two together and said, "Well,
 if you can query a help system on a
 
-103
+104
 00:06:39,350 --> 00:06:42,300
 mainframe, you can query a
 database on a mainframe."
 
-104
+105
 00:06:42,300 --> 00:06:46,300
 The database itself had
 about 300,000 entries.
 
-105
+106
 00:06:46,300 --> 00:06:49,810
 And was it heavily used? Was it
 heavily used before you put it on the
 
-106
+107
 00:06:49,810 --> 00:06:51,300
 web and then continued
 to be heavily used?
 
-107
+108
 00:06:51,300 --> 00:06:56,510
 Oh yeah, it was heavily used. People
 had signed up for having computer
 
-108
+109
 00:06:56,510 --> 00:07:01,620
 accounts on the mainframe so they
 could do their queries from all
 
-109
+110
 00:07:01,620 --> 00:07:06,300
 around the world. I think there
 were some 4,000 registered users.
 
-110
+111
 00:07:06,300 --> 00:07:09,320
 So did you have to write it all from
 scratch? I mean, did you write it
 
-111
+112
 00:07:09,320 --> 00:07:12,260
 from the protocol or was there
 software that you reused to make your
 
-112
+113
 00:07:12,260 --> 00:07:13,300
 first web server?
 
-113
+114
 00:07:13,300 --> 00:07:18,300
 Well, I used the CERN server
 software, which was written in C.
 
-114
+115
 00:07:18,300 --> 00:07:22,300
 Unfortunately, we had a C compiler
 on the mainframe at that time.
 
-115
+116
 00:07:22,300 --> 00:07:27,980
 It wasn't very long that we had a
 mainframe of the C compiler, but we
 
-116
+117
 00:07:27,980 --> 00:07:33,490
 had one. So all I had to do was to
 write some extra C code to get the
 
-117
+118
 00:07:33,490 --> 00:07:39,300
 query that the user had made and
 turn it into the database query.
 
-118
+119
 00:07:39,300 --> 00:07:43,300
 Now, wasn't the original
-web server on a Next?
-
-119
-00:07:43,300 --> 00:07:51,691
-All the web software was originally
-developed on the Next computer at
+web server on a NeXT?
 
 120
+00:07:43,300 --> 00:07:51,691
+All the web software was originally
+developed on the NeXT computer at
+
+121
 00:07:51,691 --> 00:07:53,140
 CERN. While the web and web technologies
 were gaining traction in the
 
-121
+122
 00:07:53,140 --> 00:07:56,360
 academic and research communities
 who often had access to powerful Unix
 
-122
+123
 00:07:56,360 --> 00:07:59,990
 workstations on their desks, the
 rest of the world was browsing the
 
-123
+124
 00:07:59,990 --> 00:08:03,300
 Internet using the text-oriented
 Gopher clients and servers.
 
-124
+125
 00:08:03,300 --> 00:08:08,500
 In 1993, the National Center for
 Supercomputing Applications at the
 
-125
+126
 00:08:08,500 --> 00:08:13,660
 University of Illinois at Urbana-Champaign
 released NCSA Mosaic. Mosaic
 
-126
+127
 00:08:13,660 --> 00:08:17,390
 was the first graphically rich web
 browser that ran on Unix, Macintosh,
 
-127
+128
 00:08:17,390 --> 00:08:18,300
 and Windows.
 
-128
+129
 00:08:18,300 --> 00:08:22,970
 In my 1997 interview with Larry
 Smarr, he points out that the success
 
-129
+130
 00:08:22,970 --> 00:08:26,870
 of the NCSA Mosaic browser occurred
 in part because of earlier work
 
-130
+131
 00:08:26,870 --> 00:08:30,890
 developing the NCSA Image Library
 to take advantage of the graphics
 
-131
+132
 00:08:30,890 --> 00:08:34,300
 capabilities of early
 Apple Macintosh computers.
 
-132
+133
 00:08:34,300 --> 00:08:40,330
 What we basically did during that
 late East period was to make the
 
-133
+134
 00:08:40,330 --> 00:08:46,810
 world safe for images. What NCSA
 Image did was basically we said we
 
-134
+135
 00:08:46,810 --> 00:08:53,560
 want to build a world of infrastructure
 in which it's as easy to move
 
-135
+136
 00:08:53,560 --> 00:08:58,300
 an image around as
 it is to move a word.
 
-136
+137
 00:08:58,300 --> 00:09:03,290
 That was our design parameters, and
 that's the way we talked about it
 
-137
+138
 00:09:03,290 --> 00:09:07,530
 back then. So that meant we had to
 scale the network, scale the disk
 
-138
+139
 00:09:07,530 --> 00:09:11,300
 drives, scale the compute power,
 we had to go to full color.
 
-139
+140
 00:09:11,300 --> 00:09:16,830
 When the Mac II first came out,
 256 color levels, we got 50 of them.
 
-140
+141
 00:09:16,830 --> 00:09:21,800
 Apple gave us 50 Mac IIs, which
 was like stunning in those days. We
 
-141
+142
 00:09:21,800 --> 00:09:26,460
 were in fact the largest funded
 academic group in the country for the
 
-142
+143
 00:09:26,460 --> 00:09:29,300
 Apple Advanced Technology Group.
 
-143
+144
 00:09:29,300 --> 00:09:33,892
 IBM at that time was telling their
 customers, "You don't need color.
 
-144
+145
 00:09:33,892 --> 00:09:34,230
 We've
 
-145
+146
 00:09:34,230 --> 00:09:39,130
 already provided it, as I said.
 You have four of them, black, white,
 
-146
+147
 00:09:39,130 --> 00:09:42,300
 cyan, and magenta.
 Why would you need more?"
 
-147
+148
 00:09:42,300 --> 00:09:46,520
 So what we did was we took things
 that were on $100,000 computer
 
-148
+149
 00:09:46,520 --> 00:09:50,490
 graphics workstations of image
 processing that medical imaging people
 
-149
+150
 00:09:50,490 --> 00:09:54,800
 used, satellite reconnaissance people
 used, and we took all that, put
 
-150
+151
 00:09:54,800 --> 00:09:58,300
 it into software and
 NCSA Image on the Mac.
 
-151
+152
 00:09:58,300 --> 00:10:01,150
 And so you could just move the
 mouse and do what it would take you,
 
-152
+153
 00:10:01,150 --> 00:10:04,960
 what would have otherwise cost you
 $100,000 to do, and you'd have to be
 
-153
+154
 00:10:04,960 --> 00:10:06,300
 an elite specialist.
 
-154
+155
 00:10:06,300 --> 00:10:09,910
 But again, taking things that elite
 people knew how to do, could afford
 
-155
+156
 00:10:09,910 --> 00:10:12,300
 to do, and making it
 available to the masses.
 
-156
+157
 00:10:12,300 --> 00:10:15,910
 The day after I found out that Steve
 was no longer with us, I happened
 
-157
+158
 00:10:15,910 --> 00:10:18,300
 to have a morning
 meeting in New York City.
 
-158
+159
 00:10:18,300 --> 00:10:21,910
 So I went to the Apple Store in
 Manhattan to get a sense of our
 
-159
+160
 00:10:21,910 --> 00:10:25,400
 collective reaction to the loss of
 such a brilliant visionary who's
 
-160
+161
 00:10:25,400 --> 00:10:27,300
 affected us in so many ways.
 
-161
+162
 00:10:27,300 --> 00:10:31,260
 Hello everybody, this is Chuck.
 I'm here at the Apple Store in
 
-162
+163
 00:10:31,260 --> 00:10:34,300
 Manhattan. I'll show you
 kind of what we're seeing.
 
-163
+164
 00:10:34,300 --> 00:10:39,960
 We're seeing press, we're seeing an
 impromptu memorial for Steve Jobs
 
-164
+165
 00:10:39,960 --> 00:10:45,490
 that's got apples, it's got flowers,
 it's got all kinds of really,
 
-165
+166
 00:10:45,490 --> 00:10:47,300
 really cool stuff.
 
-166
+167
 00:10:47,300 --> 00:10:51,420
 But the crowd seems really quiet.
 There's a media that's interviewing
 
-167
+168
 00:10:51,420 --> 00:10:55,320
 all the people. You can see the
 media there grabbing people off the
 
-168
+169
 00:10:55,320 --> 00:10:57,300
 street and interviewing them.
 
-169
+170
 00:10:57,300 --> 00:11:02,340
 I'm sure they're capturing their
 thoughts. So here we are sort of one
 
-170
+171
 00:11:02,340 --> 00:11:07,300
 day after the passing of Steve Jobs.
 
-171
+172
 00:11:07,300 --> 00:11:11,760
 Throughout his career at Apple and
-next, and then again at Apple, Steve
+NeXT, and then again at Apple, Steve
 
-172
+173
 00:11:11,760 --> 00:11:15,500
 Jobs was never interested in
 the least expensive nor the most
 
-173
+174
 00:11:15,500 --> 00:11:17,300
 profitable technology.
 
-174
+175
 00:11:17,300 --> 00:11:21,090
 He pursued the best and most
 advanced technology. In many of his
 
-175
+176
 00:11:21,090 --> 00:11:25,420
 designs and decisions, he provided
 a roadmap for the entire consumer
 
-176
+177
 00:11:25,420 --> 00:11:27,300
 technology marketplace.
 
-177
+178
 00:11:27,300 --> 00:11:31,630
 It's no wonder that many of us would
 wait with breathless anticipation
 
-178
+179
 00:11:31,630 --> 00:11:34,300
 for each and every
 Apple announcement.
 
-179
+180
 00:11:34,300 --> 00:11:38,300
 They were always an exciting glimpse
 into the future of technology.
 
-180
+181
 00:11:38,300 --> 00:11:42,630
 Over the past 30 years, the products
 that came from Jobs companies were
 
-181
+182
 00:11:42,630 --> 00:11:43,300
 a joy to use.
 
-182
+183
 00:11:43,300 --> 00:11:47,190
 And perhaps more importantly, they
 inspired many innovators to keep
 
-183
+184
 00:11:47,190 --> 00:11:50,300
 their focus on the exciting
 and unexplored future.

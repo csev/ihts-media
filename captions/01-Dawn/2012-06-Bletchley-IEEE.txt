@@ -2,11 +2,11 @@
 Today we're at Bletchley Park in honor of Alan Turing's 100th birthday.
 Bletchley Park, just north of London in between Cambridge and Oxford,
 was considered by many as the birthplace of modern computer science.
-In 1938, again in anticipation of war, the government code and cipher
-scroll
+In 1938, again in anticipation of war, the Government Code and Cypher
+School
 in the name of their operational director, a gentleman called Alastair
-Dennison,
-had drawn up a list. He had sent two people out to troll through the
+Denniston
+, had drawn up a list. He had sent two people out to troll through the
 people at Oxford
 and primarily Cambridge and to some extent Oxford and drew up a list of
 people who they approached, who agreed in the event of war, would report
@@ -102,10 +102,10 @@ Now, Turing understood the weaknesses of the way they'd done it,
 and developed a crib-based mechanism based on the fact
 that every military organization in the world
 cannot stop itself sending stereotyped messages.
-He then talked to a brilliant team of engineers led by Doc Keane,
+He then talked to a brilliant team of engineers led by Doc Keen,
 who told him roughly the speed that it would be possible
 to examine potential stops for.
-Between them, they then designed the machine called Bomb,
+Between them, they then designed the machine called Bombe,
 which would look for that and do so in a sensible time.
 Here is an example where we have intercepted this message SNMKG.
 We're pretty sure that that is, because this particular operator
@@ -194,7 +194,7 @@ Hitler referred to these as Geheimschreiber's, his secret writers.
 Several companies, Siemens that exist today, were making a machine
 Haglund,
 but there was also the Lorenz company and that was the primary machine,
-particularly Lorenz SZ42.
+particularly Lorenz SZ 42.
 That machine, unlike Enigma that had three encryption wheels, had 12
 encryption wheels.
 They approached the post office research lab at Dulles Hill in London.
@@ -394,13 +394,13 @@ located at Bletchley Park,
 also ended up as the head of mathematics.
 And obviously then at that point Turing became involved in the very
 early computer developments in Britain.
-Gordon Weltsman immigrated to the United States at the end of the war.
+Gordon Welchman immigrated to the United States at the end of the war.
 In 1948, he immigrated to the United States and became involved in many
 of the early American computing developments.
 Project World Wind, Weltsman worked at MIT, taught the first course in
 computing science at MIT.
 So Turing then was involved in things like the Manchester Baby and the
-Franti Mark I and the early computing developments.
+Ferranti Mark I and the early computing developments.
 I guess this is well known, of course, Turing tragically committed
 suicide in 1954.
 [Music]

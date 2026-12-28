@@ -47,7 +47,7 @@ Mozilla, which eventually became the Mozilla Foundation, which
 eventually began Firefox.
 So now what I want to do is I want you to meet two people, both of whom
 now are the senior leadership at the Mozilla Foundation.
-Brandon Eich is the CTO of the Mozilla Foundation, but he'll really
+Brendan Eich is the CTO of the Mozilla Foundation, but he'll really
 tell us about 1995 where he invented JavaScript in 10 days as part of
 Netscape.
 And then we'll meet Mitchell Baker, who was the founder of one of the
@@ -60,5 +60,5 @@ code base.
 And the Firefox, of course, had this great idea that Mitchell will tell
 you about of having a search box, and they made tons and tons of money,
 as Mitchell will tell you about.
-So up next, Brandon Eich of the Mozilla Foundation and Mitchell Baker
+So up next, Brendan Eich of the Mozilla Foundation and Mitchell Baker
 of the Mozilla Foundation.

@@ -552,20 +552,20 @@ Web, it was pretty much only on the
 
 117
 00:07:11,850 --> 00:07:13,000
-Next computer.
+NeXT computer.
 
 118
 00:07:13,000 --> 00:07:16,700
 People would, even the server was on
-the Next computer, and the browser
+the NeXT computer, and the browser
 
 119
 00:07:16,700 --> 00:07:18,000
-was on the Next computer.
+was on the NeXT computer.
 
 120
 00:07:18,000 --> 00:07:21,000
-And so the Next computer
+And so the NeXT computer
 really kind of did that.
 
 121

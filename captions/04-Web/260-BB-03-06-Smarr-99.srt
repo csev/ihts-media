@@ -531,7 +531,7 @@ was also the editor.
 
 111
 00:07:37,000 --> 00:07:44,030
-It's only after Next stopped making
+It's only after NeXT stopped making
 hardware and I had to go back from
 
 112

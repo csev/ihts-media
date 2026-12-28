@@ -404,7 +404,7 @@ commit to some part of the repository,
 
 87
 00:04:37,000 --> 00:04:42,000
-either PHP, Pear, Pecl, the
+either PHP, PEAR, PECL, the
 documentation tree, anywhere in there.
 
 88
@@ -499,8 +499,8 @@ That's the only way volunteers work.
 
 107
 00:05:40,000 --> 00:05:43,000
-Then there's the Pecl guys
-that build Pecl extensions.
+Then there's the PECL guys
+that build PECL extensions.
 
 108
 00:05:43,000 --> 00:05:47,400
@@ -518,7 +518,7 @@ JSON extension, which started its
 
 111
 00:05:52,780 --> 00:05:54,000
-life in Pecl.
+life in PECL.
 
 112
 00:05:54,000 --> 00:06:00,000

@@ -36,7 +36,7 @@ The characters in the floor
 
 9
 00:00:29,600 --> 00:00:35,630
-tiles spell out "Low" and "Behold"
+tiles spell out "Lo" and "Behold"
 to commemorate the building where
 
 10
@@ -139,973 +139,969 @@ a nuclear holocaust. When Bob Taylor
 came in as a program director, and
 
 32
-00:01:36,266 --> 00:01:36,400
-he
+00:01:36,266 --> 00:01:36,840
+he recognized his
 
 33
-00:01:36,400 --> 00:01:36,840
-recognized his
-
-34
 00:01:36,840 --> 00:01:40,500
 need for sharing resources, by the
 way, notice the phrase I'm using.
 
-35
+34
 00:01:40,500 --> 00:01:41,680
 Sharing resources is
 
-36
+35
 00:01:41,680 --> 00:01:45,580
 exactly what I built into the network
 design. Now they wanted to share
 
-37
+36
 00:01:45,580 --> 00:01:47,360
 the external resources.
 
-38
+37
 00:01:47,360 --> 00:01:51,110
 Same idea. You have it, you're not
 using it somebody else should be
 
-39
+38
 00:01:51,110 --> 00:01:52,360
 able to. So they
 
-40
+39
 00:01:52,360 --> 00:01:57,040
 brought in Larry Roberts, another
 classmate of mine, in fact an officer
 
-41
+40
 00:01:57,040 --> 00:01:57,920
 of mine at MIT,
 
-42
+41
 00:01:57,920 --> 00:02:00,830
 to manage this project. He came
 to me because he knew my work. He
 
-43
+42
 00:02:00,830 --> 00:02:02,400
 watched me do the simulation.
 
-44
+43
 00:02:02,400 --> 00:02:07,000
 In fact, I used his compiler on
 the TX2 computer and said, "Len, we
 
-45
+44
 00:02:07,000 --> 00:02:08,720
 need to know if this thing
 
-46
+45
 00:02:08,720 --> 00:02:12,370
 is going to work." He knew that I
 had the theory so I could show it to
 
-47
+46
 00:02:12,370 --> 00:02:13,080
 him it's going
 
-48
+47
 00:02:13,080 --> 00:02:17,080
 to work. In fact, he even says he
 would never have decided to spend
 
-49
+48
 00:02:17,080 --> 00:02:18,400
 millions of dollars
 
-50
+49
 00:02:18,400 --> 00:02:23,330
 of the U.S. government's money if he
 wasn't sure this thing would work.
 
-51
+50
 00:02:23,330 --> 00:02:24,120
 So the design
 
-52
+51
 00:02:24,120 --> 00:02:29,190
 began to be laid out by a few of
 us in 1967. In '68, they sent out a
 
-53
+52
 00:02:29,190 --> 00:02:31,020
 request for proposal.
 
-54
+53
 00:02:31,020 --> 00:02:34,860
 The end of '68, Bolt, Beranek and
 Newman, a Cambridge, Massachusetts
 
-55
+54
 00:02:34,860 --> 00:02:36,680
 firm, won the contract
 
-56
+55
 00:02:36,680 --> 00:02:40,860
 to produce the first switch of the
 Oppener. And we became the network
 
-57
+56
 00:02:40,860 --> 00:02:42,180
 measurement center
 
-58
+57
 00:02:42,180 --> 00:02:46,970
 early on so we could test it out.
 During the design phase, some great
 
-59
+58
 00:02:46,970 --> 00:02:47,880
 people were there
 
-60
+59
 00:02:47,880 --> 00:02:53,320
 throwing their ideas out. Herb Baskin
 was there, a time-sharing expert.
 
-61
+60
 00:02:53,320 --> 00:02:54,280
 And he said,
 
-62
+61
 00:02:54,280 --> 00:02:58,480
 "If this network can't deliver short
 messages within a half a second, I
 
-63
+62
 00:02:58,480 --> 00:02:59,360
 can't use it for
 
-64
+63
 00:02:59,360 --> 00:03:06,480
 time-sharing." Specifications, half
 a second. By the way, we got 200
 
-65
+64
 00:03:06,480 --> 00:03:09,560
 milliseconds. And
 
-66
+65
 00:03:09,560 --> 00:03:15,440
 Wes Clark said, "Circuit computer
 from communications." I said, "Look,
 
-67
+66
 00:03:15,440 --> 00:03:16,880
 this is going to be an experiment."
 
-68
+67
 00:03:16,880 --> 00:03:19,830
 And I was also interested in the
 research and the experimentation. We
 
-69
+68
 00:03:19,830 --> 00:03:20,240
 have to build
 
-70
+69
 00:03:20,240 --> 00:03:25,280
 software in so we can run experiments.
 Artificial traffic generators,
 
-71
+70
 00:03:25,280 --> 00:03:27,040
 measurement hooks, a place
 
-72
+71
 00:03:27,040 --> 00:03:31,220
 where the measurements can be evaluated,
 put the software in. So Howie
 
-73
+72
 00:03:31,220 --> 00:03:33,000
 Frank began to talk
 
-74
+73
 00:03:33,000 --> 00:03:39,400
 about network reliability. He said,
 "If anything fails, the network
 
-75
+74
 00:03:39,400 --> 00:03:41,760
 shouldn't collapse." So
 
-76
+75
 00:03:41,760 --> 00:03:45,550
 we didn't say there should be five
 nines of uptime. We went much more
 
-77
+76
 00:03:45,550 --> 00:03:47,000
 pragmatic. We said,
 
-78
+77
 00:03:47,000 --> 00:03:51,410
 "If any single thing fails, everybody
 else can still talk." So to do
 
-79
+78
 00:03:51,410 --> 00:03:52,120
 that, you need something
 
-80
+79
 00:03:52,120 --> 00:03:56,390
 called a two-connected topology,
 two independent pairs between every
 
-81
+80
 00:03:56,390 --> 00:03:57,720
 pair of nodes built in
 
-82
+81
 00:03:57,720 --> 00:04:01,890
 it. So all those specs went to BBN.
 They built the darn thing. They
 
-83
+82
 00:04:01,890 --> 00:04:03,200
 delivered the switch
 
-84
+83
 00:04:03,200 --> 00:04:07,280
 here at UCLA on schedule. Eight
 months after they got the contract,
 
-85
+84
 00:04:07,280 --> 00:04:08,160
 they were to deliver
 
-86
+85
 00:04:08,160 --> 00:04:14,960
 this new technology, new applications,
 new device. They did it on time,
 
-87
+86
 00:04:14,960 --> 00:04:16,280
 on budget. It
 
-88
+87
 00:04:16,280 --> 00:04:20,080
 came here. We plugged it in, and
 bits began to move back and forth
 
-89
+88
 00:04:20,080 --> 00:04:21,520
 between our timeshare
 
-90
+89
 00:04:21,520 --> 00:04:28,640
 machine and that switch on the day
 after Labor Day, September 2, 1969.
 
-91
+90
 00:04:28,640 --> 00:04:29,040
 But that was just
 
-92
+91
 00:04:29,040 --> 00:04:33,660
 a one-node network. The schedule was
 that another one of these switches
 
-93
+92
 00:04:33,660 --> 00:04:34,600
 would be delivered
 
-94
+93
 00:04:34,600 --> 00:04:38,500
 at Stanford Research Institute 400
 miles to the north, and they would
 
-95
+94
 00:04:38,500 --> 00:04:39,360
 connect that to
 
-96
+95
 00:04:39,360 --> 00:04:44,990
 their machine. And that happened
 in October. So in October, we had a
 
-97
+96
 00:04:44,990 --> 00:04:47,040
 two-node network.
 
-98
+97
 00:04:47,040 --> 00:04:54,710
 My machine, my switch, another switch
 400 miles away, and the SRI host.
 
-99
+98
 00:04:54,710 --> 00:04:55,040
 And it wasn't
 
-100
+99
 00:04:55,040 --> 00:04:59,600
 one single line. It was a gang of
 4.8 kilobit per second lines. So now
 
-101
+100
 00:04:59,600 --> 00:05:00,600
 what do you do? You
 
-102
+101
 00:05:00,600 --> 00:05:05,040
 have a two-node network. Well, now
 you can do something. So we decided
 
-103
+102
 00:05:05,040 --> 00:05:06,040
 one night, one
 
-104
+103
 00:05:06,040 --> 00:05:10,970
 night late in October, programmer
 Charlie Klein and I were in the room
 
-105
+104
 00:05:10,970 --> 00:05:12,320
 and said, look,
 
-106
+105
 00:05:12,320 --> 00:05:16,720
 let's communicate between these two
 machines. So we got a hold of Bill
 
-107
+106
 00:05:16,720 --> 00:05:18,200
 Duvall, their programmer
 
-108
+107
 00:05:18,200 --> 00:05:23,700
 there, and we said, let's simply
 log in from a terminal connected to
 
-109
+108
 00:05:23,700 --> 00:05:25,240
 our host to that machine.
 
-110
+109
 00:05:25,240 --> 00:05:29,610
 The idea is these are both time-sharing
 systems. They expect terminals
 
-111
+110
 00:05:29,610 --> 00:05:30,920
 to connect in and use
 
-112
+111
 00:05:30,920 --> 00:05:34,680
 the services of the machine. The big
 thing was, sit at a terminal here,
 
-113
+112
 00:05:34,680 --> 00:05:35,480
 log onto your
 
-114
+113
 00:05:35,480 --> 00:05:41,010
 machine here, and through this
 wonderful network, log on here as if you
 
-115
+114
 00:05:41,010 --> 00:05:42,680
 were a local user. That's
 
-116
+115
 00:05:42,680 --> 00:05:49,350
 easy enough. So we got all set. Got
 Charlie down at the terminal over
 
-117
+116
 00:05:49,350 --> 00:05:50,560
 here. And just to
 
-118
+117
 00:05:50,560 --> 00:05:54,160
 be sure this worked, we had a
 telephone handset. In fact, I actually
 
-119
+118
 00:05:54,160 --> 00:05:55,480
 think I've got the -- here
 
-120
+119
 00:05:55,480 --> 00:05:59,480
 it is. I'm just happy to have it.
 That was a telephone set. That was
 
-121
+120
 00:05:59,480 --> 00:06:00,680
 the telephone. We
 
-122
+121
 00:06:00,680 --> 00:06:08,046
 plugged it in. We derived a --
 You weren't using Skype. Very not.
 
-123
+122
 00:06:08,046 --> 00:06:09,600
 Plugged it in. We used
 
-124
+123
 00:06:09,600 --> 00:06:12,720
 a piece of the high-speed line
 for the phone connection. But the
 
-125
+124
 00:06:12,720 --> 00:06:13,920
 interesting thing is,
 
-126
+125
 00:06:13,920 --> 00:06:19,200
 we were using the defunct circuit
 switching technology to prove out the
 
-127
+126
 00:06:19,200 --> 00:06:20,920
 new packet switching
 
-128
+127
 00:06:20,920 --> 00:06:24,480
 technology, and it really helped
 us so we could understand what was
 
-129
+128
 00:06:24,480 --> 00:06:26,000
 going on. So Charlie
 
-130
+129
 00:06:26,000 --> 00:06:30,280
 typed the L and we said, you get the
 L? Bill said, yep, got the L. You
 
-131
+130
 00:06:30,280 --> 00:06:31,160
 get the O? We're
 
-132
+131
 00:06:31,160 --> 00:06:37,460
 trying to do LOG for login. Get the
 O, got the O. Type the G, get the G,
 
-133
+132
 00:06:37,460 --> 00:06:38,360
 crash. So the
 
-134
+133
 00:06:38,360 --> 00:06:44,813
 first message ever on the network
 was LO, as in lo and behold. Now
 
-135
+134
 00:06:44,813 --> 00:06:46,240
 that's especially
 
-136
+135
 00:06:46,240 --> 00:06:49,630
 interesting because if you go outside
 this hallway here down under the
 
-137
+136
 00:06:49,630 --> 00:06:50,400
 alley and come
 
-138
+137
 00:06:50,400 --> 00:06:55,940
 into another entrance to this
 building, and I just discovered this
 
-139
+138
 00:06:55,940 --> 00:06:57,760
 about a week ago, you
 
-140
+139
 00:06:57,760 --> 00:07:03,490
 walk on a platform and there's a
 mosaic of tiles down there, and they're
 
-141
+140
 00:07:03,490 --> 00:07:05,920
 a strange pattern.
 
-142
+141
 00:07:05,920 --> 00:07:11,400
 It turns out it's the ASCII code for
 lo and behold. I have no idea who
 
-143
+142
 00:07:11,400 --> 00:07:12,840
 did that. You know,
 
-144
+143
 00:07:12,840 --> 00:07:16,720
 it's about a year and a half now.
 Some very clever person put that in.
 
-145
+144
 00:07:16,720 --> 00:07:17,320
 That was the first
 
-146
+145
 00:07:17,320 --> 00:07:27,180
 message. October 29, 1969, at 1030
 at night. You're entering 1969 right
 
-147
+146
 00:07:27,180 --> 00:07:28,400
 now. We reproduced
 
-148
+147
 00:07:28,400 --> 00:07:36,350
 this room to look as it did and smell
 and feel like it did some 40 odd
 
-149
+148
 00:07:36,350 --> 00:07:38,120
 years ago. And
 
-150
+149
 00:07:38,120 --> 00:07:43,190
 if you look over here, you're looking
 at the first piece of equipment
 
-151
+150
 00:07:43,190 --> 00:07:45,120
 ever on the internet.
 
-152
+151
 00:07:45,120 --> 00:07:52,500
 This is that first interface message
 processor, imp number one at UCLA,
 
-153
+152
 00:07:52,500 --> 00:07:55,200
 a Honeywell minicomputer
 
-154
+153
 00:07:55,200 --> 00:08:00,290
 adapted by Bolt, Beranek and Newman,
 BBN, to operate as a switch which
 
-155
+154
 00:08:00,290 --> 00:08:01,600
 handles all this
 
-156
+155
 00:08:01,600 --> 00:08:08,490
 functionality. And this is the same
 physical four square feet where it
 
-157
+156
 00:08:08,490 --> 00:08:10,680
 served as the opening
 
-158
+157
 00:08:10,680 --> 00:08:15,440
 note of the internet, the first piece
 of equipment ever on the internet.
 
-159
+158
 00:08:15,440 --> 00:08:16,960
 And that's the actual one?
 
-160
+159
 00:08:16,960 --> 00:08:20,320
 That's it. I kept it for years. They
 tried to throw it away many times.
 
-161
+160
 00:08:20,320 --> 00:08:21,240
 Most of the people
 
-162
+161
 00:08:21,240 --> 00:08:24,670
 had Emser toss them. This was the
 one or two left of our coral. But
 
-163
+162
 00:08:24,670 --> 00:08:25,920
 this is number one.
 
-164
+163
 00:08:25,920 --> 00:08:32,880
 This is the first piece. If you open
 this machine, you'll be privileged
 
-165
+164
 00:08:32,880 --> 00:08:34,560
 to smell it.
 
-166
+165
 00:08:34,560 --> 00:08:39,008
 It's got an unusual odor and just
 brings you right back. Emotionally
 
-167
+166
 00:08:39,008 --> 00:08:40,520
 it's great. You can't
 
-168
+167
 00:08:40,520 --> 00:08:45,530
 smell it. This is a military
 hardware machine. This machine was
 
-169
+168
 00:08:45,530 --> 00:08:47,800
 essentially a state of the
 
-170
+169
 00:08:47,800 --> 00:08:54,170
 art minicomputer which was adapted
 by BB&N. And I first saw it in 1968
 
-171
+170
 00:08:54,170 --> 00:08:55,800
 at one of the joint
 
-172
+171
 00:08:55,800 --> 00:08:59,800
 computer conference shows. Thousands
 of people on the big exhibit floor.
 
-173
+172
 00:08:59,800 --> 00:09:00,480
 And you see these
 
-174
+173
 00:09:00,480 --> 00:09:05,520
 skyhooks up here? They had one of
 these machines hanging from the
 
-175
+174
 00:09:05,520 --> 00:09:08,400
 ceiling, swinging in the air,
 
-176
+175
 00:09:08,400 --> 00:09:14,180
 running. And there's a guy, big guy,
 stripped to the waist, oiled skin
 
-177
+176
 00:09:14,180 --> 00:09:15,880
 with a sledgehammer.
 
-178
+177
 00:09:15,880 --> 00:09:21,580
 And he was going, whack, whack, to
 show that it was a military. And it
 
-179
+178
 00:09:21,580 --> 00:09:22,720
 was. But the most
 
-180
+179
 00:09:22,720 --> 00:09:29,250
 important document of the internet,
 most important document of the
 
-181
+180
 00:09:29,250 --> 00:09:32,480
 entire internet is right here.
 
-182
+181
 00:09:32,480 --> 00:09:35,620
 You took out who was working
 with me. Well, one of my software
 
-183
+182
 00:09:35,620 --> 00:09:37,280
 programmers was Jon Postel.
 
-184
+183
 00:09:37,280 --> 00:09:44,090
 In fact, here's his picture. And
 he was not a hippie, even though he
 
-185
+184
 00:09:44,090 --> 00:09:46,040
 appears to be. He
 
-186
+185
 00:09:46,040 --> 00:09:50,040
 was the one who basically disciplined
 my staff to do things properly,
 
-187
+186
 00:09:50,040 --> 00:09:51,840
 keep records. He said,
 
-188
+187
 00:09:51,840 --> 00:09:55,940
 we have to keep a record of what's
 going on. So beginning in October,
 
-189
+188
 00:09:55,940 --> 00:09:57,160
 basically a month
 
-190
+189
 00:09:57,160 --> 00:10:00,410
 after the imp arrived, we started
 keeping an imp log. This is an
 
-191
+190
 00:10:00,410 --> 00:10:01,600
 engineer's log. This
 
-192
+191
 00:10:01,600 --> 00:10:06,560
 is not, you know, Madison Avenue
 piece of data. Just scribble, we use
 
-193
+192
 00:10:06,560 --> 00:10:07,720
 an old STS log.
 
-194
+193
 00:10:07,720 --> 00:10:12,200
 And in here, we kept a record
 of what's going on. And the most
 
-195
+194
 00:10:12,200 --> 00:10:13,080
 important entry happened
 
-196
+195
 00:10:13,080 --> 00:10:20,430
 to be right here. On October 29th,
 1969, at 10.30 at night, Charlie
 
-197
+196
 00:10:20,430 --> 00:10:21,960
 Klein, the programmer
 
-198
+197
 00:10:21,960 --> 00:10:27,720
 who was in the room with me, made
 this entry. Talk to SRI, host to host.
 
-199
+198
 00:10:27,720 --> 00:10:28,400
 This is the only
 
-200
+199
 00:10:28,400 --> 00:10:35,280
 record of the very first message
 ever on the internet, right here.
 
-201
+200
 00:10:35,280 --> 00:10:38,160
 You know, we had the technology.
 We started making measurements. We
 
-202
+201
 00:10:38,160 --> 00:10:39,360
 were the first experimental
 
-203
+202
 00:10:39,360 --> 00:10:44,100
 node. So we saw things happening.
 How come we have a 50 kilobit per
 
-204
+203
 00:10:44,100 --> 00:10:45,440
 second line? The
 
-205
+204
 00:10:45,440 --> 00:10:49,000
 routing procedure either goes one
 way or the other, one at a time. So
 
-206
+205
 00:10:49,000 --> 00:10:50,040
 how can you get more
 
-207
+206
 00:10:50,040 --> 00:10:54,690
 than 50 kilobits per second between
 two nodes? If there's only one path
 
-208
+207
 00:10:54,690 --> 00:10:55,720
 at any time? And
 
-209
+208
 00:10:55,720 --> 00:11:01,240
 we say, oh, it's obvious. That path
 is on now. When it gets backed up,
 
-210
+209
 00:11:01,240 --> 00:11:02,160
 you change paths.
 
-211
+210
 00:11:02,160 --> 00:11:05,440
 So this guy's empty and it's back
 up while you're sending this way.
 
-212
+211
 00:11:05,440 --> 00:11:06,360
 They go close to
 
-213
+212
 00:11:06,360 --> 00:11:10,080
 100 kilobits per second, right?
 But we could break it as well, as I
 
-214
+213
 00:11:10,080 --> 00:11:10,920
 said. And every time
 
-215
+214
 00:11:10,920 --> 00:11:15,470
 we did, we would call BPN and say,
 fix it. We did this, fix it. Because
 
-216
+215
 00:11:15,470 --> 00:11:16,480
 they wouldn't
 
-217
+216
 00:11:16,480 --> 00:11:21,120
 give us the code. They kept it
 proprietary until the office said, we
 
-218
+217
 00:11:21,120 --> 00:11:22,240
 paid for that code.
 
-219
+218
 00:11:22,240 --> 00:11:26,420
 We have to open it. They did. We
 saw it. Every time we got it. And it
 
-220
+219
 00:11:26,420 --> 00:11:26,880
 would take them six
 
-221
+220
 00:11:26,880 --> 00:11:30,720
 months to fix anything. Right. We'd
 discover a fault this time we had
 
-222
+221
 00:11:30,720 --> 00:11:31,600
 the code. We'd show
 
-223
+222
 00:11:31,600 --> 00:11:36,530
 them how to fix it. Still took six
 months. One of the things I was very
 
-224
+223
 00:11:36,530 --> 00:11:37,080
 much interested
 
-225
+224
 00:11:37,080 --> 00:11:41,840
 in with design was distributed control.
 Why? Right. I was a student of
 
-226
+225
 00:11:41,840 --> 00:11:43,280
 Shannon. And Shannon's
 
-227
+226
 00:11:43,280 --> 00:11:47,030
 great work came when you had a lot
 of things interacting. Long code
 
-228
+227
 00:11:47,030 --> 00:11:48,440
 words, for example.
 
-229
+228
 00:11:48,440 --> 00:11:51,970
 That's when these emerging properties
 arise. So I said, I want to
 
-230
+229
 00:11:51,970 --> 00:11:53,440
 design large networks.
 
-231
+230
 00:11:53,440 --> 00:11:57,390
 Design a large network. You can't
 have a single point of control. You
 
-232
+231
 00:11:57,390 --> 00:11:59,160
 have to distribute it.
 
-233
+232
 00:11:59,160 --> 00:12:04,590
 So what does it mean to distribute
 control? You're delegating authority
 
-234
+233
 00:12:04,590 --> 00:12:05,820
 to all the peers.
 
-235
+234
 00:12:05,820 --> 00:12:08,990
 When office started funding the
 principal investigators, they had the
 
-236
+235
 00:12:08,990 --> 00:12:09,880
 same philosophy.
 
-237
+236
 00:12:09,880 --> 00:12:13,890
 They said, look, you're a smart guy.
 Here's some money. Go do the thing
 
-238
+237
 00:12:13,890 --> 00:12:14,800
 you do best. We're
 
-239
+238
 00:12:14,800 --> 00:12:19,280
 not going to sit on top of you. Make
 good things happen. So here we are.
 
-240
+239
 00:12:19,280 --> 00:12:20,080
 I'm a recipient
 
-241
+240
 00:12:20,080 --> 00:12:22,830
 of that kind of money. What do I
 do with it? I've got my graduate
 
-242
+241
 00:12:22,830 --> 00:12:24,040
 students. They're building
 
-243
+242
 00:12:24,040 --> 00:12:28,680
 kids. Look, we need a host host
 protocol. Here. I'm not going to sit on
 
-244
+243
 00:12:28,680 --> 00:12:29,640
 top of you.
 
-245
+244
 00:12:29,640 --> 00:12:34,060
 I'm going to run with it. That is
 not a product mentality. Right. That
 
-246
+245
 00:12:34,060 --> 00:12:35,600
 is a research and development
 
-247
+246
 00:12:35,600 --> 00:12:37,560
 to creative design.
 And it worked so well.

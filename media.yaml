@@ -62,7 +62,9 @@ entries:
     logical_key: 00_Intro_2021_11_28_New_Intro
     youtube_id: onEh_zuvql4
     title: 'Welcome to the Class (9:12)'
+    title_ai: 'IH 00 03 Internet History, Technology, and Security: A Journey Through the Digital Age (9:12)'
     tags: ihts, ihts-lecture
+    tags_ai: internet history, tcp ip, network security, educational technology, online learning, internet development, digital history, teaching technology, internet protocols, online course development, ihts, ihts-lecture
     size: 700892224
     sha256: 6a5c6229b718b09282e6c79ef1ed10c45e4e712c4d89f5c8abe85473767c47ae
     duration: 552
@@ -76,7 +78,10 @@ entries:
     whisper_caption_sha256: 553acc56788683dd70f17d7d01143381bc51982096dc37467376406c3ea6a7d9
     ollama_caption_sha256: 553acc56788683dd70f17d7d01143381bc51982096dc37467376406c3ea6a7d9
     ollama_whisper_sha256: 553acc56788683dd70f17d7d01143381bc51982096dc37467376406c3ea6a7d9
+    ai_caption_sha256: aecceb8c3a5fc1b2c6458754ad3377be5edae5726321f66d63ca6d1c5b7279c7
     fcpx: /Users/csev/Desktop/teach/ihts-26/2026-ihts.fcpbundle/2021-11-28-New-Intro/2021-11-28-New-Intro
+    description_ai: |
+      This course explores the origins and evolution of the internet, from its early beginnings in the 1990s to its current state. Dr. Chuck Severance shares his personal history with the internet, including his work in teaching and technology, and how he developed this course to combine historical context with technical concepts like TCP/IP and network security.
   00-Intro/2026-05-07-Udemy-TecSec-Book.m4v:
     logical_key: 00_Intro_2026_05_07_Udemy_TecSec_Book
     youtube_id: null

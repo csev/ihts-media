@@ -114,10 +114,10 @@ message that starts "NS something."
 That's called NextStep, which is the operating system on these Next
 computers.
 For the first three years of the Web, it was pretty much only on the
-Next computer.
-People would, even the server was on the Next computer, and the browser
-was on the Next computer.
-And so the Next computer really kind of did that.
+NeXT computer.
+People would, even the server was on the NeXT computer, and the browser
+was on the NeXT computer.
+And so the NeXT computer really kind of did that.
 I wrote an article a couple months after Steve Jobs died for IEEE
 Computer Magazine's January 2012 issue
 that really sort of tried to, at least from a historical perspective,

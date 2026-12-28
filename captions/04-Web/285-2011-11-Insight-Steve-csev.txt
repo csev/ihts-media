@@ -1,7 +1,7 @@
 Hello, and welcome to Conversations with Computing.
 In this column, I take a look at some of the second-order effects of
 the technology that Steve Jobs produced throughout his career,
-and how those technologies from Apple and Next often served as an
+and how those technologies from Apple and NeXT often served as an
 inspiration to many of the early innovators in the internet and World
 Wide Web.
 I found out that we'd lost Steve Jobs on the evening of October 5th,
@@ -17,17 +17,17 @@ the inside story of the history of the internet and the World Wide Web,
 sharing some of my interviews with early pioneers.
 As I gave the lecture and watched my video interviews thinking about
 Steve Jobs,
-I began to realize how important Apple and Next technology was to those
+I began to realize how important Apple and NeXT technology was to those
 early innovators.
 In some ways, the very existence of those technologies helped propel
 the internet and web revolution forward.
 In my 1999 interview with Robert Cailliau, the co-inventor of the World
 Wide Web,
-we are sitting in his office by the Next cube that ran the very first
+we are sitting in his office by the NeXTcube that ran the very first
 web server.
-As Robert describes how the next-step development environment allowed
+As Robert describes how the NeXTSTEP development environment allowed
 them to quickly build prototype versions of a web browser in 1990,
-you get the sense that their next hardware and software was very much
+you get the sense that their NeXT hardware and software was very much
 an equal partner in their early visions of the web.
 Obviously, the whole of high-energy physics has been a sort of
 miniature information society since way back when,
@@ -71,8 +71,9 @@ perfectly printable, and so on and so forth.
 You tried to port that to another system, you got berserk. There is a
 big difference between making an editor and something that just puts up
 a page and you can't do anything with it.
-Our system from 1990 was also the editor. It's only after Next stopped
-making hardware and I had to go back from Next to Macintosh that I had
+Our system from 1990 was also the editor. It's only after NeXT stopped
+making hardware
+and I had to go back from NeXT to Macintosh that I had
 to learn HTML.
 Before, we produced all the documentation and the stuff, but we never
 saw any HTML. We never saw any URLs because you linked by saying, "Link
@@ -82,7 +83,7 @@ URL if you needed to, but it wasn't the usual thing.
 I mean, this navigation bar which says HTTP, dah, dah, dah, dah. I
 learned all that. The hard way afterwards that you had to use that
 because you've lost that system, right?
-Steve Jobs' Next workstations were essential to the creation of the
+Steve Jobs' NeXT workstations were essential to the creation of the
 earliest web software.
 Their advanced development environment and rich display capabilities
 led early innovators to think of the Internet less as a text only and
@@ -90,12 +91,12 @@ more as an engaging multimedia experience.
 In my 2007 interview with Paul Kunz who brought up the first web
 server in the United States on an IBM mainframe at the Stanford Linear
 Accelerator in December 1991, we can see that he still has a working
-color Next workstation in his office.
+color NeXT workstation in his office.
 When Paul was developing software for the IBM mainframe, there were
 around 20 web servers in the entire world.
-If you wanted a web browser to test your server, having a Next
+If you wanted a web browser to test your server, having a NeXT
 workstation was essential.
-So when I was at CERN in September 1991, and Tim DeMarnes-Lee dragged
+So when I was at CERN in September 1991, and Tim Berners-Lee dragged
 me into his office to give me a demo of the web.
 At first I wasn't very interested, but when he demonstrated doing a
 query to a help system database on a mainframe, I immediately put two
@@ -115,8 +116,8 @@ Unfortunately, we had a C compiler on the mainframe at that time.
 It wasn't very long that we had a mainframe of the C compiler, but we
 had one. So all I had to do was to write some extra C code to get the
 query that the user had made and turn it into the database query.
-Now, wasn't the original web server on a Next?
-All the web software was originally developed on the Next computer at
+Now, wasn't the original web server on a NeXT?
+All the web software was originally developed on the NeXT computer at
 CERN. While the web and web technologies were gaining traction in the
 academic and research communities who often had access to powerful Unix
 workstations on their desks, the rest of the world was browsing the
@@ -168,7 +169,7 @@ all the people. You can see the media there grabbing people off the
 street and interviewing them.
 I'm sure they're capturing their thoughts. So here we are sort of one
 day after the passing of Steve Jobs.
-Throughout his career at Apple and next, and then again at Apple, Steve
+Throughout his career at Apple and NeXT, and then again at Apple, Steve
 Jobs was never interested in the least expensive nor the most
 profitable technology.
 He pursued the best and most advanced technology. In many of his

@@ -2,9 +2,10 @@ Today, we're at Bletchley Park, in honor of Alan Turing's 100th
 birthday.
 Bletchley Park, just north of London, in between Cambridge and Oxford,
 was considered by many as the birthplace of modern computer science.
-In 1938, again, anticipation of war, the government code and cipher
-scroll, and in the main, their
-operational director, a gentleman called Alastair Dennison, had drawn
+In 1938, again, anticipation of war, the Government Code and Cypher
+School
+, and in the main, their
+operational director, a gentleman called Alastair Denniston, had drawn
 up a list.
 He had sent two people out to troll through the people at Oxford,
 primarily Cambridge
@@ -99,7 +100,7 @@ called a Bomba.
 That machine, the name apparently comes from a Polish ice cream dessert
 of the same name.
 It's in effect vanilla ice cream with chocolate sauce around it.
-This machine was called Bomb in honor of what the Poles did, but the
+This machine was called Bombe in honor of what the Poles did, but the
 Poles' technique was
 based on the particular way that, at that time, the Germans enciphered
 their message headers.
@@ -119,10 +120,10 @@ developed a crib-based
 mechanism based on the fact that every military organization in the
 world cannot stop itself
 sending stereotyped messages.
-He then talked to a brilliant team of engineers, led by Doc Keane, who
+He then talked to a brilliant team of engineers, led by Doc Keen, who
 told him roughly the
 speed that it would be possible to examine potential stops for.
-Between them, they then designed the machine called Bomb, which would
+Between them, they then designed the machine called Bombe, which would
 look for that and do so in a sensible time.
 Here is an example where we have intercepted this message SNMKG.
 We're pretty sure that that is, because this particular operator always
@@ -143,7 +144,7 @@ So here's E to V, that's ZZG here, S is going to V, so here's another
 link.
 And eventually we can go all the way around and we can close this loop
 like that. It was the closed loops that they were looking for.
-The operation of the Bomb was simply that if there is a letter which
+The operation of the Bombe was simply that if there is a letter which
 you can feed in
 at this point, and which comes round through a string of 1, 2, 3, 4, 5,
 6 enigmas and comes
@@ -220,7 +221,7 @@ writers.
 Several companies, Siemens that exist today, were making a machine
 Haglund, but there was
 also the Lorenz company and that was the primary machine, particularly
-Lorenz SZ42,
+Lorenz SZ 42,
 that machine and unlike enigma that had three encryption wheels, had
 twelve encryption wheels.
 They approached the post office research lab at Dulles Hill in London,
@@ -450,7 +451,7 @@ at Bletchley Park, also ended up as the head of mathematics, and
 obviously then at that
 point Turing became involved in the very early computer developments in
 Britain.
-Gordon Weltschman immigrated to the United States at the end of the war,
+Gordon Welchman immigrated to the United States at the end of the war,
 in 1948 he immigrated
 to the United States and became involved in many of the early American
 computing developments.
@@ -458,6 +459,6 @@ Project World Wind Weltschman worked at MIT, taught the first course in
 computing science
 at MIT.
 So Turing then was involved in things like Manchester Baby and the
-Franti Mark I and the early computing developments.
+Ferranti Mark I and the early computing developments.
 I guess this is well known, of course Turing tragically committed
 suicide in 1944.

@@ -12,7 +12,7 @@ that's,
 you know, that's an interface. Sure it is, but we, you know, how did we
 get there?
 What was the early interface with computers? And I take them down to the
-Ferranti series and they say, well, what's the interface here with a
+Ferranti Sirius and they say, well, what's the interface here with a
 computer?
 So it's giving them the idea of what an interface is by taking them
 back to

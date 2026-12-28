@@ -2,7 +2,7 @@ From the 1960s to the 1980s, the U.S. Department of Defense was
 investing in a research network called ARPANET.
 ARPANET was funded by the military ARPA Defense Advanced Research
 Projects Agency.
-Later in the lecture, we'll meet Vin T. Cerf, who will tell the story
+Later in the lecture, we'll meet Vint Cerf, who will tell the story
 much better than I can tell, but I'll just tell you a short version
 right now.
 A lot of people wonder why the Department of Defense started this

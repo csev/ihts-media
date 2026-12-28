@@ -1184,50 +1184,46 @@ is a tremendous advocate for open
 source software. Also, we meet Brian
 
 264
-00:12:29,873 --> 00:12:30,610
-Behlendorf
+00:12:29,873 --> 00:12:32,000
+Behlendorf from the Apache
 
 265
-00:12:30,610 --> 00:12:32,000
-from the Apache
-
-266
 00:12:32,000 --> 00:12:36,340
 Foundation, and the Apache Foundation
 was formed based on the web
 
-267
+266
 00:12:36,340 --> 00:12:37,960
 server that was created
 
-268
+267
 00:12:37,960 --> 00:12:42,580
 at NCSA, became the first web server
 that was the Apache web server. So
 
-269
+268
 00:12:42,580 --> 00:12:42,960
 that lineage
 
-270
+269
 00:12:42,960 --> 00:12:46,943
 goes all the way back to Joseph
-Harden and the team at NCSA. And then
+Hardin and the team at NCSA. And then
 
-271
+270
 00:12:46,943 --> 00:12:47,720
 Rasmus Lerdorf
 
-272
+271
 00:12:47,720 --> 00:12:51,770
 is the inventor of PHP and one of
 the many very popular web programming
 
-273
+272
 00:12:51,770 --> 00:12:54,080
 languages for building websites.
 
-274
+273
 00:12:54,080 --> 00:12:57,240
 And so I'll put the links up for these,
 and you can take a look at them.

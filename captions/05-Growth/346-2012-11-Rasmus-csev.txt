@@ -84,7 +84,7 @@ than a commercial organization.
 But at the same time, it's a band of brothers to some degree.
 We have close to 1,400 people with CVS accounts,
 which means those people can all commit to some part of the repository,
-either PHP, Pear, Pecl, the documentation tree, anywhere in there.
+either PHP, PEAR, PECL, the documentation tree, anywhere in there.
 Now, they're not all active, obviously.
 We probably have maybe slightly over half the people have committed
 something in the last year and a half.
@@ -104,11 +104,11 @@ There's no big chief of this whole thing. I don't tell people what to
 do. I can't.
 They're not going to listen to me. Why would they listen to me?
 They do what they're interested in. That's the only way volunteers work.
-Then there's the Pecl guys that build Pecl extensions.
+Then there's the PECL guys that build PECL extensions.
 Generally, that's sort of where we test out new extensions and bring in
 certain ones.
 Like in PHP 5.1, we brought in the JSON extension, which started its
-life in Pecl.
+life in PECL.
 Next may be OAuth or some of the others that are big right now.
 That's sort of how new features and new things eventually creep in.
 They live outside of the core tree and they get enough penetration.

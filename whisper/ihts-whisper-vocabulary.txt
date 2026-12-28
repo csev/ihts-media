@@ -1,40 +1,58 @@
-# IHTS vocabulary: high-priority difficult names/acronyms first for Whisper.
-# Entire list is used as a spelling reference during optional Ollama cleanup.
+# IHTS vocabulary, 2026-12-28. Priority terms first; Whisper uses a limited prefix.
+# Full list provides spelling guidance to optional cleanup; do not inject unspoken terms.
 Robert Cailliau
 Paul Kunz
 Doug Van Houweling
-Len Kleinrock
-Vint Cerf
-Bob Kahn
-Jon Postel
+Brendan Eich
+Marc Andreessen
 Brian Behlendorf
 Rasmus Lerdorf
-Marc Andreessen
-Brendan Eich
+Paul Baran
+Gordon Welchman
+Alastair Denniston
+Doc Keen
+Bletchley Park
+Erich Bloch
+Joseph Hardin
+Bob Metcalfe
+Vint Cerf
+Len Kleinrock
+Jon Postel
+Bob Kahn
+NSFNet
+Boelter Hall
+NCSA
+PECL
+CVS
+Cernettes
+Tim Berners-Lee
+SLAC
+Scheme
+Lorenz SZ 42
+Caesar cipher
+ROT13
+NeXTSTEP
+PEAR
+Government Code and Cypher School
+Ferranti Mark I
+Ferranti Sirius
+Curt Bonk
+Servomechanisms Lab
 Nmap
 TCP/IP
 ciphertext
 BOF
 Tony Sale
-Lorenz SZ 42
-Boelter Hall
 Bolt, Beranek and Newman
-NSFNet
 ARPANET
-NCSA
-SLAC
-Cernettes
 VisiCalc
 Mosaic
 Ralph Merkle
 Diffie-Hellman
-Bletchley Park
 Nii Quaynor
 Bruce Schneier
-ROT13
 Wireshark
 Larry Smarr
-Tim Berners-Lee
 Merit Network
 IETF
 Internet History, Technology, and Security
@@ -58,13 +76,11 @@ CC BY-SA
 CC BY
 Alan Turing
 John Forbes Nash
-Joseph Hardin
 Mitchell Baker
 Steve Jobs
 Van Jacobson
 Leonard Kleinrock
 Katie Hafner
-Bob Metcalfe
 Robert Metcalfe
 Larry Roberts
 Robert Kahn
@@ -88,7 +104,6 @@ Colossus
 Colossus computer
 Enigma
 Manchester Baby
-Ferranti Mark I
 Harvard Mark I
 ENIAC
 Princeton
@@ -347,7 +362,6 @@ Eve
 eavesdropper
 passive attacker
 malicious intent
-Caesar cipher
 substitution cipher
 shift cipher
 secret decoder ring
@@ -449,7 +463,6 @@ Steve Crocker
 Bob Taylor
 J. C. R. Licklider
 Lawrence Roberts
-Paul Baran
 Donald Davies
 Douglas Engelbart
 Vannevar Bush
@@ -479,7 +492,6 @@ TTY
 TTY33
 Tommy Flowers
 Max Newman
-Gordon Welchman
 Lorenz
 Lorenz SZ 40
 Tunny
@@ -579,3 +591,5 @@ Introduction to Networking
 How the Internet Works
 Tsugi
 Sakai
+Harold Keen
+CGI

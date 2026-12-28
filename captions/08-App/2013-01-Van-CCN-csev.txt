@@ -18,7 +18,7 @@ different bandwidths.
 They didn't require all of the global clock distribution of a telephony
 network, instead
 they substituted buffering.
-One crucial thing coming out of Paul Beran was, unlike the phone system
+One crucial thing coming out of Paul Baran was, unlike the phone system
 where the communication
 was all about building a wire, hop by hop, link by link, between the
 two endpoints, it

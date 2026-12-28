@@ -20,7 +20,7 @@ Projects Agency.
 5
 00:00:14,000 --> 00:00:19,900
 Later in the lecture, we'll meet
-Vin T. Cerf, who will tell the story
+Vint Cerf, who will tell the story
 
 6
 00:00:19,900 --> 00:00:22,450

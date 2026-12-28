@@ -8,7 +8,7 @@ And I explained to my colleagues, my new colleagues, the University of
 Michigan having just arrived, that it was highly unlikely that the
 proposal would be funded.
 A short while later, I was visiting the National Science Foundation,
-and I had gotten to know, not well, but had gotten to know Eric Block,
+and I had gotten to know, not well, but had gotten to know Erich Bloch,
 who was then director of the National Science Foundation.
 And Eric and I had a conversation about Michigan's proposal.
 And it was clear to me from my conversation with Eric that there was no
@@ -43,8 +43,7 @@ services up against AT&T's lobbying efforts.
 They had just been successful in that. They were establishing
 facilities across the United States. And Dick Liebhaber saw this as an
 opportunity to sort of move MCI into the big time to be part of this
-NSFNet
-proposal.
+NSFNet proposal.
 And so we wound up with an agreement that we would file a joint
 proposal with Merit as the principal organization in partnership with
 IBM who would build all the routing hardware and software and with MCI

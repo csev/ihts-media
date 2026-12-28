@@ -497,7 +497,8 @@ a random back off. First you avoid collisions, but in the rare case
 that you have a collision,
 then you do this. And so I want to introduce you to the person who
 invented Ethernet. This
-is Robert Metcalf and he was working at Xerox Palo Alto Research Center,
+is Robert Metcalfe and he was working at Xerox Palo Alto Research
+Center,
 PARC, everyone
 calls it PARC. And they were building what is most considered the first
 computer, the
@@ -529,4 +530,4 @@ of Hawaii. And because they didn't have anything except wireless, but
 they did have wireless,
 they did a lot of really cool early research on wireless. And so let's
 go ahead and meet
-Bob Metcalf, the inventor, one of the inventors of Ethernet.
+Bob Metcalfe, the inventor, one of the inventors of Ethernet.

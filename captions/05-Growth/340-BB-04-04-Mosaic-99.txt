@@ -261,13 +261,12 @@ The GNU, which
 is much of Unix's utilities are written this way. The compilers are
 written this way. He
 is a tremendous advocate for open source software. Also, we meet Brian
-Behlendorf
-from the Apache
+Behlendorf from the Apache
 Foundation, and the Apache Foundation was formed based on the web
 server that was created
 at NCSA, became the first web server that was the Apache web server. So
 that lineage
-goes all the way back to Joseph Harden and the team at NCSA. And then
+goes all the way back to Joseph Hardin and the team at NCSA. And then
 Rasmus Lerdorf
 is the inventor of PHP and one of the many very popular web programming
 languages for building websites.

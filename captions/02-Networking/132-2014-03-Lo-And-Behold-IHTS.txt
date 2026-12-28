@@ -6,7 +6,7 @@ at the pattern, it might dawn on you that the tiles represent zeros and
 ones. And then
 you might even figure out that the tiles represent ASCII characters.
 The characters in the floor
-tiles spell out "Low" and "Behold" to commemorate the building where
+tiles spell out "Lo" and "Behold" to commemorate the building where
 the L and the O were the
 first two packets ever sent on the ARPANET from UCLA to Stanford
 Research Institute on
@@ -29,8 +29,7 @@ make. So the
 need for the network was to do resource sharing and not to protect the
 United States against
 a nuclear holocaust. When Bob Taylor came in as a program director, and
-he
-recognized his
+he recognized his
 need for sharing resources, by the way, notice the phrase I'm using.
 Sharing resources is
 exactly what I built into the network design. Now they wanted to share
