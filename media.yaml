@@ -221,9 +221,9 @@ entries:
     logical_key: 01_Dawn_022_2012_06_Bletchley_csev
     youtube_id: 5nK_ft0Lf1s
     title: 'IEEE: Alan Turing at Bletchley Park (24:03)'
-    title_ai: 'IH 01 022 Bletchley Park: The Birthplace of Modern Computing (24:03)'
+    title_ai: 'IH 01 022 Bletchley Park and the Birth of Modern Computing (24:03)'
     tags: ihts, ihts-lecture
-    tags_ai: Bletchley Park, Alan Turing, cryptography, Enigma machine, Colossus computer, WWII, computer science, encryption, wartime computing, historical technology, ihts, ihts-lecture
+    tags_ai: Enigma, cryptography, Bletchley Park, Alan Turing, Colossus, wartime computing, cryptographic breaking, computer science, World War II, codebreaking, wartime innovation, ihts, ihts-lecture
     size: 1828909854
     sha256: 62cac882b3967bdb4ba27593b06c38cd28a9e45b35ec4427f326319e42c9642e
     duration: 1443
@@ -237,9 +237,9 @@ entries:
     ollama_status: failed
     ollama_failed_reason: model returned the wrong number of captions
     ollama_failed_whisper_sha256: c5b0be19adcd940f29d417168bd526c815a805a7ba9e4e47ea37f800c0678173
-    ai_caption_sha256: 34a076c317db74e990ff5c35f1a2c9d496035f1d5906ec6782801e50e8693619
+    ai_caption_sha256: f2a6e77090710188db63d874a9baf74d94388cf0ab882d06a31bf8d4d22070ab
     description_ai: |
-      This video explores the history of Bletchley Park, a secret facility during World War II where pioneers like Alan Turing and Gordon Welchman worked to break German encryption machines, leading to the development of early computing technologies. The film highlights the collaboration between mathematicians, engineers, and cryptographers, and the impact of their work on the course of the war and the evolution of computer science.
+      This video explores the historical significance of Bletchley Park during World War II, focusing on its role in breaking the German Enigma code and the development of early computing technologies. It highlights the collaboration between mathematicians, engineers, and cryptanalysts, and the impact of Bletchley Park on the evolution of computer science.
   01-Dawn/030-BB-01-02-Bletchley-TTY33.mp4:
     logical_key: 01_Dawn_030_BB_01_02_Bletchley_TTY33
     youtube_id: h0-yRBB-Xrs
@@ -271,7 +271,7 @@ entries:
     title: 'IEEE: Monash Museum of Computing History (6:36)'
     title_ai: 'IH 01 035 Understanding Technology Through History (6:36)'
     tags: ihts, ihts-lecture
-    tags_ai: interface design, computer history, technological evolution, early computing, museum artifacts, historical context, operating systems, educational technology, slide rules, computing history, ihts, ihts-lecture
+    tags_ai: interface design, computing history, technological evolution, museum artifacts, computer architecture, operating systems, historical technology, educational technology, slide wheel, digital stored program computer, ihts, ihts-lecture
     size: 522070992
     sha256: 1c397f95b54e1fe2c36abe3c6f51cc4d1bc6f86b2c820b861fa0d6ebeac0eece
     duration: 396
@@ -284,9 +284,9 @@ entries:
     whisper_caption_sha256: e5fb785433efafaab8b70242ef16657d27d5a207c8b2debcdfa3d037c10bc6a9
     ollama_caption_sha256: e5fb785433efafaab8b70242ef16657d27d5a207c8b2debcdfa3d037c10bc6a9
     ollama_whisper_sha256: e5fb785433efafaab8b70242ef16657d27d5a207c8b2debcdfa3d037c10bc6a9
-    ai_caption_sha256: e62a3f8099e25b73f3130f3d86aaea70c49d20bbd7eab7645ce618375fb5f6b0
+    ai_caption_sha256: 48b61ec12d6631b256d5d053f80925e6dc37c83c0110764097e25e0bc9219835
     description_ai: |
-      This video explores how understanding the history of technology can broaden students' perspectives on computing and IT. It highlights the evolution of interfaces, early computer systems, and the importance of physical artifacts in teaching technology history. The lesson emphasizes the value of historical context in avoiding the pitfalls of rapid technological obsolescence.
+      This video explores how understanding the history of technology helps students grasp the evolution of computing interfaces and concepts. It highlights the importance of physical artifacts in teaching the origins of computer systems, from early calculating machines to modern interfaces, and emphasizes the value of connecting technological development with societal changes.
   01-Dawn/040-BB-01-03-Bletchley-TTY33.mp4:
     logical_key: 01_Dawn_040_BB_01_03_Bletchley_TTY33
     youtube_id: d2oNNonKn8U
@@ -458,9 +458,9 @@ entries:
     logical_key: 02_Networking_132_2014_03_Lo_And_Behold_IHTS
     youtube_id: uY7dUJT7OsU
     title: 'IEEE: Len Kleinrock: The First Two Packets on the Internet (12:38)'
-    title_ai: 'IH 02 132 The Birth of the Internet: ARPANET and Early Networking (12:38)'
+    title_ai: 'IH 02 132 The Birth of the Internet: A Historical Perspective (12:38)'
     tags: ihts, ihts-lecture
-    tags_ai: ARPANET, network design, packet switching, ASCII, UCLA, Stanford Research Institute, BBN, time-sharing, resource sharing, network topology, distributed control, internet history, ihts, ihts-lecture
+    tags_ai: ARPANET, network design, packet switching, ASCII code, time-sharing, resource sharing, network topology, two-connected topology, IMP, BBN, UCLA, SRI, internet history, ihts, ihts-lecture
     size: 959531583
     sha256: 54173e0f1084b9f1abae79d5f1120918a8f35d05250b5ccc021bc45a512db524
     duration: 758
@@ -473,16 +473,16 @@ entries:
     whisper_caption_sha256: 92f1f5c90db8222e224c8dbb741fbb69914b0ceb9543a21a1bf1446ee4f6e2c3
     ollama_caption_sha256: c34b5ff2aa4345070bb39cf27d9680dcd116b713de4c708d72adb0d9622dcb3e
     ollama_whisper_sha256: 92f1f5c90db8222e224c8dbb741fbb69914b0ceb9543a21a1bf1446ee4f6e2c3
-    ai_caption_sha256: 85af81a1014e0ae03171ed285fe0428ae2065c3e3dfe441b257651153539e400
+    ai_caption_sha256: 12abc6e8b58456b3f4cd136deff4038708a76de1f1d1d9beebaf8ce8544ae100
     description_ai: |
-      This video explores the origins of the internet, focusing on the ARPANET project. It details the historical context, technical specifications, and key figures involved in creating the first network. The video highlights the first messages sent over the network, the design challenges, and the significance of the first switch and equipment in the development of the internet.
+      This video explores the early history of the internet, focusing on the ARPANET project. It details the creation of the first network, the significance of the 'Lo and Behold' message, and the technical challenges and innovations that laid the foundation for modern internet technology.
   02-Networking/135-2013-05-Hafner-csev.m4v:
     logical_key: 02_Networking_135_2013_05_Hafner_csev
     youtube_id: pJ51RMAjLGI
     title: 'IEEE: Katie Hafner - The History of the APANET (11:32)'
-    title_ai: 'IH 02 135 The Untold Story of the Internet''s Origins (11:32)'
+    title_ai: 'IH 02 135 The Untold Story of the Internet''s Beginnings (11:32)'
     tags: ihts, ihts-lecture
-    tags_ai: ARPANET, Larry Roberts, John, email, Domain Name System, BBN, IPTO, DARPA, internet history, network development, technical history, ihts, ihts-lecture
+    tags_ai: ARPANET, Internet history, networking, email, Domain Name System, BBN, Larry Roberts, Ray Tomlinson, John Postel, AT&T, Honeywell, DARPA, ARPA, IPTO, ihts, ihts-lecture
     size: 878686945
     sha256: 33808da891bae9664da3bf2d871762aa448fbeddfdc036997c6868b3642359fe
     duration: 692
@@ -495,9 +495,9 @@ entries:
     whisper_caption_sha256: 0c26b7363cc85ef5df7b0c4a608b0a26b76b70650d6c4a3f3476fbbdd8c62a03
     ollama_caption_sha256: 0f10008bdb5d31e5f7ea754b0b16805b9820708998be842704099a4330c46308
     ollama_whisper_sha256: 0c26b7363cc85ef5df7b0c4a608b0a26b76b70650d6c4a3f3476fbbdd8c62a03
-    ai_caption_sha256: d9f8f8836fd2086dbfb05431ccc1d2a03a67c478d90e33e31a72a6ddb55a05ac
+    ai_caption_sha256: 9755d0b8ea35e2dedfc6a9b27ef11e23b628d77cf843d6831954a3f9fcdfdfd0
     description_ai: |
-      This video explores the early history of the internet, focusing on the development of ARPANET and the key figures involved. It details the challenges of researching this topic, the role of key individuals like Larry Roberts and John, and the unexpected journey of the internet's creation.
+      This video explores the origins of the internet, focusing on the early development of ARPANET and the key individuals who shaped its creation. It covers the challenges of research, the role of key organizations, and the personal stories behind the technology's rise.
   02-Networking/140-BB-02-04-TTY33-Smarr.mp4:
     logical_key: 02_Networking_140_BB_02_04_TTY33_Smarr
     youtube_id: 8v92r7BU0_4
@@ -764,6 +764,29 @@ entries:
     camtasia_end: '32:22.87'
     description_ai: |
       This video explores the origins of the World Wide Web, featuring interviews with Robert Cailliau and Tim Berners-Lee. It discusses the development of the Web at CERN, its impact on information sharing, and the challenges of making it user-friendly. The narrative also touches on the early technologies and the evolution of web browsing.
+  04-Web/265-1999-cailliau-1400.mov:
+    logical_key: 04_Web_265_1999_cailliau_1400
+    youtube_id: x2GylLq59rI
+    title: 'Internet and Web Pioneers: Robert Cailliau (9:42)'
+    title_ai: 'IH 04 265 The Birth of the World Wide Web (9:42)'
+    tags: ihts, ihts-lecture
+    tags_ai: WorldWideWeb, CERN, high energy physics, web browsers, HTML, URLs, internet, academic research, information sharing, technology development, ihts, ihts-lecture
+    size: 117600857
+    sha256: 1a0529bbceb875326aa64cc3baec730c449f5b4957104eb3729b0eff9f40398a
+    duration: 582
+    duration_text: '09:42'
+    added_at: 2026-12-29
+    container_creation: '2006-09-30T16:53:58.000000Z'
+    caption_media_size: 117600857
+    caption_at: 2026-12-29
+    caption_by: ollama
+    caption_source_sha256: 3f6b019200c98229c87fa099ae44a6d0cfb9acb135a6d7190600a619a3e5b1ab
+    whisper_caption_sha256: 3e79fccf6127dd51fb453620a600d2f0ee41ad78304e965a8fd057dd8ab29fbd
+    ollama_caption_sha256: 3f6b019200c98229c87fa099ae44a6d0cfb9acb135a6d7190600a619a3e5b1ab
+    ollama_whisper_sha256: 3e79fccf6127dd51fb453620a600d2f0ee41ad78304e965a8fd057dd8ab29fbd
+    ai_caption_sha256: 3c0cf264f00ec61f268ca7746dc5a7365c8aef025b51772b9dd044f64ef82b26
+    description_ai: |
+      Dr. Charles Severance discusses the origins of the World Wide Web, its development at CERN, and its impact on information sharing and technology. He explains how the web emerged from the need for collaborative research and how it evolved beyond academic use to become a global phenomenon.
   04-Web/270-BB-03-07-Smarr-99.mp4:
     logical_key: 04_Web_270_BB_03_07_Smarr_99
     youtube_id: null
@@ -790,13 +813,36 @@ entries:
     camtasia_end: '41:04.33'
     description_ai: |
       This video explores the history of the internet, focusing on early design choices and the development of the World Wide Web. It covers the 1990s context, the evolution of HTML, and the pivotal moment when the first web server was deployed, leading to the Web's rapid adoption.
+  04-Web/275-2006-kunz-1400.mov:
+    logical_key: 04_Web_275_2006_kunz_1400
+    youtube_id: lOgqP2yoKwc
+    title: 'Internet and Web Pioneers: Paul Kunz (5:30)'
+    title_ai: 'IH 04 275 Inventing the Web: From Mainframes to Global Access (5:30)'
+    tags: ihts, ihts-lecture
+    tags_ai: web development, database access, mainframe technology, email interface, instant messaging, web server, software development, internet history, information retrieval, computer networking, ihts, ihts-lecture
+    size: 62389039
+    sha256: 481cda309344c9e339532f4c86dcf9c837b94d260a099ce7e176428205895b15
+    duration: 330
+    duration_text: '05:30'
+    added_at: 2026-12-29
+    container_creation: '2006-11-05T19:41:21.000000Z'
+    caption_media_size: 62389039
+    caption_at: 2026-12-29
+    caption_by: ollama
+    caption_source_sha256: c86aeddbbf213c091313245c1558b4ac9bec8edf7661ff1c2509a452e542735e
+    whisper_caption_sha256: e9fdb57eabe98c9d9da665e68458932cebbf5f7bc9e1b18e91fc204d8e856e16
+    ollama_caption_sha256: c86aeddbbf213c091313245c1558b4ac9bec8edf7661ff1c2509a452e542735e
+    ollama_whisper_sha256: e9fdb57eabe98c9d9da665e68458932cebbf5f7bc9e1b18e91fc204d8e856e16
+    ai_caption_sha256: 37b3a15200623568cb0ae40b1d5de5a989300b8e8e8fd0064104c7f47ab9e7ca
+    description_ai: |
+      This video explores the early development of the World Wide Web, focusing on the challenges of accessing databases before the web. It discusses the invention of instant messaging and email interfaces to improve database access, and the pivotal moment at a 1991 workshop where the web's potential was realized. The video highlights the transition from mainframe technology to the web's widespread adoption.
   04-Web/280-BB-03-08-Smarr-99.mp4:
     logical_key: 04_Web_280_BB_03_08_Smarr_99
     youtube_id: null
     title: 'Gopher, Search, and the Road to Steve Jobs (7:41)'
     title_ai: 'IH 04 280 The Rise of the Web and Gopher (7:41)'
     tags: ihts, ihts-lecture
-    tags_ai: web history, gopher protocol, internet development, paul kunz, steve jobs, next computer, internet engineering, network standards, hypertext, internet history, ihts, ihts-lecture
+    tags_ai: web development, gopher protocol, internet history, tim berners-lee, paul kunz, next computer, internet engineering, network technology, hypertext, campus-wide information system, ihts, ihts-lecture
     size: 1991310042
     sha256: 80af5c395258c08de09319aa27eb7b95042abf3e51bc18434fe5db87d1530186
     duration: 461
@@ -809,19 +855,19 @@ entries:
     whisper_caption_sha256: 343cabe7e77ca397408c70ae11e6169efe5d1cae0599f1c97be30833c2c4b67a
     ollama_caption_sha256: 04ec9ee507af9981d5f53b128b789bc3fa41ff5e3d19cf77d340e9f2bcd89574
     ollama_whisper_sha256: 343cabe7e77ca397408c70ae11e6169efe5d1cae0599f1c97be30833c2c4b67a
-    ai_caption_sha256: 3320b148bbdbe5d2c4b69e885228256057a8f1875a25b337b304c6cb28424c4e
+    ai_caption_sha256: ee2be6b1acb021eb91db00f2bbcb5bbe275f74d3ffda1f472747d9a15277da3c
     camtasia: /Users/csev/Desktop/teach/ihts-26/cam3/BB-03-Smarr-Jobs.cmproj
     camtasia_start: '41:04.33'
     camtasia_end: '48:45.73'
     description_ai: |
-      This video explores the history of the World Wide Web and its early competitors, focusing on the development of Gopher and the role of key figures like Paul Kunz and Steve Jobs in shaping internet technology. It discusses the factors that contributed to the Web's eventual popularity and the technological limitations of the time.
+      This video explores the early development of the World Wide Web and its competition with Gopher, highlighting key figures like Paul Kunz and Tim Berners-Lee. It discusses the technological context, user adoption, and the role of Steve Jobs in shaping the internet's future.
   04-Web/285-2011-11-Insight-Steve-csev.m4v:
     logical_key: 04_Web_285_2011_11_Insight_Steve_csev
     youtube_id: ia1bi1T4FY0
     title: 'IEEE: The Second Order Effects of Steve Jobs (11:50)'
-    title_ai: 'IH 04 285 The Role of Apple and Next Technology in the Early Web Revolution (11:50)'
+    title_ai: 'IH 04 285 The Impact of Steve Jobs'' Technology on the Internet and Web (11:50)'
     tags: ihts, ihts-lecture
-    tags_ai: internet history, web development, Next workstation, Steve Jobs, World Wide Web, early web servers, Apple technology, software development, multimedia experience, ihts, ihts-lecture
+    tags_ai: NeXT, World Wide Web, Steve Jobs, web browser, internet history, CERN, HTTP, HTML, software development, network protocols, ihts, ihts-lecture
     size: 934632135
     sha256: 84da2b4a9cf90023130e68da38a6213b0547a368657527e00aaf4d3e51b7a27c
     duration: 710
@@ -834,9 +880,9 @@ entries:
     whisper_caption_sha256: db708837dfb26adc636e9906fa4be827cc455de904aae6ba49f2b785714a2fd6
     ollama_caption_sha256: 01af0d9564f7f58529fb02898ef416b46c9cfa4571351afdfaecd62dc67db7c1
     ollama_whisper_sha256: db708837dfb26adc636e9906fa4be827cc455de904aae6ba49f2b785714a2fd6
-    ai_caption_sha256: 8b8524ce04ea43ec6e4dcde110f1d877b0b65a4a6a8b83ab9e9ac9934f9ef986
+    ai_caption_sha256: 127c5194f7c14237311ed3073fff12439f6853801112530da7ce688219d0fb9b
     description_ai: |
-      This video explores how the technologies developed by Apple and Next, particularly under Steve Jobs' leadership, influenced the creation and evolution of the internet and World Wide Web. It highlights the impact of these systems on early innovators and the development of web technologies, including the role of the Next workstation in the early web software development.
+      This video explores how Steve Jobs' innovations at Apple and NeXT influenced the development of the internet and World Wide Web. It examines the role of NeXT technology in enabling early web browsers and the collaborative efforts of pioneers in shaping the web's evolution.
   05-Growth/310-BB-04-01-Mosiac-99.mp4:
     logical_key: 05_Growth_310_BB_04_01_Mosiac_99
     youtube_id: nha6lj1obHA
@@ -888,9 +934,9 @@ entries:
     logical_key: 05_Growth_320_BB_04_02_Mosiac_99
     youtube_id: M76fsYsp4u0
     title: 'The Year of the web (1994) (4:03)'
-    title_ai: 'IH 05 320 Netscape, Microsoft, and the Rise of the Web (4:03)'
+    title_ai: 'IH 05 320 The Rise and Fall of Netscape and the Birth of Firefox (4:03)'
     tags: ihts, ihts-lecture
-    tags_ai: web development, Netscape, Microsoft, JavaScript, Mozilla, Firefox, open source, TCP/IP, World Wide Web, browser competition, ihts, ihts-lecture
+    tags_ai: WorldWideWeb, Microsoft, Netscape, Mozilla, JavaScript, Firefox, TCP/IP, OpenSource, WebBrowser, InternetHistory, ihts, ihts-lecture
     size: 859932565
     sha256: 20962f90e4657804c876e4332d9a74eb84c01edf0d4af229fbeccbe545fff2cd
     duration: 243
@@ -903,12 +949,12 @@ entries:
     whisper_caption_sha256: a10224d4dce1051d978c66310151f0cf3df7bc79816c0516072ba280b8ba4928
     ollama_caption_sha256: 7d99e3e35e04e4c596833944e33f53f9ce004cb46c61c91df5c0e862ffe0b589
     ollama_whisper_sha256: a10224d4dce1051d978c66310151f0cf3df7bc79816c0516072ba280b8ba4928
-    ai_caption_sha256: 0f4b70f3c0ed0856311a5c4b661758166fa0edbec74f1466e3528ddbb381d32f
+    ai_caption_sha256: 46da24572cfc418fa21ff849f7ef0b24896eb6de8f389572012d0db8f25f7683
     camtasia: /Users/csev/Desktop/teach/ihts-26/cam3/BB-04-Mosaic-99.cmproj
     camtasia_start: '04:00.37'
     camtasia_end: '08:03.47'
     description_ai: |
-      This video explores the pivotal role of Netscape in the development of the web, its competition with Microsoft, and the eventual rise of open-source technologies like Mozilla and Firefox. It covers key events in 1994 and 1995, including the release of Mosaic, the founding of Netscape, and the impact of JavaScript on web development.
+      This video explores the history of Netscape's response to Microsoft's competition, the technological shifts in 1994, and the eventual rise of Firefox from the Mozilla Foundation. It covers key events like the release of Mosaic, the formation of the World Wide Web Consortium, and the development of JavaScript and open-source software.
   05-Growth/323-2011-12-16-Mozilla-Brendan-csev.m4v:
     logical_key: 05_Growth_323_2011_12_16_Mozilla_Brendan_csev
     youtube_id: IPxQ9kEaF8c
@@ -953,6 +999,32 @@ entries:
     ai_caption_sha256: c40a4bfb2be47b9d5385ef144c651cc64c29c680252344f8aa5d1db7f6f77b96
     description_ai: |
       This video explores the history of Netscape Navigator, the challenges faced by Mozilla.org in developing an open source browser, and the eventual success of Firefox. It highlights the tensions between corporate interests and open source principles, the role of community contributions, and the transformative impact of open source on the web.
+  05-Growth/327-BB-04-02A-Mosaic-99.mp4:
+    logical_key: 05_Growth_327_BB_04_02A_Mosaic_99
+    youtube_id: null
+    title: '327-BB-04-02A-Mosaic-99 (4:07)'
+    title_ai: 'IH 05 327 The Open Source Revolution and the Birth of the Web (4:07)'
+    tags: ihts, ihts-lecture
+    tags_ai: HTML5, JavaScript, Ajax, open source, World Wide Web Consortium, Netscape, Microsoft, Tim Berners-Lee, web standards, internet history, ihts, ihts-lecture
+    size: 434722064
+    sha256: be232ebb71301d785de87985c0e0312ac5cf4cc14b1bafb3fb24f6994ee44c2b
+    duration: 247
+    duration_text: '04:07'
+    added_at: 2026-12-29
+    container_creation: '2026-12-29T15:33:27.000000Z'
+    caption_media_size: 434722064
+    caption_at: 2026-12-29
+    caption_by: ollama
+    caption_source_sha256: 6978d9dc4489f8f2a78b7ed101b8966e4d8a913289da237b8b8a21f761d7647d
+    whisper_caption_sha256: 6978d9dc4489f8f2a78b7ed101b8966e4d8a913289da237b8b8a21f761d7647d
+    ollama_caption_sha256: 6978d9dc4489f8f2a78b7ed101b8966e4d8a913289da237b8b8a21f761d7647d
+    ollama_whisper_sha256: 6978d9dc4489f8f2a78b7ed101b8966e4d8a913289da237b8b8a21f761d7647d
+    ai_caption_sha256: 8d0db6df3d01a0933ab1ccb1a5de5f0f868b8349ed40c1bc4cc3cd037003ff39
+    camtasia: /Users/csev/Desktop/teach/ihts-26/cam3/BB-04-Mosaic-99.cmproj
+    camtasia_start: '08:11.13'
+    camtasia_end: '12:18.53'
+    description_ai: |
+      This video explores the history of the internet, focusing on the role of open-source technology and the collaborative efforts of pioneers like Brendan, Mitchell, Tim Berners-Lee, and the World Wide Web Consortium in shaping the modern web. It highlights the impact of Microsoft and Netscape on the development of web standards and the importance of open-source principles in creating a fair and accessible internet.
   05-Growth/330-BB-04-03-Mosaic-99.mp4:
     logical_key: 05_Growth_330_BB_04_03_Mosaic_99
     youtube_id: null
@@ -982,9 +1054,9 @@ entries:
     logical_key: 05_Growth_340_BB_04_04_Mosaic_99
     youtube_id: null
     title: '340-BB-04-04-Mosaic-99 (12:57)'
-    title_ai: 'IH 05 340 The Internet''s Future: Innovation, Competition, and Open Source (12:57)'
+    title_ai: 'IH 05 340 The Evolution of the Internet and Key Innovators (12:57)'
     tags: ihts, ihts-lecture
-    tags_ai: internet history, open source, web development, technology evolution, online commerce, internet security, software innovation, digital economy, web servers, open source software, ihts, ihts-lecture
+    tags_ai: internet history, open source, web development, Tim Berners-Lee, Jeff Bezos, internet infrastructure, dot-com crash, web servers, open source software, ihts, ihts-lecture
     size: 3276338282
     sha256: c3a1849f4ebd82caa68b12591cfb8a4fe44715778bd5ad9b100d49f2489d753d
     duration: 777
@@ -997,12 +1069,12 @@ entries:
     whisper_caption_sha256: 2b099a6b33e19f16eb571b644ba429b5c610e587fec1c6dde6d597777abc7082
     ollama_caption_sha256: 1fafe3389a986a4d37e5a05e18da1a3f8f352f90f7e69c19da65f0fa2f26c797
     ollama_whisper_sha256: 2b099a6b33e19f16eb571b644ba429b5c610e587fec1c6dde6d597777abc7082
-    ai_caption_sha256: 3b5d0cbd6cc7a47e3e799f693ad6ae7f22f6ff832a9ff93b0e7280f5e8c05e63
+    ai_caption_sha256: cf2ebfd1628e14b56b7dc7d13d6c9784098c165dc34f626872aea3d788b8713f
     camtasia: /Users/csev/Desktop/teach/ihts-26/cam3/BB-04-Mosaic-99.cmproj
     camtasia_start: '13:40.97'
     camtasia_end: '26:38.37'
     description_ai: |
-      This video explores the history and future of the internet, focusing on key figures like Tim Berners-Lee, Jeff Bezos, and open source advocates. It discusses the evolution of the web, the challenges of maintaining its openness, and the role of technology in shaping the digital world.
+      This video explores the history and development of the internet, focusing on key figures like Tim Berners-Lee, Jeff Bezos, and the role of open-source technology. It discusses the growth of the web, the challenges of maintaining its open nature, and the impact of early innovators on modern internet infrastructure.
   05-Growth/342-1999-Stallman-IHTS.m4v:
     logical_key: 05_Growth_342_1999_Stallman_IHTS
     youtube_id: null
@@ -1051,9 +1123,9 @@ entries:
     logical_key: 05_Growth_346_2012_11_Rasmus_csev
     youtube_id: null
     title: '346-2012-11-Rasmus-csev (7:12)'
-    title_ai: 'IH 05 346 The Birth and Evolution of PHP (7:12)'
+    title_ai: 'IH 05 346 The Birth and Growth of PHP (7:12)'
     tags: ihts, ihts-lecture
-    tags_ai: web browser, CGI scripts, open source, PHP development, software collaboration, code contribution, internet history, programming tools, software evolution, open-source community, ihts, ihts-lecture
+    tags_ai: web browser, CGI scripts, open source, PHP development, community contribution, software collaboration, internet history, programming languages, web development, software evolution, ihts, ihts-lecture
     size: 546722967
     sha256: 27ca249ea465d33694b9814075fe09c3b1e818078ed92586653e387eff27fd85
     duration: 432
@@ -1066,9 +1138,9 @@ entries:
     whisper_caption_sha256: 9d660c7ef622f2cf3622ce04bb5376c33ea5266cda81fe7f4cf5bc9fecb199b1
     ollama_caption_sha256: d1043e144b5ddb71d80c1c14272dec2027d7136f91a10e85063e972f3826c083
     ollama_whisper_sha256: 9d660c7ef622f2cf3622ce04bb5376c33ea5266cda81fe7f4cf5bc9fecb199b1
-    ai_caption_sha256: c8e3ec98b77eab6f8f12502484c82805d7b961c15e43c1bed3724976840b0de9
+    ai_caption_sha256: d4d8dcd42ecc36b26744551e8ba140d6c811bc95b61333bb10e1428ab6c5382f
     description_ai: |
-      This video explores the history of PHP, starting from the early days of the web with Mosaic in 1993, through the development of a productivity tool for programming, to the open-source community's role in its growth and evolution. It highlights the transition from a personal project to a collaborative effort, and the impact of open-source principles on PHP's development.
+      This video traces the origin of PHP, starting from the interest in the web in 1993, through the development of a productivity tool to simplify web programming, to the open-source community's role in its growth and evolution. It highlights the transition from a personal project to a collaborative effort, emphasizing the importance of community contribution and low barriers to entry.
   05-Growth/350-BB-04-05-Mosaic-99.mp4:
     logical_key: 05_Growth_350_BB_04_05_Mosaic_99
     youtube_id: null
@@ -1292,9 +1364,9 @@ entries:
     logical_key: 08_App_2013_01_Van_CCN_csev
     youtube_id: Bc-4PJPxfVQ
     title: 'IEEE: Van Jacobson - Content Centric Networking (9:37)'
-    title_ai: 'IH 08 01 Reimagining Network Infrastructure for Information-Centric Communication (9:37)'
+    title_ai: 'IH 08 01 The Evolution of Network Models and Web Infrastructure (9:37)'
     tags: ihts, ihts-lecture
-    tags_ai: information-centric, web model, TCP/IP, network infrastructure, data naming, scalability, network layer, packet level, communication model, distributed content, ihts, ihts-lecture
+    tags_ai: network model, TCP/IP, web infrastructure, information-centric, conversational model, packet distribution, scalable communication, data naming, load balancing, network scalability, ihts, ihts-lecture
     size: 731417685
     sha256: 200c80e502b9dadd1b235c50a88482378711a20ee65ff2a052e5b36d4ef69d58
     duration: 577
@@ -1307,9 +1379,9 @@ entries:
     whisper_caption_sha256: caf44a397f4d505ac57c507bc76d4e1174424b6cff1dd72e2abbf1612b6c1c2e
     ollama_caption_sha256: caf44a397f4d505ac57c507bc76d4e1174424b6cff1dd72e2abbf1612b6c1c2e
     ollama_whisper_sha256: caf44a397f4d505ac57c507bc76d4e1174424b6cff1dd72e2abbf1612b6c1c2e
-    ai_caption_sha256: f139781a8eadfd167c53fdbb087a11236f31f084e2391556a8787c80bf3871d4
+    ai_caption_sha256: 2c3fa95847e8e3c950721400a20b169c06ed327ed1e4403190e0d4d3d27116b5
     description_ai: |
-      This video explores the evolution of internet communication models, contrasting the traditional telephony-based systems with the information-centric web model. It discusses how the web's emergence changed the way data is named and accessed, leading to new challenges in network scalability and data distribution.
+      This video explores the historical development of network models, from the telephone-based systems to the web's information-centric approach. It discusses how the web's structure allows for scalable content distribution, contrasting it with the traditional conversational model of TCP/IP. The focus is on the shift from endpoint-to-endpoint communication to a model that names and distributes information across the network.
   08-App/CC-06-App.mp4:
     logical_key: 08_App_CC_06_App
     youtube_id: sPOiY5MtQqs
@@ -1585,9 +1657,9 @@ entries:
     logical_key: 11_Final_2013_07_Graduation
     youtube_id: SfQYA0JQWkA
     title: 'Graduation Ceremony with Curt Bonk (7:25)'
-    title_ai: 'IH 11 01 Graduation and Course Principles (7:25)'
+    title_ai: 'IH 11 01 Graduation Principles in Online Learning (7:25)'
     tags: ihts, ihts-lecture
-    tags_ai: passion, persistence, purpose, playfulness, choice, commitment, connections, completion, ihts, ihts-lecture
+    tags_ai: MOOC, graduation, online learning, passion, purpose, persistence, playfulness, choice, commitment, connections, completion, ihts, ihts-lecture
     size: 138866710
     sha256: 787fe2234e947ef1cd407c696389ad8eeeec19c3ab8ef50cd56c63d70c3cd4a7
     duration: 445
@@ -1600,9 +1672,9 @@ entries:
     whisper_caption_sha256: 386240a295a1eb7fe433ce6c56174fb3eff59def84dfe2d33d392b5f49e00d0b
     ollama_caption_sha256: 386240a295a1eb7fe433ce6c56174fb3eff59def84dfe2d33d392b5f49e00d0b
     ollama_whisper_sha256: 386240a295a1eb7fe433ce6c56174fb3eff59def84dfe2d33d392b5f49e00d0b
-    ai_caption_sha256: 25d9a57b59fa6bb33e76f9fa0581dfac0d341d4307aa05048138445e8e52872c
+    ai_caption_sha256: a866d1c3a84933324fb2cd5719142468c55a1e8d0d23cdbe74a0947527c8999a
     description_ai: |
-      Dr. Chuck Severance, instructor of the Internet History, Technology, and Security course, addresses graduates, highlighting the four P words (passion, persistence, purpose, playfulness) and four C words (choice, commitment, connections, completion) as key principles for success in online learning and life.
+      This video covers the graduation ceremony for an MOOC, highlighting key principles such as passion, purpose, persistence, and playfulness, along with choice, commitment, connections, and completion. The instructor, Dr. Chuck Severance, emphasizes the importance of these principles in online learning and personal development.
   90-Extras/024-2017-02-26-Bletchley-Reunion-3400-1080.mp4:
     logical_key: 90_Extras_024_2017_02_26_Bletchley_Reunion_3400_1080
     youtube_id: null
