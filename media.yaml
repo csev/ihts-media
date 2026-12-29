@@ -33,6 +33,9 @@ entries:
     ollama_caption_sha256: 3d2c57e23e45c6f4814d4e496c670457374c8e0e53b969d53754a456b81a367d
     ollama_whisper_sha256: 3d2c57e23e45c6f4814d4e496c670457374c8e0e53b969d53754a456b81a367d
     ai_caption_sha256: 5e1f367fb21293f75e3644b0a224433a5600a0ddc580eb6e99ce78e708cea94f
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/005-2026-05-02-Promo-Udemy-2026-12-29.m4v
     description_ai: |
       This video introduces the Internet History, Technology, and Security course, offering an overview of the instructor's 30-year journey in understanding and teaching the development of the Internet. It highlights the course's focus on the historical context of technology, shaped by human decisions and constraints, and begins with the topic of codebreaking at Bletchley Park.
   00-Intro/010-2026-05-02-Udemy-Intro.m4v:
@@ -56,6 +59,9 @@ entries:
     ollama_caption_sha256: d8a311df226c8c406aa884714c1a3b6dd107f7be7057e72b2fee6368ba60bf2d
     ollama_whisper_sha256: d8a311df226c8c406aa884714c1a3b6dd107f7be7057e72b2fee6368ba60bf2d
     ai_caption_sha256: 183a983691821b04ae0aa1736a2f680c3c876fcbb745ab315f84d6cfb9a2d1e2
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/010-2026-05-02-Udemy-Intro-2026-12-29.m4v
     description_ai: |
       Dr. Charles Severance discusses his long-standing interest in the internet's history, technology, and security. He shares his journey from the mid-90s to the present, highlighting his work in educational technology, streaming lectures, and creating an oral history of the internet. The course offers a break from programming to explore the historical and technical foundations of the internet.
   00-Intro/2021-11-28-New-Intro.m4v:
@@ -102,6 +108,9 @@ entries:
     ollama_caption_sha256: 769dcd330a900aa23832dd1a889f3e4e560bdb179a04ba138fc2313239ecef50
     ollama_whisper_sha256: 769dcd330a900aa23832dd1a889f3e4e560bdb179a04ba138fc2313239ecef50
     ai_caption_sha256: 638c1fee2faa9b93a1a040bb19a99edd20c42d190755ef909a571a59ef646024
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/2026-05-07-Udemy-TecSec-Book-2026-12-29.m4v
     description_ai: |
       The instructor discusses a book titled 'Introduction to Networking. How the Internet Works' that complements the Udemy course. The book is available in print and online, translated into multiple languages, and features sketch note-style illustrations without text. It covers key networking concepts and is accompanied by a speech-to-text audiobook. Resources for the book and podcast are provided for students.
   00-Intro/2026-05-07-Udemy-TecSec-Promo-NoBook.m4v:
@@ -124,6 +133,9 @@ entries:
     ollama_caption_sha256: 7157be69cc4b0ccc6bd60cdc32f5fd7c2b27888e87215177bbad9705a4344bbe
     ollama_whisper_sha256: 7157be69cc4b0ccc6bd60cdc32f5fd7c2b27888e87215177bbad9705a4344bbe
     ai_caption_sha256: dfe120d73d6428cc06a55d542d8c7c4147d1548025182de1a9fa2388e616b265
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/2026-05-07-Udemy-TecSec-Promo-NoBook-2026-12-29.m4v
     description_ai: |
       This course explores the foundational aspects of the Internet, focusing on its history, technological architecture, and security principles. It emphasizes understanding the broader context of software development, including networks, protocols, and the human impact of technology, without requiring advanced math or programming skills.
   00-Intro/2026-05-07-Udemy-TecSec-Wrap.m4v:
@@ -146,6 +158,9 @@ entries:
     ollama_caption_sha256: 80f9feb46519da4ddeb8c105644d024317e7f5100f37b82751724bdb3f7f241d
     ollama_whisper_sha256: 80f9feb46519da4ddeb8c105644d024317e7f5100f37b82751724bdb3f7f241d
     ai_caption_sha256: 5eb0b43b4cb75630932b5c1ad581d4ceb2cc5c5fb884e8b08038d49eae62ed9f
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/2026-05-07-Udemy-TecSec-Wrap-2026-12-29.m4v
     description_ai: |
       This course concludes with a reflection on the collaborative efforts and enduring principles that have shaped the internet over decades, emphasizing the importance of understanding networking for various technological roles and the broader context of digital systems.
   00-Intro/2026-05-08-Udemy-PKI-Intro.m4v:
@@ -168,6 +183,9 @@ entries:
     ollama_caption_sha256: 84ac734c9df95f4bb3950c0ba7442eee2187e03ce45b20d2e4c115e5a356dcd9
     ollama_whisper_sha256: 84ac734c9df95f4bb3950c0ba7442eee2187e03ce45b20d2e4c115e5a356dcd9
     ai_caption_sha256: 49290b3fdf0f09c2a8eb4d7fc20141e13de66ecaaf060b3344f741ea48ff2afa
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/2026-05-08-Udemy-PKI-Intro-2026-12-29.m4v
     description_ai: |
       This video explores the development of the Diffie-Hellman-Merkle key exchange protocol, highlighting how the initial idea was considered radical and complex. The collaborative effort among three researchers helped refine the concept, leading to its implementation and widespread use in secure communications.
   00-Intro/900-2026-05-02-Wrap.m4v:
@@ -190,6 +208,9 @@ entries:
     ollama_caption_sha256: 4220811be12fac6e836accb3456ea70e75df4b98a773ad9af2facecb53923b63
     ollama_whisper_sha256: 4220811be12fac6e836accb3456ea70e75df4b98a773ad9af2facecb53923b63
     ai_caption_sha256: d5d1c91ba9e15616f10e6a6683c14964fbd95a8ce993b4092a85bb7b878c594e
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 00-Intro/900-2026-05-02-Wrap-2026-12-29.m4v
     description_ai: |
       This course explores the history, technology, and security of the Internet, tracing its development from early research to its current state. It covers key concepts like ARPANET, packet switching, NSFNET, and the invention of the web, emphasizing the role of human choices and collaboration in shaping the Internet.
   01-Dawn/020-BB-01-01-Bletchley-TTY33.mp4:
@@ -332,6 +353,9 @@ entries:
     ollama_caption_sha256: 66abb79963bb9052a1174f819d0b93e8d78be29ae796e524668b1db846eb6f09
     ollama_whisper_sha256: 66abb79963bb9052a1174f819d0b93e8d78be29ae796e524668b1db846eb6f09
     ai_caption_sha256: 1b0057a2712a620f97f8f787388e67e33b64a9a268d160acfbffceccdc154ee0
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 01-Dawn/2012-03-Monash-IEEE-2026-12-29.mov
     description_ai: |
       This video explores how understanding the historical development of technology enhances students' comprehension of modern computing concepts. It highlights the importance of examining early computing tools, from punch cards to early computers, to appreciate the evolution of interface design, operating systems, and programming methods. The video emphasizes the value of physical artifacts in teaching and the risks of forgetting technological history.
   01-Dawn/2012-06-Bletchley-IEEE.mov:
@@ -355,6 +379,9 @@ entries:
     ollama_failed_reason: model returned the wrong number of captions
     ollama_failed_whisper_sha256: 99b95d7ccbe11578deed6affab75688f62c9160c02ad4f6c7d988505596a6091
     ai_caption_sha256: 9dca26a84aad815e5acfc8fd263fa003914616a9547825e542ce7bfb02ad2e88
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 01-Dawn/2012-06-Bletchley-IEEE-2026-12-29.mov
     description_ai: |
       This video explores the history of Bletchley Park, the secret center where Alan Turing and other pioneers broke the Enigma machine during WWII. It highlights the collaborative efforts of mathematicians, engineers, and cryptographers to develop early computing technologies that influenced the field of computer science and cryptography.
   02-Networking/110-BB-02-01-TTY-Bitnet.mp4:
@@ -568,6 +595,9 @@ entries:
     ollama_caption_sha256: b0b48e447b4260d24ce0bfbaff946abdf01820b13c9bdfcabe099c5ee4bdf42d
     ollama_whisper_sha256: bf851c6daffe369f1a698d2f05c3bf82ae9c91243a770e89a2bdb1d551134672
     ai_caption_sha256: ba98f85c75a9a8146273203cbde60aa5cb0c1df0319d39de882c1233aa5f5acb
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 03-Internet/2013-04-Smarr-IEEE-2026-12-29.mov
     description_ai: |
       This video explores the pioneering work of NCSA in developing critical internet technologies like Telnet and the World Wide Web, highlighting how these innovations broadened access to computing and shaped the modern internet's culture and infrastructure.
   03-Internet/210-BB-03-01-Smarr-99.mp4:
@@ -1694,6 +1724,9 @@ entries:
     ollama_caption_sha256: 678755be9882564f57762653dc2b523190d7b520441cad23285fe1f9d8b1dc01
     ollama_whisper_sha256: 0bebf2989afd47fb3e1db729d440adae83816643a467f8bc4051ec0402e0ce75
     ai_caption_sha256: 28127ed6298b723a8c05f1d5f1e97684d66f6bd0dccfb3849fc66ad54511bd5a
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/024-2017-02-26-Bletchley-Reunion-3400-1080-2026-12-29.mp4
     description_ai: |
       This video captures a class reunion at Bletchley Park where students and mentors share their experiences with Dr. Chuck's courses, highlighting their progress in Python, internet history, and technology. Participants from around the world discuss their journeys, challenges, and successes in the courses.
   90-Extras/045-2012-07-Office-NY-1400.mov:
@@ -1715,6 +1748,9 @@ entries:
     ollama_caption_sha256: f5bf0fa2b35162998c6261c1fc35e52694312a9de44630dc39605986da7bcf1d
     ollama_whisper_sha256: f5bf0fa2b35162998c6261c1fc35e52694312a9de44630dc39605986da7bcf1d
     ai_caption_sha256: 1b89f451d9374b9bc118cfcd54bb64a5e704bbb464a9e4b9d96fc122c6a5c77c
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/045-2012-07-Office-NY-1400-2026-12-29.mov
     description_ai: |
       Dr. Chuck Severance hosts a live Coursera office hours session in New York City, welcoming participants and discussing the future of online education.
   90-Extras/117-2012-10-27-Barcelona-01-1080.mp4:
@@ -1736,6 +1772,9 @@ entries:
     ollama_caption_sha256: 92b8e6d9b28404cd7257d9717cfd0dc337c5b691402d85648dc0d3d50e02b941
     ollama_whisper_sha256: 48f203c612ff9c336abbc66400cd0caa410b987d1583fef7a1c62db5f45436d4
     ai_caption_sha256: 408870904399efe20938d95936db64c2d706dc57fcd62e4f1735af94df1450e0
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/117-2012-10-27-Barcelona-01-1080-2026-12-29.mp4
     description_ai: |
       The video introduces the Internet History, Technology and Security course, featuring students and Dr. Chuck Severance. It highlights the welcoming atmosphere and enthusiasm of the participants.
   90-Extras/145-2012-11-12-Amsterdam-IHTS-1080.mp4:
@@ -1757,6 +1796,9 @@ entries:
     ollama_caption_sha256: 6e583cd2ad74dd16833d796ef4c9bfd49f9f096d0df69de4a0aed1e4a11f4aea
     ollama_whisper_sha256: 6e583cd2ad74dd16833d796ef4c9bfd49f9f096d0df69de4a0aed1e4a11f4aea
     ai_caption_sha256: 5379266c8d825124e656f49ffce7796311444a1cbe5f4385d9c361afaebd2f51
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/145-2012-11-12-Amsterdam-IHTS-1080-2026-12-29.mp4
     description_ai: |
       In this video, Dr. Chuck hosts an Office Hours session in Amsterdam, where students share their backgrounds, interests, and insights about the Internet History, Technology, and Security course. Participants discuss their motivations for enrolling, what they hope to learn, and suggestions for improving the course content.
   90-Extras/227-2017-05-11-Capetown-3400-1080.mp4:
@@ -1778,6 +1820,9 @@ entries:
     ollama_caption_sha256: 1aef4a87fa77a7946adb5b632d3d0b2681eb4ec302e0d09cb7cab7b61d352ec1
     ollama_whisper_sha256: 1aef4a87fa77a7946adb5b632d3d0b2681eb4ec302e0d09cb7cab7b61d352ec1
     ai_caption_sha256: 9f4d6f3b08a791f653c8881ba4e0849850b8e3f9c11d4a0cfe7371f97b73e1d1
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/227-2017-05-11-Capetown-3400-1080-2026-12-29.mp4
     description_ai: |
       This video captures the opening of an office hours session for the Internet History, Technology, and Security course, featuring student introductions, course impacts, and a glimpse into the course's community and topics.
   90-Extras/288-2014-05-office-NYC-1080.mp4:
@@ -1799,5 +1844,8 @@ entries:
     ollama_caption_sha256: 0d8e66ef228240f5df0269e94d3d20c30c01a09aa70175a43bb6f2e69d71b992
     ollama_whisper_sha256: 0d8e66ef228240f5df0269e94d3d20c30c01a09aa70175a43bb6f2e69d71b992
     ai_caption_sha256: fb3883527fb4576886f422fbb34d8b1217831544efe53da3f87f864fa13a09d7
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 90-Extras/288-2014-05-office-NYC-1080-2026-12-29.mp4
     description_ai: |
       Dr. Chuck welcomes students to the first session of his Coursera course, introducing the class and highlighting the diverse group of participants. The video includes greetings from students from various countries and backgrounds, with some sharing their experiences and goals with the course.
