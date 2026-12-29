@@ -1,0 +1,681 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.580
+(upbeat music)
+
+00:00:30.800 --> 00:00:32.520
+- Hi, Charles Severance here.
+
+00:00:32.520 --> 00:00:34.400
+I'm at CERN in Geneva, Switzerland,
+
+00:00:34.400 --> 00:00:38.000
+one of the world's preeminent
+high energy physics facilities.
+
+00:00:38.000 --> 00:00:40.240
+We were lucky enough to
+talk to Robert Cailliau,
+
+00:00:40.240 --> 00:00:43.040
+one of the co-founders
+of the World Wide Web.
+
+00:00:43.040 --> 00:00:44.800
+- The big collaborations at CERN,
+
+00:00:44.800 --> 00:00:47.880
+and Steven here is a
+member of one of them,
+
+00:00:47.880 --> 00:00:51.980
+have people spread
+all over the world
+
+00:00:51.980 --> 00:00:54.480
+and use CERN as the infrastructure
+to do the experiments.
+
+00:00:54.480 --> 00:00:58.740
+And so obviously the whole
+of high energy physics
+
+00:00:58.740 --> 00:01:01.640
+has been this sort of
+miniature information society
+
+00:01:01.640 --> 00:01:05.200
+since way back when,
+as soon as there were networks,
+
+00:01:05.200 --> 00:01:09.040
+essentially,
+and so because we have this need
+
+00:01:09.040 --> 00:01:12.320
+for spreading documentation around,
+
+00:01:12.320 --> 00:01:14.720
+we built these things like
+centralized databases.
+
+00:01:14.720 --> 00:01:17.960
+There was CERN doc, you know,
+you could use it, but whatever.
+
+00:01:17.960 --> 00:01:22.460
+We had a, well,
+we still have a large database
+
+00:01:22.460 --> 00:01:27.460
+of high energy physics
+articles kept by Stanford,
+
+00:01:27.480 --> 00:01:29.520
+and you could get
+at it before the web
+
+00:01:29.520 --> 00:01:32.200
+by knowing exactly what
+computer to log into
+
+00:01:32.200 --> 00:01:34.200
+over the network,
+blah, blah, blah, blah.
+
+00:01:34.200 --> 00:01:37.440
+When the web came,
+all that necessity
+
+00:01:37.440 --> 00:01:39.920
+of knowing which computer to go to,
+
+00:01:39.920 --> 00:01:43.080
+what to say to that computer,
+and so forth, just disappeared.
+
+00:01:43.080 --> 00:01:45.480
+You know, people put up
+these pages with their links,
+
+00:01:45.480 --> 00:01:47.820
+and you could just follow
+links and get to places
+
+00:01:47.820 --> 00:01:50.200
+where you wanted to be
+and find everything.
+
+00:01:50.200 --> 00:01:52.200
+And it was also all
+in the same format,
+
+00:01:52.200 --> 00:01:54.800
+so that was very important,
+too, that we broke
+
+00:01:54.800 --> 00:01:58.760
+this proprietary commercial
+system of vertical markets,
+
+00:01:58.760 --> 00:02:01.760
+which don't let you get at anything,
+
+00:02:01.760 --> 00:02:04.520
+except if you stay with
+this particular company
+
+00:02:04.520 --> 00:02:05.520
+or with that particular company.
+
+00:02:05.520 --> 00:02:08.720
+So that horizontal split,
+that cut that we made
+
+00:02:08.720 --> 00:02:13.440
+between the browsers on top
+and the databases at the bottom
+
+00:02:13.440 --> 00:02:17.040
+was, I think,
+essential to make it useful for us,
+
+00:02:17.040 --> 00:02:20.040
+but also to make it
+useful for everybody else.
+
+00:02:20.040 --> 00:02:24.280
+And so that was what it
+was like in the beginning,
+
+00:02:24.280 --> 00:02:29.000
+and Tim and I, we did this all on this Next machine here
+
+00:02:29.000 --> 00:02:32.240
+in about 1990.
+
+00:02:32.240 --> 00:02:35.040
+So the first server
+was up about 1990.
+
+00:02:35.040 --> 00:02:37.920
+The first, end of 1990.
+
+00:02:37.920 --> 00:02:41.800
+The first server in
+the United States
+
+00:02:41.800 --> 00:02:45.240
+came up about a year
+later at Stanford
+
+00:02:45.240 --> 00:02:48.480
+because of that database that
+I was talking about before.
+
+00:02:48.480 --> 00:02:50.440
+- You and Tim feel like
+this was the big one,
+
+00:02:50.440 --> 00:02:52.920
+or it was just a business issue?
+
+00:02:52.920 --> 00:02:57.560
+- Well, in a sense,
+of course, as I always say,
+
+00:02:57.560 --> 00:03:00.000
+we called it World Wide Web in 1990,
+
+00:03:00.000 --> 00:03:03.320
+and Tim had, in fact,
+a name like that just before that.
+
+00:03:03.320 --> 00:03:07.280
+So there was, in fact,
+no way of building it smaller
+
+00:03:07.280 --> 00:03:08.720
+than the internet already was,
+
+00:03:08.720 --> 00:03:10.200
+and the internet was everywhere.
+
+00:03:10.200 --> 00:03:12.320
+So there was no way we
+could build it smaller.
+
+00:03:12.320 --> 00:03:16.120
+But the thing that we
+probably did not expect
+
+00:03:16.120 --> 00:03:20.600
+or did not aim for,
+definitely, in the beginning,
+
+00:03:20.600 --> 00:03:25.600
+at least, was to have
+this be useful outside
+
+00:03:25.600 --> 00:03:28.200
+the community of academics
+and internet people
+
+00:03:28.200 --> 00:03:29.720
+that existed then.
+
+00:03:29.720 --> 00:03:33.200
+See, the internet came
+outside the academic world
+
+00:03:33.200 --> 00:03:38.200
+only, what, after,
+I would say also after '94, right?
+
+00:03:38.200 --> 00:03:42.000
+- '94 was roughly when I think
+of the beginning of the--
+
+00:03:42.000 --> 00:03:45.760
+- Yeah, '94 is what I
+call the year of the web.
+
+00:03:45.760 --> 00:03:47.080
+It's when we had the
+first conferences
+
+00:03:47.080 --> 00:03:50.720
+where when Mosaic got
+off the ground, really,
+
+00:03:50.720 --> 00:03:53.960
+and when commerce
+started to notice it,
+
+00:03:53.960 --> 00:03:56.480
+and companies began to be foreign,
+and so on and so forth,
+
+00:03:56.480 --> 00:03:58.640
+exclusively with that in mind.
+
+00:03:58.640 --> 00:04:01.240
+And that was only then, before that,
+
+00:04:01.240 --> 00:04:03.240
+it was mainly universities
+and academics.
+
+00:04:03.240 --> 00:04:07.520
+Gopher was simpler,
+and easier to install,
+
+00:04:07.520 --> 00:04:09.320
+and easier to populate.
+
+00:04:09.320 --> 00:04:13.480
+And that explained its
+easier success for a while,
+
+00:04:13.480 --> 00:04:16.400
+because both took off
+at about the same time.
+
+00:04:17.840 --> 00:04:19.400
+Because the web was
+somewhat more difficult,
+
+00:04:19.400 --> 00:04:20.960
+it took somewhat longer.
+
+00:04:20.960 --> 00:04:23.040
+But Gopher became also integrated
+
+00:04:23.040 --> 00:04:25.480
+in the web browsers
+almost instantaneously.
+
+00:04:25.480 --> 00:04:29.880
+And so, after that,
+after a short while,
+
+00:04:29.880 --> 00:04:31.120
+you saw what you
+could do with the web,
+
+00:04:31.120 --> 00:04:33.520
+and what you could do with Gopher,
+you went to the web.
+
+00:04:33.520 --> 00:04:36.400
+But it was easy,
+much easier to install Gopher.
+
+00:04:36.400 --> 00:04:40.560
+This is a very,
+which is why it had a sort of bump
+
+00:04:40.560 --> 00:04:44.480
+where it went ahead of
+the web for a while.
+
+00:04:46.600 --> 00:04:47.720
+The same is true of Mosaic.
+
+00:04:47.720 --> 00:04:52.240
+Mosaic was just no good,
+but easier to install, right?
+
+00:04:52.240 --> 00:04:55.400
+And so it went ahead of
+what we were trying to do.
+
+00:04:55.400 --> 00:04:57.080
+I mean, we were completely killed
+
+00:04:57.080 --> 00:04:58.880
+in the browser environment,
+
+00:04:58.880 --> 00:05:01.640
+because what we tried
+to do with our browsers
+
+00:05:01.640 --> 00:05:05.200
+was more difficult than what
+Mosaic was trying to do.
+
+00:05:05.200 --> 00:05:10.200
+And so this proved that a better
+thing sometimes gets killed,
+
+00:05:10.200 --> 00:05:14.240
+or takes much,
+much longer to come up,
+
+00:05:14.240 --> 00:05:16.840
+because the easier thing,
+
+00:05:16.840 --> 00:05:21.000
+so like a virus,
+outgrows the other one.
+
+00:05:21.000 --> 00:05:23.640
+I think the real problem was that
+
+00:05:23.640 --> 00:05:29.760
+this development system is so
+much better than anything else,
+
+00:05:29.760 --> 00:05:34.000
+that porting what we had
+here to any other platform
+
+00:05:34.000 --> 00:05:35.880
+took a lot of magnitude more time.
+
+00:05:35.880 --> 00:05:41.280
+For example,
+every time you clicked here,
+
+00:05:41.280 --> 00:05:42.840
+you had another window.
+
+00:05:42.840 --> 00:05:44.440
+Every time you clicked on a diagram,
+
+00:05:44.440 --> 00:05:46.520
+you had a diagram in another window.
+
+00:05:46.520 --> 00:05:48.440
+When you clicked on a map,
+
+00:05:48.440 --> 00:05:50.960
+you got the map in
+postscript, scalable,
+
+00:05:50.960 --> 00:05:52.800
+perfectly printable,
+and so on and so forth.
+
+00:05:52.800 --> 00:05:55.760
+You tried to port that to
+another system, you got berserk.
+
+00:05:55.760 --> 00:05:57.840
+And this is the
+reason why, in Mosaic,
+
+00:05:57.840 --> 00:06:00.040
+you had only one window,
+and every time you clicked,
+
+00:06:00.040 --> 00:06:01.640
+you replaced the content
+of that one window,
+
+00:06:01.640 --> 00:06:03.280
+which was not what we wanted.
+
+00:06:03.280 --> 00:06:05.680
+Every time you see a page,
+you got the images in line,
+
+00:06:05.680 --> 00:06:07.000
+so you scrolled, they're all gone,
+
+00:06:07.000 --> 00:06:08.600
+and so this was all
+not what we wanted.
+
+00:06:08.600 --> 00:06:10.760
+It's horribly
+complicated for the user,
+
+00:06:10.760 --> 00:06:12.240
+and it's not efficient.
+
+00:06:12.240 --> 00:06:15.600
+But it was the easiest way to do it on the Next system.
+
+00:06:15.600 --> 00:06:18.640
+And so, you know, there you go.
+
+00:06:18.640 --> 00:06:21.880
+So that thing spreads,
+and if you want to make,
+
+00:06:21.880 --> 00:06:23.760
+and you know,
+there's a big difference
+
+00:06:23.760 --> 00:06:26.000
+between making an
+editor and something
+
+00:06:26.000 --> 00:06:28.600
+that just puts up a page and
+you can't do anything with it.
+
+00:06:28.600 --> 00:06:33.600
+So our system from 1990
+was also the editor.
+
+00:06:33.600 --> 00:06:37.960
+I mean, I started,
+it's only after Next stopped
+
+00:06:37.960 --> 00:06:41.000
+making hardware,
+and I had to go back
+
+00:06:41.000 --> 00:06:46.000
+from a Next to a Macintosh,
+that I had to learn HTML, right?
+
+00:06:46.000 --> 00:06:49.560
+I mean, before, we produced all
+the documentation and stuff,
+
+00:06:49.560 --> 00:06:54.560
+but we never saw any HTML,
+we never saw any URLs, right?
+
+00:06:54.560 --> 00:06:59.480
+Because you linked by saying,
+link this to that,
+
+00:06:59.480 --> 00:07:01.720
+not by typing in a URL.
+
+00:07:01.720 --> 00:07:04.320
+There was a special
+window you could call up
+
+00:07:04.320 --> 00:07:07.200
+in which you could type
+a URL if you needed to,
+
+00:07:07.200 --> 00:07:08.480
+but it wasn't the usual thing.
+
+00:07:08.480 --> 00:07:09.840
+I mean, there's this
+navigation panel,
+
+00:07:09.840 --> 00:07:11.600
+which says HTTP, dah, dah, dah, dah.
+
+00:07:11.600 --> 00:07:13.200
+I learned all that.
+
+00:07:13.200 --> 00:07:15.960
+The hard way afterwards
+that you had to use that
+
+00:07:15.960 --> 00:07:18.480
+because you've lost
+that system, right?
+
+00:07:18.480 --> 00:07:20.720
+- The interesting thing,
+though, is that I,
+
+00:07:20.720 --> 00:07:22.760
+see, I find HTML a
+glorious language.
+
+00:07:22.760 --> 00:07:25.960
+Now, I'm not the average user,
+but I like to write it.
+
+00:07:25.960 --> 00:07:28.720
+I mean, I enjoy it almost
+as a word processing.
+
+00:07:28.720 --> 00:07:30.600
+It's like tech, it's like tech.
+
+00:07:30.600 --> 00:07:32.960
+- Yeah, right, right,
+it's exactly as bad as tech.
+
+00:07:32.960 --> 00:07:35.560
+That's exactly what it is,
+it's exactly as bad as tech.
+
+00:07:35.560 --> 00:07:38.560
+And can you imagine, I mean,
+the headings have levels
+
+00:07:38.560 --> 00:07:39.920
+which are absolute.
+
+00:07:39.920 --> 00:07:41.880
+- True, you need a plus.
+
+00:07:41.880 --> 00:07:44.160
+- What, I mean, come on.
+
+00:07:44.160 --> 00:07:45.960
+HTML was, we just didn't have,
+
+00:07:45.960 --> 00:07:48.600
+must realize that we were never
+more than four people here,
+
+00:07:48.600 --> 00:07:51.040
+Tim and myself and a
+student each, okay?
+
+00:07:51.040 --> 00:07:55.360
+So things like putting
+in serious effort
+
+00:07:55.360 --> 00:08:00.360
+into thinking about HTML
+was a low priority business.
+
+00:08:00.360 --> 00:08:03.400
+And then, of course, by the time it,
+
+00:08:03.400 --> 00:08:05.800
+there was time to do that,
+
+00:08:05.800 --> 00:08:08.600
+it had spread beyond repair, right?
+
+00:08:08.600 --> 00:08:11.800
+- That's sort of like Unix, right?
+- Right, but of course we have--
+
+00:08:11.800 --> 00:08:13.800
+- It seems like a virus.
+
+00:08:13.800 --> 00:08:18.800
+- Yeah, in a sense,
+we have XML coming now, fortunately,
+
+00:08:18.800 --> 00:08:21.720
+so that'll help.
+
+00:08:21.720 --> 00:08:23.760
+This machine here, it's,
+
+00:08:23.760 --> 00:08:27.440
+well, it's more than
+10 years old now.
+
+00:08:27.440 --> 00:08:33.360
+It's got, it runs Unix,
+
+00:08:33.360 --> 00:08:37.160
+but it has Unix with a
+nice visual interface.
+
+00:08:37.160 --> 00:08:38.640
+It had some other interesting things
+
+00:08:38.640 --> 00:08:42.920
+which permitted us to do
+the development of the web
+
+00:08:42.920 --> 00:08:46.080
+in such a small time,
+such a short time,
+
+00:08:46.080 --> 00:08:49.200
+and that was, it had a completely,
+
+00:08:49.200 --> 00:08:52.120
+or it has a completely
+object-oriented development system
+
+00:08:52.120 --> 00:08:55.720
+in which there is already
+supplied as part of the library
+
+00:08:55.720 --> 00:08:57.160
+an editable text object,
+
+00:08:57.160 --> 00:08:59.760
+and that was what Tim used
+to make the first browser.
+
+00:09:01.040 --> 00:09:04.040
+And this was all nice because
+it got us there very quickly,
+
+00:09:04.040 --> 00:09:06.240
+and then we realized that, you know,
+
+00:09:06.240 --> 00:09:10.640
+somehow the real world uses
+these horrible machines,
+
+00:09:10.640 --> 00:09:13.240
+and, you know, porting it from here
+
+00:09:13.240 --> 00:09:15.680
+to make it available on
+these horrible machines,
+
+00:09:15.680 --> 00:09:19.520
+in the same elegant way is
+an enormous amount of work.
+
+00:09:19.520 --> 00:09:22.480
+But halfway through '93, I think,
+
+00:09:22.480 --> 00:09:26.600
+we made the last effort
+in outputting browsers
+
+00:09:26.600 --> 00:09:29.560
+that were also geared
+to becoming editors,
+
+00:09:29.560 --> 00:09:32.800
+but then there was just no hope.
+
+00:09:32.800 --> 00:09:35.380
+(upbeat music)

@@ -1,0 +1,315 @@
+1
+00:00:00,000 --> 00:00:06,220
+So that was a series of action-packed
+videos. Brendan and Mitchell have
+
+2
+00:00:06,220 --> 00:00:12,870
+done a great deal and if you look
+at the current HTML5, JavaScript,
+
+3
+00:00:12,870 --> 00:00:16,400
+really some of the work that
+Brendan and Mitchell have done have
+
+4
+00:00:16,400 --> 00:00:20,380
+created this new world that we
+live in right now with these highly
+
+5
+00:00:20,380 --> 00:00:21,000
+interactive applications.
+
+6
+00:00:21,000 --> 00:00:25,746
+JavaScript, Ajax, it can really
+all trace its moments back, its
+
+7
+00:00:25,746 --> 00:00:26,500
+creational
+
+8
+00:00:26,500 --> 00:00:31,430
+moments back to these folks who a)
+created the clever technology and b)
+
+9
+00:00:31,430 --> 00:00:35,000
+fought to keep it from
+becoming too proprietary.
+
+10
+00:00:35,000 --> 00:00:39,890
+So a lot of people gave up on say
+their own personal benefit to believe
+
+11
+00:00:39,890 --> 00:00:45,000
+in a cause that was the greater
+good of society through open source.
+
+12
+00:00:45,000 --> 00:00:49,110
+Now the thing to also think about
+just kind of in the back of your mind
+
+13
+00:00:49,110 --> 00:00:53,420
+is if it wasn't for Microsoft, would
+Netscape have been successful in
+
+14
+00:00:53,420 --> 00:00:57,270
+its original strategy to make the
+web and both servers and the clients
+
+15
+00:00:57,270 --> 00:00:59,000
+make them proprietary?
+
+16
+00:00:59,000 --> 00:01:02,970
+They were going to sell web browsers.
+They were selling web browsers
+
+17
+00:01:02,970 --> 00:01:05,580
+from $70 to $100. You used to be
+able to go to a store and buy a web
+
+18
+00:01:05,580 --> 00:01:09,000
+browser. Your computer
+didn't come with a browser.
+
+19
+00:01:09,000 --> 00:01:12,820
+As a matter of fact, the first time
+that Microsoft put the browser in
+
+20
+00:01:12,820 --> 00:01:16,000
+with their operating system,
+they got sued for it.
+
+21
+00:01:16,000 --> 00:01:19,130
+But by Microsoft trying to catch up,
+they had to give their browser
+
+22
+00:01:19,130 --> 00:01:22,270
+away free, which made it impossible
+for Netscape to charge for the
+
+23
+00:01:22,270 --> 00:01:23,000
+browser.
+
+24
+00:01:23,000 --> 00:01:28,320
+And so in some ways, not that
+Microsoft was trying to make the world
+
+25
+00:01:28,320 --> 00:01:34,240
+safe, but they basically blunted,
+put hundreds of millions of dollars
+
+26
+00:01:34,240 --> 00:01:39,116
+into blunting Netscape's strategy
+and making sure that, well, they
+
+27
+00:01:39,116 --> 00:01:39,560
+didn't
+
+28
+00:01:39,560 --> 00:01:43,210
+make it, but the net result was the
+creation of Firefox and Mozilla and
+
+29
+00:01:43,210 --> 00:01:47,000
+the World Wide Web Consortium
+and a much more fair marketplace.
+
+30
+00:01:47,000 --> 00:01:54,177
+So the World Wide Web Consortium,
+it was created in October of 1994.
+
+31
+00:01:54,177 --> 00:01:54,600
+CERN
+
+32
+00:01:54,600 --> 00:01:59,400
+made a conscious decision, even
+though it knew that the web had been
+
+33
+00:01:59,400 --> 00:02:03,630
+created there, that the sort of future
+curation of the web and what the
+
+34
+00:02:03,630 --> 00:02:07,000
+web meant was not something that
+a physics lab should take on.
+
+35
+00:02:07,000 --> 00:02:11,540
+And so Tim Berners-Lee went to MIT.
+MIT welcomed him with open arms.
+
+36
+00:02:11,540 --> 00:02:15,920
+They funded him. They helped him
+create the World Wide Web Consortium
+
+37
+00:02:15,920 --> 00:02:20,040
+and have done a wonderful job in
+leading the charge in defining the
+
+38
+00:02:20,040 --> 00:02:28,940
+standards that define the standards
+that define what HTML is, what CSS
+
+39
+00:02:28,940 --> 00:02:31,000
+is, et cetera.
+
+40
+00:02:31,000 --> 00:02:35,540
+Now in October 1994, there was no
+way to know if this was going to be
+
+41
+00:02:35,540 --> 00:02:39,770
+successful. Again, it was somewhat
+of a reaction to Netscape, who had
+
+42
+00:02:39,770 --> 00:02:43,870
+this sort of bunker mentality that
+Netscape was going to take it all
+
+43
+00:02:43,870 --> 00:02:47,000
+over and own it and push
+all these open people away.
+
+44
+00:02:47,000 --> 00:02:50,220
+Tim and Mitchell and Joseph and all
+these people did not want that to
+
+45
+00:02:50,220 --> 00:02:53,500
+happen. They felt it should be free
+for everybody and open and many
+
+46
+00:02:53,500 --> 00:02:56,740
+browsers and many servers and
+everything should interoperate and
+
+47
+00:02:56,740 --> 00:02:59,960
+standards were the key to that and
+the World Wide Web Consortium was
+
+48
+00:02:59,960 --> 00:03:02,000
+going to be the vehicle
+through which that happened.
+
+49
+00:03:02,000 --> 00:03:06,130
+But they didn't have any power
+compared to Netscape and Netscape had
+
+50
+00:03:06,130 --> 00:03:10,330
+all the money. But IBM and Microsoft
+were not particularly fans of
+
+51
+00:03:10,330 --> 00:03:10,840
+Netscape
+
+52
+00:03:10,840 --> 00:03:15,160
+either. And so they early on joined
+the World Wide Web Consortium and
+
+53
+00:03:15,160 --> 00:03:20,270
+gave it enough credibility to
+eventually sort of take over in terms of
+
+54
+00:03:20,270 --> 00:03:23,650
+being very respected and the standards
+produced by the World Wide Web
+
+55
+00:03:23,650 --> 00:03:29,480
+Consortium are high quality and
+very respected and they're a shining
+
+56
+00:03:29,480 --> 00:03:31,000
+light to the world.
+
+57
+00:03:31,000 --> 00:03:34,120
+They're a shining light to keeping
+the web safe for the rest of us and
+
+58
+00:03:34,120 --> 00:03:38,390
+let proprietary companies do their
+proprietary thing. But the World
+
+59
+00:03:38,390 --> 00:03:45,000
+Wide Web Consortium is a real
+important part of today's web.
+
+60
+00:03:45,000 --> 00:03:49,060
+So we finally come to the point where
+you can assume the web, where the
+
+61
+00:03:49,060 --> 00:03:53,190
+web was just there, there was a bunch
+of browsers, there was a bunch of
+
+62
+00:03:53,190 --> 00:03:57,460
+servers, there was some open source
+stuff and non-open source stuff.
+
+63
+00:03:57,460 --> 00:04:01,240
+And I want to briefly introduce you
+to Tim Berners-Lee. This footage
+
+64
+00:04:01,240 --> 00:04:04,360
+was taken by Richard Wiggins, not me,
+caught him at a conference and we
+
+65
+00:04:04,360 --> 00:04:07,000
+only got about a
+minute of his video.
