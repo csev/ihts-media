@@ -815,6 +815,9 @@ entries:
     ollama_caption_sha256: 3f6b019200c98229c87fa099ae44a6d0cfb9acb135a6d7190600a619a3e5b1ab
     ollama_whisper_sha256: 3e79fccf6127dd51fb453620a600d2f0ee41ad78304e965a8fd057dd8ab29fbd
     ai_caption_sha256: 3c0cf264f00ec61f268ca7746dc5a7365c8aef025b51772b9dd044f64ef82b26
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 04-Web/265-1999-cailliau-1400-2026-12-29.mov
     description_ai: |
       Dr. Charles Severance discusses the origins of the World Wide Web, its development at CERN, and its impact on information sharing and technology. He explains how the web emerged from the need for collaborative research and how it evolved beyond academic use to become a global phenomenon.
   04-Web/270-BB-03-07-Smarr-99.mp4:
@@ -864,6 +867,9 @@ entries:
     ollama_caption_sha256: c86aeddbbf213c091313245c1558b4ac9bec8edf7661ff1c2509a452e542735e
     ollama_whisper_sha256: e9fdb57eabe98c9d9da665e68458932cebbf5f7bc9e1b18e91fc204d8e856e16
     ai_caption_sha256: 37b3a15200623568cb0ae40b1d5de5a989300b8e8e8fd0064104c7f47ab9e7ca
+    archived: true
+    archived_at: 2026-12-29
+    archived_file: 04-Web/275-2006-kunz-1400-2026-12-29.mov
     description_ai: |
       This video explores the early development of the World Wide Web, focusing on the challenges of accessing databases before the web. It discusses the invention of instant messaging and email interfaces to improve database access, and the pivotal moment at a 1991 workshop where the web's potential was realized. The video highlights the transition from mainframe technology to the web's widespread adoption.
   04-Web/280-BB-03-08-Smarr-99.mp4:
